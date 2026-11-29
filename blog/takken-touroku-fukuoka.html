@@ -76,6 +76,17 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録【福岡県】郵送は県外在住の人のみ・領収証紙は収入印紙と別物｜窓口は4つの県土整備事務所", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-fukuoka"}]}
@@ -113,6 +124,14 @@
 
   <h2 id="s1">1. 福岡県に登録するのは誰か</h2>
   <p>申請先は、宅建業法18条1項で「当該試験を行つた都道府県知事」と決まっています。福岡で受験した人は福岡県知事の登録を受けます。福岡に住んでいても、東京で受験したなら申請先は東京都です。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>申請先は「受験した県」で決まる</b>福岡で受験した人は福岡県知事の登録。福岡に住んでいても、東京で受験したなら申請先は東京都</div>
+    <div><b>条件は2つのどちらか</b>実務経験が申請前10年以内に通算2年以上、または登録実務講習を修了</div>
+    <div><b>講習の修了証を使う人</b>修了証の発行日から10年以内に申請する（県の必要書類一覧）</div>
+  </div>
+  <figcaption><p>図：福岡県で資格登録を申請できる人の条件（宅建業法18条1項と福岡県の案内より）。</p></figcaption>
+  </figure>
   <p>登録には、実務経験が申請前10年以内に通算2年以上あるか、登録実務講習を修了している必要があります。講習の修了証を使う人は、<b>修了証の発行日から10年以内</b>に申請します（県の必要書類一覧）。実務経験が2年未満の人の講習は<a href="/blog/takken-jitsumu-koushu-hikaku">実施機関の比較記事</a>に、費用の足し算は<a href="/blog/takken-hiyou-sougaku">費用の記事</a>にあります。</p>
   <p>福岡県のページには、宅建士証の有効期間が切れても「資格登録」は継続していて、再び交付を受けるときは申請すればよい、とも書かれています。宅建士証の交付の有無にかかわらず、住所・氏名・本籍・勤務先が変わったら、変更登録の申請が要ります。</p>
   <p class="src">出典：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）／<a href="https://www.pref.fukuoka.lg.jp/contents/shunin.html" target="_blank" rel="noopener">福岡県「宅地建物取引士になるには（試験・登録・宅地建物取引士証）」</a>（更新日2025年7月28日）／<a href="https://www.pref.fukuoka.lg.jp/uploaded/attachment/277978.pdf" target="_blank" rel="noopener">同「登録の手続きについて」（PDF）</a>。2026年11月23日時点の公表内容。</p>
@@ -205,6 +224,14 @@
 
   <h2 id="s6">6. 審査は概ね40日、登録はハガキで通知</h2>
   <p>福岡県は、各県土整備事務所が申請を<b>受理してから登録が完了するまで、概ね40日程度</b>としています。補正が要る場合は、その日数が加わります。県は、余裕を持った申請を求めています。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>概ね40日</b><span>受理から登録完了まで（補正が要る場合はその日数が加わる）</span></div>
+    <div><b>ハガキ</b><span>宅建士登録番号を書いた通知書。宅建士証の申請に必要</span></div>
+    <div><b>1月10日ごろ</b><span>12月1日に受理された例（当サイトの足し算）</span></div>
+  </div>
+  <figcaption><p>図：福岡県の審査と通知の3つの要点（2026年11月23日時点）。</p></figcaption>
+  </figure>
   <p>登録が済むと、住民票に記載された住所あてに、宅建士登録番号を書いた通知書（ハガキ）が届きます。この通知書は宅建士証の申請に必要です。電子申請の場合も同じです。</p>
   <p>令和8年度の合格発表は11月25日です。実務経験で登録する人が12月1日に受理されたとすると、40日後は1月10日ごろです（当サイトの足し算で、年末年始の休みと補正の日数は考慮していません）。電子申請は、前の節のとおり、納付の確認が済んでから受理されるので、その分は遅くなります。</p>
   <p class="src">出典：<a href="https://www.pref.fukuoka.lg.jp/contents/shunin.html" target="_blank" rel="noopener">福岡県「宅地建物取引士になるには」</a>／<a href="https://www.pref.fukuoka.lg.jp/uploaded/attachment/277978.pdf" target="_blank" rel="noopener">同「登録の手続きについて」（PDF）</a>。2026年11月23日時点の公表内容。日付の足し算は当サイトの計算です。</p>
@@ -236,9 +263,24 @@
   </ul>
 
   <h2 id="s9">9. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料（福岡県の公表）</span></div>
+    <div><b>4つ</b><span>窓口の県土整備事務所</span></div>
+    <div><b>概ね40日</b><span>受理から登録完了まで</span></div>
+  </div>
+  <figcaption><p>図：福岡県の資格登録の3つの数字（2026年11月23日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>福岡県の資格登録は、手数料37,000円で、窓口は4つの県土整備事務所です。県内に住んでいる人の登録申請は、郵送ではなく窓口か電子申請での提出を県が案内しています。県外に住んでいる人は、レターパックプラスか簡易書留で飯塚県土整備事務所に郵送できます。窓口は領収証紙か窓口キャッシュレス、電子申請はふくおか電子申請サービスのオンライン決済で、収入印紙は使えません。審査は受理から概ね40日で、宅建士証は福岡県宅建協会などで申請します。ほかの県との払い方・日数の違いは<a href="/blog/takken-touroku-hikaku">8都道府県を並べた記事</a>で見比べられます。申請の直前に、福岡県のページをもう一度開いてください（2026年11月23日時点の公表内容です）。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.pref.fukuoka.lg.jp/contents/shunin.html" target="_blank" rel="noopener">福岡県「宅地建物取引士になるには（試験・登録・宅地建物取引士証）」</a>（窓口・手数料・審査日数・宅建士証）／<a href="https://www.pref.fukuoka.lg.jp/uploaded/attachment/277978.pdf" target="_blank" rel="noopener">同「宅地建物取引士資格登録の手続きについて」（PDF）</a>（必要書類・申請の流れ）／<a href="https://www.pref.fukuoka.lg.jp/contents/takkenshiyuusou.html" target="_blank" rel="noopener">同「宅地建物取引士に係る手続きの郵送受付について」</a>（郵送の可否・送り方）／<a href="https://www.pref.fukuoka.lg.jp/contents/takkendenshi.html" target="_blank" rel="noopener">同「宅地建物取引業法手続の電子申請について」</a>（電子申請・オンライン決済）／<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.pref.fukuoka.lg.jp/contents/shunin.html" target="_blank" rel="noopener">福岡県「宅地建物取引士になるには（試験・登録・宅地建物取引士証）」</a>（窓口・手数料・審査日数・宅建士証）</li>
+    <li><a href="https://www.pref.fukuoka.lg.jp/uploaded/attachment/277978.pdf" target="_blank" rel="noopener">同「宅地建物取引士資格登録の手続きについて」（PDF）</a>（必要書類・申請の流れ）</li>
+    <li><a href="https://www.pref.fukuoka.lg.jp/contents/takkenshiyuusou.html" target="_blank" rel="noopener">同「宅地建物取引士に係る手続きの郵送受付について」</a>（郵送の可否・送り方）</li>
+    <li><a href="https://www.pref.fukuoka.lg.jp/contents/takkendenshi.html" target="_blank" rel="noopener">同「宅地建物取引業法手続の電子申請について」</a>（電子申請・オンライン決済）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず福岡県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
 
   <div class="rel">
@@ -251,7 +293,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_fukuoka&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

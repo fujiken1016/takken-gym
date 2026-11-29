@@ -78,6 +78,17 @@
  .nw{white-space:nowrap}
  .pcbr{display:none}
  @media(min-width:800px){.pcbr{display:inline}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り｜電子納付はカードやPayPayも・審査は約35日", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-chiba"}]}
@@ -181,6 +192,14 @@
   <h2 id="s5">5. 審査は約35日、登録はハガキで通知</h2>
   <p>千葉県のページは、受付から登録完了まで<b>約35日</b>としています（「標準処理期間」という書き方ではなく、「約35日かかります」という書き方です）。登録が済むと、<b>登録日と登録番号がハガキ</b>で届きます。</p>
   <p>35日は5週間です。令和8年度の合格発表は11月25日なので、登録実務講習が要らない人が11月30日に申請すれば、完了は1月4日ごろです（当サイトの足し算）。講習が要る人は、講習の修了から数えます。年末年始の休みが入るので、実際はもう少し延びるかもしれません。ただし、この日数にその分が入っているかどうかは、千葉県のページには書かれていません。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>約35日</b><span>受付から登録完了まで（千葉県の公表）</span></div>
+    <div><b>ハガキ</b><span>登録日と登録番号の通知方法</span></div>
+    <div><b>1月4日ごろ</b><span>11月30日に申請した例（当サイトの足し算）</span></div>
+  </div>
+  <figcaption><p>図：千葉県の審査日数と通知の3つの要点（2026年11月23日確認）。</p></figcaption>
+  </figure>
   <p>埼玉県は、県のページで「12月から翌5月までは8週間程度」と書いています（<a href="/blog/takken-touroku-saitama">埼玉県の記事</a>）。千葉県のページには、時期で日数が変わるという記載は見当たりません。</p>
   <p class="src">出典：<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/02touroku-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士の資格登録」</a>。2026年11月23日確認。35日の足し算は当サイトの計算です。</p>
 
@@ -209,9 +228,23 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料（千葉県の公表・2026年11月時点）</span></div>
+    <div><b>3通り</b><span>窓口・郵送・電子申請</span></div>
+    <div><b>約35日</b><span>受付から登録完了まで。登録はハガキで通知</span></div>
+  </div>
+  <figcaption><p>図：千葉県の資格登録の3つの数字（2026年11月23日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>千葉県の資格登録は、手数料37,000円で、窓口・郵送（簡易書留かレターパックプラス〈赤〉）・電子申請（2025年1月開始）の3通りです。電子納付ならPay-easy・カード・PayPayなども使えます。審査は約35日で、登録はハガキで通知されます。宅建士証は県庁ではなく、千葉県宅建協会か全日本不動産協会千葉県本部で申請します。窓口の違いを先に知っておくと、登録から宅建士証までの待ち時間を減らせます。申請の直前に、千葉県のページをもう一度開いてください（2026年11月23日時点の公表内容です）。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/02touroku-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士の資格登録」</a>（申請できる人・窓口・審査期間）／<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/koushu-denshi.html" target="_blank" rel="noopener">同「登録のための実務講習修了者」</a>（申請方法・手数料・書類）／<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/03kouhu.html" target="_blank" rel="noopener">同「宅地建物取引士証の交付について」</a>（交付・法定講習）／<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/02touroku-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士の資格登録」</a>（申請できる人・窓口・審査期間）</li>
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/koushu-denshi.html" target="_blank" rel="noopener">同「登録のための実務講習修了者」</a>（申請方法・手数料・書類）</li>
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/03kouhu.html" target="_blank" rel="noopener">同「宅地建物取引士証の交付について」</a>（交付・法定講習）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず千葉県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
 
   <div class="rel">
@@ -228,7 +261,7 @@
     <a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_chiba&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

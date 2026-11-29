@@ -91,6 +91,17 @@
  @media(max-width:639px){table.t td:first-child{white-space:normal}}
  .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
  @media(min-width:340px){.scroll2::before{display:none}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の合格者はどんな人？令和8年度は平均35.1歳・不動産業33.1%｜修了者24.2%・一般17.1%", "item": "https://takken.mainichi-lab.com/blog/takken-gokakusha-zokusei"}]}
@@ -128,6 +139,14 @@
 
   <h2 id="s1">1. 先に結論：平均35.1歳、最多は不動産業。修了者の高さは「免除」だけでは説明しきれない可能性がある</h2>
   <p>機構が2026年11月25日に出した令和8年度の結果概要では、合格者45,847人の平均年齢は35.1歳、職業は不動産業が33.1%で最多でした。登録講習修了者の合格率は24.2%で、全体の18.6%より高く、修了者を除いた一般受験者は17.1%です（当サイトの計算）。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>35.1歳</b><span>合格者の平均年齢（合格者45,847人）</span></div>
+    <div><b>33.1%</b><span>職業は不動産業が最多</span></div>
+    <div><b>24.2%</b><span>登録講習修了者の合格率（全体18.6%・一般17.1%）</span></div>
+  </div>
+  <figcaption><p>図：令和8年度の合格者の3つの数字（機構の結果概要・2026年11月25日発表。一般の17.1%は当サイトの計算）。</p></figcaption>
+  </figure>
   <p>ただし、この数字から「修了者になれば受かる」「不動産業の人は受かりやすい」とは言えません。どの数字が何を表しているか、何が計算できて何が計算できないかを、機構の数字を並べて確かめます。</p>
 
   <h2 id="s2">2. 一般と登録講習修了者を分けると、合格率は7.1ポイント違う</h2>
@@ -147,6 +166,14 @@
 
   <h2 id="s3">3. 修了者の合格率が高いのは、免除の効果と「集まる人」の違いが混ざっている</h2>
   <p>登録講習の修了者は、試験の一部が免除されます。施行規則10条の14は、修了試験に合格した日から3年以内の試験について、試験事項のうち1号（土地・建物の形質など）と5号（需給に関する法令・実務）を免除すると定めています（e-Govで2026年11月26日確認）。これが、50問中の問46〜50の5問です。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>免除されるもの</b>試験事項のうち1号（土地・建物の形質など）と5号（需給に関する法令・実務）。<span style="white-space:nowrap">問46〜50</span>の5問</div>
+    <div><b>合格基準</b>一般は50問中33問以上、修了者は45問中28問以上（令和8年度）</div>
+    <div><b>修了者になれる人</b>宅建業に従事している人（従業者証明書を持つ人）。一般の人は受講できない（機構FAQ Q1）</div>
+  </div>
+  <figcaption><p>図：登録講習の修了者と一般の違い（施行規則10条の14・機構の合否判定基準より）。</p></figcaption>
+  </figure>
   <p>合格の基準も変わります。令和8年度は、一般が50問中33問以上、修了者が45問中28問以上でした（機構の合否判定基準）。5問が「もらえる」のではなく、解く問題が5問減り、合格ラインも5点下がる形です。範囲が狭くなるぶん、学習の負担は軽くなります。</p>
   <p>一方で、修了者になれる人は限られます。機構のよくある質問は、登録講習を、宅建業に従事している人（従業者証明書を持つ人）が受講できる講習で、一般の人は受講できないと答えています（Q1）。施行規則10条の5も、登録講習は宅建業に従事する者に対して行うと定めています。</p>
   <p>つまり、修了者は「業界で働いていて、講習と修了試験を通った人」の集まりです。もともと知識や学習意欲が高い人が多い可能性もあり、24.2%という数字には、その影響が混ざっているかもしれません。免除だけの効果は、この表からは取り出せません。</p>
@@ -206,10 +233,25 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>24.2%</b><span>登録講習修了者の合格率</span></div>
+    <div><b>17.1%</b><span>一般受験者の合格率（当サイトの計算）</span></div>
+    <div><b>7.1ポイント</b><span>両者の差。免除だけの効果は取り出せない</span></div>
+  </div>
+  <figcaption><p>図：修了者と一般の合格率の差（機構の結果概要より・令和8年度）。</p></figcaption>
+  </figure>
   <p>令和8年度の宅建の合格者は、平均35.1歳、職業は不動産業が最も多く33.1%でした。修了者の合格率24.2%は、一般の17.1%より7.1ポイント高く、男女差も一般同士で1.9ポイント残ります。ただし、職業別の合格率や、免除だけの効果は、公表された数字からは取り出せません。</p>
   <p>次にやることは1つです。自分が宅建業に従事していて従業者証明書があるなら、登録講習が使えるかを調べてください。そうでなければ、問46〜50を含めた50問で戦う前提で、<a href="/blog/takken-mon46-50">問46〜50の取り方</a>から始められます。合格していた人は<a href="/blog/takken-goukakugo">合格後の手続き</a>へ進みます。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">機構「令和8年度宅地建物取引士資格試験結果の概要」</a>（2026年11月25日発表・同日取得して確認）／<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf" target="_blank" rel="noopener">同「合否判定基準および試験問題の正解番号」</a>／<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」</a>／<a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q1）／<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（10条の5・10条の14）</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">機構「令和8年度宅地建物取引士資格試験結果の概要」</a>（2026年11月25日発表・同日取得して確認）</li>
+    <li><a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf" target="_blank" rel="noopener">同「合否判定基準および試験問題の正解番号」</a></li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」</a></li>
+    <li><a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q1）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（10条の5・10条の14）</li>
+  </ul>
   <p class="src">※ 数字は2026年11月26日に確認した機構の発表に基づきます。「一般」の行・割合・人数の目安は当サイトの計算で、機構の公表値ではありません。本記事は受験者向けの情報整理で、機構とは関係ありません。</p>
 
   <div class="rel">
@@ -226,7 +268,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_gokakusha_zokusei&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

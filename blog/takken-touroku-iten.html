@@ -75,6 +75,17 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-iten"}]}
@@ -130,6 +141,13 @@
 
   <h2 id="s2">2. 移転すると何が変わるか</h2>
   <p>変わるのは、登録をしている都道府県です。登録簿が移転先の知事のものになり、法定講習や変更の手続きの窓口も移転先に移ります。埼玉県の案内は、移転先で法定講習や各手続きができるようになり、移転元では手続きができなくなると書いています。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>移転する</b>登録簿が移転先の知事のものになる。法定講習や変更の手続き、5年ごとの取引士証の更新の窓口も移転先に移る（移転元では手続きができなくなる）</div>
+    <div><b>移転しない</b>登録も窓口も元の県のまま。遠方に引っ越しても、更新や変更は元の県に出し続ける</div>
+  </div>
+  <figcaption><p>図：登録の移転をする場合としない場合の違い（埼玉県・大阪府の案内より）。</p></figcaption>
+  </figure>
   <p>移転後に法定講習を受けたい人へ、大阪府のFAQは「移転先の資格審査が必要で時間を要する」と答えています。5年ごとの<a href="/blog/takken-shisho-koushin">取引士証の更新</a>の窓口も、移転先の県になります。</p>
   <p>移転しなかった場合は、登録も窓口も元の県のままです。遠方に引っ越しても、更新や変更は元の県に出し続けます。どちらが楽かは、今後も同じ県の業者に勤めるかどうかで決まります。</p>
 
@@ -186,6 +204,14 @@
 
   <h2 id="s6">6. 先に変更登録が要るとき、「従事予定」で出すとき</h2>
   <p>住所や勤め先など、登録の内容に変更がある人は、変更登録を先に済ませます。大阪府は、変更登録は事前か同時に出さないと移転できないと書いています。北海道と神奈川県は、移転の前に変更登録をするよう案内しています。変更登録の中身は<a href="/blog/takken-henkou-touroku">変更登録と取引士証の書換え交付の手続き</a>にまとめました。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>登録内容に変更がある人</b>先に（大阪府は事前か同時）変更登録を出す。北海道と神奈川県も移転の前に変更登録を案内</div>
+    <div><b>勤め先が特定されている（入社前）</b>採用予定の証明書で申請できる（千葉県の表）</div>
+    <div><b>勤め先が決まっていない</b>従事予定では申請できない。虚偽の証明書は業法68条の2第3号で登録消除の対象（千葉県）</div>
+  </div>
+  <figcaption><p>図：変更登録と従事予定で移転を申請するときの扱い（各県の案内より）。</p></figcaption>
+  </figure>
   <p>勤め先がまだ入社前のとき（従事予定）は、千葉県の表が参考になります。勤め先が特定されていれば、採用予定の証明書で申請できます。勤め先が決まっていない場合は不可です。</p>
   <p>千葉県は、従事する予定が実際にはないのに、虚偽の証明書や誓約書で移転して取引士証を受けると、業法68条の2第3号により登録が消除されると注意書きしています。証明書は、本当に勤める先からもらってください。</p>
 
@@ -197,10 +223,29 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>任意</b><span>登録の移転は義務ではない</span></div>
+    <div><b>8,000円</b><span>登録移転の手数料</span></div>
+    <div><b>4,500円</b><span>取引士証を持つ人が同時に出す交付申請の手数料</span></div>
+  </div>
+  <figcaption><p>図：登録の移転の3つの要点（本記事の本文より）。</p></figcaption>
+  </figure>
   <p>登録の移転は任意で、できるのは、移転先の県の宅建業者の事務所に勤めている人か、勤める予定が決まっている人です。住所を移しただけではできません。手数料は8,000円で、取引士証を持つ人は、同時に4,500円の交付申請をしないと、移転で取引士証が失効します。</p>
   <p>次にやることは1つです。引っ越しや転職の予定があるなら、今の取引士証の有効期間を確かめてください。残りが3か月前後なら、先に更新するか、窓口に相談します。そのうえで、移転先の県の案内ページで、書類と払い方を確認しましょう。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（19条の2・22条の2）／<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（14条の5・14条の14）／<a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（8,000円・4,500円）／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_tourokuiten.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士登録移転の申請について」</a>／<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/06iten-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士資格の登録移転」</a>と<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/06iten-2.html" target="_blank" rel="noopener">「登録移転の条件」</a>／<a href="https://www.pref.osaka.lg.jp/kenshin/shuninnsha/shuninnsha4.html" target="_blank" rel="noopener">大阪府「登録の移転」</a>と<a href="https://www.pref.osaka.lg.jp/o130200/menkyo/takkenmenkyo/takkenshiitenonline.html" target="_blank" rel="noopener">同「オンライン申請について」</a>／<a href="https://www.pref.osaka.lg.jp/faq/o130200/faq_001106.html" target="_blank" rel="noopener">FAQ</a>／<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15664.html" target="_blank" rel="noopener">神奈川県「登録移転の申請について」</a>／<a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士の申請」</a></p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（19条の2・22条の2）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（14条の5・14条の14）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（8,000円・4,500円）</li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_tourokuiten.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士登録移転の申請について」</a></li>
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/06iten-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士資格の登録移転」</a>と<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/06iten-2.html" target="_blank" rel="noopener">「登録移転の条件」</a></li>
+    <li><a href="https://www.pref.osaka.lg.jp/kenshin/shuninnsha/shuninnsha4.html" target="_blank" rel="noopener">大阪府「登録の移転」</a>と<a href="https://www.pref.osaka.lg.jp/o130200/menkyo/takkenmenkyo/takkenshiitenonline.html" target="_blank" rel="noopener">同「オンライン申請について」</a></li>
+    <li><a href="https://www.pref.osaka.lg.jp/faq/o130200/faq_001106.html" target="_blank" rel="noopener">FAQ</a></li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15664.html" target="_blank" rel="noopener">神奈川県「登録移転の申請について」</a></li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士の申請」</a></li>
+  </ul>
   <p class="src">※ 金額や手続きは変更されることがあります。申請の前に、必ず各都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の情報に基づいており、個別の事情は登録先の窓口で確認してください。</p>
 
   <div class="rel">
@@ -212,7 +257,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_iten&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

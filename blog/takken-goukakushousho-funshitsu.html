@@ -91,6 +91,17 @@
  @media(max-width:639px){table.t td:first-child{white-space:normal}}
  .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
  @media(min-width:340px){.scroll2::before{display:none}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の合格証書をなくしたら｜再発行はなく「合格証明書」を申請・機構は無料で郵送のみ・460円分の切手", "item": "https://takken.mainichi-lab.com/blog/takken-goukakushousho-funshitsu"}]}
@@ -128,6 +139,14 @@
 
   <h2 id="s1">1. 先に結論：再発行はなく、「合格証明書」を申請する</h2>
   <p>宅建の合格証書をなくしても、再発行はされません。機構のよくある質問は、合格証書の再発行は行わず、これに代わるものとして合格証明書を発行すると答えています（Q5-2、2026年11月26日確認）。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>合格証書</b>再発行はされない（機構FAQ Q5-2）</div>
+    <div><b>合格証明書</b>代わりに発行される。都道府県での宅建士登録に使えると機構が案内</div>
+    <div><b>申請先</b>昭和63年度（1988年度）以降の合格は機構、昭和62年度（1987年度）以前は合格した都道府県</div>
+  </div>
+  <figcaption><p>図：合格証書をなくしたときの扱い（機構の案内・2026年11月26日確認）。</p></figcaption>
+  </figure>
   <p>合格証明書は、機構の案内で「都道府県での宅地建物取引士登録に使用することができます」と書かれています。申請先は、合格した年度で2つに分かれます。昭和63年度（1988年度）以降は機構、昭和62年度（1987年度）以前は、合格した都道府県です。</p>
 
   <h2 id="s2">2. 合格証書と合格証明書の違い</h2>
@@ -182,6 +201,14 @@
 
   <h2 id="s6">6. 登録を考えている人は、証明書の到着までの日数を逆算する</h2>
   <p>合格証書の原本は、登録申請で使う場面があります。東京都は、合格証書のコピーに「原本と相違ありません」と書いて署名して送る形でした（<a href="/blog/takken-touroku-tokyo">東京都の登録の記事</a>）。埼玉県は、窓口で合格証書の原本を提示します（<a href="/blog/takken-touroku-saitama">埼玉県の登録の記事</a>）。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>東京都</b>合格証書のコピーに「原本と相違ありません」と書いて署名して送る</div>
+    <div><b>埼玉県</b>窓口で合格証書の原本を提示する</div>
+    <div><b>合格証明書の到着</b>原則7営業日に、往復の郵送日数が加わる</div>
+  </div>
+  <figcaption><p>図：登録での合格証書の使い方と、合格証明書が届くまでの日数。</p></figcaption>
+  </figure>
   <p>合格証明書は到着まで、原則7営業日に往復の郵送日数が加わります。登録実務講習の申込でも、合格証書の写しなどを求める機関があります（<a href="/blog/takken-jitsumu-koushu-hikaku">登録実務講習の比較</a>）。合格後の全体の流れは<a href="/blog/takken-goukakugo">合格後の手続きの記事</a>にまとめています。機構は合格証明書が登録に使えると案内していますが、登録窓口での扱いは確認できていないため、登録先の県に先に聞いてください。</p>
 
   <h2 id="s7">7. 確認できなかったこと</h2>
@@ -192,10 +219,26 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>再発行なし</b><span>合格証書は再発行されず、合格証明書を申請する</span></div>
+    <div><b>無料</b><span>機構に書面（郵送）で申請する手数料（<span style="white-space:nowrap">昭和63年度</span>以降）</span></div>
+    <div><b>原則7営業日</b><span>到着まで。往復の郵送日数が加わる</span></div>
+  </div>
+  <figcaption><p>図：合格証書をなくしたときの3つの要点（機構の案内より）。</p></figcaption>
+  </figure>
   <p>宅建の合格証書は再発行されません。なくしたときは合格証明書を申請します。昭和63年度以降の合格なら機構へ書面（郵送）で、手数料は無料です。昭和62年度以前なら、合格した都道府県へ申請します。</p>
   <p>次にやることは1つです。まず「なくした」のか「届いていない」のかを分けてください。届いていない令和8年度の合格者は、郵便局の不在連絡票とマイページを確認します。なくした人は、機構の「宅建試験合格証書を紛失した場合」のページから申請書を取り、返信用封筒を作って郵送します。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.retio.or.jp/exam/exam02/" target="_blank" rel="noopener">機構「宅建試験合格証書を紛失した場合」</a>／<a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q5-1・Q5-2）／<a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第6・第21・第22・第23</a>／<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（11条・14条の2の2）／<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15675.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格試験の合格証明について」</a>／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_gokakushoumei.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格試験合格証明書の交付申請について」</a></p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/exam/exam02/" target="_blank" rel="noopener">機構「宅建試験合格証書を紛失した場合」</a></li>
+    <li><a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q5-1・Q5-2）</li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第6・第21・第22・第23</a></li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（11条・14条の2の2）</li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15675.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格試験の合格証明について」</a></li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_gokakushoumei.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格試験合格証明書の交付申請について」</a></li>
+  </ul>
   <p class="src">※ 手続きや金額は変更されることがあります。申請の前に、必ず機構と各都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月26日時点の情報に基づく受験者向けの整理で、機構とは関係ありません。</p>
 
   <div class="rel">
@@ -208,7 +251,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_goukakushousho_funshitsu&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

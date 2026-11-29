@@ -79,6 +79,17 @@
  .nw{white-space:nowrap}
  .pcbr{display:none}
  @media(min-width:800px){.pcbr{display:inline}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録【兵庫県】窓口は9つの土木事務所・電子申請は証紙が使えない｜手数料37,000円", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-hyogo"}]}
@@ -198,6 +209,14 @@
 
   <h2 id="s5">5. 審査は約1か月、登録通知のハガキは転送されない</h2>
   <p>兵庫県のページは、申請から登録完了まで<b>約1か月</b>（補正等にかかる期間を除く）としています。電子申請のページには、差戻しがあると、申請者が補正して再申請しない限り登録は進まない、審査状況は答えられない、とあります。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>約1か月</b><span>申請から登録完了まで（補正等にかかる期間を除く）</span></div>
+    <div><b>転送されない</b><span>登録通知ハガキは、転送サービスを使っていても</span></div>
+    <div><b>1月上旬ごろ</b><span>12月1日に申請した例（当サイトの足し算）</span></div>
+  </div>
+  <figcaption><p>図：兵庫県の審査と登録通知ハガキの3つの要点（2026年11月23日時点）。</p></figcaption>
+  </figure>
   <p>登録が済むと、登録年月日と登録番号が<b>「登録通知ハガキ」</b>で申請時の住所に届きます。手続案内は、郵便物の転送サービスを使っていても転送されない、と書いています。申請のあとで引っ越した人は、申請先に連絡してください。このハガキの登録番号は、宅建士証の交付申請（電子申請）で入力が要るので、なくさないよう県が書いています。</p>
   <p>令和8年度の合格発表は11月25日です。実務経験で登録する人が12月1日に申請したとすると、約1か月で完了は1月上旬ごろです（当サイトの足し算で、年末年始の休みは考慮していません）。12月や春先に審査が延びるかどうかは、兵庫県のページには書かれていません。</p>
   <p class="src">出典：<a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8tourokuannai03.pdf" target="_blank" rel="noopener">兵庫県 手続案内（PDF）</a>／<a href="https://web.pref.hyogo.lg.jp/ks29/wd22_000000021.html" target="_blank" rel="noopener">同・電子申請のページ</a>。2026年11月23日時点の公表内容。日付の足し算は当サイトの計算です。</p>
@@ -227,9 +246,24 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料（兵庫県の公表）</span></div>
+    <div><b>9つ</b><span>申請先の土木事務所（県庁ではない）</span></div>
+    <div><b>約1か月</b><span>審査（県の公表・補正にかかる期間を除く）</span></div>
+  </div>
+  <figcaption><p>図：兵庫県の資格登録の3つの数字（2026年11月23日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>兵庫県の資格登録は、手数料37,000円（県の公表）で、申請先は県庁ではなく9つの土木事務所です。紙は収入証紙、電子申請は兵庫県電子納付サービスで払い、電子申請では証紙が使えません。収入証紙を売っている県民局等は神戸・中播磨・但馬だけなので、ほかの管内の人は銀行での購入を考えることになります。審査は約1か月（県の公表）で、登録通知のハガキは転送されません。宅建士証は取引士講習センターで、法定講習を伴う交付は電子申請ができません。ほかの県との払い方・日数の違いは<a href="/blog/takken-touroku-hikaku">8都道府県を並べた記事</a>で見比べられます。申請の直前に、兵庫県のページをもう一度開いてください（2026年11月23日時点の公表内容です）。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://web.pref.hyogo.lg.jp/ks29/wd22_000000017.html" target="_blank" rel="noopener">兵庫県「宅地建物取引士に関する手続」</a>（窓口・書類・宅建士証）／<a href="https://web.pref.hyogo.lg.jp/ks29/wd22_000000021.html" target="_blank" rel="noopener">同「宅地建物取引士に関する手続の電子申請」</a>（電子申請・電子納付）／<a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8tourokuannai03.pdf" target="_blank" rel="noopener">同「宅地建物取引士の登録について」手続案内（PDF）</a>（受付時間・書類の注意事項）／<a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8syuninnsyaqa.pdf" target="_blank" rel="noopener">同「よくある質問 Q&amp;A」（PDF）</a>（郵送・実務経験・法定講習）／<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/wd22_000000017.html" target="_blank" rel="noopener">兵庫県「宅地建物取引士に関する手続」</a>（窓口・書類・宅建士証）</li>
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/wd22_000000021.html" target="_blank" rel="noopener">同「宅地建物取引士に関する手続の電子申請」</a>（電子申請・電子納付）</li>
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8tourokuannai03.pdf" target="_blank" rel="noopener">同「宅地建物取引士の登録について」手続案内（PDF）</a>（受付時間・書類の注意事項）</li>
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8syuninnsyaqa.pdf" target="_blank" rel="noopener">同「よくある質問 Q&amp;A」（PDF）</a>（郵送・実務経験・法定講習）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず兵庫県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
 
   <div class="rel">
@@ -242,7 +276,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_hyogo&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
