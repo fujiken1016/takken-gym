@@ -68,10 +68,28 @@
  .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
  .flow li:last-child{margin-bottom:0}
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.9375rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .bars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ .rel ul,ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建試験の時計｜腕時計は可、スマートウォッチ・スマートグラスは不可","description":"令和8年度（2026年）宅建試験の持ち物と当日ガイド。公式に指定された持ち物はBかHBの鉛筆・プラスチック製消しゴム・腕時計（スマートウォッチと置時計は不可）。入室は12時30分まで、13時30分以降は入室不可。持ち込み禁止物、2時間の時間配分と解く順番を試験案内の記載に基づいて整理しました。","inLanguage":"ja","datePublished":"2026-08-13T10:54:59+09:00","dateModified":"2026-11-09","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu"},"url":"https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建試験の時計｜腕時計は可、スマートウォッチ・スマートグラスは不可","description":"令和8年度（2026年）宅建試験の持ち物と当日ガイド。公式に指定された持ち物はBかHBの鉛筆・プラスチック製消しゴム・腕時計（スマートウォッチと置時計は不可）。入室は12時30分まで、13時30分以降は入室不可。持ち込み禁止物、2時間の時間配分と解く順番を試験案内の記載に基づいて整理しました。","inLanguage":"ja","datePublished":"2026-08-13T10:54:59+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu"},"url":"https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建試験当日の持ち物・時間配分","item":"https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu"}]}
 </script>
@@ -238,6 +256,14 @@
   <p>なお、この順番は<b>本番でいきなり試さない</b>でください。9月〜10月の通し演習で最低2回は同じ順番で解いて、自分に合うか確かめておく必要があります（練習の組み立ては<a href="/blog/takken-chokuzenki-2kagetsu">直前期2か月の勉強法</a>を参照）。</p>
 
   <h2 id="mark">マークシートのミスを防ぐ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>33〜38点</b><span>50問中・過去10年の合格基準点の幅</span></div>
+    <div><b>残り10分</b><span>全問マーク済みかを確認する目安</span></div>
+    <div><b>控える</b><span>選んだ番号を問題冊子にも書く</span></div>
+  </div>
+  <figcaption><p>図：マークシートで守る3つの数字・行動（本文の内容を3つに絞りました。基準点の幅は実施機関の公表）。</p></figcaption>
+  </figure>
   <ul>
     <li><b>1問ごとではなく、ブロックごとにマークする</b>……5〜10問解いたらまとめて転記する。転記のたびに問番号を声に出さず指で確認する。</li>
     <li><b>飛ばした問題は空欄にしない</b>……仮のマークを入れて、冊子に「後で戻る」印をつける。</li>
@@ -248,6 +274,15 @@
   <p>宅建は1点で合否が分かれる試験です。実施機関が公表している過去10年の合格基準点は50問中33〜38点の幅に収まっており、マークのズレ1つで結果が変わります（年度別の実績は<a href="/kaitou-sokuhou/">解答速報・自己採点ページ</a>にまとめています）。その基準点が公式に確定するのは11月25日の合格発表日で、当日の流れは<a href="/goukaku-happyou/">宅建 合格発表【2026年度】</a>で整理しています。</p>
 
   <h2 id="after">試験が終わったら</h2>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>15時</b><span>試験終了。自己採点は当日中に</span></div>
+    <div><b>18:30ごろ</b><span>採点ツールに正答が入る時刻</span></div>
+    <div><b>11/25（水）</b><span>令和8年度の合格発表</span></div>
+    <div><b>受験票</b><span>合格発表まで保管必須</span></div>
+  </div>
+  <figcaption><p>図：試験が終わってから合格発表までの4つの目印（試験案内と当サイトの採点ページの案内）。</p></figcaption>
+  </figure>
   <p>15時に試験が終わったら、当日中に自己採点をしておくことをおすすめします。合格発表は<b>令和8年11月25日（水）</b>で、1か月以上先です。ボーダー付近だった場合、その1か月をどう過ごすかで翌年が変わります。</p>
   <p>また、<b>受験票は保管必須</b>です。合格発表まで捨てないでください。</p>
   <p><b>問題冊子の扱いについて。</b>試験案内には、問題冊子を回収する規定も、持ち帰りを禁じる規定もありません。書かれているのは第17(9)の「試験当日欠席した方には、試験問題をお渡ししません」だけで、受験した人には試験問題が渡される前提の書き方になっています。実務上も、当日夕方に各社の解答速報が出て自己採点ができるのは、手元に問題と自分の解答の控えが残るからです。とはいえ最終的な扱いは当日の試験監督員の指示と、お手元の受験票の記載に従ってください。持ち帰った場合も、ゴミは必ず持ち帰るよう案内されています（第17(13)）。</p>
@@ -310,7 +345,7 @@
     <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-10-31">2026年10月31日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_shiken-toujitsu&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>

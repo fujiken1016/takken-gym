@@ -68,8 +68,26 @@
  svg .s-b{font-size:18px;fill:var(--ink);font-weight:700}
  ol.steps{padding-left:1.2em}
  ol.steps li{margin:8px 0}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .bars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ .rel ul,ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建業法の引っかけ問題6パターン｜数字・主語・期限の入れ替え","description":"宅建業法のひっかけ問題は、条文の1か所だけを入れ替えて作られています。数字・主語（許可権者）・期限・「できる／しなければならない」・例外の消去・似た制度の取り違えという6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。","inLanguage":"ja","datePublished":"2026-08-13T17:33:03+09:00","dateModified":"2026-11-14","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"},"url":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建業法の引っかけ問題6パターン｜数字・主語・期限の入れ替え","description":"宅建業法のひっかけ問題は、条文の1か所だけを入れ替えて作られています。数字・主語（許可権者）・期限・「できる／しなければならない」・例外の消去・似た制度の取り違えという6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。","inLanguage":"ja","datePublished":"2026-08-13T17:33:03+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"},"url":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建業法の引っかけ肢まとめ","item":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"}]}
 </script>
@@ -107,6 +125,17 @@
   <p>権利関係（民法）は、条文だけでは答えが出ず判例の理解が要るので、問題文が長くなり事例形式になります。一方の宅建業法は、条文が短く、要件と効果がはっきりしています。「三十日以内に」「遅滞なく」「五年」「二週間」——数字と語尾が条文にそのまま書いてある。</p>
   <p>出題者からすると、これは正しい条文を書き写して、<strong>1語だけ差し替えれば✕肢が完成する</strong>ということです。だから業法の誤り肢は、まるごとウソではなく「9割正しくて1か所だけ違う」形で出てきます。読んでいて違和感がないのは当然で、違和感を頼りにしている限り点は安定しません。</p>
   <p>やるべきことは、入れ替えられうる場所を先に知っておいて、<strong>そこだけを指で押さえて読む</strong>ことです。以下の6パターンがその「場所」です。</p>
+  <figure class="fig">
+  <div class="stats ">
+    <div><b>パターン1</b><span>数字の入れ替え</span></div>
+    <div><b>パターン2</b><span>主語（誰が・誰に）</span></div>
+    <div><b>パターン3</b><span>時期・タイミング</span></div>
+    <div><b>パターン4</b><span>「できる」と「しなければならない」</span></div>
+    <div><b>パターン5</b><span>例外を消す／付け足す</span></div>
+    <div><b>パターン6</b><span>似た制度の取り違え</span></div>
+  </div>
+  <figcaption><p>図：ひっかけ肢で入れ替えられる6つの場所（以下の各パターンの見出し）。</p></figcaption>
+  </figure>
 
   <figure class="fig">
   <div class="figbox">
@@ -353,6 +382,14 @@
   </div>
 
   <h2 id="todokanai">どうしても業法が18点に届かないとき</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>17〜18点</b><span>合格者が業法20問で取る目安（宅建GYMの目安）</span></div>
+    <div><b>14点前後</b><span>ここで止まっているなら「条文の要件に戻る習慣」が原因</span></div>
+    <div><b>音読</b><span>上の表を音読し、言えないところだけ条文に戻る</span></div>
+  </div>
+  <figcaption><p>図：業法の得点の目安と直し方（科目ごとの足切りは公表されていません。点数は合格ラインから逆算した学習上の目安）。</p></figcaption>
+  </figure>
   <p>業法20問は、合格者なら17〜18点を取ってくる科目です。ここが14点前後で止まっているなら、原因は「知識の量」ではなく「条文の要件まで戻る習慣がない」ことにあります。テキストを読み直すより、上の表を音読して言えないところだけ条文に戻るほうが速い。</p>
   <p class="src">※ここでの「17〜18点」「14点」も、宅建GYMが合格ラインから逆算した学習上の目安です。科目ごとの合格基準（足切り）は公表されていません。</p>
   <p>それでも独学で詰めきれない、去年あと数点で落ちた、という人は、講義で要件の切り分けを一度通しで浴びると早いことがあります。費用と学習スタイルで比べてみてください。</p>
@@ -396,7 +433,7 @@
     <a href="/blog/takken-gyouhou-shutsudai-3nen">▸ 宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-14">2026年11月14日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_gyouhou-hikkake&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>

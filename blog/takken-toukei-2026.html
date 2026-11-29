@@ -67,10 +67,28 @@
  .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
  .flow li:last-child{margin-bottom:0}
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.9375rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .bars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ .rel ul,ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の統計問題2026【令和8年度】問48で1点取る数字まとめ","description":"令和8年度（2026年）宅建試験の統計問題（問48）対策。建築着工統計・地価公示・土地白書・法人企業統計・宅建業者数の最新数値を、国土交通省・財務省の一次情報から出典つきで整理。直前2週間で暗記すれば確実に1点取れます。","inLanguage":"ja","datePublished":"2026-08-13T10:54:59+09:00","dateModified":"2026-10-31","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-toukei-2026"},"url":"https://takken.mainichi-lab.com/blog/takken-toukei-2026"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の統計問題2026【令和8年度】問48で1点取る数字まとめ","description":"令和8年度（2026年）宅建試験の統計問題（問48）対策。建築着工統計・地価公示・土地白書・法人企業統計・宅建業者数の最新数値を、国土交通省・財務省の一次情報から出典つきで整理。直前2週間で暗記すれば確実に1点取れます。","inLanguage":"ja","datePublished":"2026-08-13T10:54:59+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-toukei-2026"},"url":"https://takken.mainichi-lab.com/blog/takken-toukei-2026"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建の統計問題【2026年度】","item":"https://takken.mainichi-lab.com/blog/takken-toukei-2026"}]}
 </script>
@@ -255,38 +273,40 @@
   </div>
 
   <h2 id="src">出典</h2>
-  <p class="src">
-    ・国土交通省「建築着工統計調査報告（令和7年計）」令和8年1月30日公表（<a href="https://www.mlit.go.jp/report/press/joho04_hh_001344.html" target="_blank" rel="noopener">国土交通省 報道発表</a>）<br>
-    ・国土交通省「令和8年地価公示」令和8年3月18日公表（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo04_hh_000001_00074.html" target="_blank" rel="noopener">報道発表資料</a>／「令和8年地価公示の概要」）<br>
-    ・国土交通省「令和8年版土地白書」令和8年7月10日閣議決定（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo02_hh_000001_00116.html" target="_blank" rel="noopener">報道発表資料</a>）。土地取引件数の原資料は法務省の登記統計。<br>
-    ・財務省「年次別法人企業統計調査（令和6年度）」令和7年9月1日公表<br>
-    ・国土交通省「令和6年度宅地建物取引業法の施行状況調査結果」令和7年10月3日公表（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00105.html" target="_blank" rel="noopener">報道発表資料</a>）<br>
-    ・試験の出題内容・5問免除の範囲は一般財団法人不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験案内」による。
-  </p>
+  <ul class="src">
+    <li>国土交通省「建築着工統計調査報告（令和7年計）」令和8年1月30日公表（<a href="https://www.mlit.go.jp/report/press/joho04_hh_001344.html" target="_blank" rel="noopener">国土交通省 報道発表</a>）</li>
+    <li>国土交通省「令和8年地価公示」令和8年3月18日公表（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo04_hh_000001_00074.html" target="_blank" rel="noopener">報道発表資料</a>／「令和8年地価公示の概要」）</li>
+    <li>国土交通省「令和8年版土地白書」令和8年7月10日閣議決定（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo02_hh_000001_00116.html" target="_blank" rel="noopener">報道発表資料</a>）。土地取引件数の原資料は法務省の登記統計。</li>
+    <li>財務省「年次別法人企業統計調査（令和6年度）」令和7年9月1日公表</li>
+    <li>国土交通省「令和6年度宅地建物取引業法の施行状況調査結果」令和7年10月3日公表（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00105.html" target="_blank" rel="noopener">報道発表資料</a>）</li>
+    <li>試験の出題内容・5問免除の範囲は一般財団法人不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験案内」による。</li>
+  </ul>
   <p class="updated">最終更新：2026年8月13日／試験直前に数値の追加・修正があれば更新します。</p>
 
   <div class="rel">
-    <a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<b>令和8年度の申込は終了</b>）</a>
-    <a href="/toukei-quiz/">▸ 宅建 統計クイズ2026（問48の暗記チェック・約1分・無料）</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a>
-    <a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a>
-    <a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ（「いくつあるか」で失点しない解き方）</a>
-    <a href="/blog/takken-kumiawase-mondai">▸ 宅建の組合せ問題とは｜4肢すべてを判定しなくていい</a>
-    <a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a>
-    <a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a>
-    <a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a>
-    <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
-    <a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a>
-    <a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a>
-    <a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a>
-    <a href="/courses/">▸ 宅建講座の選び方（5社比較）</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
+  <ul>
+    <li><a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<b>令和8年度の申込は終了</b>）</a></li>
+    <li><a href="/toukei-quiz/">▸ 宅建 統計クイズ2026（問48の暗記チェック・約1分・無料）</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a></li>
+    <li><a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a></li>
+    <li><a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ（「いくつあるか」で失点しない解き方）</a></li>
+    <li><a href="/blog/takken-kumiawase-mondai">▸ 宅建の組合せ問題とは｜4肢すべてを判定しなくていい</a></li>
+    <li><a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a></li>
+    <li><a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a></li>
+    <li><a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a></li>
+    <li><a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a></li>
+    <li><a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a></li>
+    <li><a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a></li>
+    <li><a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a></li>
+    <li><a href="/courses/">▸ 宅建講座の選び方（5社比較）</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-10-31">2026年10月31日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_toukei-2026&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>
