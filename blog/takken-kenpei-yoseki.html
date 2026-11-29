@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>建蔽率・容積率の計算｜角地の緩和・前面道路・加重平均 | 宅建GYM</title>
+<meta name="description" content="建蔽率は建築面積を敷地面積で割った値、容積率は延べ面積を敷地面積で割った値です。建蔽率は角地などで10%ずつ緩和され、容積率は前面道路が12m未満だと幅員に4/10か6/10を掛けた値で制限されます。2つの地域にまたがるときの加重平均まで、計算例つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-kenpei-yoseki">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="建蔽率・容積率の計算｜角地の緩和・前面道路・加重平均">
+<meta property="og:description" content="建蔽率・容積率の計算を条文で整理。用途地域別の数字、角地・耐火建築物の+10%、前面道路12m未満の4/10と6/10、加重平均、延べ面積に入らない部分まで、計算例つき。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-kenpei-yoseki">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-kenpei-yoseki.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "建蔽率・容積率の計算｜角地の緩和・前面道路・加重平均", "item": "https://takken.mainichi-lab.com/blog/takken-kenpei-yoseki"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "建蔽率・容積率の計算｜角地の緩和・前面道路・加重平均", "description": "建蔽率は建築面積を敷地面積で割った値、容積率は延べ面積を敷地面積で割った値です。建蔽率は角地などで10%ずつ緩和され、容積率は前面道路が12m未満だと幅員に4/10か6/10を掛けた値で制限されます。2つの地域にまたがるときの加重平均まで、計算例つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-11-30T09:00:00+09:00", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-kenpei-yoseki.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-kenpei-yoseki"}, "url": "https://takken.mainichi-lab.com/blog/takken-kenpei-yoseki"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>建蔽率・容積率の <span style="white-space:nowrap">計算</span></h1>
+  <div class="sub">角地の緩和・前面道路・加重平均を計算例で</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="住宅街と開いた参考書のイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>建蔽率は建築面積を敷地面積で割った値、容積率は延べ面積を敷地面積で割った値です。用途地域ごとの数字、角地などの緩和、前面道路が12m未満のときの制限、2つの地域にまたがるときの加重平均を、計算例つきで整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>建蔽率の緩和は、角地と燃えにくい建物で<b>1つにつき+10%</b>。2つで+20%</li>
+      <li>前面道路が12m未満なら、幅員に<b>4/10か6/10</b>を掛けた値と指定容積率の小さいほう</li>
+      <li>2つの地域にまたがるときは<b>面積で按分</b>（加重平均）</li>
+      <li>角地の緩和は<b>建蔽率だけ</b>。容積率には及ばない</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：分母は敷地面積、分子が違う</a></li><li><a href="#s2">建蔽率の数字：用途地域ごとに決まる</a></li><li><a href="#s3">建蔽率の緩和：角地と、燃えにくい建物</a></li><li><a href="#s4">建蔽率の計算例：角地の200㎡</a></li><li><a href="#s5">容積率の数字と、前面道路の制限</a></li><li><a href="#s6">容積率の計算例：小さいほうを採る</a></li><li><a href="#s7">2つの地域にまたがるとき：加重平均</a></li><li><a href="#s8">延べ面積に入れない部分と、引っかけ</a></li><li><a href="#s9">まとめ：建蔽率・容積率で外さない3点</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 先に結論：分母は敷地面積、分子が違う</h2>
+  <p>建蔽率と容積率は、どちらも敷地面積を分母にした割合です。分子が、建築面積か、延べ面積かで分かれます。</p>
+<figure class="fig">
+<div class="nums"><div><b>建築面積</b><span>建蔽率の分子。建物を真上から見た面積（53条1項）</span></div><div><b>延べ面積</b><span>容積率の分子。各階の床面積の合計（52条1項）</span></div><div><b>+10%</b><span>建蔽率の緩和1つにつき。2つ満たせば+20%（53条3項）</span></div></div>
+<figcaption><p>図1：建蔽率と容積率（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条・第53条。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>敷地面積が100㎡で、建蔽率が60%なら、建築面積は60㎡までです。容積率が200%なら、延べ面積は200㎡までです。</p>
+
+  <h2 id="s2">2. 建蔽率の数字：用途地域ごとに決まる</h2>
+  <p>建蔽率の上限は、用途地域ごとに、都市計画で定められます。条文には、選べる数字が並んでいます（53条1項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col">用途地域</th><th scope="col">建蔽率の候補（都市計画で選ばれる）</th></tr>
+<tr><td data-label="用途地域">低層住居専用地域（1種・2種）・中高層住居専用地域（1種・2種）・田園住居地域・工業専用地域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">30%・40%・50%・60%</td></tr>
+<tr><td data-label="用途地域">住居地域（1種・2種）・準住居地域・準工業地域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">50%・60%・80%</td></tr>
+<tr><td data-label="用途地域">近隣商業地域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">60%・80%</td></tr>
+<tr><td data-label="用途地域">商業地域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">80%</td></tr>
+<tr><td data-label="用途地域">工業地域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">50%・60%</td></tr>
+<tr><td data-label="用途地域">用途地域の指定のない区域</td><td data-label="建蔽率の候補（都市計画で選ばれる）">30%〜70%のうち、特定行政庁が定めるもの</td></tr>
+</table>
+</div>
+<figcaption><p>図2：用途地域ごとの建蔽率（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第53条第1項。表は要旨。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>商業地域は80%の1つだけです。工業専用地域は、住居専用地域と同じ並びに入ります。</p>
+
+  <h2 id="s3">3. 建蔽率の緩和：角地と、燃えにくい建物</h2>
+  <p>建蔽率には、2つの緩和があります。どちらも+10%で、2つ満たせば+20%です（53条3項）。</p>
+<ol class="flow"><li><b>防火の緩和：</b>防火地域（建蔽率80%の地域を除く）内の耐火建築物等。または、準防火地域内の耐火建築物等・準耐火建築物等</li><li><b>角地の緩和：</b>街区の角にある敷地、またはこれに準ずる敷地で、特定行政庁が指定するもの</li><li><b>両方に当たる：</b>+20%</li></ol>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col">敷地の条件</th><th scope="col">指定60%の地域での建蔽率</th></tr>
+<tr><td data-label="敷地の条件">緩和なし</td><td data-label="指定60%の地域での建蔽率">60%</td></tr>
+<tr><td data-label="敷地の条件">角地だけ</td><td data-label="指定60%の地域での建蔽率">70%</td></tr>
+<tr><td data-label="敷地の条件">準防火地域内の耐火建築物だけ</td><td data-label="指定60%の地域での建蔽率">70%</td></tr>
+<tr><td data-label="敷地の条件">角地で、準防火地域内の耐火建築物</td><td data-label="指定60%の地域での建蔽率">80%</td></tr>
+</table>
+</div>
+<figcaption><p>図3：緩和のしくみ（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第53条第3項。表は要旨。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>建蔽率が80%の地域で、防火地域内の耐火建築物等なら、建蔽率の制限はなくなります（53条6項1号）。</p>
+
+  <h2 id="s4">4. 建蔽率の計算例：角地の200㎡</h2>
+  <p>敷地面積200㎡、指定建蔽率60%の地域で、角地、準防火地域内の耐火建築物のときの上限を求めます。</p>
+<ol class="flow"><li><b>緩和を数える：</b>角地で+10%、準防火地域内の耐火建築物で+10%。合計で+20%</li><li><b>建蔽率の上限：</b>60%＋20%＝80%</li><li><b>建築面積の上限：</b>200㎡×80%＝160㎡</li></ol>
+  <p>緩和がなければ、建築面積は120㎡までです。緩和で、40㎡増えます。</p>
+
+  <h2 id="s5">5. 容積率の数字と、前面道路の制限</h2>
+  <p>容積率の上限は、2つの数字のうち、小さいほうです。指定容積率と、前面道路の幅員から出す数字です（52条1項・2項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col">地域</th><th scope="col">指定容積率の候補</th><th scope="col">前面道路が12m未満のときの係数</th></tr>
+<tr><td data-label="地域">低層住居専用地域・田園住居地域</td><td data-label="指定容積率の候補">50%・60%・80%・100%・150%・200%</td><td data-label="前面道路が12m未満のときの係数">幅員×4/10</td></tr>
+<tr><td data-label="地域">中高層住居専用地域・住居地域・準住居地域</td><td data-label="指定容積率の候補">100%〜500%（近隣商業・準工業も同じ並び）</td><td data-label="前面道路が12m未満のときの係数">幅員×4/10（近隣商業・準工業は6/10）</td></tr>
+<tr><td data-label="地域">商業地域</td><td data-label="指定容積率の候補">200%〜1300%</td><td data-label="前面道路が12m未満のときの係数">幅員×6/10</td></tr>
+<tr><td data-label="地域">工業地域・工業専用地域</td><td data-label="指定容積率の候補">100%・150%・200%・300%・400%</td><td data-label="前面道路が12m未満のときの係数">幅員×6/10</td></tr>
+</table>
+</div>
+<figcaption><p>図4：容積率の数字と前面道路の係数（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条第1項・第2項。表は要旨。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>低層住居専用地域・中高層住居専用地域・住居地域・準住居地域は、4/10です。それ以外の地域は、6/10です。前面道路が2つ以上あれば、幅員が最大のものを使います。</p>
+<figure class="fig">
+<p class="lg"><span class="k1">4/10の地域</span><span class="k2">6/10の地域</span></p><ul class="gb two"><li><span class="gl">4m</span><span class="gr s1"><i style="width:18.1%"></i><em>160%</em></span><span class="gr s2"><i style="width:27.2%"></i><em>240%</em></span></li><li><span class="gl">6m</span><span class="gr s1"><i style="width:27.2%"></i><em>240%</em></span><span class="gr s2"><i style="width:40.8%"></i><em>360%</em></span></li><li><span class="gl">8m</span><span class="gr s1"><i style="width:36.3%"></i><em>320%</em></span><span class="gr s2"><i style="width:54.4%"></i><em>480%</em></span></li><li><span class="gl">10m</span><span class="gr s1"><i style="width:45.3%"></i><em>400%</em></span><span class="gr s2"><i style="width:68.0%"></i><em>600%</em></span></li></ul>
+<figcaption><p>図5：前面道路の幅員と、容積率の上限（幅員×係数。12m以上は、この制限なし。出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条第2項。2026年11月30日確認）。</p></figcaption>
+</figure>
+
+  <h2 id="s6">6. 容積率の計算例：小さいほうを採る</h2>
+  <p>指定容積率と、道路から出した数字の、小さいほうが上限です。2つの例で確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col">条件</th><th scope="col">道路から出した数字</th><th scope="col">指定容積率</th><th scope="col">上限</th></tr>
+<tr><td data-label="条件">第一種住居地域・指定200%・前面道路4m</td><td data-label="道路から出した数字">4×4/10＝160%</td><td data-label="指定容積率">200%</td><td data-label="上限">160%（延べ面積は敷地120㎡なら192㎡）</td></tr>
+<tr><td data-label="条件">商業地域・指定500%・前面道路8m</td><td data-label="道路から出した数字">8×6/10＝480%</td><td data-label="指定容積率">500%</td><td data-label="上限">480%</td></tr>
+<tr><td data-label="条件">商業地域・指定400%・前面道路10m</td><td data-label="道路から出した数字">10×6/10＝600%</td><td data-label="指定容積率">400%</td><td data-label="上限">400%（指定のほうが小さい）</td></tr>
+</table>
+</div>
+<figcaption><p>図6：容積率の計算例（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条第1項・第2項。計算は筆者。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>前面道路が12m以上なら、道路から出す制限はなく、指定容積率だけで決まります。</p>
+
+  <h2 id="s7">7. 2つの地域にまたがるとき：加重平均</h2>
+  <p>敷地が、制限の違う2つ以上の地域にまたがるときは、面積で按分して合計します（建蔽率は53条2項、容積率は52条7項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col"></th><th scope="col">地域A</th><th scope="col">地域B</th><th scope="col">合計の考え方</th></tr>
+<tr><td data-label="">敷地</td><td data-label="地域A">商業地域 100㎡</td><td data-label="地域B">第一種住居地域 200㎡</td><td data-label="合計の考え方">敷地は計300㎡</td></tr>
+<tr><td data-label="">指定容積率</td><td data-label="地域A">400%</td><td data-label="地域B">200%</td><td data-label="合計の考え方">—</td></tr>
+<tr><td data-label="">延べ面積の上限</td><td data-label="地域A">100㎡×400%＝400㎡</td><td data-label="地域B">200㎡×200%＝400㎡</td><td data-label="合計の考え方">400㎡＋400㎡＝800㎡</td></tr>
+<tr><td data-label="">容積率</td><td data-label="地域A">—</td><td data-label="地域B">—</td><td data-label="合計の考え方">800㎡÷300㎡＝約267%</td></tr>
+</table>
+</div>
+<figcaption><p>図7：容積率の加重平均（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条第7項。計算は筆者。道路の幅員は条件を満たすものとした。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>建蔽率も同じ考え方です。敷地400㎡のうち、近隣商業地域（80%）が100㎡、第一種住居地域（60%）が300㎡なら、80%×1/4＋60%×3/4で65%です。</p>
+
+  <h2 id="s8">8. 延べ面積に入れない部分と、引っかけ</h2>
+  <p>容積率の計算では、延べ面積に入れない部分があります。ここを足し忘れる引っかけが出ます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t">
+<tr><th scope="col">部分</th><th scope="col">扱い</th><th scope="col">根拠</th></tr>
+<tr><td data-label="部分">エレベーターの昇降路</td><td data-label="扱い">延べ面積に入れない</td><td data-label="根拠">52条6項1号</td></tr>
+<tr><td data-label="部分">共同住宅・老人ホーム等の共用の廊下・階段</td><td data-label="扱い">延べ面積に入れない</td><td data-label="根拠">52条6項2号</td></tr>
+<tr><td data-label="部分">地階の住宅部分（天井が地盤面から1m以下）</td><td data-label="扱い">住宅の床面積の合計の1/3まで入れない</td><td data-label="根拠">52条3項</td></tr>
+<tr><td data-label="部分">自動車車庫等</td><td data-label="扱い">各階の床面積の合計の1/5まで入れない</td><td data-label="根拠">施行令2条1項4号・3項</td></tr>
+</table>
+</div>
+<figcaption><p>図8：延べ面積に入れない部分（出典：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>第52条第3項・第6項、<a href="https://laws.e-gov.go.jp/law/325CO0000000338" target="_blank" rel="noopener">e-Gov法令検索「建築基準法施行令」</a>第2条第1項第4号・第3項。表は要旨。2026年11月30日確認）。</p></figcaption>
+</figure>
+  <p>よくある引っかけは3つです。「角地は容積率も緩和される」は誤りで、緩和されるのは建蔽率です。「前面道路が12m以上でも、幅員で制限される」も誤りです。「地階は全部、延べ面積に入らない」も誤りで、住宅部分の1/3までです。</p>
+
+  <h2 id="s9">9. まとめ：建蔽率・容積率で外さない3点</h2>
+<ol class="flow"><li><b>建蔽率は、建築面積÷敷地面積。緩和は角地と燃えにくい建物で、1つにつき+10%。</b></li><li><b>容積率は、延べ面積÷敷地面積。前面道路が12m未満なら、幅員×4/10か6/10と、指定容積率の小さいほう。</b></li><li><b>2つの地域にまたがるときは、面積で按分する。</b>地階の住宅部分は1/3まで、車庫は1/5まで、延べ面積に入らない。</li></ol>
+  <p>次にやることは、図6の3つの条件を隠して、小さいほうを言い当てることです。開発行為の許可の面積は<a href="/blog/takken-kaihatsu-kyoka">開発許可の面積と例外の記事</a>、数字のペアは<a href="/blog/takken-houreiseigen-suuji">法令上の制限の数字の記事</a>にあります（2026年11月30日時点）。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/325AC0000000201" target="_blank" rel="noopener">e-Gov法令検索「建築基準法」</a>（52条・53条）／<a href="https://laws.e-gov.go.jp/law/325CO0000000338" target="_blank" rel="noopener">e-Gov法令検索「建築基準法施行令」</a>（2条）。いずれも2026年11月30日確認。</p>
+  <p class="src">※ 法令の整理です。建築の計画は、特定行政庁の案内と、条例・地区計画で確認してください。計算例の数字は説明用の仮のものです。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限の数字</a>
+    <a href="/blog/takken-kaihatsu-kyoka">▸ 開発許可の面積と例外</a>
+    <a href="/blog/takken-nochi-hou">▸ 農地法3条・4条・5条の違い</a>
+    <a href="/blog/takken-kokudo-jigo-todokede">▸ 国土利用計画法の事後届出</a>
+    <a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-30">2026年11月30日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_kenpei_yoseki&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+  </div>
+</article>
+</main>
+</body>
+</html>
