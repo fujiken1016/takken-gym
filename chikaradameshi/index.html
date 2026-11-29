@@ -191,6 +191,20 @@
   #printSheet table.pa tr{break-inside:avoid;page-break-inside:avoid}
   #printSheet .pfoot{margin:9pt 0 0;padding-top:5pt;border-top:.6pt solid #666;font-size:8pt;line-height:1.8;color:#222}
  }
+/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
+.fx-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;display:flex;align-items:center;gap:4px;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#1f2933;color:#fff;font-size:16px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translate(-50%,calc(-100% - 24px));opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s linear .25s}
+.fx-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}
+.fx-toast.fx-err{background:#8a1c1c}
+.fx-toast .fx-x{display:none;flex:none;width:48px;height:48px;margin:-12px -16px -12px 0;border:0;background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.fx-toast.long .fx-x{display:block}
+@keyframes fx-shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-7px)}30%{transform:translateX(6px)}45%{transform:translateX(-5px)}60%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+.fx-shake{animation:fx-shake .4s ease-in-out}
+.fx-bad{outline:2px solid #b3261e;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.fx-toast,.fx-toast.on{transition:none!important}.fx-shake{animation:none!important}}
+/* J818(K83) スケルトンスクリーン：読み込みに0.12秒以上かかる時だけ、結果欄に骨組みを1.4秒周期で流す。reduced-motion では動かさず薄い帯のまま */
+.fx-skel{display:block;height:1em;margin:.7em 0;border-radius:8px;background:linear-gradient(90deg,rgba(127,127,127,.18) 25%,rgba(127,127,127,.34) 37%,rgba(127,127,127,.18) 63%);background-size:400% 100%;animation:fx-shimmer 1.4s ease infinite}
+@keyframes fx-shimmer{0%{background-position:100% 50%}100%{background-position:0 50%}}
+@media (prefers-reduced-motion:reduce){.fx-skel{animation:none!important}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -556,14 +570,14 @@ window.__NXT={"gyoho": {"name": "宅建業法", "field": {"u": "/ichimon/gyoho",
  }
  function copyResult(){
    var text=document.getElementById('shareText').textContent;
-   function done(){bCopy.textContent='コピーしました ✓';}
+   function done(){bCopy.textContent='コピーしました ✓';fx.toast('結果をコピーしました');}
    if(navigator.clipboard&&navigator.clipboard.writeText){
      navigator.clipboard.writeText(text).then(function(){if(!res.hidden)done();},function(){fallback();});
    }else{fallback();}
    function fallback(){
      var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
      document.body.appendChild(ta);ta.select();
-     try{document.execCommand('copy');done();}catch(e){bCopy.textContent='長押しで選択してコピーしてください';}
+     try{document.execCommand('copy');done();}catch(e){bCopy.textContent='長押しで選択してコピーしてください';fx.shake(bCopy);fx.toast('コピーできませんでした。結果の文字を長押しで選んでコピーしてください',{err:true});}
      document.body.removeChild(ta);
    }
  }
@@ -908,11 +922,11 @@ window.__NXT={"gyoho": {"name": "宅建業法", "field": {"u": "/ichimon/gyoho",
  }
  function copyResult(){
    var text=hShareText.textContent;
-   function done(){hbCopy.textContent='コピーしました ✓';}
+   function done(){hbCopy.textContent='コピーしました ✓';fx.toast('結果をコピーしました');}
    function fallback(){
      var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
      document.body.appendChild(ta);ta.select();
-     try{document.execCommand('copy');done();}catch(e){hbCopy.textContent='長押しで選択してコピーしてください';}
+     try{document.execCommand('copy');done();}catch(e){hbCopy.textContent='長押しで選択してコピーしてください';fx.shake(hbCopy);fx.toast('コピーできませんでした。結果の文字を長押しで選んでコピーしてください',{err:true});}
      document.body.removeChild(ta);
    }
    if(navigator.clipboard&&navigator.clipboard.writeText){
@@ -1092,6 +1106,37 @@ window.__NXT={"gyoho": {"name": "宅建業法", "field": {"u": "/ichimon/gyoho",
   on('hbO',function(){var r=$('hres');if(r&&!r.hidden)ensureTop(r);});
   on('hbX',function(){var r=$('hres');if(r&&!r.hidden)ensureTop(r);});
   on('hbResume',function(){ensureTop($('htr'));});
+})();
+</script>
+<script>/* J818(K83) window.fx.toast(msg,{err,silent,ms}) / window.fx.shake(el)。依存なし */
+(function () {
+  if (window.fx) return;
+  var box = null, msgEl = null, timer = null;
+  function mount() {
+    if (box) return;
+    box = document.createElement('div'); box.className = 'fx-toast'; box.setAttribute('role', 'status'); box.setAttribute('aria-live', 'polite');
+    msgEl = document.createElement('span');
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'fx-x'; x.textContent = '×'; x.setAttribute('aria-label', '閉じる');
+    x.addEventListener('click', hide);
+    box.appendChild(msgEl); box.appendChild(x); document.body.appendChild(box);
+  }
+  function hide() { clearTimeout(timer); if (box) box.classList.remove('on'); }
+  function toast(msg, o) {
+    o = o || {}; mount();
+    var long = !!o.long || String(msg).length > 22;
+    msgEl.textContent = msg;
+    box.className = 'fx-toast' + (o.err ? ' fx-err' : '') + (long ? ' long' : '');
+    if (o.silent) box.setAttribute('aria-hidden', 'true'); else box.removeAttribute('aria-hidden');
+    void box.offsetWidth; box.classList.add('on');
+    clearTimeout(timer); timer = setTimeout(hide, o.ms || (long ? 5000 : 2200));
+  }
+  function shake(t) {
+    if (!t) return;
+    t.classList.remove('fx-shake'); void t.offsetWidth; t.classList.add('fx-shake', 'fx-bad'); t.setAttribute('aria-invalid', 'true');
+    setTimeout(function () { t.classList.remove('fx-shake'); }, 450);
+    setTimeout(function () { t.classList.remove('fx-bad'); t.removeAttribute('aria-invalid'); }, 2500);
+  }
+  window.fx = { toast: toast, shake: shake };
 })();
 </script>
 </body>
