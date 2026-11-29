@@ -73,10 +73,16 @@
  .hl{color:var(--brand2);font-weight:600}
  .scroll-hint{font-size:0.9375rem;color:var(--muted);margin:-4px 0 10px;line-height:1.85}
  .updated{font-size:0.9375rem;color:var(--muted);margin-top:10px;line-height:1.85}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:0.9375rem;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の法改正2026【令和8年度】区分所有法・拘禁刑・相続登記の出題ポイント","description":"令和8年度（2026年）宅建試験で狙われる法改正を、法務省・国土交通省・e-Gov法令検索の一次情報から出典つきで整理。2026年4月1日施行の改正区分所有法（集会の決議が出席者の多数決に）、拘禁刑、相続登記の義務化、書面の電子交付、レインズのステータス登録まで。","inLanguage":"ja","datePublished":"2026-08-13T11:09:44+09:00","dateModified":"2026-10-31","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-hokaisei-2026"},"url":"https://takken.mainichi-lab.com/blog/takken-hokaisei-2026"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の法改正2026【令和8年度】区分所有法・拘禁刑・相続登記の出題ポイント","description":"令和8年度（2026年）宅建試験で狙われる法改正を、法務省・国土交通省・e-Gov法令検索の一次情報から出典つきで整理。2026年4月1日施行の改正区分所有法（集会の決議が出席者の多数決に）、拘禁刑、相続登記の義務化、書面の電子交付、レインズのステータス登録まで。","inLanguage":"ja","datePublished":"2026-08-13T11:09:44+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-hokaisei-2026"},"url":"https://takken.mainichi-lab.com/blog/takken-hokaisei-2026"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建の法改正2026","item":"https://takken.mainichi-lab.com/blog/takken-hokaisei-2026"}]}
 </script>
@@ -98,6 +104,7 @@
   <div class="toc">
     <p>この記事の内容</p>
     <a href="#kijunbi">▸ まず前提：令和8年度試験の法令基準日</a>
+    <a href="#honban">▸ 本試験・問13の実際</a>
     <a href="#kubun">▸ ① 改正区分所有法（2026年4月1日施行）★最重要</a>
     <a href="#kubun2">▸ ① のつづき：多数決の「割合」が動く場面</a>
     <a href="#kubun3">▸ ① の周辺：新しい決議類型と管理の新制度</a>
@@ -137,6 +144,35 @@
   <figcaption><p>図1：この記事が扱う5つの改正と、令和8年度試験での扱い。※基準日の出典＝不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験案内」第3・2(3)（2026年9月時点）。各施行日の根拠は本文の各節に記載しています。</p></figcaption>
   </figure>
   <p>この線引きが、今年は区分所有法でクリティカルに効いてきます。なお、この基準日はあくまで<b>法令</b>の話で、統計の数値には適用されません（統計は問題作成時点の最新値）。混同しやすいので、詳しくは<a href="/blog/takken-toukei-2026">統計問題2026のページ</a>を参照してください。</p>
+
+  <h2 id="honban">令和8年度の本試験・問13で実際に出たもの（正解は肢4）</h2>
+  <p>試験後の追記です。機構が公表した令和8年度の問題冊子と正解番号で確認しました。区分所有法は<b>問13の1問</b>で、<b>正解番号は4</b>でした。4つの肢は次のとおりです。</p>
+  <figure class="fig">
+  <div class="scroll">
+  <table class="t" style="min-width:560px">
+    <tr><th>肢</th><th>記述の要点</th><th style="white-space:nowrap">正誤</th><th>この記事の整理との突き合わせ</th></tr>
+    <tr><td>1</td><td>集会の招集は1週間前まで。通知期間は規約で<b>伸長又は短縮</b>が可能</td><td style="white-space:nowrap">誤り</td><td>35条1項：伸長はできるが短縮はできない（「①の周辺」の招集通知）</td></tr>
+    <tr><td>2</td><td>共用部分の変更は、出席しない人を含む<b>全員</b>の各4分の3以上で決する</td><td style="white-space:nowrap">誤り</td><td>17条1項：母数は出席者で、定足数あり（1-3の表）</td></tr>
+    <tr><td>3</td><td>建替え決議など処分を伴う決議でも、<b>集会に出席しない無関心な人</b>を母数から除外できる</td><td style="white-space:nowrap">誤り</td><td>62条1項：建替え決議は全体基準のまま（1-1の表）</td></tr>
+    <tr><td class="hl">4</td><td>区分所有者が国内に住所等を持たないとき、<b>国内管理人</b>を選任できる</td><td class="hl" style="white-space:nowrap">正しい</td><td>6条の2。この記事では「①の周辺」に置いた論点</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表0：令和8年度本試験 問13の4つの肢（要旨）。出典＝機構「令和8年度宅地建物取引士資格試験 試験問題」と「正解番号」。機構は解説を公表していないため、誤りの理由は本記事の条文整理（e-Gov法令検索の条文）から読み取ったものです。※表は横にスクロールできます。</p></figcaption>
+  </figure>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>1問</b><span>区分所有法の出題数（問13）</span></div>
+    <div><b>肢4</b><span>正解番号（国内管理人）</span></div>
+    <div><b>3肢</b><span>母数・期間のズラしで誤り</span></div>
+  </div>
+  <figcaption><p>図0：令和8年度 区分所有法の出題のまとめ。出典は表0と同じ。</p></figcaption>
+  </figure>
+  <p>読み取れたことは2つです。</p>
+  <ul>
+    <li><b>正解肢は、この記事が「時間が余った人だけ」と書いた国内管理人でした。</b>主役の39条（出席者基準）・38条の2（所在等不明）ではなく、新設の管理制度が正解になりました。周辺論点でも、新設の制度は名前と要件だけは見ておくのが安全でした。</li>
+    <li><b>誤りの肢は「母数」と「期間」のズラし</b>：全員か出席者か、伸長だけか短縮もできるか。この記事の表で切り分けられる型です。</li>
+  </ul>
+  <p>ここで確認したのは問13だけです。拘禁刑・相続登記・レインズ・書面の電子交付が、ほかの問でどう出たかは、この追記では確認していません。令和9年度（2027年）受験の方は、<a href="/blog/takken-toukei-2026">統計問題</a>と同じく基準日と改正点が入れ替わるため、機構の令和9年度試験案内で確認してください。点数や弱点を振り返るなら<a href="/blog/takken-gyouhou-hikkake">宅建業法の引っかけ肢</a>、再挑戦の組み立ては<a href="/blog/takken-ochita-revenge">再挑戦戦略</a>も使えます。</p>
 
   <h2 id="kubun">① 改正区分所有法（2026年4月1日施行）★今年の最重要</h2>
   <p>今年いちばん出題が読みやすいのがここです。まず、何という法律の改正なのかを確認します。</p>
@@ -221,11 +257,10 @@
     <li><b>財産管理制度</b>……所在等不明区分所有者の専有部分、および管理不全の専有部分・共用部分について、裁判所が管理人を選任する制度が新設されました。</li>
     <li><b>国内管理人</b>……区分所有者が国内に住所等を有しない場合に、管理事務を行わせる国内管理人を選任できる制度が新設されました（6条の2）。</li>
   </ul>
-  <p>宅建は区分所有法から例年1問です。深追いは不要で、1-1と1-2、そして1-4の「原則は変わっていない」まで押さえれば十分に戦えます。</p>
+  <p>宅建は区分所有法から例年1問です。1-1と1-2、そして1-4の「原則は変わっていない」が土台です。ただし令和8年度の本試験では、ここで「時間が余った人だけ」と書いた国内管理人が問13の正解肢でした（上の「令和8年度の本試験・問13」の節）。新設の制度は、名前と要件だけは目を通しておくと安全です。</p>
 
   <div class="cta-box">
-    <b>改正論点は、本番の直後にいちばん確かめたくなるところです。</b>区分所有法の1問を旧ルールのまま解いていなかったか——それは試験のその日のうちに答え合わせできます。控えたマークを持って、下のページへ。<br>
-    <b>自己採点ツールが使えるのは10月18日（日）18:30ごろから</b>です（各社の解答速報が出そろってから正答を反映します）。それより前は正答がまだ入っていませんが、自分のマークを先に入力して保存しておけます。<br>
+    <b>区分所有法の1問を旧ルールのまま解いていなかったか。</b>令和8年度の自己採点ツールと各社の解答速報リンクは残してあります。控えたマークを入力すれば、問13を含む得点と弱点が分かります。<br>
     → <a href="/kaitou-sokuhou/?utm_source=takken&utm_medium=internal&utm_campaign=takken_1018_douzen&utm_content=hokaisei_mid">宅建 解答速報・自己採点【2026年度】</a>
   </div>
 
@@ -330,7 +365,7 @@
     → <a href="/courses/">宅建講座の選び方（通信・通学・オンライン5社比較）</a>
   </div>
   <div class="cta-box">
-    <b>10月18日（日）の本試験が終わったら、その日のうちに自己採点を。</b>各社の解答速報リンクと、問1〜50をタップするだけで採点できるツールを1ページにまとめてあります（登録不要・無料）。<b>採点ツールに正答が入るのは18:30ごろ</b>で、それより前でも自分のマークは入力・保存できます。<br>
+    <b>令和8年度の本試験を、自分の答案で振り返る。</b>各社の解答速報リンクと、問1〜50をタップするだけで採点できるツールを1ページにまとめてあります（登録不要・無料）。<br>
     → <a href="/kaitou-sokuhou/?utm_source=takken&utm_medium=internal&utm_campaign=takken_1018_douzen&utm_content=hokaisei_end">宅建 解答速報・自己採点【2026年度】</a>
   </div>
 
@@ -350,18 +385,19 @@
   </div>
 
   <h2 id="src">出典</h2>
-  <p class="src">
-    ・法務省「老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律について」（<a href="https://www.moj.go.jp/MINJI/minji07_00375.html" target="_blank" rel="noopener">法務省民事局</a>）。令和7年法律第47号、令和7年5月23日成立・同月30日公布。区分所有法および被災区分所有法の改正部分は令和8年4月1日施行。<br>
-    ・法務省民事局「区分所有法・被災区分所有法の改正について」（令和8年4月）および「改正の概要（全体・概要版）」。<br>
-    ・建物の区分所有等に関する法律（昭和37年法律第69号）17条・35条・38条の2・39条・61条・62条（<a href="https://laws.e-gov.go.jp/law/337AC0000000069" target="_blank" rel="noopener">e-Gov法令検索</a>）。<br>
-    ・宅地建物取引業法（昭和27年法律第176号）5条・34条の2・35条・37条（<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索</a>）。<br>
-    ・刑法等の一部を改正する法律（令和4年法律第67号）。拘禁刑の創設は令和5年政令第318号により令和7年6月1日施行。関係法律の整理は令和4年法律第68号。<br>
-    ・法務省「相続登記の申請義務化について」（<a href="https://www.moj.go.jp/MINJI/minji05_00565.html" target="_blank" rel="noopener">法務省民事局</a>）、「所有者不明土地の解消に向けた民事基本法制の見直し」（<a href="https://www.moj.go.jp/MINJI/minji05_00343.html" target="_blank" rel="noopener">同</a>）。<br>
-    ・国土交通省「不動産取引時の書面が電子書面で提供できるようになります。〜宅地建物取引業法施行規則の一部改正等を行いました〜」（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00036.html" target="_blank" rel="noopener">報道発表資料</a>）。令和4年4月27日公布、同年5月18日施行。<br>
-    ・国土交通省不動産・建設経済局不動産業課「レインズの機能強化と省令及び『解釈・運用の考え方』改正について」（令和6年12月24日事務連絡）。令和7年1月1日施行。<br>
-    ・一般財団法人不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験案内」第3・2(3)（<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">宅建試験の概要</a>）。この記事の内容は2026年9月時点で確認しています。
-  </p>
-  <p class="updated">最終更新：2026年8月13日／記載内容は上記一次情報にあたって確認しています。追加の改正・訂正があれば更新します。</p>
+  <ul class="src">
+    <li>法務省「老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律について」（<a href="https://www.moj.go.jp/MINJI/minji07_00375.html" target="_blank" rel="noopener">法務省民事局</a>）。令和7年法律第47号、令和7年5月23日成立・同月30日公布。区分所有法および被災区分所有法の改正部分は令和8年4月1日施行。</li>
+    <li>法務省民事局「区分所有法・被災区分所有法の改正について」（令和8年4月）および「改正の概要（全体・概要版）」。</li>
+    <li>建物の区分所有等に関する法律（昭和37年法律第69号）17条・35条・38条の2・39条・61条・62条（<a href="https://laws.e-gov.go.jp/law/337AC0000000069" target="_blank" rel="noopener">e-Gov法令検索</a>）。</li>
+    <li>宅地建物取引業法（昭和27年法律第176号）5条・34条の2・35条・37条（<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索</a>）。</li>
+    <li>刑法等の一部を改正する法律（令和4年法律第67号）。拘禁刑の創設は令和5年政令第318号により令和7年6月1日施行。関係法律の整理は令和4年法律第68号。</li>
+    <li>法務省「相続登記の申請義務化について」（<a href="https://www.moj.go.jp/MINJI/minji05_00565.html" target="_blank" rel="noopener">法務省民事局</a>）、「所有者不明土地の解消に向けた民事基本法制の見直し」（<a href="https://www.moj.go.jp/MINJI/minji05_00343.html" target="_blank" rel="noopener">同</a>）。</li>
+    <li>国土交通省「不動産取引時の書面が電子書面で提供できるようになります。〜宅地建物取引業法施行規則の一部改正等を行いました〜」（<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00036.html" target="_blank" rel="noopener">報道発表資料</a>）。令和4年4月27日公布、同年5月18日施行。</li>
+    <li>国土交通省不動産・建設経済局不動産業課「レインズの機能強化と省令及び『解釈・運用の考え方』改正について」（令和6年12月24日事務連絡）。令和7年1月1日施行。</li>
+    <li>一般財団法人不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験問題」（<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026question.pdf" target="_blank" rel="noopener">問題冊子PDF</a>）の問13と「正解番号」（<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf" target="_blank" rel="noopener">PDF</a>）（2026年11月29日に確認）。</li>
+    <li>一般財団法人不動産適正取引推進機構「令和8年度宅地建物取引士資格試験 試験案内」第3・2(3)（<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">宅建試験の概要</a>）。この記事の内容は2026年9月時点で確認しています。</li>
+  </ul>
+  <p class="updated">最終更新：2026年11月29日／令和8年度の本試験の問13（区分所有法）の実際の出題を追記。記載内容は上記一次情報にあたって確認しています。追加の改正・訂正があれば更新します。</p>
 
   <h2 id="kanren">関連記事</h2>
   <div class="cta-box ichimon-cta">
@@ -393,7 +429,7 @@
     <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-10-31">2026年10月31日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_hokaisei-2026&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>
