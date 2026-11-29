@@ -62,13 +62,28 @@
  svg .s-t{font-size:14px;fill:var(--ink);font-weight:700}
  svg .s-m{font-size:14px;fill:var(--muted)}
  .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:16px;margin:24px 0;font-size:1.0625rem;line-height:1.85}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
+ .rel ul{list-style:none;margin:0;padding:0}
+ .rel li{margin:0;padding:0}
+ .rel h2{margin:0 0 8px}
+ .rel a{display:block;padding:9px 0;box-sizing:border-box}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},
 {"@type":"ListItem","position":2,"name":"宅建に落ちた後の再挑戦戦略","item":"https://takken.mainichi-lab.com/blog/takken-saichousen"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に落ちた後の再挑戦戦略｜あと何点足りなかったかで来年の勉強法を決める","description":"宅建に不合格だった人が来年に向けて最初にやることをまとめました。あと1〜3点／5〜10点／それ以上で打ち手は違います。科目別の失点を4種類に分解する振り返り方、独学を続けるか講座に切り替えるかの判断基準、11月から始める年間スケジュール、5問免除（登録講習）まで。","inLanguage":"ja","datePublished":"2026-08-13T17:50:34+09:00","dateModified":"2026-11-26","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-saichousen"},"url":"https://takken.mainichi-lab.com/blog/takken-saichousen"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に落ちた後の再挑戦戦略｜あと何点足りなかったかで来年の勉強法を決める","description":"宅建に不合格だった人が来年に向けて最初にやることをまとめました。あと1〜3点／5〜10点／それ以上で打ち手は違います。科目別の失点を4種類に分解する振り返り方、独学を続けるか講座に切り替えるかの判断基準、11月から始める年間スケジュール、5問免除（登録講習）まで。","inLanguage":"ja","datePublished":"2026-08-13T17:50:34+09:00","dateModified":"2026-11-30","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-saichousen"},"url":"https://takken.mainichi-lab.com/blog/takken-saichousen"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -92,6 +107,7 @@
       <li><a href="#step2">点数別・来年の打ち手</a></li>
       <li><a href="#step3">「何が足りなかったか」を4つに分解する</a></li>
       <li><a href="#step4">独学を続けるか、講座に切り替えるか</a></li>
+      <li><a href="#step4b">講座を選ぶなら：費用と割引の見方</a></li>
       <li><a href="#step5">見落とされがちな選択肢：5問免除（登録講習）</a></li>
       <li><a href="#step6">来年の年間スケジュール</a></li>
       <li><a href="#step7">再挑戦を決めた人が最初に捨てるべき思い込み</a></li>
@@ -232,14 +248,32 @@
     <li>法改正の反映を自分で追う自信がない</li>
   </ul>
   <p>講座の本当の価値は「教えてくれること」より、範囲の取捨選択と進度管理を外注できることにあります。上のどれかに当てはまるなら、そこは自力でいちばん埋めにくい部分なので、費用に見合う可能性が高いです。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>独学を続けてよい人</b>学習計画をおおむね予定どおり消化できた・不合格の原因を①〜④で自分で説明できる・ボーダーの<span style="white-space:nowrap">5点</span>以内、の3つがそろう人</div>
+    <div><b>講座を検討したほうがよい人</b>2年連続で同じような点数・教材の途中で止まった・何を捨てるか判断できない・法改正の反映を追う自信がない、のどれかに当てはまる人</div>
+    <div><b>迷う段階の人</b>資料請求や無料体験は無料でできるものが多い。申し込まずに資料だけ取り寄せるのが安全</div>
+  </div>
+  <figcaption><p>図：独学を続けるか講座に切り替えるかの目安（本節の内容の要約）。</p></figcaption>
+  </figure>
+
+  <h2 id="step4b">5. 講座を選ぶなら：費用と割引の見方</h2>
   <p>費用の考え方も冷静に。受験手数料は<strong>8,200円</strong>（地方公共団体の手数料の標準に関する政令の標準額。※2026年10月31日にe-Gov法令検索で確認）で、1年延びればこれと1年分の勉強時間が追加でかかります。数万円の講座で1年短縮できるなら合理的ですし、逆に独学で来年届くと踏めるなら払う必要はありません。数十万円のコースが唯一の選択肢ではなく、Web完結で数万円台のものもあります。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">8,200円</span></b><span>受験手数料（政令の標準額）</span></div>
+    <div><b><span style="white-space:nowrap">40％</span>OFF</b><span>LECの再受講割引（実測）</span></div>
+    <div><b><span style="white-space:nowrap">20％</span>OFF</b><span>アガルートの再受講割引（実測）</span></div>
+  </div>
+  <figcaption><p>図：講座を選ぶ前に見ておく費用の数字（本文に書いた値。受験手数料はe-Gov法令検索で<span style="white-space:nowrap">2026年10月31日</span>に確認）。</p></figcaption>
+  </figure>
   <div class="cta-box">
     価格帯と学習スタイルで比べたい人へ。 通信・通学・オンラインの主要サービスを、料金の目安と向いている人ごとに事実ベースで並べています。誇張せず、分かっている範囲の情報だけを載せた比較ページです。 → <a href="/courses/">宅建講座の選び方（通信・通学・オンライン6社比較）</a>
   </div>
   <p>また、講座を検討する場合、受験経験者・再受講者だけが使える割引を持つ会社があります（実測ではLECの再受講割引40％OFF、アガルートの再受講割引20％OFFなど）。基礎講義を省いて演習に振った学習経験者向けコースも含め、<a href="/blog/takken-ochita-revenge">再受講割引・学習経験者向けコースの6社比較</a>に公式ページの実測値だけでまとめました。</p>
   <p>なお、資料請求や無料体験は無料でできるものが多いので、迷っている段階では申し込まずに資料だけ取り寄せるのが安全です。年内は情報収集にとどめ、学習を再開する1〜3月に決める、という順番で十分間に合います。</p>
 
-  <h2 id="step5">5. 見落とされがちな選択肢：5問免除（登録講習）</h2>
+  <h2 id="step5">6. 見落とされがちな選択肢：5問免除（登録講習）</h2>
   <p>宅建業に従事している人には、点数を直接底上げする制度があります。<strong>登録講習</strong>です。業法16条3項は、国土交通大臣の登録を受けた登録講習機関の課程を修了した者について「試験の一部を免除する」と定めています。</p>
   <ul>
     <li>免除されるのは施行規則8条1号・5号に掲げる事項＝<strong>問46〜50の5問</strong>（規則10条の14）</li>
@@ -279,7 +313,7 @@
   </div>
   <p class="src">出典：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>16条3項／<a href="https://laws.e-gov.go.jp/law/332M50000800012" target="_blank" rel="noopener">同「宅地建物取引業法施行規則」</a>8条・10条の5・10条の14／<a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000074.html" target="_blank" rel="noopener">国土交通省「登録講習の登録講習機関一覧」</a></p>
 
-  <h2 id="step6">6. 来年の年間スケジュール</h2>
+  <h2 id="step6">7. 来年の年間スケジュール</h2>
   <p>宅建は毎年ほぼ同じ暦で動きます。試験は原則として<strong>10月の第3日曜</strong>、合格発表は<strong>11月下旬</strong>。令和8年度は試験が2026年10月18日（日）、合格発表が2026年11月25日（水）でした。この形を前提に、11月スタートで逆算します。</p>
   <div class="scroll">
   <table class="t">
@@ -314,15 +348,23 @@
     申込期間は毎年変わり得ます。 令和8年度はインターネット申込が7月1日〜7月31日、郵送申込が7月1日〜7月15日でした。郵送のほうが締切が早い点に注意してください。実際の日程は必ず試験実施機関の公式ページで確認を。
   </div>
 
-  <h2 id="step7">7. 再挑戦を決めた人が最初に捨てるべき思い込み</h2>
+  <h2 id="step7">8. 再挑戦を決めた人が最初に捨てるべき思い込み</h2>
   <ul>
     <li><strong>「今年は運が悪かった」</strong>→ 合格ラインの変動は全員に平等にかかります。ボーダー±2点で落ちたなら、運ではなく<strong>マージン設計の不足</strong>です。来年は「合格点ちょうど」ではなく「+3点」を目標に置いてください</li>
     <li>「もっと難しい問題集をやるべき」→ 逆です。宅建の失点の大半は基本論点の取りこぼしで、難問は合否を分けません。過去問を確実にすることが最短です</li>
     <li>「権利関係を得意にしないと受からない」→ 14問中7〜9問で十分。満点を狙う科目ではありません。同じ時間を宅建業法20問に投じるほうが、点数への変換効率がはるかに高い</li>
     <li>「自分だけ何度も落ちている」→ 令和7年度の合格者の平均年齢は36.2歳、職業別では不動産業33.2％のほかに他業種27.9％・学生10.9％と幅があります（出典＝前掲の令和7年度試験結果の概要・2026年10月31日確認）。働きながら数年かけて取る人は、統計上も普通です</li>
   </ul>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">36.2歳</span></b><span><span style="white-space:nowrap">令和7年度</span>の合格者の平均年齢</span></div>
+    <div><b><span style="white-space:nowrap">33.2％</span></b><span>合格者のうち不動産業の割合</span></div>
+    <div><b><span style="white-space:nowrap">27.9％</span></b><span>他業種（学生は<span style="white-space:nowrap">10.9％</span>）</span></div>
+  </div>
+  <figcaption><p>図：<span style="white-space:nowrap">令和7年度</span>の合格者の内訳（機構「<span style="white-space:nowrap">令和7年度</span>宅地建物取引士資格試験結果の概要」・<span style="white-space:nowrap">2026年10月31日</span>確認）。</p></figcaption>
+  </figure>
 
-  <h2 id="step8">8. まとめ</h2>
+  <h2 id="step8">9. まとめ</h2>
   <ul>
     <li>まず<strong>科目別の正答数</strong>を確定させる。合計点だけでは打ち手が決まらない</li>
     <li>失点を①知識不足／②取りこぼし／③時間切れ／④ミスに分解する。再挑戦組でいちばん多く、いちばん直しやすいのは②</li>
@@ -331,16 +373,27 @@
     <li>宅建業に従事しているなら<strong>登録講習（5問免除）</strong>を検討する。令和7年度の合格率は全体18.7％に対し修了者24.2％</li>
     <li>再開は焦らなくてよいが、<strong>7月の申込みだけは絶対に逃さない</strong></li>
   </ul>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">18.7％</span></b><span><span style="white-space:nowrap">令和7年度</span>の合格率（全体）</span></div>
+    <div><b><span style="white-space:nowrap">24.2％</span></b><span>登録講習修了者の合格率</span></div>
+    <div><b><span style="white-space:nowrap">7月</span></b><span>受験申込みの月。ここだけは逃さない</span></div>
+  </div>
+  <figcaption><p>図：この記事の要点の数字（<span style="white-space:nowrap">令和7年度</span>の機構公表値・申込みの月は例年）。</p></figcaption>
+  </figure>
 
   <h2 id="src">この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（16条）／
-    <a href="https://laws.e-gov.go.jp/law/332M50000800012" target="_blank" rel="noopener">同「宅地建物取引業法施行規則」</a>（8条・10条・10条の5・10条の14）／
-    <a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（別表61・受験手数料8,200円）／
-    <a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">不動産適正取引推進機構「試験実施概況（令和7年度以前10年間）」</a>（受験者245,462人・合格者45,821人・合格率18.7％）／同「<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">令和8年度宅地建物取引士資格試験結果の概要</a>」（2026年11月26日確認）／同「令和7年度宅地建物取引士資格試験結果の概要」（登録講習修了者の合格率24.2％＝受験者50,920人・合格者12,316人、合格者の平均年齢36.2歳・職業別構成比。この概要PDFの旧URLは2026年11月16日時点でリンク切れのため、リンクは載せていません。受験者50,920人は機構の「令和7年度受験状況【速報】」で確認）／機構「令和8年度受験状況【速報】」（2026年10月19日・受験者246,422人）／
-    <a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">同「試験日程」</a>（令和8年度の申込期間・試験日・合格発表日）／
-    <a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000074.html" target="_blank" rel="noopener">国土交通省「登録講習の登録講習機関一覧」</a>
-  </p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（16条）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50000800012" target="_blank" rel="noopener">同「宅地建物取引業法施行規則」</a>（8条・10条・10条の5・10条の14）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（別表61・受験手数料8,200円）</li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">不動産適正取引推進機構「試験実施概況（令和7年度以前10年間）」</a>（受験者245,462人・合格者45,821人・合格率18.7％）</li>
+    <li>同「<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">令和8年度宅地建物取引士資格試験結果の概要</a>」（2026年11月26日確認）</li>
+    <li>同「令和7年度宅地建物取引士資格試験結果の概要」（登録講習修了者の合格率24.2％＝受験者50,920人・合格者12,316人、合格者の平均年齢36.2歳・職業別構成比。この概要PDFの旧URLは2026年11月16日時点でリンク切れのため、リンクは載せていません。受験者50,920人は機構の「令和7年度受験状況【速報】」で確認）</li>
+    <li>機構「令和8年度受験状況【速報】」（2026年10月19日・受験者246,422人）</li>
+    <li><a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">同「試験日程」</a>（令和8年度の申込期間・試験日・合格発表日）</li>
+    <li><a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000074.html" target="_blank" rel="noopener">国土交通省「登録講習の登録講習機関一覧」</a></li>
+  </ul>
   <p class="src">※ 科目別の「合格者の目安」は宅建GYMが合格ラインから逆算した学習目標であり、公式の基準ではありません。試験日程・手数料は変更されることがあるため、申込みの前に必ず試験実施機関の公式ページで確認してください。本記事は2026年8月時点の情報に基づいています。</p>
 
   <div class="cta-box ichimon-cta">
@@ -351,32 +404,35 @@
   </div>
 
   <div class="rel">
-    <a href="/blog/chinkan-fugoukaku-rainen">▸ 賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算</a>
-    <a href="/blog/takken-reiwa9-nyuumon">▸ 宅建 令和9年度（2027年）を受ける人へ｜試験日は未発表、勉強はいつから始める？</a>
-    <a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】合格点33点・合格率18.6％｜確認方法と発表後の動き方</a>
-    <a href="/blog/takken-moushikomi-suii">▸ 宅建の申込者数・受験者数・合格者数の推移｜平成28年度〜令和8年度</a>
-    <a href="/blog/takken-tensu-kaiji">▸ 宅建の点数開示｜マイページで得点と解答内容を見る方法【令和8年度】</a>
-    <a href="/blog/takken-kijunten-goukakuritsu">▸ 宅建の合格点が高い年は合格率も高い？11回の基準点と合格率を並べた</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド</a>
-    <a href="/blog/takken-ochita-revenge">▸ 宅建に落ちた人へ｜再受講割引・学習経験者向けコースの6社比較</a>
-    <a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン6社比較）</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】（合格点の推移）</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a>
-    <a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a>
-    <a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a>
-    <a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a>
-    <a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a>
-    <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
-    <a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a>
-    <a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法</a>
-    <a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a>
-    <a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a>
-    <a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
+  <h2 id="kanren">関連記事</h2>
+  <ul>
+    <li><a href="/blog/chinkan-fugoukaku-rainen">▸ 賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算</a></li>
+    <li><a href="/blog/takken-reiwa9-nyuumon">▸ 宅建 令和9年度（2027年）を受ける人へ｜試験日は未発表、勉強はいつから始める？</a></li>
+    <li><a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】合格点33点・合格率18.6％｜確認方法と発表後の動き方</a></li>
+    <li><a href="/blog/takken-moushikomi-suii">▸ 宅建の申込者数・受験者数・合格者数の推移｜平成28年度〜令和8年度</a></li>
+    <li><a href="/blog/takken-tensu-kaiji">▸ 宅建の点数開示｜マイページで得点と解答内容を見る方法【令和8年度】</a></li>
+    <li><a href="/blog/takken-kijunten-goukakuritsu">▸ 宅建の合格点が高い年は合格率も高い？11回の基準点と合格率を並べた</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド</a></li>
+    <li><a href="/blog/takken-ochita-revenge">▸ 宅建に落ちた人へ｜再受講割引・学習経験者向けコースの6社比較</a></li>
+    <li><a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン6社比較）</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】（合格点の推移）</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a></li>
+    <li><a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a></li>
+    <li><a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a></li>
+    <li><a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a></li>
+    <li><a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a></li>
+    <li><a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a></li>
+    <li><a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a></li>
+    <li><a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法</a></li>
+    <li><a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a></li>
+    <li><a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a></li>
+    <li><a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-30">2026年11月30日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_saichousen&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>
