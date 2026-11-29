@@ -79,6 +79,24 @@
  .nw{white-space:nowrap}
  .pcbr{display:none}
  @media(min-width:800px){.pcbr{display:inline}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-hokkaido"}]}
@@ -205,12 +223,27 @@
 
   <h2 id="s6">6. 北海道だけの取扱い：登録している振興局の変更</h2>
   <p>道のページには、「北海道だけの取り扱いです」と書かれた手続があります。北海道登録の宅建士が、道内で勤務地を変えたとき、<b>登録している総合振興局・振興局を変更</b>したい場合の申請です。あわせて、登録振興局の変更に伴う宅建士証の書換え交付も申請します。申請書は「登録振興局変更申請書・書換え交付申請書」です。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>道内で勤務地が変わった</b>登録している総合振興局・振興局の変更（北海道だけの取扱い）。申請書は「登録振興局変更申請書・書換え交付申請書」</div>
+    <div><b>別の都府県の宅建業者に移る</b>ほかの都道府県と同じ「登録移転」。事務所がある都道府県へ出す。住所が変わっただけでは移転できない</div>
+  </div>
+  <figcaption><p>図：勤務先が変わったときの2つの手続（北海道「宅地建物取引士登録の申請・届出」。2026年11月23日時点）。</p></figcaption>
+  </figure>
   <p>北海道に登録している人が、勤務先が別の都府県の宅建業者になるときは、ほかの都道府県と同じ「登録移転」の手続です。登録移転は、現に従事している、またはこれから従事する宅建業者の事務所がある都道府県へ出します。住所が変わっただけでは、登録移転はできません。住所などの登録内容に変更があるときは、移転の申請の前に変更登録を出します。道のページには、振興局の変更でも同じ条件が書かれています。</p>
   <p>変更登録の提出先は「登録した総合振興局・振興局の建設指導課」です。新規の登録申請とは別の話なので、詳細は道のページと提出書類一覧で確認してください。</p>
   <p class="src">出典：<a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士登録の申請・届出」</a>（登録振興局変更申請・登録移転の項）。2026年11月23日時点の公表内容。</p>
 
   <h2 id="s7">7. 登録のあと：宅建士証と法定講習</h2>
   <p>宅建士証の交付申請と法定講習の申請は、<b>公益社団法人 北海道宅地建物取引業協会（本部または支部）か、公益社団法人 全日本不動産協会 北海道本部</b>で受け付けます。振興局ではありません。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>4,500円</b><span>宅建士証の交付手数料。北海道収入証紙で払う（再交付も4,500円）</span></div>
+    <div><b>2枚</b><span>顔写真の枚数（交付申請書用と宅建士証用）</span></div>
+    <div><b>+1枚</b><span>法定講習の受講申込書に要る写真</span></div>
+  </div>
+  <figcaption><p>図：宅建士証の交付申請の数字（北海道「取引士証 提出書類一覧」）。申請先は北海道宅建協会か全日北海道本部です。</p></figcaption>
+  </figure>
   <p>道のページには、道外に住んでいる人も、北海道宅建協会と全日北海道本部がオンラインで法定講習を実施しているので、各団体のホームページから受講の手続をするよう案内があります。道外の座学の法定講習を希望する人は、北海道庁建設部建築指導課に、道外法定講習の受講承認申請書を出します。</p>
   <p>合格から1年以内に交付を受ければ法定講習は要らないという考え方は、<a href="/blog/takken-shisho-koushin">宅建士証の更新と法定講習の記事</a>に書きました。北海道の「取引士証 提出書類一覧」（PDF）には、交付手数料は<b>4,500円分の北海道収入証紙</b>（過貼付は還付しない場合がある）、顔写真は交付申請書に貼る分と宅建士証に貼る分の<b>2枚</b>、更新のときは古い宅建士証を返納する、と書かれています（再交付も4,500円）。法定講習の受講申込書には、さらに写真1枚が要ります。</p>
   <p class="src">出典：<a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士登録の申請・届出」</a>。2026年11月23日時点の公表内容。</p>
@@ -224,10 +257,27 @@
   </ul>
 
   <h2 id="s9">9. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料。北海道収入証紙で払う</span></div>
+    <div><b>14か所</b><span>申請先の総合振興局・振興局（石狩は原則郵送）</span></div>
+    <div><b>2025年4月1日</b><span>電子申請の開始日。証紙は納付書に貼って郵送</span></div>
+  </div>
+  <figcaption><p>図：北海道の資格登録の3つの数字（2026年11月23日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>北海道の資格登録は、手数料37,000円（道の公表）を北海道収入証紙で払います。申請先は14の総合振興局・振興局で、石狩振興局は持参せず原則郵送です。電子申請は2025年4月1日から使えますが、手数料は電子納付ではなく、証紙を納付書に貼って簡易書留で郵送します。他県の証紙や収入印紙は受け付けません。北海道だけの取扱いとして、道内で勤務地が変わったとき、登録している振興局を変更できます。審査の日数は、確認したページには書かれていません。宅建士証は北海道宅建協会か全日北海道本部で申請します。ほかの県との違いは<a href="/blog/takken-touroku-hikaku">8都道府県を並べた記事</a>で見比べられます。申請の直前に、北海道のページをもう一度開いてください（2026年11月23日時点の公表内容です）。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士登録の申請・届出（お問い合わせ先を含む）」</a>（窓口・宅建士証・北海道だけの取扱い）／<a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/densisinsei.html" target="_blank" rel="noopener">同「宅地建物取引業・宅地建物取引士関係の電子申請」</a>（電子申請・手数料）／<a href="https://www.pref.hokkaido.lg.jp/fs/1/1/4/6/6/4/8/7/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E4%B8%80%E8%A6%A7.pdf" target="_blank" rel="noopener">同「登録申請書の提出書類一覧」（PDF）</a>／<a href="https://www.pref.hokkaido.lg.jp/fs/1/1/4/6/6/5/3/0/_/%E5%8F%96%E5%BC%95%E5%A3%AB%E8%A8%BC%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E4%B8%80%E8%A6%A7.pdf" target="_blank" rel="noopener">同「取引士証の提出書類一覧」（PDF）</a>／<a href="https://www.pref.hokkaido.lg.jp/fs/1/2/5/1/4/6/3/1/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E7%99%BB%E9%8C%B2%E7%94%B3%E8%AB%8B(Q_A)R7.pdf" target="_blank" rel="noopener">同「登録申請におけるQ&amp;A」（PDF）</a>／<a href="https://www.pref.hokkaido.lg.jp/fs/1/2/9/5/7/5/7/8/_/%E7%9F%B3%E7%8B%A9%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9BR8.2.12.pdf" target="_blank" rel="noopener">石狩振興局「お知らせ」（PDF）</a>（原則郵送）／<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず北海道の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方・成年被後見人等に当たる方の書類など）は、道の案内か窓口で確認してください。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/syuninn1.html" target="_blank" rel="noopener">北海道「宅地建物取引士登録の申請・届出（お問い合わせ先を含む）」</a>（窓口・宅建士証・北海道だけの取扱い）</li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/kn/ksd/fudousan/densisinsei.html" target="_blank" rel="noopener">同「宅地建物取引業・宅地建物取引士関係の電子申請」</a>（電子申請・手数料）</li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/fs/1/1/4/6/6/4/8/7/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E4%B8%80%E8%A6%A7.pdf" target="_blank" rel="noopener">同「登録申請書の提出書類一覧」（PDF）</a></li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/fs/1/1/4/6/6/5/3/0/_/%E5%8F%96%E5%BC%95%E5%A3%AB%E8%A8%BC%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E%E4%B8%80%E8%A6%A7.pdf" target="_blank" rel="noopener">同「取引士証の提出書類一覧」（PDF）</a></li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/fs/1/2/5/1/4/6/3/1/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E7%99%BB%E9%8C%B2%E7%94%B3%E8%AB%8B(Q_A)R7.pdf" target="_blank" rel="noopener">同「登録申請におけるQ&amp;A」（PDF）</a></li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/fs/1/2/9/5/7/5/7/8/_/%E7%9F%B3%E7%8B%A9%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9BR8.2.12.pdf" target="_blank" rel="noopener">石狩振興局「お知らせ」（PDF）</a>（原則郵送）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
 
   <div class="rel">
     <a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜東京・神奈川・大阪・埼玉・千葉・兵庫・福岡・北海道を並べた</a>
@@ -239,7 +289,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_hokkaido&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

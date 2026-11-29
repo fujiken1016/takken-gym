@@ -91,6 +91,24 @@
  @media(max-width:639px){table.t td:first-child{white-space:normal}}
  .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
  @media(min-width:340px){.scroll2::before{display:none}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建 合格率 都道府県別【令和8年度】東京20.5%・沖縄14.0%｜47都道府県を並べた", "item": "https://takken.mainichi-lab.com/blog/takken-todofuken-gokakuritsu"}]}
@@ -129,6 +147,15 @@
 
   <h2 id="s1">1. 先に結論：全国の合格率の内側は、県で6.5ポイント開いていた</h2>
   <p>令和8年度（2026年10月18日）の宅建は、機構の発表で、受験者246,440人のうち45,847人が合格し、合格率は18.6%でした。都道府県別に見ると、最も高いのは東京都の20.5%、最も低いのは沖縄県の14.0%で、差は6.5ポイントあります（機構の総括表）。</p>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>18.6%</b><span>全国の合格率（受験者246,440人・合格者45,847人）</span></div>
+    <div><b>20.5%</b><span>東京都（最高）</span></div>
+    <div><b>14.0%</b><span>沖縄県（最低）</span></div>
+    <div><b>6.5ポイント</b><span>最高と最低の差</span></div>
+  </div>
+  <figcaption><p>図1：令和8年度の合格率の幅（機構の総括表・2026年11月25日発表）。</p></figcaption>
+  </figure>
   <p>ただし、受験者が1,000人に満たない県では、合格者がわずか数人違うだけで順位が動きます。表の順位をそのまま「受かりやすさ」と読むのは危険です。この記事では、47都道府県の数字を全部並べたうえで、どの差が偶然のぶれを超えているかを計算しました。</p>
 
   <h2 id="s2">2. 合格率が高い方の24都道府県（令和8年度）</h2>
@@ -241,16 +268,42 @@
 <figcaption><p>表3：令和8年度の県別合格率と、偶然のぶれの範囲（当サイトの計算。全国の合格率18.6%を共通の合格確率と置いた目安で、受験者の構成の違いは考慮していません）。</p></figcaption>
 </figure>
   <p>当サイトの計算の結果は、47県のうち21県が範囲の外、26県が範囲の内でした。範囲の内には、2位の福井県、3位タイの高知県、5位の徳島県が入ります。つまり、受験者が少ない県の上位は、来年も同じ順位とは限りません。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>26県</b><span>偶然のぶれの範囲に収まった（福井・高知・徳島を含む）</span></div>
+    <div><b>5県</b><span>全国より高く、範囲を超えた</span></div>
+    <div><b>16県</b><span>全国より低く、範囲を超えた</span></div>
+  </div>
+  <figcaption><p>図2：偶然の範囲を基準にした47県の内訳（当サイトの計算。受験者の構成の違いは考慮していません）。</p></figcaption>
+  </figure>
   <p>範囲の外に出た県には、東京都のように受験者が多い県のほか、山梨県（862人）や宮崎県（1,145人）のように1,000人前後の県も入っています。東京都の20.5%は、全国平均より1.9ポイント高く、偶然のぶれの幅（上下に約0.3ポイント）の5倍以上です。沖縄県の14.0%と宮城県の15.0%も、範囲を大きく外れた低さです。ただし47県を同時に見ているので、偶然だけでも2県前後は範囲の外に出ます。この計算は、実力のばらつきによる差も含みません。</p>
   <p>ただし、これは「差がある」ことを示すだけで、理由は示しません。受験者の顔ぶれ（不動産業の従事者の割合、登録講習修了者の割合、学生の割合など）が県ごとに違うかもしれませんが、機構の総括表は県別のそうした内訳を公表していません。</p>
 
   <h2 id="s6">6. 一都三県は受験者の4割超：合格率は19.6%</h2>
   <p>受験者数の多さも、表から読み取れます。東京都（53,373人）、神奈川県（23,558人）、埼玉県（16,770人）、千葉県（13,850人）の一都三県で、受験者は107,551人。全国の43.6%に当たります。合格者は21,044人で、合格者全体の45.9%です。</p>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>43.6%</b><span>受験者に占める一都三県の割合（107,551人）</span></div>
+    <div><b>45.9%</b><span>合格者に占める一都三県の割合（21,044人）</span></div>
+    <div><b>19.6%</b><span>一都三県の合格率</span></div>
+    <div><b>17.9%</b><span>残り43道府県の合格率</span></div>
+  </div>
+  <figcaption><p>図3：一都三県（東京・神奈川・埼玉・千葉）と残りの43道府県（機構の発表をもとにした当サイトの集計）。</p></figcaption>
+  </figure>
   <p>この4都県をまとめた合格率は19.6%。残りの43道府県を合わせた合格率は17.9%でした（当サイトの再計算）。全国平均18.6%を押し上げているのは、一都三県、なかでも東京都です。</p>
   <p>申込者数は、全国で306,099人から307,254人へ1,155人（0.4%）増えました。県別では、島根県（4.6%増）、神奈川県と富山県（どちらも4.2%増）、大阪府（3.8%増）が伸び、鳥取県（12.6%減）と青森県（12.5%減）が大きく減っています。</p>
 
   <h2 id="s7">7. 合格率の高い県を選んで受けられない：受験地は居住地で決まる</h2>
   <p>この表を見て「東京で受ければ受かりやすいのでは」と考える人もいるかもしれません。しかし、受験地は、原則として自分で選べません。機構の令和8年度試験案内は、日本国内に居住し、各都道府県知事が定める区域に居住する人が、その都道府県で実施される試験に申し込めると書いています（第2）。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>受験地は居住地で決まる</b>日本国内に居住し、各都道府県知事が定める区域に居住する人が、その都道府県の試験に申し込める（試験案内 第2）</div>
+    <div><b>勤め先の所在地では申し込めない</b>勤め先を住所として申し込むことはできない（試験案内 第9の4）</div>
+    <div><b>合格後の登録先は受験地の知事</b>合格した試験地の都道府県知事に申請する（試験案内 第2）</div>
+    <div><b>合否の基準は全国で1つ</b>50問中33問以上正解（登録講習修了者は45問中28問以上）。県別の基準はない</div>
+  </div>
+  <figcaption><p>図4：受験地と合否基準のルール（機構の令和8年度試験案内・合否判定基準）。</p></figcaption>
+  </figure>
   <p>勤め先の所在地を住所として申し込むこともできません（第9の4）。さらに、合格後の登録は「合格した試験地の都道府県知事」に申請します（第2）。受験地は、その後の登録先や宅建士証の窓口にも関わります。</p>
   <p>合否の基準と正解番号の表は、全国で1つです。機構が出した令和8年度の合否判定基準は「50問中33問以上正解（登録講習修了者は45問中28問以上）」の1本だけで、県別の基準はありません。県による合格率の差は、基準の差ではありません。受験者の集まり方の差かもしれませんが、機構の総括表だけでは理由までは分かりません。</p>
 
@@ -263,10 +316,24 @@
   </ul>
 
   <h2 id="s9">9. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>18.6%</b><span>全国の合格率</span></div>
+    <div><b>6.5ポイント</b><span>東京都（20.5%）と沖縄県（14.0%）の開き</span></div>
+    <div><b>1,000人未満</b><span>順位が偶然でも動きやすい県の目安</span></div>
+  </div>
+  <figcaption><p>図5：この記事の3つの数字（令和8年度・機構の総括表と当サイトの計算）。</p></figcaption>
+  </figure>
   <p>令和8年度の宅建は、全国の合格率が18.6%で、県別では東京都の20.5%から沖縄県の14.0%まで開いていました。ただし、1,000人に満たない県の順位は偶然でも動きます。受験地は原則として居住地で決まり、合格の基準も全国で1つなので、県の数字は「受験先を選ぶ材料」にはなりません。</p>
   <p>次にやることは1つです。受験地は原則として居住地で決まるものとして、自分の得点を確かめてください。合格点を割っていた人は<a href="/blog/takken-saichousen">再挑戦の戦略</a>、合格していた人は<a href="/blog/takken-goukakugo">合格後の手続き</a>へ進めます。合格基準点の推移は<a href="/goukaku-happyou/">令和8年度の合格発表のまとめ</a>、合格者の年齢や職業は<a href="/blog/takken-gokakusha-zokusei">合格者の属性の記事</a>にあります。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">機構「令和8年度宅地建物取引士資格試験結果の概要・総括表」</a>（2026年11月25日発表・同日取得して確認）／<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf" target="_blank" rel="noopener">同「合否判定基準および試験問題の正解番号」</a>／<a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第2・第9</a>（取得して確認）／<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」</a>（令和7年度の申込者数）</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">機構「令和8年度宅地建物取引士資格試験結果の概要・総括表」</a>（2026年11月25日発表・同日取得して確認）</li>
+    <li><a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf" target="_blank" rel="noopener">同「合否判定基準および試験問題の正解番号」</a></li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第2・第9</a>（取得して確認）</li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」</a>（令和7年度の申込者数）</li>
+  </ul>
   <p class="src">※ 数字は2026年11月26日に確認した機構の発表に基づきます。表の順位・偶然の範囲・一都三県の集計は当サイトの計算で、機構の公表値ではありません。本記事は受験者向けの情報整理で、機構とは関係ありません。</p>
 
   <div class="rel">
@@ -282,7 +349,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_todofuken_gokakuritsu&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

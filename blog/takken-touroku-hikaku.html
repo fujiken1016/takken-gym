@@ -76,6 +76,24 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-hikaku"}]}
@@ -200,6 +218,19 @@
 </div>
 <figcaption><p>表4：12月1日に受理・納付されたとして、各県の公表日数を足した目安（当サイトの計算。年末年始の休み・補正・混雑は考慮していません）。</p></figcaption>
 </figure>
+  <figure class="fig">
+  <div class="hbars">
+    <div class="row"><span class="lbl">東京都</span><span class="val">30〜40日</span><span class="track"><span class="fill" style="width:67%"></span></span></div>
+    <div class="row"><span class="lbl">神奈川県（集中時）</span><span class="val">40〜60日</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+    <div class="row"><span class="lbl">大阪府</span><span class="val">約5週間（35日）</span><span class="track"><span class="fill" style="width:58%"></span></span></div>
+    <div class="row"><span class="lbl">埼玉県（12月〜翌5月）</span><span class="val">8週間（56日）</span><span class="track"><span class="fill" style="width:93%"></span></span></div>
+    <div class="row"><span class="lbl">千葉県</span><span class="val">約35日</span><span class="track"><span class="fill" style="width:58%"></span></span></div>
+    <div class="row"><span class="lbl">兵庫県</span><span class="val">約1か月</span><span class="track"><span class="fill" style="width:50%"></span></span></div>
+    <div class="row"><span class="lbl">福岡県</span><span class="val">受理から概ね40日</span><span class="track"><span class="fill" style="width:67%"></span></span></div>
+    <div class="row"><span class="lbl">北海道</span><span class="val">記載なし（棒なし）</span><span class="track"><span class="fill" style="width:0%"></span></span></div>
+  </div>
+  <figcaption><p>図：各県が公表している審査日数の上限（棒は60日を100%に換算。週は7日として当サイトが換算。神奈川県の通常は約30日（平日）、埼玉県の通常は5〜6週間。数え始める日は県で違うので、表4の注意を先に読んでください）。</p></figcaption>
+  </figure>
   <p>この表で気をつけたいのは、<b>日数の「起点」が県で違う</b>ことです。東京都は窓口が「30日程度」、郵送・電子は手数料の受領後から数えると書いています。福岡県は受理してから、埼玉県は電子申請なら納付が確認されてから審査が始まります。同じ「約1か月」でも、起点をどこに置くかで、手元に登録のハガキが届く日が数日〜2週間ほどずれます。</p>
   <p>もう1つ、<b>時期で日数が変わる県</b>があります。埼玉県は12月から翌5月までを8週間程度、神奈川県は集中する時期を40〜60日程度と書いています。埼玉県は12月からの8週間という書き方なので、12月の申請はその期間に入ります。神奈川県は、集中する時期が何月かをページに書いていません。ほかの県のページには、時期で日数が変わるという記載は見つかりませんでした（記載がないだけで、変わらないという意味ではありません）。</p>
   <p class="src">出典：各県の記事とその一次情報。日付の足し算は当サイトの計算で、県が約束した日付ではありません。</p>
@@ -260,10 +291,22 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>8都道府県のどこでも同じ手数料</span></div>
+    <div><b>1〜14か所</b><span>登録申請の窓口の数（北海道は14か所）</span></div>
+    <div><b>約1か月</b><span>12月1日起点の完了目安の幅</span></div>
+  </div>
+  <figcaption><p>図：8都道府県を並べて見えた3つの数字（各県の記事・2026年11月時点の公表内容）。完了目安の幅は12月31日〜1月30日。</p></figcaption>
+  </figure>
   <p>宅建の資格登録の手数料は、8都道府県のどこでも37,000円です。違うのは、窓口の場所（1か所から14か所まで）、郵送の可否（可・条件つき・不可・記載なし）、電子申請の払い方（電子納付・口座振込・証紙の郵送）、審査日数の書き方と起点、宅建士証の窓口です。12月1日に申請したとして、完了の目安は12月31日から1月30日まで、県で約1か月の幅があります。受験した県は選べませんが、「どう出すか」と「いつまでに書類をそろえるか」は選べます。申請の直前に、登録する県の記事と公式ページを開いてください（各県の確認日は表の下と第7節にあります）。</p>
 
-  <p class="src">この記事で参照した一次情報：各県の記事（<a href="/blog/takken-touroku-tokyo">東京都</a>・<a href="/blog/takken-touroku-kanagawa">神奈川県</a>・<a href="/blog/takken-touroku-osaka">大阪府</a>・<a href="/blog/takken-touroku-saitama">埼玉県</a>・<a href="/blog/takken-touroku-chiba">千葉県</a>・<a href="/blog/takken-touroku-hyogo">兵庫県</a>・<a href="/blog/takken-touroku-fukuoka">福岡県</a>・<a href="/blog/takken-touroku-hokkaido">北海道</a>）の末尾に、県の公式ページ・手続案内・Q&amp;Aの出典を書いています。申請先の根拠は<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず登録する都道府県の公式ページで最新の案内を確認してください。本記事は、各県の記事に書いた確認日（東京都11月1日、神奈川県・大阪府11月4日、ほか11月23日）の時点の内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
+  <p class="src">この記事で参照した一次情報</p>
+  <ul class="src">
+    <li>各県の記事（<a href="/blog/takken-touroku-tokyo">東京都</a>・<a href="/blog/takken-touroku-kanagawa">神奈川県</a>・<a href="/blog/takken-touroku-osaka">大阪府</a>・<a href="/blog/takken-touroku-saitama">埼玉県</a>・<a href="/blog/takken-touroku-chiba">千葉県</a>・<a href="/blog/takken-touroku-hyogo">兵庫県</a>・<a href="/blog/takken-touroku-fukuoka">福岡県</a>・<a href="/blog/takken-touroku-hokkaido">北海道</a>）の末尾に、県の公式ページ・手続案内・Q&amp;Aの出典を書いています</li>
+    <li>申請先の根拠：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
 
   <div class="rel">
     <a href="/blog/takken-shi-ninzu">▸ 宅建士は全国に何人いる？登録者・士証交付者・就業者の違いと都道府県別</a>
@@ -279,7 +322,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_hikaku&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

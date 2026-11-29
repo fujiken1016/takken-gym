@@ -73,6 +73,24 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -80,7 +98,7 @@
 {"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},
 {"@type":"ListItem","position":3,"name":"宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター｜窓口と書類","item":"https://takken.mainichi-lab.com/blog/takken-touroku-osaka"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター｜窓口と書類","description":"大阪府で宅建に合格した人向けに、資格登録の窓口（咲洲庁舎2階）、手数料37,000円の払い方（納付窓口POS・コンビニ）、書類、審査約5週間、宅建士証を交付する大阪府宅地建物取引士センター、令和5年度のまま残る法定講習免除の期限ページを大阪府の公式ページで整理しました。","inLanguage":"ja","datePublished":"2026-11-04T09:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-touroku-osaka"},"url":"https://takken.mainichi-lab.com/blog/takken-touroku-osaka"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター｜窓口と書類","description":"大阪府で宅建に合格した人向けに、資格登録の窓口（咲洲庁舎2階）、手数料37,000円の払い方（納付窓口POS・コンビニ）、書類、審査約5週間、宅建士証を交付する大阪府宅地建物取引士センター、令和5年度のまま残る法定講習免除の期限ページを大阪府の公式ページで整理しました。","inLanguage":"ja","datePublished":"2026-11-04T09:00:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-touroku-osaka"},"url":"https://takken.mainichi-lab.com/blog/takken-touroku-osaka"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -114,6 +132,13 @@
 
   <h2 id="s1">1. 大阪府に登録するのは誰か</h2>
   <p>申請先は、宅建業法18条1項で「当該試験を行つた都道府県知事」と決まっています。大阪府も登録要件のページで「大阪府で資格試験に合格した方しか、登録を行うことができません」と書いています。大阪に住んでいても、東京で受験したなら申請先は東京都です。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>大阪府で受験した人</b>申請先は大阪府。大阪府は「大阪府で資格試験に合格した方しか、登録を行うことができません」と書いている</div>
+    <div><b>大阪に住んでいて東京で受験した人</b>申請先は東京都。住んでいる場所は関係しない</div>
+  </div>
+  <figcaption><p>図：申請先は「どこで受験したか」で決まります（宅建業法18条1項・大阪府の登録要件のページ。2026年11月4日確認）。</p></figcaption>
+  </figure>
   <p class="src">出典：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）／<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/touroku_youken.html" target="_blank" rel="noopener">同「登録要件」</a>（更新日2022年11月22日）。2026年11月4日確認。</p>
 
   <h2 id="s2">2. 窓口：咲洲庁舎2階、本人または代理人が持参</h2>
@@ -193,6 +218,14 @@
   <p class="src">出典：<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha2.html" target="_blank" rel="noopener">大阪府「宅地建物取引士の新規登録申請について」</a>／<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha6.html" target="_blank" rel="noopener">大阪府「宅地建物取引士証の交付、更新及び返納」</a>（更新日2009年8月1日と古い）／<a href="https://www.otc.or.jp/pages/kohfu/index.html" target="_blank" rel="noopener">（一財）大阪府宅地建物取引士センター「試験合格1年以内の宅地建物取引士証交付」</a>／<a href="http://www.otc.or.jp/" target="_blank" rel="noopener">同センター トップページ</a>。2026年11月4日確認。</p>
 
   <h2 id="s6">6. 期限の日付：大阪府のページは令和5年度のまま</h2>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>題名は令和5年度のまま</b>「法定講習受講免除について」のページ</div>
+    <div><b>登録の申請</b>令和6年10月3日（同ページの日付）</div>
+    <div><b>宅建士センターへの交付申請</b>令和6年11月21日（同ページの日付）</div>
+  </div>
+  <figcaption><p>図：大阪府の「法定講習受講免除について」のページの内容（2026年11月4日確認。令和7・8年度の合格者向けの日付は見当たりませんでした）。</p></figcaption>
+  </figure>
   <p>東京都は令和7年度の合格者向けの期限を載せていました（<a href="/blog/takken-touroku-tokyo">東京都の記事</a>の第9節）。大阪府の「法定講習受講免除について」のページを開くと、題名は「令和5年度宅地建物取引士資格試験合格者の法定講習受講免除について」のままで、載っている日付は令和6年10月3日（登録の申請）と令和6年11月21日（宅建士センターへの交付申請）です。令和7年度・令和8年度の合格者向けの日付は、2026年11月4日時点で見当たりませんでした。</p>
   <p class="warn"><b>令和5年度の日付を、いまの合格者の期限として使わないでください。</b>令和8年度の合格者向けの期限は、大阪府が載せたあとで府のページで確認してください。免除の根拠は、宅建業法22条の2第2項の「試験に合格した日から一年以内」です。</p>
   <p class="src">出典：<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/reiwa4nen_menjyo.html" target="_blank" rel="noopener">大阪府「令和5年度宅地建物取引士資格試験合格者の法定講習受講免除について」</a>。2026年11月4日確認。</p>
@@ -206,18 +239,28 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料。先に納付窓口（またはコンビニ）で払う</span></div>
+    <div><b>約5週間</b><span>審査の目安。登録が済むとはがきで通知</span></div>
+    <div><b>4,500円</b><span>宅建士証の交付手数料（宅建士センター）</span></div>
+  </div>
+  <figcaption><p>図：大阪府の資格登録の3つの数字（2026年11月4日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>大阪府の資格登録は、手数料37,000円を先に府庁の納付窓口（またはコンビニ）で払い、連絡票を添えて咲洲庁舎2階に持参する流れです。審査は通常約5週間。登録が済んだら、宅建士証は別の団体（宅建士センター）に交付申請します。窓口は本人または代理人で出せる書き方ですが、郵送・電子の記載はありません。運用が変わる前提で、申請の直前に大阪府のページを開き直してください（2026年11月4日時点の公表内容）。</p>
 
-  <h2 id="s9">9. この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha2.html" target="_blank" rel="noopener">大阪府「宅地建物取引士の新規登録申請について」</a>（窓口・手数料・書類・審査期間）／
-    <a href="https://www.pref.osaka.lg.jp/faq/o130200/faq_001072.html" target="_blank" rel="noopener">同FAQ「宅地建物取引士の資格登録申請に必要な書類は何ですか。」</a>（必要書類・納付）／
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shoshi-haishi/convini.html" target="_blank" rel="noopener">同「コンビニエンスストアでの手数料納付」</a>（コンビニ納付）／
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha6.html" target="_blank" rel="noopener">大阪府「宅地建物取引士証の交付、更新及び返納」</a>・<a href="https://www.otc.or.jp/pages/kohfu/index.html" target="_blank" rel="noopener">（一財）大阪府宅地建物取引士センター「試験合格1年以内の宅地建物取引士証交付」</a>・<a href="http://www.otc.or.jp/" target="_blank" rel="noopener">同センター トップページ</a>（宅建士証・法定講習）／
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/reiwa4nen_menjyo.html" target="_blank" rel="noopener">大阪府「令和5年度宅地建物取引士資格試験合格者の法定講習受講免除について」</a>（期限の日付）／
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/touroku_youken.html" target="_blank" rel="noopener">同「登録要件」</a>／
-    <a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項・22条の2第2項）。</p>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず大阪府の公式ページで最新の案内を確認してください。本記事は2026年11月4日時点の情報に基づいています。個別の事情（実務経験の数え方・外国籍の方の追加書類・未成年の方の書類など）は、大阪府の案内か窓口で確認してください。</p>
+
+  <h2 id="s9">9. この記事で参照した一次情報</h2>
+  <ul class="src">
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha2.html" target="_blank" rel="noopener">大阪府「宅地建物取引士の新規登録申請について」</a>（窓口・手数料・書類・審査期間）</li>
+    <li><a href="https://www.pref.osaka.lg.jp/faq/o130200/faq_001072.html" target="_blank" rel="noopener">同FAQ「宅地建物取引士の資格登録申請に必要な書類は何ですか。」</a>（必要書類・納付）</li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shoshi-haishi/convini.html" target="_blank" rel="noopener">同「コンビニエンスストアでの手数料納付」</a>（コンビニ納付）</li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha6.html" target="_blank" rel="noopener">大阪府「宅地建物取引士証の交付、更新及び返納」</a>・<a href="https://www.otc.or.jp/pages/kohfu/index.html" target="_blank" rel="noopener">（一財）大阪府宅地建物取引士センター「試験合格1年以内の宅地建物取引士証交付」</a>・<a href="http://www.otc.or.jp/" target="_blank" rel="noopener">同センター トップページ</a>（宅建士証・法定講習）</li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/reiwa4nen_menjyo.html" target="_blank" rel="noopener">大阪府「令和5年度宅地建物取引士資格試験合格者の法定講習受講免除について」</a>（期限の日付）</li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/touroku_youken.html" target="_blank" rel="noopener">同「登録要件」</a></li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項・22条の2第2項）</li>
+  </ul>
 
 
   <div class="rel">
@@ -237,7 +280,7 @@
     <a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-04">2026年11月4日</time>　最終更新：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-04">2026年11月4日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_takken_touroku_osaka&utm_content=footer">フジケン（毎日ラボ）</a></div>

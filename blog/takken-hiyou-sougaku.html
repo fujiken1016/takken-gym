@@ -75,11 +75,29 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の費用はいくら？独学なら受験料込みで約1.7万円、登録して宅建士証まで取ると約5.8万〜8.6万円", "item": "https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の費用はいくら？独学なら受験料込みで約1.7万円、登録して宅建士証まで取ると約5.8万〜8.6万円","description":"宅建の費用を、受験手数料8,200円・教材8,580円・登録37,000円・宅建士証4,500円・登録実務講習11,800円〜27,500円などの確認できた金額で足し算し、独学・講座のルート別の合計と、動かせないお金・動かせるお金を整理しました。","inLanguage":"ja","datePublished":"2026-11-23T09:00:00+09:00","dateModified":"2026-11-26","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"},"url":"https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の費用はいくら？独学なら受験料込みで約1.7万円、登録して宅建士証まで取ると約5.8万〜8.6万円","description":"宅建の費用を、受験手数料8,200円・教材8,580円・登録37,000円・宅建士証4,500円・登録実務講習11,800円〜27,500円などの確認できた金額で足し算し、独学・講座のルート別の合計と、動かせないお金・動かせるお金を整理しました。","inLanguage":"ja","datePublished":"2026-11-23T09:00:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"},"url":"https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -133,9 +151,26 @@
   <h3>教材：公式の過去問は無料、市販の3冊で8,580円</h3>
   <p>機構の「過去の試験問題」のページでは、令和5〜7年度の問題PDFが公開されています（無料。解説なし。<a href="/blog/takken-dokugaku-benkyohou">独学の記事</a>で2026年11月11日に確認）。教材費を最小にするなら、これと宅建GYMの無料の一問一答だけでも始められます。</p>
   <p>市販の3冊を買う場合は、当サイトの<a href="/courses/">講座・教材の比較ページ</a>に載せた、2027年度版『みんなが欲しかった！宅建士の教科書』シリーズの価格を足しました。基本書3,410円、論点別過去問題集2,860円、一問一答式過去問題集2,310円で、合計<b>8,580円</b>です（税込。2026年11月15日に楽天ブックスの検索結果で確認した金額で、変わることがあります）。</p>
+  <figure class="fig">
+  <div class="hbars">
+    <div class="row"><span class="lbl">基本書</span><span class="val">3,410円</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+    <div class="row"><span class="lbl">論点別過去問題集</span><span class="val">2,860円</span><span class="track"><span class="fill" style="width:84%"></span></span></div>
+    <div class="row"><span class="lbl">一問一答式過去問題集</span><span class="val">2,310円</span><span class="track"><span class="fill" style="width:68%"></span></span></div>
+  </div>
+  <figcaption><p>図：2027年度版『みんなが欲しかった！宅建士の教科書』シリーズ3冊の価格。合計は8,580円（税込。2026年11月15日に楽天ブックスの検索結果で確認した金額）。</p></figcaption>
+  </figure>
   <p>教材は<b>年度版</b>です。令和9年度（2027年）を受けるなら2027年度版が対象で、令和8年度版を中古で買うと、法改正の部分が古いままになります。</p>
   <h3>講座を使うなら</h3>
   <p>大手のLECの初学者向けフルコースは、パーフェクト合格フルコース148,500円〜、プレミアム合格フルコース181,500円〜でした（税込・通常価格。2026年11月23日に<a href="https://www.lec-jp.com/takken/kouza/" target="_blank" rel="noopener">LEC公式の宅建士講座の一覧</a>で確認）。同じページに早期申込割引の価格も出ていて、パーフェクトは111,380円〜、プレミアムは136,130円〜です。割引は期間限定なので、この記事の合計は通常価格で足し、割引後の合計は表1に併記しました。月額制の講座もありますが、価格を公式で確認できなかったため、この記事の足し算には入れていません。</p>
+  <figure class="fig">
+  <div class="hbars">
+    <div class="row"><span class="lbl">パーフェクト合格フルコース（通常）</span><span class="val">148,500円〜</span><span class="track"><span class="fill" style="width:82%"></span></span></div>
+    <div class="row"><span class="lbl">パーフェクト合格フルコース（早期申込割引）</span><span class="val">111,380円〜</span><span class="track"><span class="fill" style="width:61%"></span></span></div>
+    <div class="row"><span class="lbl">プレミアム合格フルコース（通常）</span><span class="val">181,500円〜</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+    <div class="row"><span class="lbl">プレミアム合格フルコース（早期申込割引）</span><span class="val">136,130円〜</span><span class="track"><span class="fill" style="width:75%"></span></span></div>
+  </div>
+  <figcaption><p>図：LEC初学者向けフルコースの価格（税込。2026年11月23日にLEC公式の宅建士講座の一覧で確認。棒はプレミアムの通常価格を100%とした長さ）。</p></figcaption>
+  </figure>
   <p class="src">出典：<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>（受験手数料）／当サイト<a href="/courses/">宅建講座の比較ページ</a>（講座・教材の価格と確認日）。価格は変わることがあるので、申込前に必ず公式で確認してください。</p>
 
   <h2 id="s3">3. 合格後の費用：登録37,000円は受験手数料の約4.5倍</h2>
@@ -184,10 +219,24 @@
   </ul>
 
   <h2 id="s7">7. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>16,780円</b><span>独学で合格まで（受験手数料8,200円＋教材3冊8,580円）</span></div>
+    <div><b>58,280円</b><span>登録して宅建士証まで・実務経験あり</span></div>
+    <div><b>49,700円</b><span>法令で決まる手数料の合計。勉強の仕方では動かない</span></div>
+  </div>
+  <figcaption><p>図：この記事の3つの金額（表1・表3の足し算。2026年11月23日時点）。</p></figcaption>
+  </figure>
   <p>宅建の費用は、独学で合格まで約1.7万円（受験手数料8,200円＋教材8,580円）、登録して宅建士証まで取ると、実務経験ありで58,280円、なしで70,080円〜85,780円です（※足し算の内訳は表1〜表3）。このうち法令で決まる手数料の49,700円は、勉強の仕方では動きません。動かせるのは、教材・講座と、登録実務講習の機関選びです。<a href="/blog/takken-dokugaku-benkyohou">独学の進め方</a>と<a href="/courses/">講座の比較</a>を見比べて、自分の足し算をしてください。金額はすべて2026年11月23日時点の公表で、変わることがあります。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>（受験手数料・返還しない旨）／<a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">e-Gov法令検索「地方公共団体の手数料の標準に関する政令」</a>（登録・交付の標準額）／<a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000068.html" target="_blank" rel="noopener">国土交通省「登録実務講習実施機関一覧」</a>（実施機関）／<a href="https://www.lec-jp.com/takken/kouza/" target="_blank" rel="noopener">LEC公式の宅建士講座</a>（講座価格）。</p>
   <p class="src">※ 金額は変更されることがあります。申込や手続きの前に、必ず各公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の情報に基づいており、個別の事情（実務経験の数え方・講習機関の選択・県ごとの手数料など）は各窓口で確認してください。</p>
+  <p class="src">この記事で参照した一次情報</p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>（受験手数料・返還しない旨）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">e-Gov法令検索「地方公共団体の手数料の標準に関する政令」</a>（登録・交付の標準額）</li>
+    <li><a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000068.html" target="_blank" rel="noopener">国土交通省「登録実務講習実施機関一覧」</a>（実施機関）</li>
+    <li><a href="https://www.lec-jp.com/takken/kouza/" target="_blank" rel="noopener">LEC公式の宅建士講座</a>（講座価格）</li>
+  </ul>
 
   <div class="rel">
     <a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法｜合格するための進め方と順番</a>
@@ -200,7 +249,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_hiyou_sougaku&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

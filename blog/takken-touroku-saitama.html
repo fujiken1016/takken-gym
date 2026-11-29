@@ -78,6 +78,24 @@
  .nw{white-space:nowrap}
  .pcbr{display:none}
  @media(min-width:800px){.pcbr{display:inline}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .hbars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .hbars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .hbars .row:last-child{margin-bottom:0}
+ .hbars .lbl{word-break:auto-phrase;font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .hbars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .hbars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .hbars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間｜手数料37,000円", "item": "https://takken.mainichi-lab.com/blog/takken-touroku-saitama"}]}
@@ -238,10 +256,25 @@
   </ul>
 
   <h2 id="s9">9. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>37,000円</b><span>登録手数料（埼玉県の公表・2026年11月時点）</span></div>
+    <div><b>5〜6週間</b><span>通常の審査。12月から翌5月は8週間程度（県のページ）</span></div>
+    <div><b>4,500円</b><span>宅建士証の交付手数料（合格から1年以内なら法定講習なし）</span></div>
+  </div>
+  <figcaption><p>図：埼玉県の資格登録の3つの数字（2026年11月23日時点の公表内容）。</p></figcaption>
+  </figure>
   <p>埼玉県の資格登録は、手数料37,000円で、窓口は協会2か所と県庁の3か所、またはeMLITの電子申請です。協会の窓口は現金のみ、県庁はキャッシュレス、電子申請は納付が確認されてから審査が始まります。令和8年度の合格者は、県のページの書き方では<b>12月から翌5月の8週間</b>に当たるため、12月1日に申請すると、登録完了は1月下旬ごろ、宅建士証の手元到着は最短で2月上旬が目安です。合格から1年以内なら、宅建士証の法定講習はいりません。東京都・神奈川県・大阪府との違いは<a href="/blog/takken-touroku-tokyo">東京都</a>・<a href="/blog/takken-touroku-kanagawa">神奈川県</a>・<a href="/blog/takken-touroku-osaka">大阪府</a>の記事で見比べられます。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_touroku.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格登録の申請について」</a>（申請できる人・窓口・手数料・書類・審査期間）／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshisyo_koufu.html" target="_blank" rel="noopener">同「宅地建物取引士証の交付申請について」</a>（交付・法定講習・カード）／<a href="https://www.pref.saitama.lg.jp/documents/266405/takkenshitebiki_20251126_3.pdf" target="_blank" rel="noopener">同「宅地建物取引士関係の手引き」（令和7年11月改訂）</a>／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_form.html" target="_blank" rel="noopener">同「宅地建物取引士関係の手引き・様式」</a>／<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項・22条の2第2項）。</p>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず埼玉県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。個別の事情（実務経験の数え方・外国籍の方・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_touroku.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格登録の申請について」</a>（申請できる人・窓口・手数料・書類・審査期間）</li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshisyo_koufu.html" target="_blank" rel="noopener">同「宅地建物取引士証の交付申請について」</a>（交付・法定講習・カード）</li>
+    <li><a href="https://www.pref.saitama.lg.jp/documents/266405/takkenshitebiki_20251126_3.pdf" target="_blank" rel="noopener">同「宅地建物取引士関係の手引き」（令和7年11月改訂）</a></li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_form.html" target="_blank" rel="noopener">同「宅地建物取引士関係の手引き・様式」</a></li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項・22条の2第2項）</li>
+  </ul>
 
   <div class="rel">
     <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き（合格発表→登録実務講習→資格登録→宅建士証）</a>
@@ -259,7 +292,7 @@
     <a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_touroku_saitama&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
