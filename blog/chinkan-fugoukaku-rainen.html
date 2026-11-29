@@ -73,6 +73,19 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .bars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -80,7 +93,7 @@
 {"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},
 {"@type":"ListItem","position":3,"name":"賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算","item":"https://takken.mainichi-lab.com/blog/chinkan-fugoukaku-rainen"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算","description":"賃貸不動産経営管理士に落ちた人向けに、5問免除の有効期間（修了年度とその翌年度）の年度への当てはめ、令和7年度の免除あり・なし別の合格率と合格基準点、令和9年度は未発表の日程と今年の実績からの逆算を、協議会の公式資料で整理しました。","inLanguage":"ja","datePublished":"2026-11-01T12:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/chinkan-fugoukaku-rainen"},"url":"https://takken.mainichi-lab.com/blog/chinkan-fugoukaku-rainen"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算","description":"賃貸不動産経営管理士に落ちた人向けに、5問免除の有効期間（修了年度とその翌年度）の年度への当てはめ、令和7年度の免除あり・なし別の合格率と合格基準点、令和9年度は未発表の日程と今年の実績からの逆算を、協議会の公式資料で整理しました。","inLanguage":"ja","datePublished":"2026-11-01T12:00:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/chinkan-fugoukaku-rainen"},"url":"https://takken.mainichi-lab.com/blog/chinkan-fugoukaku-rainen"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -121,6 +134,15 @@
   </div>
 
   <h2 id="s1">1. まず決めること：来年も受けるか</h2>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>29.5％</b><span>令和7年度の合格率</span></div>
+    <div><b>32,826名</b><span>令和8年度の受験者（速報）</span></div>
+    <div><b>37,855名</b><span>令和8年度の申込者</span></div>
+    <div><b>86.7％</b><span>令和8年度の受験率</span></div>
+  </div>
+  <figcaption><p>図：賃管士の規模感。令和7年度は受験者31,792人のうち9,370人が合格。受験率の割り算は筆者です（協議会の公表値）。</p></figcaption>
+  </figure>
   <p>賃管士の合格率は、直近の令和7年度で29.5%です。受験者31,792人のうち9,370人が合格しています。落ちた人が約2万2千人いる試験なので、不合格は珍しいことではありません。</p>
   <p>今年の受験者数（速報値）は32,826名で、令和7年度の31,792名より1,034名多くなりました。申込者は37,855名なので、申し込んだ人のうち受験したのは86.7%です（令和7年度は申込36,360名・受験31,792名で87.4%。割り算は筆者）。落ちた人の数を数えるのは12月24日の合格者数が出てからですが、受ける人が増えている年であることは分かります。</p>
   <p>また、協議会は問題と正解番号を、合格発表と同じ12月24日にホームページへ掲載する予定と告知しています（11月16日のお知らせ。合格基準点の記載はありません）。つまり、<b>自己採点は、公式の正解が出る前に予備校等の解答速報で行うことになります</b>。公式の正解で採点し直せるのは12月24日です。</p>
@@ -161,6 +183,14 @@
   </table>
   </div>
   <figcaption><p>表2：令和7年度の一般と免除の比較。出典：協議会の令和7年度統計PDF。得点率は私の計算（38÷50＝76.0%、33÷45＝73.3%）。前年度（令和6年度）の全体の合格率は24.1%でした。</p></figcaption>
+  </figure>
+  <figure class="fig">
+  <div class="bars">
+    <div class="row"><span class="lbl">一般（50問・基準点38問）</span><span class="val">24.3％</span><span class="track"><span class="fill" style="width:66%"></span></span></div>
+    <div class="row"><span class="lbl">全体</span><span class="val">29.5％</span><span class="track"><span class="fill" style="width:81%"></span></span></div>
+    <div class="row"><span class="lbl">免除（45問・基準点33問）</span><span class="val">36.6％</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+  </div>
+  <figcaption><p>図：令和7年度の合格率。バーの長さは免除者の36.6％を100としたときの比です（協議会の令和7年度統計PDF）。</p></figcaption>
   </figure>
   <p>読み取れることを3つ。</p>
   <ul>
@@ -217,21 +247,41 @@
   <p>落とした分野が宅建と重なる側かどうかを見たいときは、過去問150問を重なる問題と重ならない問題に分けて数えた<a href="/blog/chinkan-takken-kasanari-mondaisu">賃管士は宅建と何問重なるか（令和5〜7年度）</a>が目安になります。</p>
 
   <h2 id="s7">7. 試験以外の道：宅建士なら業務管理者になる方法もある</h2>
+  <figure class="fig">
+    <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">ルート</th><th scope="col">中身</th><th scope="col">向く人</th></tr>
+    <tr><td data-label="ルート">賃管士の試験に合格する</td><td data-label="中身">賃管士の資格を取得できる</td><td data-label="向く人">資格として名乗りたい／転職や社内評価で示したい</td></tr>
+    <tr><td data-label="ルート">宅建士で、指定講習を修了する</td><td data-label="中身">管理業務に関する<b>2年以上の実務経験</b>があれば、試験なしで業務管理者の要件を満たせる（賃管士の資格そのものは取得できない）</td><td data-label="向く人">会社で業務管理者になる必要があるだけの人</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：業務管理者になる2つのルート。詳しくは賃管士の併願ガイドの第7節にまとめてあります。</p></figcaption>
+  </figure>
   <p>賃管士の試験は、賃貸住宅管理業法の「業務管理者」の要件のうち、片方のルートです。宅建士の人は、管理業務に関する2年以上の実務経験があれば、<b>試験に合格しなくても、指定講習の修了で業務管理者の要件を満たせる</b>道があります（ただし賃管士の資格そのものは取得できません）。詳しくは、<a href="/chinkan/">賃管士の併願ガイド</a>の第7節にまとめてあります。</p>
   <p>「会社で業務管理者になる必要があるだけ」なら、試験をもう一度受けるより早い場合があります。「資格として名乗りたい」「転職や社内評価で示したい」なら、試験を受けるルートです。</p>
 
   <h2 id="s8">8. まとめ</h2>
-  <p>5問免除は<b>修了年度とその翌年度</b>だけ有効です。令和7年度に講習を受けた人の免除は今年で終わり、令和8年度に受けた人は来年も使えます（協議会の文言からの当てはめ・2026年11月1日時点）。令和9年度の日程は未発表なので、今年の実績で仮置きし、公式発表が出たら差し替えてください。</p>
+  <ul>
+    <li>5問免除は<b>修了年度とその翌年度</b>だけ有効です。</li>
+    <li>令和7年度に講習を受けた人の免除は今年で終わり、令和8年度に受けた人は来年も使えます（協議会の文言からの当てはめ・2026年11月1日時点）。</li>
+    <li>令和9年度の日程は未発表です。今年の実績で仮置きし、公式発表が出たら差し替えてください。</li>
+  </ul>
 
   <h2 id="s9">9. この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://www.chintaikanrishi.jp/measure/course/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「賃貸不動産経営管理士講習（試験の一部（5問）免除）」</a>（免除の有効期間・令和8年度講習の日程）／
-    <a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">同「令和8年度 試験概要」</a>（試験日・受験手数料・合格発表予定・45問の対象）／
-    <a href="https://www.chintaikanrishi.jp/assets/common/else/examination---summary_2025_1.pdf" target="_blank" rel="noopener">同「令和7年度 試験の概要」（PDF）</a>（受験者数・合格者数・合格率・基準点）／
-    <a href="https://www.chintaikanrishi.jp/about/flow/" target="_blank" rel="noopener">同「資格者になるまでの流れ」</a>（試験は毎年11月第3日曜・年1回）／
-    <a href="https://www.chintaikanrishi.jp/topics/entry/00493" target="_blank" rel="noopener">同「令和8年度賃貸不動産経営管理士試験を実施、過去最多32,826名が受験」</a>（2026年11月16日・受験者数・受験率・合格発表日）／
-    <a href="https://www.chintaikanrishi.jp/topics/entry/00495" target="_blank" rel="noopener">同「令和8年度試験の問題及び正解番号の掲載予定について」</a>・<a href="https://www.chintaikanrishi.jp/topics/entry/00486" target="_blank" rel="noopener">同「申込者数が過去最多の37,855名を記録」</a>（2026年11月23日確認）。</p>
+  <ul class="src">
+    <li><a href="https://www.chintaikanrishi.jp/measure/course/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「賃貸不動産経営管理士講習（試験の一部（5問）免除）」</a>（免除の有効期間・令和8年度講習の日程）</li>
+    <li><a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">同「令和8年度 試験概要」</a>（試験日・受験手数料・合格発表予定・45問の対象）</li>
+    <li><a href="https://www.chintaikanrishi.jp/assets/common/else/examination---summary_2025_1.pdf" target="_blank" rel="noopener">同「令和7年度 試験の概要」（PDF）</a>（受験者数・合格者数・合格率・基準点）</li>
+    <li><a href="https://www.chintaikanrishi.jp/about/flow/" target="_blank" rel="noopener">同「資格者になるまでの流れ」</a>（試験は毎年11月第3日曜・年1回）</li>
+    <li><a href="https://www.chintaikanrishi.jp/topics/entry/00493" target="_blank" rel="noopener">同「令和8年度賃貸不動産経営管理士試験を実施、過去最多32,826名が受験」</a>（2026年11月16日・受験者数・受験率・合格発表日）</li>
+    <li><a href="https://www.chintaikanrishi.jp/topics/entry/00495" target="_blank" rel="noopener">同「令和8年度試験の問題及び正解番号の掲載予定について」</a>・<a href="https://www.chintaikanrishi.jp/topics/entry/00486" target="_blank" rel="noopener">同「申込者数が過去最多の37,855名を記録」</a>（2026年11月23日確認）</li>
+  </ul>
   <p class="src">※ 日程・手数料・基準点は変更されることがあります。申込の前に、必ず協議会の公式サイトで最新の案内を確認してください。本記事は、受験者数・正解番号の掲載予定は2026年11月23日、そのほかは2026年11月1日時点の情報に基づきます。令和9年度の日程は、11月23日の協議会トップページ（お知らせ欄）に記載がなく、すべて未発表です。表1の令和9年度の列と表4は私の当てはめ・仮置きです。</p>
+
+  <div class="cta-box">
+    <b>次の1アクション：</b>試験当日のうちに自己採点して点数を残し、令和7年度の基準点（50問で38、45問で33）と並べてみてください。<br>
+    → <a href="/chinkan/jikosaiten/">賃管士の自己採点ページ</a>
+  </div>
 
   <div class="rel">
     <a href="/blog/takken-ato-chintai-kanrigyomu">▸ 宅建のあとに受けるなら｜賃管士と管理業務主任者を公式の数字で並べた</a>
@@ -244,7 +294,7 @@
     <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time>　最終更新：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_chinkan_fugoukaku_rainen&utm_content=footer">フジケン（毎日ラボ）</a></div>

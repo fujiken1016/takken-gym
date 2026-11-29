@@ -73,6 +73,20 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:14.5px;font-weight:700;line-height:1.9;flex:1 1 auto}
+ .bars .val{font-size:14px;line-height:1.9;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .rel ul{margin:0;padding:0;list-style:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -80,7 +94,7 @@
 {"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},
 {"@type":"ListItem","position":3,"name":"宅建の資格登録【神奈川県】窓口は民間団体・2026年10月から電子申請で郵送は取りやめ｜手数料37,000円","item":"https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の資格登録【神奈川県】窓口は民間団体・2026年10月から電子申請で郵送は取りやめ｜手数料37,000円","description":"神奈川県で宅建に合格した人向けに、資格登録の窓口（全日本不動産協会神奈川県本部）、電子申請（eMLIT）と郵送取りやめ、手数料37,000円の払い方、受付時間、代理申請不可、東京都と違う書類、審査期間を神奈川県の公式ページで整理しました。","inLanguage":"ja","datePublished":"2026-11-04T09:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa"},"url":"https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の資格登録【神奈川県】窓口は民間団体・2026年10月から電子申請で郵送は取りやめ｜手数料37,000円","description":"神奈川県で宅建に合格した人向けに、資格登録の窓口（全日本不動産協会神奈川県本部）、電子申請（eMLIT）と郵送取りやめ、手数料37,000円の払い方、受付時間、代理申請不可、東京都と違う書類、審査期間を神奈川県の公式ページで整理しました。","inLanguage":"ja","datePublished":"2026-11-04T09:00:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa"},"url":"https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -114,6 +128,17 @@
   </div>
 
   <h2 id="s1">1. 神奈川県に登録するのは誰か</h2>
+  <figure class="fig">
+    <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">あなたの状況</th><th scope="col">神奈川県に登録申請する？</th></tr>
+    <tr><td data-label="あなたの状況"><b>神奈川県で受験</b>した</td><td data-label="神奈川県に登録申請する？"><b>する</b>（申請先は受験した都道府県知事）</td></tr>
+    <tr><td data-label="あなたの状況">神奈川県に住んでいる・勤めている（受験は他県）</td><td data-label="神奈川県に登録申請する？"><b>しない</b>。受験した県に出す。住所・勤務先は関係しない</td></tr>
+    <tr><td data-label="あなたの状況">「勤務予定地の知事に登録する」という説明</td><td data-label="神奈川県に登録申請する？">条文と合わない</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：登録申請の出し先は「どこで受験したか」で決まります（宅建業法18条1項・e-Gov法令検索で確認）。</p></figcaption>
+  </figure>
   <p>資格登録の申請先は、宅建業法18条1項で「当該試験を行つた都道府県知事」と決まっています（e-Gov法令検索で確認）。神奈川県に出すのは「神奈川県で受験した人」です。住んでいる場所でも勤務先でもありません。「勤務予定地の知事に登録する」という説明を見かけたら、条文とは合いません。</p>
   <p>神奈川県のページには、登録しなくても合格は無効にならないこと、取引士として働く予定がなければ登録は必ずしも必要ではないことも書かれています。ここから先は、登録する人だけの話です。</p>
   <p class="src">出典：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）／<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15662.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格登録の申請について」</a>。2026年11月4日確認。</p>
@@ -130,7 +155,7 @@
     <tr><td data-label="手続き">法定講習</td><td data-label="窓口（2026年4月1日以降）">窓口の対象外。県が指定した4団体（第7節）</td></tr>
   </table>
   </div>
-  <figcaption><p>表2：令和8年4月1日から窓口が変わった手続き（神奈川県「手続きの窓口について」。ページの更新日2026年4月1日）。</p></figcaption>
+  <figcaption><p>表1：令和8年4月1日から窓口が変わった手続き（神奈川県「手続きの窓口について」。ページの更新日2026年4月1日）。</p></figcaption>
   </figure>
   <p>窓口の団体名は（公社）全日本不動産協会神奈川県本部、所在地は横浜市西区北幸1-11-15 横浜STビル6階です。県の問い合わせ先（県土整備局 事業管理部建設業課）は別にあり、法定講習のように窓口の対象外の手続きは、県に確認すると書かれています。</p>
   <p>古い案内には別の団体名が出てくることがあります。検索の要約には2025年4月版の県の手引きが出てきましたが、2026年11月4日時点でそのPDFは開けませんでした（404）。どの案内を信じるかは、ページの更新日で決めるのが安全で、上の窓口は更新日が2026年4月1日のページに書かれたものです。</p>
@@ -149,7 +174,7 @@
     <tr><td data-label="項目">アカウント</td><td data-label="窓口（持参）">不要</td><td data-label="電子申請（eMLIT）">GビズIDまたはeMLITのアカウント（登録申請ページの記載）</td></tr>
   </table>
   </div>
-  <figcaption><p>表1：神奈川県の資格登録申請、窓口と電子申請の違い（神奈川県の公表内容・2026年11月4日時点）。「記載なし」は神奈川県の該当ページに書かれていないという意味で、「ない」という意味ではありません。</p></figcaption>
+  <figcaption><p>表2：神奈川県の資格登録申請、窓口と電子申請の違い（神奈川県の公表内容・2026年11月4日時点）。「記載なし」は神奈川県の該当ページに書かれていないという意味で、「ない」という意味ではありません。</p></figcaption>
   </figure>
   <p>東京都は窓口が午前9時〜午後5時の通し受付ですが、神奈川県は昼の11時30分〜13時が受付なしで、1日の受付時間は合計4時間半です（10:00〜11:30の1時間半と、13:00〜16:00の3時間。私の計算）。会社を休んで行くなら、午後の遅い時間は間に合いません。予約の要否は、県のページに記載がありません。</p>
   <p class="src">出典：<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15662.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格登録の申請について」</a>／<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/emlit/torihikishi.html" target="_blank" rel="noopener">同「電子申請について」</a>。2026年11月4日確認。</p>
@@ -213,36 +238,53 @@
   </ul>
 
   <h2 id="s9">9. まとめ</h2>
-  <p>神奈川県の資格登録は、手数料37,000円・窓口は民間団体の窓口で現金のみ・電子申請は団体の口座へ振込・郵送は取りやめ、が2026年11月4日時点の県の書き方です。窓口の受付は1日4時間半と短く、代理申請はできません。書類は、登記されていないことの証明書と医師の診断書のどちらか一方と県が書いていること（東京都は事前相談の個別審査）と、合格証書はコピーの提出（東京都は原本の提示も必要）が目立つ違いです。県のページは更新されるので、申請の直前に開き直してください。</p>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>37,000円</b><span>登録手数料</span></div>
+    <div><b>約30日</b><span>審査（集中する時期は40〜60日程度）</span></div>
+    <div><b>4,500円</b><span>宅建士証の交付申請</span></div>
+    <div><b>4時間半</b><span>窓口の受付（1日・代理申請は不可）</span></div>
+  </div>
+  <figcaption><p>図：神奈川県の資格登録の4つの数字（2026年11月4日時点の県の書き方）。</p></figcaption>
+  </figure>
+  <ul>
+    <li>神奈川県の資格登録は、手数料37,000円・窓口は民間団体の窓口で現金のみ・電子申請は団体の口座へ振込・郵送は取りやめ、が2026年11月4日時点の県の書き方です。</li>
+    <li>窓口の受付は1日4時間半と短く、代理申請はできません。</li>
+    <li>書類は、登記されていないことの証明書と医師の診断書のどちらか一方と県が書いていること（東京都は事前相談の個別審査）と、合格証書はコピーの提出（東京都は原本の提示も必要）が目立つ違いです。</li>
+    <li>県のページは更新されるので、申請の直前に開き直してください。</li>
+  </ul>
 
   <h2 id="s10">10. この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15662.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格登録の申請について」</a>（窓口・手数料・書類・審査期間）／
-    <a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/r7madoguchi.html" target="_blank" rel="noopener">同「手続きの窓口について」</a>（窓口の変更）／
-    <a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/emlit/torihikishi.html" target="_blank" rel="noopener">同「電子申請について」</a>（eMLIT）／
-    <a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15665.html" target="_blank" rel="noopener">同「取引士証の交付」</a>（宅建士証の交付・法定講習の指定団体）／
-    <a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）。</p>
+  <ul class="src">
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15662.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士資格登録の申請について」</a>（窓口・手数料・書類・審査期間）</li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/r7madoguchi.html" target="_blank" rel="noopener">同「手続きの窓口について」</a>（窓口の変更）</li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/emlit/torihikishi.html" target="_blank" rel="noopener">同「電子申請について」</a>（eMLIT）</li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15665.html" target="_blank" rel="noopener">同「取引士証の交付」</a>（宅建士証の交付・法定講習の指定団体）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条1項）</li>
+  </ul>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず神奈川県の公式ページで最新の案内を確認してください。本記事は2026年11月4日時点の情報に基づいています。個別の事情（実務経験の数え方・外国籍の方の追加書類・未成年の方の書類など）は、県の案内か窓口で確認してください。</p>
 
 
   <div class="rel">
-    <a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a>
-    <a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き（合格発表→登録実務講習→資格登録→宅建士証）</a>
-    <a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a>
-    <a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】納付窓口で払ってから出す・宅建士証は別団体</a>
-    <a href="/blog/takken-jitsumu-koushu-hikaku">▸ 登録実務講習の実施機関を比べる｜国土交通省の一覧19機関と料金・方式の差</a>
-    <a href="/blog/takken-shisho-koushin">▸ 宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化</a>
-    <a href="/chinkan/chokuzen/">▸ 賃管士 直前1週間の過ごし方と試験当日の持ち物（11月15日）</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点（令和8年度）</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a>
-    <a href="/blog/takken-touroku-hyogo">▸ 宅建の資格登録【兵庫県】窓口は9つの土木事務所・電子申請は証紙が使えない｜手数料37,000円</a>
-    <a href="/blog/takken-touroku-fukuoka">▸ 宅建の資格登録【福岡県】郵送は県外在住の人のみ・領収証紙は収入印紙と別物｜窓口は4つの県土整備事務所</a>
-    <a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a>
+  <ul>
+    <li><a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a></li>
+    <li><a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き（合格発表→登録実務講習→資格登録→宅建士証）</a></li>
+    <li><a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a></li>
+    <li><a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】納付窓口で払ってから出す・宅建士証は別団体</a></li>
+    <li><a href="/blog/takken-jitsumu-koushu-hikaku">▸ 登録実務講習の実施機関を比べる｜国土交通省の一覧19機関と料金・方式の差</a></li>
+    <li><a href="/blog/takken-shisho-koushin">▸ 宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化</a></li>
+    <li><a href="/chinkan/chokuzen/">▸ 賃管士 直前1週間の過ごし方と試験当日の持ち物（11月15日）</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点（令和8年度）</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a></li>
+    <li><a href="/blog/takken-touroku-hyogo">▸ 宅建の資格登録【兵庫県】窓口は9つの土木事務所・電子申請は証紙が使えない｜手数料37,000円</a></li>
+    <li><a href="/blog/takken-touroku-fukuoka">▸ 宅建の資格登録【福岡県】郵送は県外在住の人のみ・領収証紙は収入印紙と別物｜窓口は4つの県土整備事務所</a></li>
+    <li><a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-04">2026年11月4日</time>　最終更新：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-04">2026年11月4日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_takken_touroku_kanagawa&utm_content=footer">フジケン（毎日ラボ）</a></div>

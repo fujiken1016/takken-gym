@@ -57,13 +57,20 @@
  .flow li:last-child{margin-bottom:0}
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
  .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .rel ul{margin:0;padding:0;list-style:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},
 {"@type":"ListItem","position":2,"name":"宅建に合格した後の手続き","item":"https://takken.mainichi-lab.com/blog/takken-goukakugo"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に合格した後の手続き｜合格発表→登録実務講習→資格登録→宅建士証の流れと費用","description":"宅建試験に合格したら次に何をするのか。令和8年度の合格発表（2026年11月25日）から、登録実務講習、資格登録（手数料37,000円）、宅地建物取引士証の交付（4,500円・有効期間5年）までを、業法18条〜22条の3の条文で確認して時系列に整理しました。","inLanguage":"ja","datePublished":"2026-08-13T17:50:34+09:00","dateModified":"2026-11-26","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-goukakugo"},"url":"https://takken.mainichi-lab.com/blog/takken-goukakugo"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に合格した後の手続き｜合格発表→登録実務講習→資格登録→宅建士証の流れと費用","description":"宅建試験に合格したら次に何をするのか。令和8年度の合格発表（2026年11月25日）から、登録実務講習、資格登録（手数料37,000円）、宅地建物取引士証の交付（4,500円・有効期間5年）までを、業法18条〜22条の3の条文で確認して時系列に整理しました。","inLanguage":"ja","datePublished":"2026-08-13T17:50:34+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-goukakugo"},"url":"https://takken.mainichi-lab.com/blog/takken-goukakugo"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -121,6 +128,15 @@
 
   <h2 id="s2">2. 合格発表と合格証書（令和8年度＝2026年）</h2>
   <p>令和8年度の宅建試験は2026年10月18日（日）に実施され、<b>合格発表は2026年11月25日（水）</b>でした（試験実施機関である一般財団法人不動産適正取引推進機構。受験者246,440人・合格者45,847人・合格率18.6％、合格基準点は50問中33点・登録講習修了者は45問中28点。2026年11月26日に結果概要PDFで確認）。合格者には<b>合格証書</b>とあわせて「宅地建物取引士資格登録等の手続について」という案内が同封されます。</p>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>246,440人</b><span>受験者</span></div>
+    <div><b>45,847人</b><span>合格者</span></div>
+    <div><b>18.6％</b><span>合格率</span></div>
+    <div><b>33点</b><span>合格基準点（50問中）</span></div>
+  </div>
+  <figcaption><p>図：令和8年度（2026年）の試験結果。登録講習修了者の基準点は45問中28点です（機構の結果概要PDF・2026年11月26日確認）。</p></figcaption>
+  </figure>
   <p>この合格証書は、後の資格登録申請で<b>原本の提示とコピーの提出</b>を求められます（東京都の例）。合格証書は再発行されません。なくしたときは、代わりに「合格証明書」を申請することになります（<a href="/blog/takken-goukakushousho-funshitsu">合格証書をなくしたときの手続き</a>）。届いたらそのまま保管してください。受験料の領収書が必要な人は、<a href="/blog/takken-juken-shomei">受験手数料に関する証明書の記事</a>を見てください。</p>
   <p>合否は機構が掲載する合格者受験番号で確認します。自己採点が33点前後だった人は、公式の正解番号（問27は選択肢2・3の両方が正解）で採点し直せます（<a href="/kaitou-sokuhou/">解答速報・自己採点ページ</a>、結果の詳細は<a href="/goukaku-happyou/">合格発表のページ</a>）。</p>
   <p class="src">出典：<a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">不動産適正取引推進機構「試験日程」</a>／<a href="https://www.retio.or.jp/exam/entry_flow/" target="_blank" rel="noopener">同「宅地建物取引士資格登録等の手続きについて」</a>。</p>
@@ -173,21 +189,53 @@
     <li>ただし、国土交通大臣の定めるところにより<b>一部を通信の方法で行える</b>（4号ただし書）</li>
     <li>修了試験は講義・演習の終了後に行い、修了者には<b>修了証</b>が交付される（8号・13号）</li>
   </ul>
+  <figure class="fig">
+  <div class="bars">
+    <div class="row"><span class="lbl">宅建士制度</span><span class="val">1時間</span><span class="track"><span class="fill" style="width:3%"></span></span></div>
+    <div class="row"><span class="lbl">取引実務（講義）</span><span class="val">37時間</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+    <div class="row"><span class="lbl">取引実務の演習（スクーリング）</span><span class="val">12時間以上</span><span class="track"><span class="fill" style="width:32%"></span></span></div>
+  </div>
+  <figcaption><p>図：登録実務講習（おおむね50時間）の内訳。規則13条の21第4号。バーの長さは時間の比です。</p></figcaption>
+  </figure>
   <p class="note">※講習の対象者・内容・時間数は施行規則13条の21が定めるものです。2026年9月4日にe-Gov法令検索で条文を確認しました。</p>
   <p>「50時間」と聞くと身構えますが、大半が通信（自宅学習）で消化され、集合で行うのは演習部分です。実際、TACは「通信学習 約1か月＋スクーリング全5回12時間」、資格の大原は「スクーリング2日間」と案内しています。<b>12時間の演習＝スクーリング</b>という規則の構造がそのまま出ています。</p>
 
   <h3>登録実務講習の修了は「10年間有効」</h3>
   <p>受けた講習がいつまで使えるのかは、条文ではなく都道府県の案内に書かれています。東京都住宅政策本部は「登録実務講習の修了は、<b>修了年月日から10年間有効</b>です」と明記しています。つまり、講習だけ先に修了して資格登録を後回しにしても、10年以内であれば修了証はそのまま使えます。逆に10年を超えると受け直しです。</p>
-  <p>同じページで、実務経験ルートについても「宅地建物取引業の実務経験が<b>申請時から過去10年以内に2年以上</b>あることが必要」と書かれています。どちらのルートにも「過去10年」という区切りがあるのが実務上のポイントです。</p>
+  <figure class="fig">
+    <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">ルート</th><th scope="col">「10年」の数え方</th></tr>
+    <tr><td data-label="ルート"><span style="white-space:nowrap">実務経験</span></td><td data-label="「10年」の数え方"><b>申請時から過去10年以内</b>に通算2年以上。申請ごとに数え直す</td></tr>
+    <tr><td data-label="ルート"><span style="white-space:nowrap">登録実務講習</span></td><td data-label="「10年」の数え方"><b>修了年月日から10年間</b>有効。10年以内なら修了証は使える。超えると受け直し</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：2つのルートの「10年」の違い（東京都住宅政策本部の案内）。</p></figcaption>
+  </figure>
   <p class="src">出典：<a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/touroku/1_4" target="_blank" rel="noopener">東京都住宅政策本部「宅地建物取引士資格登録申請　実務経験、登録実務講習」</a>（2026年9月5日に本文で確認）。他の道府県でも同様の取扱いかまでは確認できていません。登録先の都道府県の案内で確認してください。</p>
 
   <h3>「○○県の登録実務講習」を探している人へ</h3>
   <p>登録実務講習の実施機関は、都道府県ではなく<b>国土交通大臣の登録を受けた機関</b>です。つまり県ごとに「県の講習」があるわけではなく、どの県の人も全国の実施機関から選びます（会場や通信の可否は機関ごとに違うので、各機関の案内で確認してください）。県によって違うのは、修了後の<b>資格登録の窓口と手続き</b>のほうです。</p>
-  <p>各都道府県の登録窓口・手続きは <a href="/blog/takken-touroku-tokyo">東京都</a>・<a href="/blog/takken-touroku-kanagawa">神奈川県</a>・<a href="/blog/takken-touroku-osaka">大阪府</a>・<a href="/blog/takken-touroku-hyogo">兵庫県</a>・<a href="/blog/takken-touroku-fukuoka">福岡県</a>・<a href="/blog/takken-touroku-hokkaido">北海道</a> の記事で、県ごとの違いは <a href="/blog/takken-touroku-hikaku">8都道府県を並べた記事</a> で、実施機関の比較は <a href="/blog/takken-jitsumu-koushu-hikaku">登録実務講習の実施機関を比べる</a> の記事で確認できます。</p>
+  <p>各都道府県の登録窓口・手続きは、次の記事で確認できます。</p>
+  <ul>
+    <li>県ごとの窓口：<a href="/blog/takken-touroku-tokyo">東京都</a>・<a href="/blog/takken-touroku-kanagawa">神奈川県</a>・<a href="/blog/takken-touroku-osaka">大阪府</a>・<a href="/blog/takken-touroku-hyogo">兵庫県</a>・<a href="/blog/takken-touroku-fukuoka">福岡県</a>・<a href="/blog/takken-touroku-hokkaido">北海道</a></li>
+    <li>県ごとの違い：<a href="/blog/takken-touroku-hikaku">8都道府県を並べた記事</a></li>
+    <li>実施機関の比較：<a href="/blog/takken-jitsumu-koushu-hikaku">登録実務講習の実施機関を比べる</a></li>
+  </ul>
 
   <h2 id="s4b">5. 登録実務講習の費用｜「機関により異なる」の中身</h2>
   <p>受講料は法令で決まっていません。施行規則13条の23は「登録実務講習に関する<b>料金の額</b>及びその収納の方法に関する事項」を各機関が事務規程に定めて国土交通大臣に届け出る、としています。国土交通省も一覧ページで「講習の実施日時、受講申込方法等は、それぞれの登録実務講習実施機関にお問い合わせください」と案内しています。</p>
   <p>参考までに、各機関が自社サイトで公表している金額は、TAC 22,000円（税込・教材費込）、資格の大原 22,000円（税込／同校の受講生割引価格 21,300円）です。<b>大手2社は2万円台前半</b>ですが、2026年11月18日に開いた公式ページでは1万円台の機関（TAKKYOの「最安11,800円〜」など）も2万円台後半の機関（27,500円）もありました（<a href="/blog/takken-jitsumu-koushu-hikaku">実施機関の比較記事</a>）。価格・日程は改定されるので、申し込む前に必ず各機関の公式ページで確認してください。</p>
+  <figure class="fig">
+  <div class="bars">
+    <div class="row"><span class="lbl">TAKKYO（「最安」表記）</span><span class="val">11,800円〜</span><span class="track"><span class="fill" style="width:43%"></span></span></div>
+    <div class="row"><span class="lbl">資格の大原（受講生割引）</span><span class="val">21,300円</span><span class="track"><span class="fill" style="width:77%"></span></span></div>
+    <div class="row"><span class="lbl">資格の大原</span><span class="val">22,000円</span><span class="track"><span class="fill" style="width:80%"></span></span></div>
+    <div class="row"><span class="lbl">TAC（教材費込）</span><span class="val">22,000円</span><span class="track"><span class="fill" style="width:80%"></span></span></div>
+    <div class="row"><span class="lbl">2万円台後半の機関</span><span class="val">27,500円</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+  </div>
+  <figcaption><p>図：各機関が公表している登録実務講習の受講料の例（税込。TAC・大原は2026年8月時点、他は2026年11月18日に開いた公式ページ）。バーの長さは金額の比です。</p></figcaption>
+  </figure>
   <div class="warn">
     <b>枠は早い者勝ちです。</b> 合格発表が11月下旬で、講習の実施は年末〜春に集中します。実施機関は年1回以上の開催が義務づけられているだけ（規則13条の21第2号）で、いつでもやっているわけではありません。「登録は来年でいいや」と思っていると、次の開催まで数か月待つことがあります。
   </div>
@@ -229,6 +277,16 @@
 
   <h3>審査にかかる期間は都道府県で違う</h3>
   <p>登録は申請すれば即日というものではありません。東京都は「登録の決定には、<b>30日程度</b>（土日祝を含む）かかります」と案内し、大阪府は「登録申請書を受付してから登録が完了するまでの審査期間は、通常<b>約5週間</b>」としています。手続きの流れそのものも自治体で違います。東京都は都庁の窓口・郵送・電子申請（eMLIT）に対応しています。大阪府は登録完了後にはがきで登録番号を通知し、宅建士証の交付申請と法定講習の申込みは（一財）大阪府宅地建物取引士センターで行う運用です。</p>
+  <figure class="fig">
+    <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">都府県</th><th scope="col">審査期間と手続き</th></tr>
+    <tr><td data-label="都府県"><span style="white-space:nowrap">東京都</span></td><td data-label="審査期間と手続き"><b>30日程度</b>（土日祝を含む）。都庁の窓口・郵送・電子申請（eMLIT）</td></tr>
+    <tr><td data-label="都府県"><span style="white-space:nowrap">大阪府</span></td><td data-label="審査期間と手続き">通常<b>約5週間</b>。登録完了後にはがきで登録番号を通知。士証の交付申請と法定講習は大阪府宅地建物取引士センター</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：登録の審査期間と手続きの違い（東京都・大阪府の公表にもとづく）。ほかの都道府県は登録先の案内で確認してください。</p></figcaption>
+  </figure>
   <div class="warn">
     細部は必ず「自分が登録する都道府県」の公式ページで確認してください。 手数料の額（条例で決まる）、必要書類の細かい指定、窓口の場所、電子申請の可否、法定講習の実施団体と受講料は、いずれも都道府県ごとに異なります。この記事の東京都・大阪府の記述は、差があることを示すための例です。
   </div>
@@ -340,51 +398,55 @@
   <!-- AFF-SLOT:MOSHIMO_TAKKENJOB end -->
 
   <h2 id="s11">この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（15条・15条の2・18条・19条・19条の2・20条・21条・22条・22条の2・22条の3・22条の4・31条の3・35条4項）／
-    <a href="https://laws.e-gov.go.jp/law/332M50000800012" target="_blank" rel="noopener">同「宅地建物取引業法施行規則」</a>（10条の5・13条の15・13条の16・13条の21・13条の23・14条の3・14条の10・14条の15・14条の16・14条の17）／
-    <a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（別表61）／
-    <a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">不動産適正取引推進機構「試験日程」</a>・<a href="https://www.retio.or.jp/exam/entry_flow/" target="_blank" rel="noopener">同「宅地建物取引士資格登録等の手続きについて」</a>／
-    <a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000068.html" target="_blank" rel="noopener">国土交通省「登録実務講習実施機関一覧」</a>／
-    <a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki" target="_blank" rel="noopener">東京都住宅政策本部「宅地建物取引士について（届出・申請）」</a>／
-    <a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/index.html" target="_blank" rel="noopener">大阪府「宅地建物取引士の登録等」</a>。</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（15条・15条の2・18条・19条・19条の2・20条・21条・22条・22条の2・22条の3・22条の4・31条の3・35条4項）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50000800012" target="_blank" rel="noopener">同「宅地建物取引業法施行規則」</a>（10条の5・13条の15・13条の16・13条の21・13条の23・14条の3・14条の10・14条の15・14条の16・14条の17）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>（別表61）</li>
+    <li><a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">不動産適正取引推進機構「試験日程」</a>・<a href="https://www.retio.or.jp/exam/entry_flow/" target="_blank" rel="noopener">同「宅地建物取引士資格登録等の手続きについて」</a></li>
+    <li><a href="https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000068.html" target="_blank" rel="noopener">国土交通省「登録実務講習実施機関一覧」</a></li>
+    <li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki" target="_blank" rel="noopener">東京都住宅政策本部「宅地建物取引士について（届出・申請）」</a></li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/index.html" target="_blank" rel="noopener">大阪府「宅地建物取引士の登録等」</a></li>
+  </ul>
   <p class="src">※ 手数料・受講料・日程は改定されることがあります。申込み・申請の前に、必ず登録先の都道府県および各実施機関の公式ページで最新の情報を確認してください。本記事は2026年8月時点の情報に基づいています。</p>
 
+  <h2 id="s12">関連記事</h2>
   <div class="rel">
-    <a href="/blog/takken-shi-ninzu">▸ 宅建士は全国に何人いる？登録124万人・士証交付59万人・就業36.5万人</a>
-    <a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a>
-    <a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a>
-    <a href="/blog/takken-hiyou-sougaku">▸ 宅建の費用はいくら？独学で合格まで約1.7万円、登録まで取ると約5.8万〜8.6万円</a>
-    <a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a>
-    <a href="/blog/takken-touroku-kanagawa">▸ 宅建の資格登録【神奈川県】窓口は民間団体・電子申請で郵送は取りやめ</a>
-    <a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター</a>
-    <a href="/blog/takken-jitsumu-koushu-hikaku">▸ 登録実務講習の実施機関を比べる｜国土交通省の一覧19機関と受講料の差</a>
-    <a href="/blog/takken-shisho-koushin">▸ 宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い</a>
-    <a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】合格点33点・合格率18.6％｜確認方法と発表後の動き方</a>
-    <a href="/blog/takken-jitsumu-keiken">▸ 登録の実務経験2年とは</a>
-    <a href="/blog/takken-touroku-iten">▸ 宅建の登録移転の手続き</a>
-    <a href="/blog/takken-henkou-touroku">▸ 変更登録と書換え交付</a>
-    <a href="/blog/takken-shisho-saikofu">▸ 宅建士証の再交付</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a>
-    <a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a>
-    <a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a>
-    <a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a>
-    <a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a>
-    <a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a>
-    <a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a>
-    <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
-    <a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a>
-    <a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a>
-    <a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a>
-    <a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド</a>
-    <a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン5社比較）</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
-    <a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a>
+  <ul>
+    <li><a href="/blog/takken-shi-ninzu">▸ 宅建士は全国に何人いる？登録124万人・士証交付59万人・就業36.5万人</a></li>
+    <li><a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a></li>
+    <li><a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a></li>
+    <li><a href="/blog/takken-hiyou-sougaku">▸ 宅建の費用はいくら？独学で合格まで約1.7万円、登録まで取ると約5.8万〜8.6万円</a></li>
+    <li><a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a></li>
+    <li><a href="/blog/takken-touroku-kanagawa">▸ 宅建の資格登録【神奈川県】窓口は民間団体・電子申請で郵送は取りやめ</a></li>
+    <li><a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター</a></li>
+    <li><a href="/blog/takken-jitsumu-koushu-hikaku">▸ 登録実務講習の実施機関を比べる｜国土交通省の一覧19機関と受講料の差</a></li>
+    <li><a href="/blog/takken-shisho-koushin">▸ 宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い</a></li>
+    <li><a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】合格点33点・合格率18.6％｜確認方法と発表後の動き方</a></li>
+    <li><a href="/blog/takken-jitsumu-keiken">▸ 登録の実務経験2年とは</a></li>
+    <li><a href="/blog/takken-touroku-iten">▸ 宅建の登録移転の手続き</a></li>
+    <li><a href="/blog/takken-henkou-touroku">▸ 変更登録と書換え交付</a></li>
+    <li><a href="/blog/takken-shisho-saikofu">▸ 宅建士証の再交付</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a></li>
+    <li><a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a></li>
+    <li><a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a></li>
+    <li><a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a></li>
+    <li><a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a></li>
+    <li><a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a></li>
+    <li><a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a></li>
+    <li><a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a></li>
+    <li><a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a></li>
+    <li><a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a></li>
+    <li><a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a></li>
+    <li><a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド</a></li>
+    <li><a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン5社比較）</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+    <li><a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_goukakugo&utm_content=footer">フジケン（毎日ラボ）</a></div>

@@ -73,6 +73,13 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .rel ul{margin:0;padding:0;list-style:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -80,7 +87,7 @@
 {"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},
 {"@type":"ListItem","position":3,"name":"宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い","item":"https://takken.mainichi-lab.com/blog/takken-shisho-koushin"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い","description":"宅建士証の更新（有効期間5年・宅建業法22条の2・22条の3）と法定講習の受け方、東京都の費用16,500円、期限が切れたときの返納・紛失届・新規交付、プラスチックカード切替の東京都と神奈川県の扱いの違いを一次資料で整理しました。","inLanguage":"ja","datePublished":"2026-11-01T12:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-shisho-koushin"},"url":"https://takken.mainichi-lab.com/blog/takken-shisho-koushin"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い","description":"宅建士証の更新（有効期間5年・宅建業法22条の2・22条の3）と法定講習の受け方、東京都の費用16,500円、期限が切れたときの返納・紛失届・新規交付、プラスチックカード切替の東京都と神奈川県の扱いの違いを一次資料で整理しました。","inLanguage":"ja","datePublished":"2026-11-01T12:00:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-shisho-koushin"},"url":"https://takken.mainichi-lab.com/blog/takken-shisho-koushin"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -230,6 +237,17 @@
   <p><b>更新しなくてよい人</b>もいます。東京都は「取引士として宅地建物取引業に従事しない方は、交付を受けてなくてもかまいません」と書いています。仕事で重要事項説明をしない人は、更新費用を払わず登録だけ残しておき、必要になったときに法定講習から受け直せばよい、ということです。</p>
 
   <h2 id="s8">8. よくある疑問</h2>
+  <figure class="fig">
+    <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">疑問</th><th scope="col">答え（東京都の案内にもとづく）</th></tr>
+    <tr><td data-label="疑問">更新は郵送・オンラインでできる？</td><td data-label="答え（東京都の案内にもとづく）">法定講習の対象者の交付申請は<b>電子申請の対象外</b>。申込は法定講習の実施団体へ</td></tr>
+    <tr><td data-label="疑問">住所・氏名が変わったら？</td><td data-label="答え（東京都の案内にもとづく）">再交付の前に<b>変更登録申請</b>が必要。更新時の扱いは記載がないので、団体か免許担当に先に確認</td></tr>
+    <tr><td data-label="疑問">合格したばかりでも5年で更新？</td><td data-label="答え（東京都の案内にもとづく）"><b>はい</b>。2回目以降は更新のたびに法定講習が必要</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：よくある疑問の早見。くわしい理由は、このあとの各質問で説明します。</p></figcaption>
+  </figure>
   <h3>Q. 更新は郵送やオンラインでもできる？</h3>
   <p>東京都のページには「法定講習の対象者（試験合格後1年以上経過した方、または更新の方）の交付申請は、eMLITによる電子申請の対象外」とあります。申込は法定講習の実施団体へ行います。</p>
   <h3>Q. 引っ越しや結婚で住所・氏名が変わったら？</h3>
@@ -238,37 +256,48 @@
   <p>はい。最初の交付も有効期間は5年です（22条の2第3項）。合格から1年以内に交付を受けた人は最初の法定講習が免除されますが、<b>2回目以降は更新のたびに講習が必要</b>になります。</p>
 
   <h2 id="s9">9. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>5年ごと</b><span>宅建士証の有効期間</span></div>
+    <div><b>6か月以内</b><span>満了前の法定講習</span></div>
+    <div><b>16,500円</b><span>東京都の例（講習12,000円＋交付4,500円）</span></div>
+  </div>
+  <figcaption><p>図：更新の3つの数字（東京都の例・2026年11月1日時点の公表）。</p></figcaption>
+  </figure>
   <p>宅建士証は<b>5年ごと</b>に、<b>満了前6か月以内</b>の法定講習を受けて更新します（東京都の例は合計16,500円・2026年11月1日時点の公表）。東京都は満了の案内を送らないので、満了日は自分で管理します。期限が切れても登録は残りますが、宅建士証は失効して返納が要り、必要になったときに法定講習から受け直します。カード化の扱いは都道府県で違うため、登録先のページで確認してください。</p>
 
   <h2 id="s10">10. この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">宅地建物取引業法</a>（22条の2・22条の3）／
-    <a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">地方公共団体の手数料の標準に関する政令</a>（別表61）／
-    <a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/kousyu_nittei" target="_blank" rel="noopener">東京都「宅地建物取引士 法定講習について」</a>（団体・受講料・持ち物・対象者）／
-    <a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/yuukou_kikan" target="_blank" rel="noopener">同「有効期間が満了した場合」</a>（失効・返納・紛失届）／
-    <a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/kouhu" target="_blank" rel="noopener">同「宅地建物取引士証の交付申請」</a>（カード化のお知らせ）／
-    <a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15666.html" target="_blank" rel="noopener">神奈川県「再交付申請」</a>。</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">宅地建物取引業法</a>（22条の2・22条の3）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">地方公共団体の手数料の標準に関する政令</a>（別表61）</li>
+    <li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/kousyu_nittei" target="_blank" rel="noopener">東京都「宅地建物取引士 法定講習について」</a>（団体・受講料・持ち物・対象者）</li>
+    <li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/yuukou_kikan" target="_blank" rel="noopener">同「有効期間が満了した場合」</a>（失効・返納・紛失届）</li>
+    <li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/kouhu" target="_blank" rel="noopener">同「宅地建物取引士証の交付申請」</a>（カード化のお知らせ）</li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15666.html" target="_blank" rel="noopener">神奈川県「再交付申請」</a></li>
+  </ul>
   <p class="src">※ 手続き・日付・手数料は変更されることがあります。申請の前に、必ず登録先の都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月1日時点の情報に基づいています。東京都以外の運用は、この記事の範囲では確認していません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-gyousha-suu">▸ 宅建業者は全国に何社？専任取引士のルールと免許の更新（5年）</a>
-    <a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a>
-    <a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き（登録実務講習・資格登録・宅建士証）</a>
-    <a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a>
-    <a href="/blog/takken-touroku-kanagawa">▸ 宅建の資格登録【神奈川県】窓口は民間団体・電子申請で郵送は取りやめ</a>
-    <a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター</a>
-    <a href="/blog/takken-reiwa9-nyuumon">▸ 宅建 令和9年度（2027年）を受ける人へ</a>
-    <a href="/blog/takken-shisho-saikofu">▸ 宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先</a>
-    <a href="/blog/takken-touroku-iten">▸ 宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する</a>
-    <a href="/blog/takken-henkou-touroku">▸ 宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったとき</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
-    <a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a>
-    <a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a>
+  <ul>
+    <li><a href="/blog/takken-gyousha-suu">▸ 宅建業者は全国に何社？専任取引士のルールと免許の更新（5年）</a></li>
+    <li><a href="/blog/takken-touroku-saitama">▸ 宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</a></li>
+    <li><a href="/blog/takken-touroku-chiba">▸ 宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き（登録実務講習・資格登録・宅建士証）</a></li>
+    <li><a href="/blog/takken-touroku-tokyo">▸ 宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</a></li>
+    <li><a href="/blog/takken-touroku-kanagawa">▸ 宅建の資格登録【神奈川県】窓口は民間団体・電子申請で郵送は取りやめ</a></li>
+    <li><a href="/blog/takken-touroku-osaka">▸ 宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター</a></li>
+    <li><a href="/blog/takken-reiwa9-nyuumon">▸ 宅建 令和9年度（2027年）を受ける人へ</a></li>
+    <li><a href="/blog/takken-shisho-saikofu">▸ 宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先</a></li>
+    <li><a href="/blog/takken-touroku-iten">▸ 宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する</a></li>
+    <li><a href="/blog/takken-henkou-touroku">▸ 宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったとき</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+    <li><a href="/blog/takken-touroku-hikaku">▸ 宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を7都府県の公表で並べた（2026年11月）</a></li>
+    <li><a href="/blog/takken-touroku-hokkaido">▸ 宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time>　最終更新：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_takken_shisho_koushin&utm_content=footer">フジケン（毎日ラボ）</a></div>

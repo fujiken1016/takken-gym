@@ -58,13 +58,40 @@
  .cbtn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;font-size:1rem;padding:12px 20px;border-radius:8px;margin-top:12px;min-height:48px;box-sizing:border-box}
  .plainbtn{display:inline-flex;align-items:center;gap:8px;background:var(--surface);color:var(--brand2);border:1.5px solid var(--brand);text-decoration:none;font-weight:600;font-size:1rem;padding:12px 20px;border-radius:8px;margin-top:12px;min-height:48px;box-sizing:border-box}
  .ppx{position:absolute;width:1px;height:1px;opacity:0}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:1.375rem;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:0.9375rem;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ figure.fig{margin:24px 0}
+ figure.fig table.t{min-width:0}
+ .pick{list-style:none;margin:0;padding:0 !important}
+ .pick li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;font-size:1rem}
+ .pick li:last-child{margin-bottom:0}
+ figure.fig figcaption p{font-size:0.9375rem;line-height:1.85;color:var(--muted);margin:8px 0 0}
+ .bars{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+ .bars .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0 0 12px}
+ .bars .row:last-child{margin-bottom:0}
+ .bars .lbl{font-size:1rem;font-weight:600;line-height:1.85;flex:1 1 auto}
+ .bars .val{font-size:1rem;line-height:1.85;color:var(--muted)}
+ .bars .track{flex:0 0 100%;height:14px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:2px}
+ .bars .fill{display:block;height:100%;background:var(--brand);border-radius:8px}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:24px 0}
+ .toc>p{font-size:1.0625rem;font-weight:600;margin:0 0 8px}
+ .toc ol{margin:0;padding-left:24px}
+ .toc li{margin:0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none}
+ .src ul,ul.src{padding-left:20px}
+ .rel ul{margin:0;padding:0;list-style:none}
+ .rel li{margin:0}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},
 {"@type":"ListItem","position":2,"name":"宅建に落ちた人へ（再受講割引の6社比較）","item":"https://takken.mainichi-lab.com/blog/takken-ochita-revenge"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に落ちた人へ｜再受講割引・学習経験者向けコースを6社で比較","description":"宅建に落ちた直後の人に向けて。受験者の8割が落ちる試験だという事実と、2回目以降の人だけが使える再受講割引・学習経験者向けコースの6社比較。割引率・価格は各社公式ページの実測値のみ。","inLanguage":"ja","datePublished":"2026-08-30T09:30:00+09:00","dateModified":"2026-11-26","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-ochita-revenge"},"url":"https://takken.mainichi-lab.com/blog/takken-ochita-revenge"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建に落ちた人へ｜再受講割引・学習経験者向けコースを6社で比較","description":"宅建に落ちた直後の人に向けて。受験者の8割が落ちる試験だという事実と、2回目以降の人だけが使える再受講割引・学習経験者向けコースの6社比較。割引率・価格は各社公式ページの実測値のみ。","inLanguage":"ja","datePublished":"2026-08-30T09:30:00+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-ochita-revenge"},"url":"https://takken.mainichi-lab.com/blog/takken-ochita-revenge"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -78,11 +105,34 @@
 
   <p>自己採点の合計が合格ラインに届いていなかった日のことは、たぶんしばらく忘れられないと思います。半年とか1年、平日の夜と休日を差し出してきた結果が数字1つで返ってくるので、こたえ方も普通じゃない。SNSで合格報告を見るのがつらくて閉じた、という人もいるはずです。</p>
   <p>先に事実だけ置いておきます。宅建は<b>受験者のおよそ8割が落ちる試験</b>です。令和7年度は受験者245,462人に対して合格者45,821人、合格率18.7％でした（不動産適正取引推進機構の公表資料）。令和8年度は受験者246,440人に対して合格者45,847人、合格率18.6％（11月25日に機構が発表。合格基準点は50問中33点）で、今年も約20万人が同じ夜を過ごしました。</p>
+  <figure class="fig">
+  <div class="stats c4">
+    <div><b>246,440人</b><span>受験者</span></div>
+    <div><b>45,847人</b><span>合格者</span></div>
+    <div><b>18.6％</b><span>合格率</span></div>
+    <div><b>33点</b><span>合格基準点（50問中）</span></div>
+  </div>
+  <figcaption><p>図：令和8年度の宅建試験の結果（機構の公表資料）。</p></figcaption>
+  </figure>
   <p>合格者の平均年齢は令和8年度が35.1歳（令和7年度は36.2歳）。働きながら、複数年かけて取る人が統計上も普通の試験です。落ちたことは、能力の判定ではありません。</p>
   <!-- 出典: 受験者245,462・合格者45,821・合格率18.7%は https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf（2026-11-16確認）。平均年齢36.2歳は令和7年度結果概要PDF（goukaku.retio.or.jp の旧URLは2026-11-16時点で404）。令和8年度の受験者246,440・合格者45,847・合格率18.6%・平均年齢35.1歳・合格基準点33点は https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf と 2026answer.pdf（2026-11-26確認）。旧記載の受験者246,422は速報値 -->
   <p>そのうえで、この記事は慰めだけで終わらせません。落ちた人が次に受かるために「初受験の人は知らない情報」が2つあります。<b>再受講割引</b>（2回目以降の人だけが使える割引）と<b>学習経験者向けコース</b>（基礎講義を省いて演習に振ったコース）です。この2つを、各社の公式ページで実測した数字だけで比較します（価格・割引は2026年11月16日に2027年合格目標の公式ページを開き直して更新しました）。</p>
 
-  <h2>1. まず、点数を確定させてからにしましょう</h2>
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">まず、点数を確定させてからにしましょう</a></li>
+      <li><a href="#s2">落ちた人だけが使える2つの仕組み</a></li>
+      <li><a href="#s3">6社比較表：再受講割引と学習経験者向けコース</a></li>
+      <li><a href="#s4">表の読み方と、タイプ別の現実的な選び方</a></li>
+      <li><a href="#s5">申し込む前に知っておくべき注意点</a></li>
+      <li><a href="#s6">各社の入口リンク</a></li>
+      <li><a href="#s7">講座を使わない再挑戦の道具</a></li>
+      <li><a href="#s8">まとめ</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. まず、点数を確定させてからにしましょう</h2>
   <p>講座の話の前に1つだけ。<b>「なんとなく落ちた」のまま講座に申し込むのがいちばん危険</b>です。あと2点だった人と、あと10点だった人では、来年やるべきことがまったく違うからです。</p>
   <ul>
     <li>まだ自己採点をしていない → <a href="/kaitou-sokuhou/">解答速報・自己採点ページ</a>で50問の正誤と科目別の内訳を出せます（登録不要・無料）</li>
@@ -93,13 +143,29 @@
     <b>「落ちたから講座」ではありません。</b>宅建は独学合格者の多い試験です。この記事の比較表が役に立つのは、主に「2年連続で同じような点だった」「教材の途中で止まった」「基礎はあるので演習量と進度管理がほしい」という人です。あと数点で落ちた1回目の人は、お金より先に<a href="/blog/takken-saichousen">失点の分解</a>をどうぞ。
   </div>
 
-  <h2>2. 落ちた人だけが使える2つの仕組み</h2>
+  <h2 id="s2">2. 落ちた人だけが使える2つの仕組み</h2>
+  <figure class="fig">
+  <ul class="pick">
+    <li><b>再受講割引・受験経験者割引</b><br>受験経験者や過去の受講生向けの割引。「不合格だったこと」が条件のものもある。<br>例：LEC 再受講割引<b>40％OFF</b>（最大）／アガルート 再受講割引20％OFF</li>
+    <li><b>学習経験者向けコース</b><br>基礎講義を省き、応用論点・演習・模試に配分したコース。<br>例：LEC「再チャレンジ合格コース」／アガルート「中上級カリキュラム」</li>
+  </ul>
+  <figcaption><p>図：落ちた人だけが使える2つの仕組み（例は2026年11月16日に確認）。初学者は知らない、2回目以降の人向けの選択肢です。</p></figcaption>
+  </figure>
   <h3>再受講割引・受験経験者割引</h3>
   <p>大手予備校には、受験経験者や過去の受講生向けの割引が用意されていることがあります。割引率は会社によってかなり差があり、2026年11月16日に確認した中ではLECの再受講割引40％OFFが最大でした（アガルートは20％OFF）。「不合格だったこと」が申請条件になっている割引もあるので、落ちた年は、実は講座がいちばん安く買える年でもあります。</p>
+  <figure class="fig">
+  <div class="bars">
+    <div class="row"><span class="lbl">LEC 再受講割引（LEC受講経験者）</span><span class="val">40％OFF</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+    <div class="row"><span class="lbl">LEC 宅建試験再受験者割引</span><span class="val">20％OFF</span><span class="track"><span class="fill" style="width:50%"></span></span></div>
+    <div class="row"><span class="lbl">アガルート 再受講割引</span><span class="val">20％OFF</span><span class="track"><span class="fill" style="width:50%"></span></span></div>
+    <div class="row"><span class="lbl">アガルート 受験経験者割引</span><span class="val">10％OFF</span><span class="track"><span class="fill" style="width:25%"></span></span></div>
+  </div>
+  <figcaption><p>図：2社の再受講・受験経験者向け割引率（2027年合格目標・2026年11月16日確認）。割引は併用できず、いちばん率の高いものを選びます。</p></figcaption>
+  </figure>
   <h3>学習経験者向けコース</h3>
   <p>初学者向けコースは、時間の多くを基礎講義（インプット）に使います。一度受験まで走った人がもう一度同じ講義を聞くのは効率が悪いので、基礎を省いて応用論点・演習・模試に配分したコースを用意している会社があります。LECの「再チャレンジ合格コース」、アガルートの「中上級カリキュラム」がこれです。</p>
 
-  <h2>3. 6社比較表：再受講割引と学習経験者向けコース</h2>
+  <h2 id="s3">3. 6社比較表：再受講割引と学習経験者向けコース</h2>
   <p>下の表は、2026年11月16日に各社の公式ページを開き直して作りました（8月30日の版は2026年合格目標の条件で、LECは10月17日、アガルートのセールは10月12日で期限が切れていたため、2027年合格目標の条件に差し替えています）。公式ページに記載が見つからなかった項目は「記載なし」、確認しきれなかった項目は「要確認」と書いています。憶測の数字は入れていません。</p>
   <div class="scroll">
   <table class="t">
@@ -150,7 +216,17 @@
   </div>
   <p class="src">※ すべて2026年11月16日時点・各社公式ページの表示に基づく（出典は記事末尾。四谷学院・SMART合格講座・オンスク.JPは割引・価格の表示が8月から変わっていないことを確認）。割引は年度（合格目標年）ごとに更新され、証明書類の提出が必要なものがあります。申込前に必ず各社の公式ページで最新の条件を確認してください。</p>
 
-  <h2>4. 表の読み方と、タイプ別の現実的な選び方</h2>
+  <h2 id="s4">4. 表の読み方と、タイプ別の現実的な選び方</h2>
+  <figure class="fig">
+  <ul class="pick">
+    <li><b>LECを過去に受講して落ちた</b><br>LEC 再受講割引<b>40％OFF</b>（申請不要で自動発行のことも）</li>
+    <li><b>独学で落ちて、次は講座を使いたい</b><br>LEC 再受験者割引20％OFF／アガルート 受験経験者割引10％OFF</li>
+    <li><b>基礎はあるので演習がほしい</b><br>LEC 再チャレンジ合格コース／アガルート 中上級（ライト76,780円）</li>
+    <li><b>講座に10万円は出せない</b><br>SMART合格講座（25,300円）／オンスク.JP（月額1,628円）</li>
+    <li><b>まだ決めきれない</b><br><b>年内は資料集めで十分</b>。急いで申し込む理由はほとんどない</li>
+  </ul>
+  <figcaption><p>図：タイプ別の早見。理由はこのあとの箇条書きで説明します。</p></figcaption>
+  </figure>
   <ul>
     <li><b>LECを過去に受講して落ちた人</b>：再受講割引40％OFFは今回確認した中で最大の割引率です。2026年8月の確認では、過去3年の対象コース受講生にはクーポンが自動発行され、申請不要でMyページから確認できる仕組みでした。LECの割引キャンペーンページでは、2027年合格目標のコースも対象で、適用期限は2027年10月16日です（11月16日確認）。クーポンが出ているかはMyページで見てください</li>
     <li>独学で落ちて、次は講座を使いたい人：LECの「宅建試験再受験者割引20％OFF」とアガルートの「受験経験者割引10％OFF」は、他校生・独学者でも受験経験があれば対象です。アガルートは受験票などの証明書類をフォームから提出する方式でした。LECは11月30日までの申込なら、再受験者割引の20％OFFより早期申込割引の最大25％OFFのほうが高い率です。両方は併用できません（11月24日確認）。12月に入るとこの25％は使えなくなるので、LECを検討しているなら日付はここが分かれ目です</li>
@@ -160,7 +236,16 @@
   </ul>
   <p>初学者向けコースも含めた全体の比較（料金帯・学習スタイル・向き不向き）は、<a href="/courses/">宅建講座の選び方（5社比較）</a>に分けてあります。</p>
 
-  <h2>5. 申し込む前に知っておくべき注意点</h2>
+  <h2 id="s5">5. 申し込む前に知っておくべき注意点</h2>
+  <figure class="fig">
+  <ul class="pick">
+    <li><b>LEC 早期申込割引（最大25％OFF）</b><br><b>2026年11月30日</b>の申込まで（他の割引と併用不可）</li>
+    <li><b>資格スクエア 早期申込割（20％OFF）</b><br><b>2026年11月30日23:59</b>まで</li>
+    <li><b>LEC 割引キャンペーン（2027年合格目標）</b><br>適用期限 2027年10月16日</li>
+    <li><b>アガルート 中上級カリキュラム</b><br>販売期間 2027年10月11日まで</li>
+  </ul>
+  <figcaption><p>図：申込前に押さえる期限（2026年11月16日・LECの早期申込割引は11月24日に確認）。11月30日が分かれ目なのは早期申込の2つです。</p></figcaption>
+  </figure>
   <ul>
     <li>割引は「合格目標年度」に紐づいています。8月の版で書いていた2026年合格目標の割引（LEC10月17日・アガルートのセール10月12日）は期限が切れ、11月16日時点ではLECは2027年10月16日まで、アガルートは販売期間2027年10月11日までの条件に変わっています。ただし資格スクエアの早期申込割（20％OFF）とLECの早期申込割引（最大25％OFF）は11月30日で終わるなど、期限が短いものもあります。申込の直前に、必ず各社の公式ページを開き直してください</li>
     <li>割引の併用は基本的にできません。LEC・アガルートとも「いずれか1つ」方式です。LECは早期申込割引についても、再受講割引など他の割引とは併用できないと書いています（11月24日確認）。自分が該当する中でいちばん率の高いものを選びます</li>
@@ -168,7 +253,7 @@
     <li><b>年内は情報収集で十分ですが、割引率で選ぶなら11月30日が分かれ目です。</b>資料請求や無料体験は無料なので、迷っている段階では申し込まず資料だけ集めるのが安全です。11月30日を過ぎるとLECの早期申込割引と資格スクエアの早期申込割は使えなくなるので、その2社を候補にするなら、日付だけ先に決めてください。学習再開の設計（いつから・何を）は<a href="/blog/takken-saichousen">再挑戦戦略の記事</a>にまとめています</li>
   </ul>
 
-  <h2>6. 各社の入口リンク</h2>
+  <h2 id="s6">6. 各社の入口リンク</h2>
   <p class="src">以下のうちLEC・四谷学院・資格スクエア・SMART合格講座・オンスク.JPはアフィリエイトリンク（PR）です。アガルートは提携していないため通常のリンクです。</p>
 
   <div class="course">
@@ -211,7 +296,7 @@
     <img class="ppx" src="https://www12.a8.net/0.gif?a8mat=4B9XTF+CR19QA+408S+5YRHE" width="1" height="1" alt="">
   </div>
 
-  <h2>7. 講座を使わない再挑戦の道具</h2>
+  <h2 id="s7">7. 講座を使わない再挑戦の道具</h2>
   <p>独学で行くと決めた人（あるいは決めるまでの間）に、宅建GYMで無料で使えるものを置いておきます。</p>
   <ul>
     <li><a href="/">一問一答（無料・登録不要）</a> — 取りこぼし型の失点は肢単位の反復でしか直りません</li>
@@ -223,7 +308,7 @@
     → <a href="https://note.com/fujiken818/n/ne2376058ec7b" target="_blank" rel="noopener">宅建 直前 総点検ノート【令和8年度】（¥980）</a>
   </div>
 
-  <h2>8. まとめ</h2>
+  <h2 id="s8">8. まとめ</h2>
   <ul>
     <li>宅建は8割が落ちる試験。落ちたことは能力の判定ではないが、<b>同じやり方の1年はだいたい同じ結果になる</b></li>
     <li>まず<a href="/kaitou-sokuhou/">自己採点</a>で点数と科目内訳を確定させ、点数帯別の打ち手は<a href="/blog/takken-saichousen">再挑戦戦略</a>で決める</li>
@@ -233,15 +318,15 @@
   </ul>
 
   <h2>この記事で参照した情報源</h2>
-  <p class="src">
-    <a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">不動産適正取引推進機構「試験実施概況（令和7年度以前10年間）」</a>（受験者245,462人・合格者45,821人・合格率18.7％）。平均年齢36.2歳は同機構「令和7年度宅地建物取引士資格試験結果の概要」によるが、そのPDFの旧URLは2026年11月16日時点でリンク切れのため、リンクは載せていません／機構「令和8年度宅地建物取引士資格試験結果の概要」（2026年11月25日・受験者246,440人・合格者45,847人・合格率18.6％・合格者の平均年齢35.1歳）／
-    <a href="https://www.lec-jp.com/takken/campaign/" target="_blank" rel="nofollow noopener">LEC東京リーガルマインド「宅建士 割引制度」</a>および<a href="https://www.lec-jp.com/takken/kouza/" target="_blank" rel="nofollow noopener">同「宅建士講座一覧」</a>（再受講割引40％・再受験者割引20％・他社のりかえ25％・早期申込割引・再チャレンジ合格コースの価格）／
-    <a href="https://www.agaroot.jp/takken/waribiki/" target="_blank" rel="nofollow noopener">アガルート「宅建試験 各種割引制度」</a>および<a href="https://www.agaroot.jp/takken/" target="_blank" rel="nofollow noopener">同「宅建試験講座」</a>（再受講割引20％・他校乗換20％・受験経験者10％・中上級カリキュラムの価格）／
-    <a href="https://yotsuyagakuin-tsushin.com/takken/" target="_blank" rel="nofollow noopener">四谷学院通信講座「宅建講座」</a>（キャンペーン適用価格62,800円）／
-    <a href="https://www.shikaku-square.com/takken" target="_blank" rel="nofollow noopener">資格スクエア「宅建講座」</a>（66,000円〜77,000円・早期申込割20％OFFは11月30日まで。実際の公式URLは shikaku.gakken.co.jp/shikaku-square/takken に転送）／
-    <a href="https://www.joho-gakushu.or.jp/takken/" target="_blank" rel="nofollow noopener">全日本情報学習振興協会「宅地建物取引士 SMART合格講座」</a>（25,300円）／
-    <a href="https://onsuku.jp/plan_guidance" target="_blank" rel="nofollow noopener">オンスク.JP「ご利用料金」</a>（月額1,078円〜）
-  </p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">不動産適正取引推進機構「試験実施概況（令和7年度以前10年間）」</a>（受験者245,462人・合格者45,821人・合格率18.7％）。平均年齢36.2歳は同機構「令和7年度宅地建物取引士資格試験結果の概要」によるが、そのPDFの旧URLは2026年11月16日時点でリンク切れのため、リンクは載せていません／機構「令和8年度宅地建物取引士資格試験結果の概要」（2026年11月25日・受験者246,440人・合格者45,847人・合格率18.6％・合格者の平均年齢35.1歳）</li>
+    <li><a href="https://www.lec-jp.com/takken/campaign/" target="_blank" rel="nofollow noopener">LEC東京リーガルマインド「宅建士 割引制度」</a>および<a href="https://www.lec-jp.com/takken/kouza/" target="_blank" rel="nofollow noopener">同「宅建士講座一覧」</a>（再受講割引40％・再受験者割引20％・他社のりかえ25％・早期申込割引・再チャレンジ合格コースの価格）</li>
+    <li><a href="https://www.agaroot.jp/takken/waribiki/" target="_blank" rel="nofollow noopener">アガルート「宅建試験 各種割引制度」</a>および<a href="https://www.agaroot.jp/takken/" target="_blank" rel="nofollow noopener">同「宅建試験講座」</a>（再受講割引20％・他校乗換20％・受験経験者10％・中上級カリキュラムの価格）</li>
+    <li><a href="https://yotsuyagakuin-tsushin.com/takken/" target="_blank" rel="nofollow noopener">四谷学院通信講座「宅建講座」</a>（キャンペーン適用価格62,800円）</li>
+    <li><a href="https://www.shikaku-square.com/takken" target="_blank" rel="nofollow noopener">資格スクエア「宅建講座」</a>（66,000円〜77,000円・早期申込割20％OFFは11月30日まで。実際の公式URLは shikaku.gakken.co.jp/shikaku-square/takken に転送）</li>
+    <li><a href="https://www.joho-gakushu.or.jp/takken/" target="_blank" rel="nofollow noopener">全日本情報学習振興協会「宅地建物取引士 SMART合格講座」</a>（25,300円）</li>
+    <li><a href="https://onsuku.jp/plan_guidance" target="_blank" rel="nofollow noopener">オンスク.JP「ご利用料金」</a>（月額1,078円〜）</li>
+  </ul>
   <p class="src">※ 各社の割引率・価格・販売期間は2026年8月30日に確認し、LEC・アガルート・資格スクエア・四谷学院・SMART合格講座・オンスク.JPは2026年11月16日に開き直して更新しました。LECの早期申込割引は11月24日に確認して追記しています。年度・時期により変更されるため、申込前に必ず公式サイトで最新情報を確認してください。本記事の掲載順・内容は当サイトの調査に基づくもので、全ての宅建講座を網羅するものではありません。</p>
 
   <div class="cta-box ichimon-cta">
@@ -252,22 +337,24 @@
   </div>
 
   <div class="rel">
-    <a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】11月25日9時30分｜確認方法と点数の見方</a>
-    <a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<b>令和8年度の申込は終了</b>）</a>
-    <a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜あと何点足りなかったかで来年の勉強法を決める</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】（合格点の推移）</a>
-    <a href="/chikaradameshi/">▸ 力試し（本番形式の無料Web模試・50問120分）</a>
-    <a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン5社比較）</a>
-    <a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a>
-    <a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a>
-    <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
-    <a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
+  <ul>
+    <li><a href="/goukaku-happyou/">▸ 宅建 合格発表【2026年度】11月25日9時30分｜確認方法と点数の見方</a></li>
+    <li><a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<b>令和8年度の申込は終了</b>）</a></li>
+    <li><a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜あと何点足りなかったかで来年の勉強法を決める</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】（合格点の推移）</a></li>
+    <li><a href="/chikaradameshi/">▸ 力試し（本番形式の無料Web模試・50問120分）</a></li>
+    <li><a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン5社比較）</a></li>
+    <li><a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a></li>
+    <li><a href="/blog/takken-gyouhou-hikkake">▸ 宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターン</a></li>
+    <li><a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a></li>
+    <li><a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+  </ul>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-30">2026年8月30日</time>　最終更新：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-30">2026年8月30日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_ochita-revenge&amp;utm_content=footer_operator">フジケン（毎日ラボ）</a></div>
