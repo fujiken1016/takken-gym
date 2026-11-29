@@ -43,7 +43,7 @@
   <url><loc>https://takken.mainichi-lab.com/blog/takken-touroku-tokyo</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-touroku-kanagawa</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-touroku-osaka</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://takken.mainichi-lab.com/blog/takken-kosu-mondai-nanmon</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-kosu-mondai-nanmon</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-gyouhou-shutsudai-3nen</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/chinkan-takken-kasanari-mondaisu</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-touroku-saitama</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -58,8 +58,8 @@
   <url><loc>https://takken.mainichi-lab.com/blog/takken-shisho-saikofu</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-todofuken-gokakuritsu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-gokakusha-zokusei</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://takken.mainichi-lab.com/blog/takken-goukakushousho-funshitsu</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://takken.mainichi-lab.com/blog/takken-juken-shomei</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-goukakushousho-funshitsu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-juken-shomei</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-shi-ninzu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-shi-nenrei</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-shi-josei</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -67,6 +67,12 @@
   <url><loc>https://takken.mainichi-lab.com/blog/takken-juken-ritsu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-moushikomi-suii</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-moushikomi-todofuken</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-tensu-kaiji</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-goukakushousho-todoku</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-5mon-menjo</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-kijunten-goukakuritsu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-moushikomi-henkou</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-mon27-fukusuukai</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-ato-chintai-kanrigyomu</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-jitsumu-koushu-hikaku</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -79,8 +85,8 @@
   <url><loc>https://takken.mainichi-lab.com/blog/takken-shiken-toujitsu</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-kumiawase-mondai</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-kosu-mondai</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://takken.mainichi-lab.com/blog/takken-mon46-50</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://takken.mainichi-lab.com/blog/takken-8shu-seigen</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-mon46-50</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://takken.mainichi-lab.com/blog/takken-8shu-seigen</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake</loc><lastmod>2026-10-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-houreiseigen-suuji</loc><lastmod>2026-10-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takken.mainichi-lab.com/blog/takken-dokugaku-benkyohou</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
