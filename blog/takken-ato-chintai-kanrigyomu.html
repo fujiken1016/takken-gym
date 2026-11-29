@@ -78,6 +78,17 @@
  .nw{white-space:nowrap}
  .pcbr{display:none}
  @media(min-width:800px){.pcbr{display:inline}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建のあとに受けるなら｜賃管士と管理業務主任者を合格率・基準点・手数料で並べた（令和5〜7年度）", "item": "https://takken.mainichi-lab.com/blog/takken-ato-chintai-kanrigyomu"}]}
@@ -160,11 +171,27 @@
 
   <h2 id="s4">4. 範囲の重なり：賃管士は30％、管業は当サイトでは未集計</h2>
   <p>宅建との重なりは、<b>賃管士は数えてあります</b>。令和5〜7年度の過去問150問のうち、宅建と条文レベルで重なるのは<b>45問（30％）</b>、宅建にない賃貸住宅管理業法などの問題が54問（36％）でした（<a href="/blog/chinkan-takken-kasanari-mondaisu">賃管士は宅建と何問重なる？</a>）。範囲の対照は<a href="/chinkan/takken-chofuku">宅建と賃管士の範囲の重なり</a>にあります。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">30％</span></b><span>賃管士：宅建と重なる過去問（<span style="white-space:nowrap">45問／150問</span>）</span></div>
+    <div><b><span style="white-space:nowrap">36％</span></b><span>宅建にない賃貸住宅管理業法などの問題（54問）</span></div>
+    <div><b>未集計</b><span>管業と宅建の重なり問題数</span></div>
+  </div>
+  <figcaption><p>図：宅建との範囲の重なり（令和5〜7年度の過去問・当サイトの集計。管業は数えていません）。</p></figcaption>
+  </figure>
   <p>管業と宅建の重なりは、当サイトでは<b>まだ数えていません</b>。「何問が宅建と重なるか」は、過去問を1問ずつ分けないと出せない数字です。管業の出題範囲は協会の受験申込案内書で確認できますが、ここでは重なりの数字を書きません。</p>
 
   <h2 id="s5">5. 次の申込：令和9年度の日程は、どちらも未発表</h2>
   <p>賃管士：協議会の「試験概要」のページは令和8年度の内容のままで、令和9年度の記載は見当たりませんでした。ページに「令和8年度試験は終了いたしました。」とあります（2026年11月23日確認）。</p>
   <p>管業：協会の試験のページに掲載されているのは令和8年度の申込（8月3日〜9月30日）までで、令和9年度の記載は確認できませんでした。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>賃管士（協議会）</b>「試験概要」は<span style="white-space:nowrap">令和8年度</span>の内容のまま。<span style="white-space:nowrap">令和9年度</span>の記載は見当たらない（<span style="white-space:nowrap">2026年11月23日</span>確認）</div>
+    <div><b>管業（協会）</b>試験のページにあるのは<span style="white-space:nowrap">令和8年度</span>の申込（<span style="white-space:nowrap">8月3日</span>〜<span style="white-space:nowrap">9月30日</span>）まで。<span style="white-space:nowrap">令和9年度</span>の記載は確認できない</div>
+    <div><b>参考：<span style="white-space:nowrap">令和8年度</span>の管業</b>実施要領は<span style="white-space:nowrap">令和8年</span><span style="white-space:nowrap">6月5日</span>付、申込は<span style="white-space:nowrap">8月3日</span>開始。<span style="white-space:nowrap">令和9年度</span>も同じ頃かは、協会の発表まで分からない</div>
+  </div>
+  <figcaption><p>図：<span style="white-space:nowrap">令和9年度</span>の日程の公表状況（<span style="white-space:nowrap">2026年11月23日</span>確認）。</p></figcaption>
+  </figure>
   <p>参考までに、令和8年度の管業の実施要領は<b>令和8年6月5日</b>付で、申込は8月3日から始まりました。令和9年度も同じ頃に出るかは、協会が発表するまで分かりません（当サイトの推測にもしません）。<a href="/blog/takken-reiwa9-nyuumon">宅建の令和9年度の記事</a>のように、「原則どおりなら」の日付が書けるのは、機構が試験日を月・曜日で定めている宅建だけです。賃管士と管業は、毎年の実施要領を待つ試験です。</p>
   <p class="src">出典：<a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">協議会「試験概要」</a>／<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">マンション管理業協会「試験」</a>／<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">令和8年度 実施要領</a>。2026年11月23日確認。</p>
 
@@ -193,9 +220,23 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">29.5％</span></b><span>賃管士の合格率（<span style="white-space:nowrap">令和7年度</span>）。基準点<span style="white-space:nowrap">38点</span>＝<span style="white-space:nowrap">76％</span></span></div>
+    <div><b><span style="white-space:nowrap">19.6％</span></b><span>管業の合格率（<span style="white-space:nowrap">令和7年度</span>）。基準点<span style="white-space:nowrap">36点</span>＝<span style="white-space:nowrap">72％</span></span></div>
+    <div><b><span style="white-space:nowrap">18.7％</span></b><span>宅建の合格率（<span style="white-space:nowrap">令和7年度</span>）。基準点<span style="white-space:nowrap">33点</span>＝<span style="white-space:nowrap">66％</span></span></div>
+  </div>
+  <figcaption><p>図：<span style="white-space:nowrap">令和7年度</span>の3試験の合格率と必要な得点率（各機関の公表値。得点率の計算は当サイト）。</p></figcaption>
+  </figure>
   <p>令和8年度の賃管士（11月15日）と管業（12月6日）は、どちらもWeb申込が9月30日で終わっています（郵送は賃管士9月24日・管業8月24日）。結果は、令和7年度で賃管士の合格率29.5％・基準点38点（76％）、管業の合格率19.6％・基準点36点（72％）、宅建は18.7％・33点（66％）でした。合格率だけで難しさは比べられません。宅建との重なりを数えてあるのは賃管士（過去問の30％）だけです。次の申込は令和9年度の実施要領を待つことになります。宅建が終わったら、<a href="/chinkan/">賃管士のページ</a>で日程を確認し、<a href="/blog/chinkan-takken-kasanari-mondaisu">重なりの記事</a>で範囲を見積もってください。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">機構「試験実施概況（令和7年度以前10年間）」</a>／<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">同「試験の概要」</a>／<a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「試験概要」</a>・<a href="https://www.chintaikanrishi.jp/exam/statistics/" target="_blank" rel="noopener">「試験実施状況」</a>／<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">マンション管理業協会「令和8年度 管理業務主任者試験 実施要領」</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r07/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和7年度 結果報告</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r06/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和6年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r05/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和5年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">「試験」のページ</a>。</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">機構「試験実施概況（令和7年度以前10年間）」</a></li>
+    <li><a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">同「試験の概要」</a></li>
+    <li><a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「試験概要」</a>・<a href="https://www.chintaikanrishi.jp/exam/statistics/" target="_blank" rel="noopener">「試験実施状況」</a></li>
+    <li><a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">マンション管理業協会「令和8年度 管理業務主任者試験 実施要領」</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r07/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和7年度 結果報告</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r06/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和6年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r05/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和5年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">「試験」のページ</a></li>
+  </ul>
   <p class="src">※ 日程・手数料・合格発表日は変更されることがあります。受験や申込の前に、必ず各試験の実施機関の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づいています。合格や資格の取得を保証するものではありません。</p>
 
   <div class="rel">
@@ -210,7 +251,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_ato_chintai_kanrigyomu&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

@@ -75,6 +75,17 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の登録の実務経験2年とは｜数えられる仕事と、証明書がとれないとき", "item": "https://takken.mainichi-lab.com/blog/takken-jitsumu-keiken"}]}
@@ -114,6 +125,14 @@
   <h2 id="s1">1. 条文が決めている「実務経験」</h2>
   <p>宅建業法18条1項は、試験に合格した人のうち、国土交通省令で定める期間以上の実務の経験を持つ人などに、登録を認めています。その期間は、施行規則13条の15で<b>2年</b>です（2026年11月23日時点のe-Gov条文）。</p>
   <p>実務経験が2年に足りない人は、同等と認められる道があります（施行規則13条の16）。主なものは、登録実務講習を修了する、国や地方公共団体などで宅地建物の取得・処分の業務に通算2年以上従事する、の2つです。講習の比較は<a href="/blog/takken-jitsumu-koushu-hikaku">実施機関の記事</a>にあります。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>2年</b><span>実務経験の期間（<span style="white-space:nowrap">施行規則13条の15</span>）</span></div>
+    <div><b>10年以内</b><span>申請から過去10年以内（東京都・兵庫県・大阪府の案内）</span></div>
+    <div><b>2つ</b><span>2年に足りない人の主な道：登録実務講習の修了、国や地方公共団体などでの通算2年以上の従事</span></div>
+  </div>
+  <figcaption><p>図：実務経験の期間と足りないときの道（条文と各都道府県の案内より）。</p></figcaption>
+  </figure>
   <p>条文は「実務」の中身までは書いていません。目安は、国土交通省の「宅地建物取引業法の解釈・運用の考え方」（第18条関係）が示し、登録先の都道府県が案内しています。この記事は、東京都・兵庫県・北海道・埼玉県の公表（2026年11月23日確認）で、数え方と証明書のつくり方を整理しました。</p>
 
   <h2 id="s2">2. 数えられる仕事、数えられない仕事</h2>
@@ -142,6 +161,14 @@
   <h2 id="s3">3. 従業者名簿に載っていることが条件</h2>
   <p>東京都は、実務経験先の宅建業者が備える「従業者名簿」に、氏名などが載っていることを条件にしています。兵庫県も、名簿に上の仕事の内容で載っている人に限ると案内しています。</p>
   <p>北海道のQ&Aは、この名簿が、免許申請で使う「宅地建物取引業に従事する者の名簿」とは別のものだと注意しています。施行規則17条の2第2項の従業者名簿です。実務経験の期間に複数の事務所で働いた人は、勤めたすべての事務所の名簿の写しが要ります。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>数えられる期間</b>従業者名簿に載っていた期間だけ。載っていなかった期間は、実際に働いていても数えられない（東京都・兵庫県）</div>
+    <div><b>別の名簿</b>免許申請で使う「宅地建物取引業に従事する者の名簿」とは別。<span style="white-space:nowrap">施行規則17条の2第2項</span>の従業者名簿（北海道）</div>
+    <div><b>複数の事務所で働いた人</b>勤めたすべての事務所の名簿の写しが要る</div>
+  </div>
+  <figcaption><p>図：従業者名簿の3つの確認点（各都道府県の案内より）。</p></figcaption>
+  </figure>
   <p>つまり、名簿に載っていなかった期間は、実際に働いていても数えられません（東京都・兵庫県の案内）。転職が多い人は、どの会社でいつから載っていたかを、先に洗い出しておくと安全です。</p>
 
   <h2 id="s4">4. 実務経験証明書のつくり方</h2>
@@ -174,6 +201,14 @@
 
   <h2 id="s6">6. 虚偽の証明は登録消除になる</h2>
   <p>埼玉県の手引きは、登録の通知のあとで、実務経験証明書の内容が事実と違うと分かった場合は、登録消除の処分になると書いています。故意に虚偽の証明をした宅建業者は、監督処分を受けます。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>登録消除</b>登録の通知のあとで、証明書の内容が事実と違うと分かった場合（埼玉県）</div>
+    <div><b>監督処分</b>故意に虚偽の証明をした宅建業者</div>
+    <div><b>正規の道</b>2年に足りないときは登録実務講習。修了の有効期間は、東京都は修了年月日から10年、埼玉県は設けていない</div>
+  </div>
+  <figcaption><p>図：虚偽の証明の結果と、足りないときの正規の道（埼玉県の手引き・各県の公表）。</p></figcaption>
+  </figure>
   <p>2年に足りないのを、記載で埋めようとしてはいけません。足りないときは、登録実務講習を受けるのが正規の道です。講習の修了の有効期間は県で違い、東京都は修了年月日から10年、埼玉県は有効期限を設けていません（各県の公表）。</p>
 
   <h2 id="s7">7. 確認できなかったこと</h2>
@@ -184,10 +219,28 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>2年以上</b><span>具体の取引に関わった期間</span></div>
+    <div><b>10年以内</b><span>申請から過去10年以内</span></div>
+    <div><b>登録消除</b><span>虚偽が分かった場合（埼玉県）</span></div>
+  </div>
+  <figcaption><p>図：実務経験の3つの要点（条文と各都道府県の案内より）。</p></figcaption>
+  </figure>
   <p>実務経験は、免許を受けた宅建業者の従業者として、具体の取引に関わった期間が、申請から過去10年以内に2年以上あることです。経理・総務などの一般管理や、埼玉県が例に挙げる賃貸管理・駐車場賃貸の期間は数えられません。証明は、従業者名簿の写しと実務経験証明書で行い、登録の通知のあとで虚偽が分かれば、登録は消除されます（埼玉県）。</p>
   <p>次にやることは1つです。前の勤め先のうち、仲介や売買の営業をしていた期間と、会社名・在籍期間をメモしてください。合計が2年に足りるかを数え、足りなければ登録実務講習の日程を調べましょう。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条）／<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（13条の15・13条の16・14条の3）／<a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/touroku/1_4" target="_blank" rel="noopener">東京都住宅政策本部「実務経験、登録実務講習」</a>／<a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8syuninnsyaqa.pdf" target="_blank" rel="noopener">兵庫県「宅地建物取引士登録申請のQ&amp;A」（PDF）</a>／<a href="https://www.pref.hokkaido.lg.jp/fs/1/2/5/1/4/6/3/1/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E7%99%BB%E9%8C%B2%E7%94%B3%E8%AB%8B(Q_A)R7.pdf" target="_blank" rel="noopener">北海道「宅地建物取引士登録申請におけるQ&amp;A」（PDF）</a>／<a href="https://www.pref.saitama.lg.jp/documents/266405/takkenshitebiki_20251126_3.pdf" target="_blank" rel="noopener">埼玉県「宅地建物取引士関係の手引き」（PDF）</a>／<a href="https://www.mlit.go.jp/totikensangyo/const/content/001855526.pdf" target="_blank" rel="noopener">国土交通省「宅地建物取引業法の解釈・運用の考え方」</a>／<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/touroku_youken.html" target="_blank" rel="noopener">大阪府「登録要件」</a></p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（18条）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（13条の15・13条の16・14条の3）</li>
+    <li><a href="https://www.juutakuseisaku.metro.tokyo.lg.jp/application/sinseiyousiki/touroku/1_4" target="_blank" rel="noopener">東京都住宅政策本部「実務経験、登録実務講習」</a></li>
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/documents/r8syuninnsyaqa.pdf" target="_blank" rel="noopener">兵庫県「宅地建物取引士登録申請のQ&amp;A」（PDF）</a></li>
+    <li><a href="https://www.pref.hokkaido.lg.jp/fs/1/2/5/1/4/6/3/1/_/%E5%AE%85%E5%BB%BA%E5%A3%AB%E7%99%BB%E9%8C%B2%E7%94%B3%E8%AB%8B(Q_A)R7.pdf" target="_blank" rel="noopener">北海道「宅地建物取引士登録申請におけるQ&amp;A」（PDF）</a></li>
+    <li><a href="https://www.pref.saitama.lg.jp/documents/266405/takkenshitebiki_20251126_3.pdf" target="_blank" rel="noopener">埼玉県「宅地建物取引士関係の手引き」（PDF）</a></li>
+    <li><a href="https://www.mlit.go.jp/totikensangyo/const/content/001855526.pdf" target="_blank" rel="noopener">国土交通省「宅地建物取引業法の解釈・運用の考え方」</a></li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/touroku_youken.html" target="_blank" rel="noopener">大阪府「登録要件」</a></li>
+  </ul>
   <p class="src">※ 金額や手続きは変更されることがあります。申請の前に、必ず各都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の情報に基づいており、個別の事情は登録先の窓口で確認してください。</p>
 
   <div class="rel">
@@ -200,7 +253,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_jitsumu_keiken&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

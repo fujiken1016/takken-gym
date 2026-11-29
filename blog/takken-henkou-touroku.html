@@ -75,6 +75,17 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったときの手続き", "item": "https://takken.mainichi-lab.com/blog/takken-henkou-touroku"}]}
@@ -130,6 +141,14 @@
   <h2 id="s2">2. いつまでに・いくらで</h2>
   <p>変更登録に決まった日数はなく、「遅滞なく」です。大阪府は、変更年月日は届け出た日ではなく、住民票や戸籍抄本の異動日（勤め先なら証明書に書かれた日）と案内しています。引っ越しや退職から時間があいても、異動日のほうを書くということです。</p>
   <p>費用は、兵庫県の公表がはっきりしています（2026年11月23日確認）。変更登録の届出に手数料は不要で、取引士証の書換え交付には4,500円分の収入証紙と写真1枚が要ります。住所の裏面記載だけなら、手数料は不要です。大阪府も、書換え交付の手数料は4,500円と公表しています（受付は大阪府宅地建物取引士センター）。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>遅滞なく</b><span>変更登録の期限。日数は条文にない（<span style="white-space:nowrap">業法20条</span>）</span></div>
+    <div><b>不要</b><span>変更登録の届出と、住所の裏面記載だけの手数料（兵庫県）</span></div>
+    <div><b><span style="white-space:nowrap">4,500円</span></b><span>書換え交付の手数料（兵庫県・大阪府の公表）</span></div>
+  </div>
+  <figcaption><p>図：変更登録の期限と費用の3つの要点（<span style="white-space:nowrap">2026年11月23日</span>確認）。</p></figcaption>
+  </figure>
   <p>手数料の標準額を載せた政令（地方公共団体の手数料の標準に関する政令）には、取引士に関する事務として、試験・登録・登録の移転・交付・更新の5つがあります。書換え交付は載っていないので、額は都道府県が決めます。埼玉県と千葉県の案内ページには、書換え交付の金額の記載を確認できませんでした。</p>
 
   <h2 id="s3">3. 氏名が変わったとき：変更登録の次に書換え交付</h2>
@@ -150,7 +169,23 @@
 
   <h2 id="s4">4. 住所が変わったとき：裏書か書換えか</h2>
   <p>住所だけの変更は、条文の扱いが軽くなっています。施行規則14条の13第3項は、住所のみの変更なら、いまの取引士証の裏面に新しい住所を書くことで、書換え交付に代えられると定めています。写真も要りません（同条第2項ただし書）。</p>
+  <figure class="fig">
+  <div class="stats c2">
+    <div><b>裏面に書く</b><span>住所のみの変更は、いまの取引士証の裏面に新住所を書くことで書換え交付に代えられる（<span style="white-space:nowrap">施行規則14条の13第3項</span>）</span></div>
+    <div><b>写真なし</b><span>写真も要りません（同条第2項ただし書）</span></div>
+  </div>
+  <figcaption><p>図：住所だけを変えるときの条文上の扱い（<span style="white-space:nowrap">施行規則14条の13</span>）。</p></figcaption>
+  </figure>
   <p>県の手順は少しずつ違います。埼玉県は、氏名か住所を変更するときは、書換え交付の申請が別に要ると案内しています（住所だけなら、電子申請は3日後に発送、窓口は申請時に渡す目安）。大阪府は、変更登録のときに取引士証の裏面に書くので、書換え交付の申請は要らないと案内しています。兵庫県も、裏面記載なら手数料は不要で、書換えを選ぶと4,500円です。千葉県の案内ページは、書換え交付の申請に「住所の裏書を含む」と書いています。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>埼玉県</b>氏名か住所を変更するときは、書換え交付の申請が別に要る</div>
+    <div><b>大阪府</b>変更登録のときに裏面に書くので、書換え交付の申請は要らない</div>
+    <div><b>兵庫県</b>裏面記載なら手数料は不要。書換えを選ぶと<span style="white-space:nowrap">4,500円</span></div>
+    <div><b>千葉県</b>書換え交付の申請に「住所の裏書を含む」と案内</div>
+  </div>
+  <figcaption><p>図：住所変更のときの県ごとの扱い（各県の案内・<span style="white-space:nowrap">2026年11月23日</span>確認）。</p></figcaption>
+  </figure>
   <p>書類は、住民票です。埼玉県と大阪府は、発行から3か月以内で、マイナンバーの記載がないものと公表しています。大阪府は、住民票を変えずに引っ越した人は「居所」で変更登録ができ、公共料金の領収書などを添えると案内しています。住所を何度も変えたまま登録していなかった人は、住民票に加えて、すべての変更を書いた別紙が要ります（大阪府）。</p>
   <p>大阪府は、有効期間が満了した取引士証には裏書をせず、返納するよう案内しています。新しく交付を受けたいときは、住所変更の届出のあとに、法定講習の申込と交付の手続きに進みます（大阪府は、更新や合格から1年超の人向けの案内ページを示しています）。</p>
 
@@ -190,10 +225,27 @@
   </ul>
 
   <h2 id="s8">8. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>4つ</b><span>変更登録の対象：氏名・住所・本籍・勤め先</span></div>
+    <div><b><span style="white-space:nowrap">4,500円</span></b><span>書換え交付（兵庫県・大阪府の公表）</span></div>
+    <div><b>遅滞なく</b><span>日数の決まりはない（<span style="white-space:nowrap">業法20条</span>）</span></div>
+  </div>
+  <figcaption><p>図：変更登録の3つの要点（条文と各県の案内より）。</p></figcaption>
+  </figure>
   <p>氏名・住所・本籍・勤め先のどれかが変わったら、遅滞なく変更登録を出します。取引士証を持っている人は、氏名なら書換え交付、住所なら裏面への記載か書換え、本籍と勤め先は取引士証の手続きは不要、というのが基本です。書換え交付は4,500円（兵庫県・大阪府の公表）で、変更登録の手数料は不要と案内する県があります。</p>
   <p>次にやることは1つです。変わったことの異動日を書類で確かめて、登録している県の「変更登録」のページを開いてください。氏名変更のときは、書換え交付を同時に出せる県かどうかを先に見てください。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（20条）／<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（14条の7・14条の13）／<a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_henkou.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格登録簿の変更登録申請について」</a>／<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/05henkou-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士資格の変更登録」</a>／<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha3.html" target="_blank" rel="noopener">大阪府「変更登録申請」</a>と<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha7.html" target="_blank" rel="noopener">「宅地建物取引士証の書換え」</a>／<a href="https://web.pref.hyogo.lg.jp/ks29/documents/02r8densihenkoutourokuannai.pdf" target="_blank" rel="noopener">兵庫県「宅地建物取引士資格登録簿変更登録申請について」（PDF）</a></p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/327AC0000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（20条）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">同「施行規則」</a>（14条の7・14条の13）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a></li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshi_henkou.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士資格登録簿の変更登録申請について」</a></li>
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/05henkou-denshi.html" target="_blank" rel="noopener">千葉県「宅地建物取引士資格の変更登録」</a></li>
+    <li><a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha3.html" target="_blank" rel="noopener">大阪府「変更登録申請」</a>と<a href="https://www.pref.osaka.lg.jp/o130200/kenshin/shuninnsha/shuninnsha7.html" target="_blank" rel="noopener">「宅地建物取引士証の書換え」</a></li>
+    <li><a href="https://web.pref.hyogo.lg.jp/ks29/documents/02r8densihenkoutourokuannai.pdf" target="_blank" rel="noopener">兵庫県「宅地建物取引士資格登録簿変更登録申請について」（PDF）</a></li>
+  </ul>
   <p class="src">※ 金額や手続きは変更されることがあります。申請の前に、必ず各都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の情報に基づいており、個別の事情は登録先の窓口で確認してください。</p>
 
   <div class="rel">
@@ -206,7 +258,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_henkou_touroku&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

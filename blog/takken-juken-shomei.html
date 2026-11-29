@@ -91,6 +91,17 @@
  @media(max-width:639px){table.t td:first-child{white-space:normal}}
  .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
  @media(min-width:340px){.scroll2::before{display:none}}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の受験料の領収書は出ない｜代わりの「受験手数料に関する証明書」は無料・令和8年度はマイページからPDFで", "item": "https://takken.mainichi-lab.com/blog/takken-juken-shomei"}]}
@@ -129,6 +140,14 @@
   <h2 id="s1">1. 先に結論：領収書は出ない。代わりが「受験手数料に関する証明書」</h2>
   <p>宅建の受験手数料は、令和8年度で8,200円（消費税等は非課税）です（機構「令和8年度試験案内」第5）。この受験手数料について、機構は領収書を発行していません。よくある質問は、領収書に代わるものとして「受験手数料に関する証明書」を発行すると答えています（Q6-1、2026年11月26日確認）。</p>
   <p>令和8年度にインターネットで申し込んだ人は、マイページからPDFで出力・印刷できます。それ以外の人や過去の年度の分は、機構へ書面（郵送）で申請します。どちらも、発行手数料は無料です。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">8,200円</span></b><span><span style="white-space:nowrap">令和8年度</span>の受験手数料（非課税）</span></div>
+    <div><b>領収書なし</b><span>代わりに「受験手数料に関する証明書」</span></div>
+    <div><b>無料</b><span>証明書の発行手数料</span></div>
+  </div>
+  <figcaption><p>図：受験手数料の領収書と証明書の3つの要点（機構の案内・<span style="white-space:nowrap">2026年11月26日</span>確認）。</p></figcaption>
+  </figure>
 
   <h2 id="s2">2. どの方法で取るかは、受験した年度と申込み方法で決まる</h2>
 <figure class="fig">
@@ -166,6 +185,14 @@
 
   <h2 id="s5">5. 会社に出すときの注意</h2>
   <p>機構の申請書の理由の例には「勤務先に提出するため」があり、会社に出す人が使うことを想定した書類です。ただし、会社が受験料の補助や精算で、どの書類を求めるかは、会社ごとに違います。領収書の代わりに、この証明書で足りるかは、総務や人事に先に確認してください。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>証明書の位置づけ</b>申請書の理由の例に「勤務先に提出するため」がある</div>
+    <div><b>会社に確認すること</b>補助や精算でどの書類を求めるかは会社ごと。領収書の代わりにこの証明書で足りるかを、総務や人事に先に聞く</div>
+    <div><b>この記事で判断しないこと</b>税の扱い（経費にできるかなど）。勤務先の規定や税の窓口で確認する</div>
+  </div>
+  <figcaption><p>図：会社に出すときの確認点（機構の案内と本文より）。</p></figcaption>
+  </figure>
   <p>税の扱い（経費にできるかなど）は、この記事では判断しません。勤務先の規定や、税の窓口で確認してください。</p>
   <p>受験手数料のほかに、登録の手数料や登録実務講習の費用もかかります。全体の金額は<a href="/blog/takken-hiyou-sougaku">宅建の費用の記事</a>で足し算しています。合格したあとの流れは<a href="/blog/takken-goukakugo">合格後の手続きの記事</a>です。</p>
 
@@ -177,10 +204,23 @@
   </ul>
 
   <h2 id="s7">7. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">3月31日</span></b><span>マイページから出せる期限（<span style="white-space:nowrap">令和9年</span>・<span style="white-space:nowrap">令和8年度</span>のネット申込者）</span></div>
+    <div><b><span style="white-space:nowrap">110円</span></b><span>郵送申請の返信用切手</span></div>
+    <div><b>原則7営業日</b><span>到着から発送まで（往復の郵送日数は別）</span></div>
+  </div>
+  <figcaption><p>図：受験手数料に関する証明書の3つの期限・費用（機構の案内・<span style="white-space:nowrap">2026年11月26日</span>確認）。</p></figcaption>
+  </figure>
   <p>宅建の受験料8,200円には領収書は出ません。代わりに「受験手数料に関する証明書」を、無料で発行してもらいます。令和8年度にネットで申し込んだ人は、令和9年3月31日までにマイページからPDFで出せます。</p>
   <p>次にやることは1つです。会社に出すなら、まず会社に「領収書の代わりにこの証明書でよいか」を聞いてください。マイページで足りるなら、期限の3月31日までに出力して保存します。足りない場合は、機構のページの申請書で郵送の申請をします。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://www.retio.or.jp/exam/juken_shomei/" target="_blank" rel="noopener">機構「受験手数料に関する証明書が必要な場合」</a>／<a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q6-1）／<a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第5・第12</a>（いずれも2026年11月26日に取得して確認）</p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/exam/juken_shomei/" target="_blank" rel="noopener">機構「受験手数料に関する証明書が必要な場合」</a></li>
+    <li><a href="https://www.retio.or.jp/exam/faq/" target="_blank" rel="noopener">同「よくある質問（FAQ）」</a>（Q6-1）</li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2026/05/R8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E7%94%B3%E8%BE%BC%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85.pdf" target="_blank" rel="noopener">同「令和8年度試験案内」第5・第12</a>（いずれも2026年11月26日に取得して確認）</li>
+  </ul>
   <p class="src">※ 手続きは変更されることがあります。申請の前に、必ず機構の公式ページで最新の案内を確認してください。本記事は2026年11月26日時点の情報に基づく受験者向けの整理で、機構とは関係ありません。</p>
 
   <div class="rel">
@@ -194,7 +234,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_juken_shomei&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

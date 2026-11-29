@@ -75,6 +75,17 @@
  .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
  .way ul{margin:0;padding-left:20px}
  .way li{font-size:14.5px;line-height:1.9}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先", "item": "https://takken.mainichi-lab.com/blog/takken-shisho-saikofu"}]}
@@ -132,6 +143,14 @@
   <h2 id="s2">2. 手数料はいくら：条例で決まる</h2>
   <p>手数料は、施行規則14条の15第3項が「都道府県が条例で手数料を定めているときは、納めなければならない」と定めています。手数料の標準額を載せた政令には、再交付は載っていません（試験・登録・移転・交付・更新だけです）。つまり、金額は県ごとに決まります（2026年11月23日時点の政令）。</p>
   <p>確認できたのは、神奈川県と埼玉県が<b>4,500円</b>です（両県の公表、2026年11月23日時点）。千葉県の案内ページには、再交付の金額の記載を確認できませんでした。申請の前に、登録している県の案内を見てください。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">4,500円</span></b><span>神奈川県・埼玉県の再交付手数料（両県の公表）</span></div>
+    <div><b>条例</b><span>金額は県ごとに決まる。政令の標準額には再交付がない</span></div>
+    <div><b>記載なし</b><span>千葉県の案内ページには金額を確認できなかった</span></div>
+  </div>
+  <figcaption><p>図：再交付の手数料の3つの要点（<span style="white-space:nowrap">2026年11月23日</span>時点の公表内容）。</p></figcaption>
+  </figure>
 
   <h2 id="s3">3. 3県の手続きを並べる</h2>
 <figure class="fig">
@@ -164,6 +183,14 @@
 
   <h2 id="s5">5. 期限のある人が見落とす注意点</h2>
   <p>事務所の専任の宅地建物取引士は、特に急ぎます。埼玉県は、有効期間内の取引士証を2週間以上持っていない状態が続くと、その宅建業者が行政処分を受けることがあると書いています。速やかに再交付を申請するか、専任の取引士を交代するなどの対応が必要です。</p>
+  <figure class="fig">
+  <div class="cmp">
+    <div><b>専任の取引士</b>有効期間内の取引士証を2週間以上持っていない状態が続くと、宅建業者が行政処分を受けることがある（埼玉県）</div>
+    <div><b>カード化</b>神奈川県：いまのラミネートからプラスチックカードにするための再交付申請は受け付けない。埼玉県：電子申請ならプラスチックカード型、窓口ならラミネート型</div>
+    <div><b>登録の移転</b>移転すると、取引士証は移転と同時に効力を失う（<span style="white-space:nowrap">業法22条の2第4項</span>）。手元にないときは先に窓口へ相談</div>
+  </div>
+  <figcaption><p>図：期限のある人が見落としやすい3つの注意点（各県の案内と業法より）。</p></figcaption>
+  </figure>
   <p>カード化の扱いにも違いがあります。神奈川県は、いまのラミネートの取引士証を、プラスチックカードにするための再交付申請は受け付けないと案内しています。埼玉県は、電子申請だとプラスチックカード型、窓口だとラミネート型で交付すると書いています。</p>
   <p>引っ越しなどで、別の県の業者に勤めることになった人は、登録の移転も考える場面です。移転すると、取引士証は移転と同時に効力を失います（業法22条の2第4項）。取引士証が手元にない状態で移転を考えるときは、先に窓口へ相談してください（<a href="/blog/takken-touroku-iten">登録移転の記事</a>）。</p>
 
@@ -175,10 +202,25 @@
   </ul>
 
   <h2 id="s7">7. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b><span style="white-space:nowrap">4,500円</span></b><span>神奈川県・埼玉県の手数料（県が条例で決める）</span></div>
+    <div><b>残りの期間</b><span>新しい取引士証の有効期間（千葉県・埼玉県の案内）</span></div>
+    <div><b>2週間以上</b><span>専任の取引士が有効な取引士証を持たない状態は避ける（埼玉県）</span></div>
+  </div>
+  <figcaption><p>図：再交付の3つの要点（各県の案内・<span style="white-space:nowrap">2026年11月23日</span>時点）。</p></figcaption>
+  </figure>
   <p>宅建士証をなくしたら、再交付を申請できます。金額は県が条例で決め、確認できた神奈川県と埼玉県は4,500円です。新しい取引士証の有効期間は、千葉県・埼玉県の案内では、元の取引士証の残りの期間です。千葉県の案内では、再交付が要らないなら紛失届を出します。</p>
   <p>次にやることは1つです。有効期間と、氏名・住所の変更の有無を確かめて、登録している県の「再交付」のページを開いてください。専任の取引士なら、埼玉県が示す「2週間以上持たない状態」にならないよう、早めに動きましょう。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（14条の15）／<a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a>／<a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15666.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士証の再交付申請について」</a>／<a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshisho_saikofu.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士証を紛失した場合」</a>／<a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/04saikouhu.html" target="_blank" rel="noopener">千葉県「宅地建物取引士証の紛失届出及び再交付について」</a></p>
+  <p class="src">この記事で参照した一次情報：</p>
+  <ul class="src">
+    <li><a href="https://laws.e-gov.go.jp/law/332M50004000012" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行規則」</a>（14条の15）</li>
+    <li><a href="https://laws.e-gov.go.jp/law/412CO0000000016" target="_blank" rel="noopener">同「地方公共団体の手数料の標準に関する政令」</a></li>
+    <li><a href="https://www.pref.kanagawa.jp/docs/u2h/cnt/f531874/p15666.html" target="_blank" rel="noopener">神奈川県「宅地建物取引士証の再交付申請について」</a></li>
+    <li><a href="https://www.pref.saitama.lg.jp/a1106/takkenmenkyo/takkenshisho_saikofu.html" target="_blank" rel="noopener">埼玉県「宅地建物取引士証を紛失した場合」</a></li>
+    <li><a href="https://www.pref.chiba.lg.jp/kenfudou/tetsuzuki/takuchi/04saikouhu.html" target="_blank" rel="noopener">千葉県「宅地建物取引士証の紛失届出及び再交付について」</a></li>
+  </ul>
   <p class="src">※ 金額や手続きは変更されることがあります。申請の前に、必ず各都道府県の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の情報に基づいており、個別の事情は登録先の窓口で確認してください。</p>
 
   <div class="rel">
@@ -191,7 +233,7 @@
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-23">2026年11月23日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_shisho_saikofu&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>

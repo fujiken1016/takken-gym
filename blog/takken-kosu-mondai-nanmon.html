@@ -82,6 +82,17 @@
  table.t tr.sum td{font-weight:700;background:var(--surface)}
  .faq dt{font-weight:700;font-size:15px;line-height:1.9;margin-top:14px}
  .faq dd{margin:4px 0 0;font-size:15px;line-height:1.95}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats div>span{word-break:auto-phrase;display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ .stats.c3>div:last-child{grid-column:1/-1}
+ @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
+ .cmp{margin:0;display:grid;gap:8px}
+ .cmp>div{word-break:auto-phrase;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.9}
+ .cmp>div b{display:block;color:var(--brand2)}
+ ul.src{margin:0;padding:0;list-style:none}
+ ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},{"@type":"ListItem","position":3,"name":"宅建の個数問題は年に何問？本試験150問を数えると、宅建業法に集中していた","item":"https://takken.mainichi-lab.com/blog/takken-kosu-mondai-nanmon"}]}
@@ -165,6 +176,14 @@
 
   <h2 id="s3">3. 個数問題はどの分野に出たか</h2>
   <p>結論：23問のうち20問（87%）が宅建業法です。業法の60問（20問×3年）で見ると、3問に1問が個数問題でした。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>20問</b><span>宅建業法（3年計。業法60問の<span style="white-space:nowrap">33%</span>）</span></div>
+    <div><b>3問</b><span>権利関係（年に1問ずつ）</span></div>
+    <div><b>0問</b><span>法令上の制限・税・5問免除科目</span></div>
+  </div>
+  <figcaption><p>図：個数問題の分野別の数（令和5〜7年度・運営者が機構の過去問PDFで数えた結果）。</p></figcaption>
+  </figure>
   <div class="scroll"><table class="t"><tr><th>分野（出題順の問番号）</th><th>令和5年度</th><th>令和6年度</th><th>令和7年度</th><th>3年計</th></tr>
 <tr><td>権利関係（問1〜14）</td><td data-label="令和5年度">1（問6）</td><td data-label="令和6年度">1（問6）</td><td data-label="令和7年度">1（問3）</td><td data-label="3年計">3</td></tr>
 <tr><td>法令上の制限（問15〜22）</td><td data-label="令和5年度">0</td><td data-label="令和6年度">0</td><td data-label="令和7年度">0</td><td data-label="3年計">0</td></tr>
@@ -184,11 +203,27 @@
   <h2 id="s4">4. 合格基準点との並び（言えることと言えないこと）</h2>
   <p>結論：個数問題が最も多かった令和7年度は、基準点も10年で最低の33点でした。ただし3年分の並びを見ただけで、個数問題が基準点を下げたとは言えません。</p>
   <p>機構の公表している基準点は、令和5年度36点・令和6年度37点・令和7年度33点です。個数問題の数は8問・4問・11問。数が多い年ほど基準点が低い、という並びにはなっています。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>8・4・11問</b><span><span style="white-space:nowrap">令和5・6・7年度</span>の個数問題の数</span></div>
+    <div><b>36・37・33</b><span>同じ年度の合格基準点（50問・単位は点）</span></div>
+    <div><b><span style="white-space:nowrap">33点</span></b><span><span style="white-space:nowrap">令和7年度</span>は10年で最低。ただし原因とは言えない</span></div>
+  </div>
+  <figcaption><p>図：個数問題の数と合格基準点の並び（機構の公表値と運営者の集計。並びを見ただけで、原因とは言えません）。</p></figcaption>
+  </figure>
   <p>ただ、3つの年を並べて見えるのは偶然かもしれません。基準点は、その年の問題全体の難しさや受験者の出来で変わるもので、個数問題はその一要素にすぎません。機構も、基準点が個数問題の数でどう決まるかは公表していません。この記事では「令和7年度は個数問題が多く、基準点も低かった」という事実の並びまでにとどめます。令和8年度の問題は、合格発表（11月25日）のあとに同じ方法で数え足しました（次の節）。</p>
   <p class="src">出典：<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">機構「試験実施概況（令和7年度以前10年間）」PDF</a>（令和5年度＝50問中36点、令和6年度＝37点、令和7年度＝33点。2026年11月11日に確認）。</p>
 
   <h2 id="s4b">4-2. 令和8年度（2026）を数え足した結果</h2>
   <p>結論：令和8年度の個数問題は10問で、うち9問が宅建業法でした。合格基準点は33点で、個数問題が11問だった令和7年度と同じです。</p>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>10問</b><span><span style="white-space:nowrap">令和8年度</span>の個数問題（うち宅建業法9問）</span></div>
+    <div><b><span style="white-space:nowrap">33点</span></b><span>合格基準点。<span style="white-space:nowrap">令和7年度</span>（個数11問）と同じ</span></div>
+    <div><b>5問</b><span>組合せ型。令和5〜8年度の4年で最多</span></div>
+  </div>
+  <figcaption><p>図：<span style="white-space:nowrap">令和8年度</span>の個数問題と基準点（機構の<span style="white-space:nowrap">令和8年度</span>問題PDFと合否判定基準より・<span style="white-space:nowrap">2026年11月26日</span>確認）。</p></figcaption>
+  </figure>
   <p>令和8年度の問題PDF（機構が2026年11月25日の合格発表と同時に掲載）を、上と同じ基準で数えました。設問文に「いくつあるか」を含む問題を個数問題、「組合せは1から4のうちどれか」の問題を組合せ型としています（PDF全体の文字検索の件数「いくつ」10・「組合せ」5と、問ごとの判定が一致することを確認）。</p>
   <div class="scroll"><table class="t"><tr><th>年度</th><th class="num">個数問題</th><th class="num">うち宅建業法</th><th class="num">組合せ型</th><th class="num">合格基準点（50問）</th></tr>
 <tr><td>令和8年度（2026）</td><td data-label="個数問題" class="num">10問</td><td data-label="うち宅建業法" class="num">9問</td><td data-label="組合せ型" class="num">5問</td><td data-label="合格基準点（50問）" class="num">33点</td></tr>
@@ -215,17 +250,34 @@
   </ol>
 
   <h2 id="s6">6. よくある質問</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>4〜11問</b><span>個数問題の年間の数（令和5〜7年度）</span></div>
+    <div><b><span style="white-space:nowrap">20問／23問</span></b><span>宅建業法（残り3問は権利関係）</span></div>
+    <div><b>未集計</b><span><span style="white-space:nowrap">令和4年度</span>以前（過去問PDFが画像のみ）</span></div>
+  </div>
+  <figcaption><p>図：よくある質問の答えの要点（本文の集計より）。</p></figcaption>
+  </figure>
   <dl class="faq"><dt>宅建の個数問題は、例年何問出ますか？</dt><dd>令和5〜7年度の3年間で、令和5年度8問・令和6年度4問・令和7年度11問でした。3年の平均は約7.7問ですが、年によって4〜11問と幅があります（運営者が機構の過去問PDFで数えた結果）。</dd><dt>個数問題は宅建業法以外にも出ますか？</dt><dd>出ました。ただし3年で23問のうち20問が宅建業法で、残りの3問は権利関係（令和5年度問6・令和6年度問6・令和7年度問3）です。法令上の制限・税・5問免除科目には、3年間で個数問題はありませんでした。</dd><dt>個数問題が多い年は、合格点が下がりますか？</dt><dd>3年の並びでは、個数問題が最も多かった令和7年度（11問）の基準点が33点で最低でした。ただし3年分の並びを見ただけで、個数問題の数が基準点を決めるとは言えません。機構は、基準点と個数問題の数の関係を公表していません。</dd><dt>令和4年度以前の個数問題の数は分かりますか？</dt><dd>この記事では数えていません。令和4年度以前の過去問PDFは画像のみで、本稿の方法では集計できませんでした。過去問は機構の「過去の試験問題」ページで公開されています。</dd></dl>
 
   <h2 id="s7">7. まとめ</h2>
+  <figure class="fig">
+  <div class="stats c3">
+    <div><b>23問</b><span>個数問題（3年。8問・4問・11問）</span></div>
+    <div><b>20問</b><span>宅建業法。残り3問は権利関係</span></div>
+    <div><b>6問</b><span>組合せ型（3年）</span></div>
+  </div>
+  <figcaption><p>図：令和5〜7年度の本試験150問の数え方の結果（運営者の集計）。</p></figcaption>
+  </figure>
   <p>令和5〜7年度の本試験150問では、個数問題は23問（8問・4問・11問）。20問が宅建業法、3問が権利関係で、残りの分野には出ていません。年によって幅が大きいので、「平均7〜8問」ではなく「業法の20問のうち数問〜半分が個数」と構えておくのが数字に合っています。組合せ型は3年で6問あり、こちらは別の手順で解きます。</p>
     <div class="cta-box"><b>次の1アクション：</b>宅建業法を○×で24問、無料・登録不要で解けます。1問ずつ正誤と解説が出るので、4肢を全部確定させる練習の最初の一歩になります。<br><a href="/ichimon/gyoho">▸ 宅建業法の一問一答（○×24問）を解く</a></div>
 
   <h2 id="s8">8. この記事で参照した一次情報</h2>
-  <p class="src">
-    <a href="https://www.retio.or.jp/exam/past_ques_ans/other/" target="_blank" rel="noopener">不動産適正取引推進機構「過去の試験問題」</a>（令和5・6・7年度の問題PDFを数えた。2026年11月11日に取得。令和8年度分は上記4-2の出典PDF）／
-    <a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」PDF</a>（合格基準点。2026年11月11日に確認）／
-    <a href="https://column.itojuku.co.jp/takken/detail/goukakuhappyou/" target="_blank" rel="noopener">伊藤塾「【2025年度】宅建の結果発表」</a>（令和7年度の宅建業法の個数問題への言及。突き合わせに使用。2026年11月11日に確認）。</p>
+  <ul class="src">
+    <li><a href="https://www.retio.or.jp/exam/past_ques_ans/other/" target="_blank" rel="noopener">不動産適正取引推進機構「過去の試験問題」</a>（令和5・6・7年度の問題PDFを数えた。2026年11月11日に取得。令和8年度分は上記4-2の出典PDF）</li>
+    <li><a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">同「試験実施概況（令和7年度以前10年間）」PDF</a>（合格基準点。2026年11月11日に確認）</li>
+    <li><a href="https://column.itojuku.co.jp/takken/detail/goukakuhappyou/" target="_blank" rel="noopener">伊藤塾「【2025年度】宅建の結果発表」</a>（令和7年度の宅建業法の個数問題への言及。突き合わせに使用。2026年11月11日に確認）</li>
+  </ul>
   <p class="src">※ 問題の分類（個数問題・組合せ型・通常）と分野の区切りは、運営者が機構の公開PDFをもとに行ったもので、機構や予備校の公式の分類ではありません。数字は2026年11月11日時点です。令和4年度以前は集計していません。本記事は合格を保証するものではありません。</p>
 
   <div class="rel">
@@ -239,7 +291,7 @@
   </div>
 
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-11">2026年11月11日</time>　最終更新：<time datetime="2026-11-26">2026年11月26日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-11-11">2026年11月11日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=article&utm_campaign=takken_blog_takken_kosu_mondai_nanmon&utm_content=footer">フジケン（毎日ラボ）</a></div>
