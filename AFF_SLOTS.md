@@ -25,7 +25,7 @@
 | A8_YOTSUYA | `/courses/`（比較1位カード）・`index.html` 演習結果画面・`/kaitou-sokuhou/` | 四谷学院 通信講座（資料請求） | 4B9XTF+CPUEIQ+5IEI+5ZMCH |
 | A8_SQUARE | `/courses/` | 資格スクエア | 4B9XTF+CSTKJM+373C+7CX1E |
 | A8_SMART | `/courses/` | SMART合格講座（全日本情報学習振興協会） | 4B9XTF+CTF05E+4LOQ+60OXE |
-| A8_AGAROOT | `/courses/`（資格スクエアの次のカード。公開まで `<template data-aff-pending>` で非表示） | アガルート 宅建講座（アガルートアカデミー・A8 18-0912・**2026-11-27 承認**・2026-08-30 の「未提携」記録は更新済み） | **未記入**（本人が A8 でコードを取得→`tools/agaroot_release.py` が差し込む・手順＝`副業/宅建GYM_アガルート枠_公開手順_2026-11-29.md`） |
+| A8_AGAROOT | `/courses/`（資格スクエアの次のカード。公開まで `<template data-aff-pending>` で非表示） | アガルート 宅建講座（アガルートアカデミー・A8 18-0912・**2026-11-27 承認**・2026-08-30 の「未提携」記録は更新済み） | 4BGOWR+2P1PXE+44M0+5YJRM（site003 宅建GYM・テキスト素材001・2026-11-29 J823 取得） |
 | A8_ONSUKU | `/courses/`・`index.html` ホーム画面 | オンスク.JP（ウケホーダイ） | 4B9XTF+CR19QA+408S+5YRHE |
 | A8_TAISAKU | `/courses/`（補足セクション。料金・申込受付期間が公式ページで確認できないため比較表には入れない） | 資格対策ドットコム 宅建士eラーニング講座（素材ID 065・着地 shikakutaisaku.com/personal/takken.html） | 4B9XTF+CQFU4I+3L4C+6C9LE |
 
