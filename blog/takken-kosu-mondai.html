@@ -58,6 +58,18 @@
  .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
  .flow li:last-child{margin-bottom:0}
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+/* J925 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に）。見た目のみ */
+p.page-updated{word-break:keep-all}
+h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+p,li,figcaption,.toc a,.mini,.linkrow,.cbtn,.tagline,.nh,.src,.kv div,.steps li,.faq dd,.faq dt,.flow .node .what,.flow .node .when,.ans li,.ans p,.ans .ev{word-break:auto-phrase;text-wrap-style:pretty}
+td,th{text-wrap-style:balance}
+@media(min-width:601px){td,th{word-break:auto-phrase}}
+p+p{margin-top:16px}
+.ans p+p{margin-top:16px}
+table.t th:first-child{white-space:nowrap}
+table.t td:first-child{min-width:7.5em}
+@media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+.scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -111,7 +123,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>タイプ</th><th>聞かれ方</th><th>必要な判定</th></tr>
+    <tr><th scope="col">タイプ</th><th scope="col">聞かれ方</th><th scope="col">必要な判定</th></tr>
     <tr><td>通常の四肢択一</td><td>正しいものはどれか</td><td>1肢でも自信を持って◯（または✕）と言えれば当たる</td></tr>
     <tr><td><a href="/blog/takken-kumiawase-mondai">組合せ問題</a></td><td>正しいものの組合せはどれか</td><td>2〜3肢の確実な判定が必要（選択肢の組合せから絞り込める場合もある）</td></tr>
     <tr><td>個数問題</td><td>正しいものはいくつあるか（一つ／二つ／三つ／四つ）</td><td><b>ア〜エの4肢すべて</b>の正誤を確定させないと答えが出ない</td></tr>
@@ -165,7 +177,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>論点</th><th>境目</th><th>根拠（出典＝e-Gov法令検索・2026年9月時点）</th></tr>
+    <tr><th scope="col">論点</th><th scope="col">境目</th><th scope="col">根拠（出典＝e-Gov法令検索・2026年9月時点）</th></tr>
     <tr><td>クーリング・オフの期間</td><td>撤回できる旨・方法を書面で<b>告げられた日から起算して8日</b>を経過するとできなくなる。また、引渡しを受け、かつ代金の全部を支払ったときもできない</td><td>法37条の2第1項</td></tr>
     <tr><td>クーリング・オフの効力</td><td><b>書面を発した時</b>に効力が生じる（到達時ではない）。業者は損害賠償・違約金を請求できず、受領した手付金等は速やかに返還。申込者等に不利な特約は無効</td><td>法37条の2第2〜4項</td></tr>
     <tr><td>損害賠償額の予定等</td><td>予定額と違約金を<b>合算した額</b>が代金の<b>10分の2を超える</b>定めは不可。超えた場合、契約全体ではなく<b>超える部分だけが無効</b></td><td>法38条</td></tr>
@@ -181,7 +193,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>論点</th><th>境目</th><th>根拠（出典＝e-Gov法令検索・2026年9月時点）</th></tr>
+    <tr><th scope="col">論点</th><th scope="col">境目</th><th scope="col">根拠（出典＝e-Gov法令検索・2026年9月時点）</th></tr>
     <tr><td>営業保証金の額</td><td>主たる事務所<b>1000万円</b>、その他の事務所は1か所につき<b>500万円</b></td><td>法25条2項＋施行令2条の4</td></tr>
     <tr><td>弁済業務保証金分担金</td><td>主たる事務所<b>60万円</b>、その他の事務所は1か所につき<b>30万円</b>。新設したときは<b>その日から2週間以内</b>に納付、しなければ社員の地位を失う</td><td>法64条の9＋施行令7条</td></tr>
     <tr><td>営業保証金と開業</td><td>供託して届出をした後でなければ事業を開始できない。免許から3か月以内に届出がないと催告、催告到達から1か月以内になお届出がなければ免許を<b>取り消すことができる</b>（「しなければならない」ではない）</td><td>法25条5〜7項</td></tr>
@@ -196,7 +208,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th></th><th>35条書面（重要事項説明書）</th><th>37条書面</th></tr>
+    <tr><th scope="col"></th><th scope="col">35条書面（重要事項説明書）</th><th scope="col">37条書面</th></tr>
     <tr><td>いつ</td><td>契約が<b>成立するまでの間</b></td><td>契約成立後、<b>遅滞なく</b></td></tr>
     <tr><td>誰に</td><td>取得者・借主側（宅建業者の相手方等）</td><td>売買・交換は契約の各当事者（自ら当事者なら相手方、代理なら相手方および依頼者）</td></tr>
     <tr><td>説明</td><td>宅建士に<b>説明させる</b>。宅建士は<b>宅建士証を提示</b></td><td>説明義務の定めは<b>ない</b></td></tr>
@@ -215,7 +227,7 @@
   <h2 id="r8">令和8年度の業法の個数問題9問（問27〜44）</h2>
   <p>試験後の追記です。令和8年度の個数問題は10問で、権利関係の問7（代理）の1問を除く<b>9問が宅建業法</b>でした。機構の問題冊子と正解番号で、業法の9問を確認しました。</p>
   <figure class="fig">
-  <div class="scroll"><table class="t" style="min-width:520px"><tr><th>問</th><th>テーマ</th><th>聞き方</th><th>正解</th></tr>
+  <div class="scroll"><table class="t" style="min-width:520px"><tr><th scope="col">問</th><th scope="col">テーマ</th><th scope="col">聞き方</th><th scope="col">正解</th></tr>
   <tr><td>27</td><td>監督処分・罰則・名義貸し（混合）</td><td>正しいものはいくつ</td><td>2又は3（複数解）</td></tr>
   <tr><td>29</td><td>媒介契約</td><td>正しいものはいくつ</td><td>二つ</td></tr>
   <tr><td>33</td><td>専任の宅建士</td><td>正しいものはいくつ</td><td>なし</td></tr>

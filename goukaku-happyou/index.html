@@ -75,6 +75,19 @@
  .bars .yr{font-size:14px;color:var(--muted);width:6.5em;flex:none;line-height:1.85}
  .bars .bar{height:18px;border-radius:8px;background:var(--brand);flex:none}
  .bars .vl{font-size:14px;color:var(--ink);line-height:1.85}
+/* J925 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に）。見た目のみ */
+p.page-updated{word-break:keep-all}
+h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+p,li,figcaption,.toc a,.mini,.linkrow,.cbtn,.tagline,.nh,.src,.kv div,.steps li,.faq dd,.faq dt,.flow .node .what,.flow .node .when,.ans li,.ans p,.ans .ev{word-break:auto-phrase;text-wrap-style:pretty}
+td,th{text-wrap-style:balance}
+@media(min-width:601px){td,th{word-break:auto-phrase}}
+p+p{margin-top:16px}
+.notice p+p{margin-top:16px}
+.case h3{margin:10px 0 8px}
+.twrap td,.twrap th{min-width:7.5em}
+.twrap td:first-child,.twrap th:first-child{min-width:8em}
+.tw{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll,var(--surface)}
+.bars .yr{width:auto;min-width:6.5em;white-space:nowrap}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の Article / BreadcrumbList のみ。 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"宅建 合格発表【2026年度】令和8年11月25日9時30分｜確認方法と自分の点数はわかるのか","description":"令和8年度宅建試験の合格発表日・合否の確認手順・合格証書の届き方・不合格者への通知の有無、および令和8年度から始まる得点と解答内容の閲覧サービスを、実施機関の試験案内の原文で確認して整理したページ。","inLanguage":"ja","datePublished":"2026-09-03","dateModified":"2026-11-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/goukaku-happyou/"},"image":"https://takken.mainichi-lab.com/og.png","author":{"@type":"Organization","name":"宅建GYM"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/"}}</script>
@@ -125,7 +138,7 @@
   <p>機構が令和8年11月25日に発表した「令和8年度宅地建物取引士資格試験結果の概要」と「合否判定基準」から、数字を抜き出します。</p>
   <div class="tw twrap">
     <table>
-      <thead><tr><th>項目</th><th>令和8年度（全体）</th><th>うち登録講習修了者</th></tr></thead>
+      <thead><tr><th scope="col">項目</th><th scope="col">令和8年度（全体）</th><th scope="col">うち登録講習修了者</th></tr></thead>
       <tbody>
         <tr><td class="hl">合格基準点</td><td class="hl">50問中33問以上正解</td><td class="hl">45問中28問以上正解</td></tr>
         <tr><td>申込者数</td><td>307,254人</td><td>58,162人</td></tr>
@@ -171,7 +184,7 @@
   </figure>
   <div class="tw twrap">
     <table>
-      <thead><tr><th>タイミング</th><th>何が起きるか</th></tr></thead>
+      <thead><tr><th scope="col">タイミング</th><th scope="col">何が起きるか</th></tr></thead>
       <tbody>
         <tr><td>10月18日（日）15:00</td><td>本試験 終了。夕方から各社の解答速報（予想）が順次</td></tr>
         <tr><td>10月18日〜11月24日</td><td>出回る合格ラインはすべて<b>各社の予想</b>。公式な数字はまだ存在しない</td></tr>
@@ -274,7 +287,7 @@
   <p>誰が何を見られるのかは、申込みのしかたで分かれます。</p>
   <div class="tw twrap">
     <table>
-      <thead><tr><th>受験のしかた</th><th>11月25日9:30〜 機構ホームページ</th><th>11月26日〜 マイページ（予定）</th></tr></thead>
+      <thead><tr><th scope="col">受験のしかた</th><th scope="col">11月25日9:30〜 機構ホームページ</th><th scope="col">11月26日〜 マイページ（予定）</th></tr></thead>
       <tbody>
         <tr><td>インターネットで申し込んだ</td><td>合格者受験番号・合否判定基準・正解番号を確認できる</td><td class="hl">対象。得点・解答内容・合格証書番号などを閲覧できる予定</td></tr>
         <tr><td>郵送で申し込んだ</td><td>同じく確認できる</td><td>対象外</td></tr>
