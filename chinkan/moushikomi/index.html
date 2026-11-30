@@ -21,13 +21,13 @@
 <script src="/oc.js" defer></script>
 <style>
  article h2{margin-top:34px}
- article h3{font-size:18px;font-weight:800;margin:22px 0 8px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
  article p,article li{font-size:15px;line-height:1.95}
  table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
  table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
- table.t th{background:var(--surface);font-weight:800;color:var(--muted)}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
  .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
- .cta-box a{font-weight:800;color:var(--brand2);text-decoration:none}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
  .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
  .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:14px;min-height:48px;line-height:1.85}
  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -41,9 +41,9 @@
  .cd-wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
  .cd{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 14px;position:relative}
  .cd.pri{border-left:4px solid var(--brand)}
- .cd .cd-lb{font-size:12px;font-weight:800;color:var(--muted);line-height:1.5;display:block}
- .cd .cd-num{font-size:30px;font-weight:900;line-height:1.15;margin:4px 0 0;color:var(--brand2);font-variant-numeric:tabular-nums}
- .cd .cd-num small{font-size:13px;font-weight:800;margin-left:2px}
+ .cd .cd-lb{font-size:12px;font-weight:700;color:var(--muted);line-height:1.5;display:block}
+ .cd .cd-num{font-size:30px;font-weight:700;line-height:1.15;margin:4px 0 0;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .cd .cd-num small{font-size:13px;font-weight:700;margin-left:2px}
  .cd .cd-date{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.5}
  .cd.over{opacity:.55}
  .cd.over .cd-num{font-size:19px;color:var(--muted)}
@@ -52,13 +52,13 @@
 
  /* ---- ルート切替 ---- */
  .tabs{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}
- .tabs button{flex:1 1 150px;min-height:52px;border:1px solid var(--line);background:var(--surface);border-radius:12px;font-size:14.5px;font-weight:800;color:var(--muted);cursor:pointer;padding:8px 12px;line-height:1.45;font-family:inherit}
+ .tabs button{flex:1 1 150px;min-height:52px;border:1px solid var(--line);background:var(--surface);border-radius:12px;font-size:14.5px;font-weight:700;color:var(--muted);cursor:pointer;padding:8px 12px;line-height:1.45;font-family:inherit}
  .tabs button[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
 
  /* ---- チェックリスト ---- */
- .bar{height:12px;background:var(--surface);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:14px 0 6px}
+ .bar{height:12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:14px 0 6px}
  .bar > i{display:block;height:100%;width:0;background:var(--brand);transition:width .45s ease}
- .barlb{font-size:13.5px;font-weight:800;color:var(--muted);margin-bottom:14px}
+ .barlb{font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:14px}
  .barlb b{color:var(--brand2);font-size:16px}
  ul.ck{list-style:none;padding:0;margin:10px 0}
  ul.ck > li{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--surface)}
@@ -71,25 +71,25 @@
  ul.ck > li.done{opacity:.6}
  ul.ck > li.done .tx > b{text-decoration:line-through}
  ul.ck > li.key{border-left:4px solid #e0692f}
- .keytag{display:inline-block;font-size:10.5px;font-weight:900;color:#fff;background:#c8471b;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px}
+ .keytag{display:inline-block;font-size:10.5px;font-weight:700;color:#fff;background:#c8471b;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px}
  .rst{background:none;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:13px;font-weight:700;padding:11px 16px;min-height:44px;cursor:pointer;font-family:inherit}
  .saved{font-size:12.5px;color:var(--muted);margin-top:6px;min-height:18px}
 
  /* ---- 逆算ツール ---- */
  .calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 17px;margin:16px 0}
- .calc label.fl{display:block;font-size:13.5px;font-weight:800;color:var(--muted);margin:12px 0 6px}
+ .calc label.fl{display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin:12px 0 6px}
  .calc input[type=number],.calc select{width:100%;box-sizing:border-box;min-height:48px;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:inherit;font-family:inherit}
  .out{margin-top:16px;border-top:1px solid var(--line);padding-top:14px;font-size:15px;line-height:1.9}
- .out .big{font-size:26px;font-weight:900;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .out .big{font-size:26px;font-weight:700;color:var(--brand2);font-variant-numeric:tabular-nums}
  .verdict{border-radius:10px;padding:11px 13px;margin-top:10px;font-size:14.5px;font-weight:700;line-height:1.8;border:1px solid var(--line)}
  .v-ok{border-left:4px solid #2e8b57}
  .v-mid{border-left:4px solid #d99a00}
  .v-ng{border-left:4px solid #c8471b}
  /* 次の一手（完了時の回遊。サイクル17・2026-08-31） */
  .nx{background:var(--bg);border:1px solid var(--line);border-left:4px solid #2f9e6a;border-radius:12px;padding:14px 15px;margin:18px 0 4px;text-align:left}
- .nx .nxh{font-size:14px;font-weight:900;color:var(--ink);line-height:1.75;margin:0}
+ .nx .nxh{font-size:14px;font-weight:700;color:var(--ink);line-height:1.75;margin:0}
  .nx .nxs{font-size:12.5px;color:var(--muted);line-height:1.85;margin:6px 0 2px}
- .nx a.nxa{display:block;text-decoration:none;color:var(--brand2);font-weight:900;font-size:14.5px;line-height:1.6;border-top:1px solid var(--line);padding:12px 0 11px;min-height:44px;margin-top:8px}
+ .nx a.nxa{display:block;text-decoration:none;color:var(--brand2);font-weight:700;font-size:14.5px;line-height:1.6;border-top:1px solid var(--line);padding:12px 0 11px;min-height:44px;margin-top:8px}
  .nx a.nxa span{display:block;font-size:12.5px;color:var(--muted);font-weight:700;margin-top:4px;line-height:1.8}
   p.page-updated{word-break:keep-all}
  /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
@@ -256,7 +256,7 @@
     </div>
   </div>
   <div class="warn">
-    <b>宅建受験者は、この数字をそのまま信じないでください。</b>10月18日の宅建本試験までは、賃管士に回せる時間はほぼゼロと考えるのが現実的です。上の計算はあくまで「単純に積んだ場合の上限」で、実際に賃管士へ投下できるのは<b>10月19日以降の4週間</b>が中心になります。その4週間で何が起きるかは <a href="/chinkan/takken-go-4shukan" style="font-weight:800;color:var(--brand2)">宅建の4週間後に賃管士は間に合うか</a> に日割りで書いています。
+    <b>宅建受験者は、この数字をそのまま信じないでください。</b>10月18日の宅建本試験までは、賃管士に回せる時間はほぼゼロと考えるのが現実的です。上の計算はあくまで「単純に積んだ場合の上限」で、実際に賃管士へ投下できるのは<b>10月19日以降の4週間</b>が中心になります。その4週間で何が起きるかは <a href="/chinkan/takken-go-4shukan" style="font-weight:700;color:var(--brand2)">宅建の4週間後に賃管士は間に合うか</a> に日割りで書いています。
   </div>
 
   <h2 id="tsugi">5. 申込が終わったら、次にやること</h2>
@@ -285,7 +285,7 @@
   <p class="src">※ 本ページは<b>2026年8月30日</b>に上記の公式ページを直接確認して作成しています。日程・手数料・講習の実施状況は変更されることがあるため、申込の前に必ず公式ページで最新の内容を確認してください。チェックの状態はお使いのブラウザ内（localStorage）にのみ保存され、当サイトのサーバーには送信されません。</p>
 
   <div class="rel">
-    <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">📗 賃貸不動産経営管理士 条文で確かめる要点ノート（運営者作成のKindle本／Kindle Unlimited対象）</a>
+    <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（運営者作成のKindle本／Kindle Unlimited対象）</a>
     <a href="/chinkan/">▸ 賃貸不動産経営管理士 併願ガイド（トップ）</a>
     <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
     <a href="/">▸ 宅建GYMで問題を解く（無料・4択103問＋○×84問）</a>

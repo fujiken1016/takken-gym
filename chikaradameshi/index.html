@@ -217,6 +217,7 @@
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.12em}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -283,7 +284,7 @@
 
       <!-- /jikan-haibun/ で作った時間割を読み込む（サイクル22） -->
       <div class="planbox" id="hPlan" hidden>
-        <b class="ph">🗓 あなたの時間割が見つかりました</b>
+        <b class="ph"><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> あなたの時間割が見つかりました</b>
         <p class="ps" id="hPlanSum"></p>
         <div class="scroll">
           <table class="paceT" id="hPlanTbl">
