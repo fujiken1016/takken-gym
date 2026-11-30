@@ -68,6 +68,17 @@
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:14px;width:26px;height:26px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.9375rem;font-weight:700;display:flex;align-items:center;justify-content:center}
  .nextact{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px;margin:24px 0;font-size:1.0625rem;line-height:1.85}
  .nextact a{font-weight:600;color:var(--brand2);text-decoration:none}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -142,7 +153,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>問</th><th>テーマ</th><th>性質</th><th>現実的な目標</th></tr>
+    <tr><th scope="col">問</th><th scope="col">テーマ</th><th scope="col">性質</th><th scope="col">現実的な目標</th></tr>
     <tr><td>問46</td><td>住宅金融支援機構</td><td>業務の範囲を覚えるだけ。範囲が狭い</td><td>◎ 取りにいく</td></tr>
     <tr><td>問47</td><td>景品表示法（不動産の表示に関する公正競争規約）</td><td>数字と定義。広告のルールなので直感も効く</td><td>◎ 取りにいく</td></tr>
     <tr><td>問48</td><td>統計</td><td>直前に数字を入れれば取れる</td><td>◎ 取りにいく</td></tr>
@@ -167,7 +178,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>号</th><th>機構が自ら貸し付けられる分野</th></tr>
+    <tr><th scope="col">号</th><th scope="col">機構が自ら貸し付けられる分野</th></tr>
     <tr><td>5号</td><td>災害復興建築物の建設・購入、被災建築物の補修</td></tr>
     <tr><td>6号</td><td>災害予防、地震に対する安全性の向上のための改良</td></tr>
     <tr><td>7号</td><td>合理的土地利用建築物の建設・購入、マンション共用部分の改良</td></tr>
@@ -186,7 +197,7 @@
   <h3>確実に覚える3つ</h3>
   <div class="scroll">
   <table class="t">
-    <tr><th>ルール</th><th>内容</th></tr>
+    <tr><th scope="col">ルール</th><th scope="col">内容</th></tr>
     <tr><td>徒歩の所要時間</td><td>徒歩による所要時間は、<b>道路距離80メートルにつき1分間</b>を要するものとして算出した数値を表示する。1分未満の端数が生じたときは1分として算出する（切り上げ）。例：500m ÷ 80m ＝ 6.25 → <b>7分</b></td></tr>
     <tr><td>新築・中古の区別</td><td>規約上、中古住宅は「建築後1年以上経過し、又は居住の用に供されたことがある一戸建て住宅」と定義される。裏を返せば、新築と呼べるのは<b>建築後1年未満かつ未入居</b>のものだけ（中古マンションも同じ定義）</td></tr>
     <tr><td>特定事項の明示義務</td><td>市街化調整区域に所在する土地（開発許可を受けているもの等を除く）は「市街化調整区域。宅地の造成及び建物の建築はできません。」と<b>16ポイント以上</b>の文字で明示する。建築基準法42条の道路に2メートル以上接していない土地は「<b>再建築不可</b>」または「建築不可」と明示する</td></tr>
@@ -195,7 +206,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>道路距離</th><th>80mで割ると</th><th>表示できる所要時間</th></tr>
+    <tr><th scope="col">道路距離</th><th scope="col">80mで割ると</th><th scope="col">表示できる所要時間</th></tr>
     <tr><td>400m</td><td>5.00</td><td>徒歩5分</td></tr>
     <tr><td>480m</td><td>6.00</td><td>徒歩6分</td></tr>
     <tr><td>500m</td><td>6.25</td><td>徒歩7分（端数は切り上げ）</td></tr>
@@ -231,7 +242,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>時期</th><th>やること</th></tr>
+    <tr><th scope="col">時期</th><th scope="col">やること</th></tr>
     <tr><td>8〜9月</td><td>問46（機構）と問47（表示規約）を、過去問10年分＋上の骨格でひととおり固める。合計で数時間あれば足ります</td></tr>
     <tr><td>9月下旬</td><td>問49・50の過去問だけを通しで一周。知らない用語は深追いせず、選択肢の言い回しに慣れる</td></tr>
     <tr><td>10月（直前）</td><td>問48（統計）の数字を入れる。同時に問46・47をもう一周して数字を戻す</td></tr>

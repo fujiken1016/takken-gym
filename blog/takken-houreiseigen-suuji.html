@@ -69,6 +69,17 @@
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:14px;width:26px;height:26px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.9375rem;font-weight:700;display:flex;align-items:center;justify-content:center}
  .nextact{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px;margin:24px 0;font-size:1.0625rem;line-height:1.85}
  .nextact a{font-weight:600;color:var(--brand2);text-decoration:none}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建 法令上の制限の数字まとめ｜開発許可・建蔽率・農地法・国土法","description":"法令上の制限8問は、覚える数字が有限です。開発許可の面積（1000㎡・3000㎡・1ha）、道路4m・接道2m、建蔽率の緩和、容積率の道路幅員制限、農地法の許可権者、国土利用計画法の事後届出（2週間・2000㎡）、盛土規制法の規模までe-Gov法令検索の条文で確認して一覧にしました。","inLanguage":"ja","datePublished":"2026-08-13T17:33:03+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-houreiseigen-suuji"},"url":"https://takken.mainichi-lab.com/blog/takken-houreiseigen-suuji"}</script>
 <script type="application/ld+json">
@@ -120,7 +131,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>区域</th><th>許可が不要になる規模</th><th>根拠</th></tr>
+    <tr><th scope="col">区域</th><th scope="col">許可が不要になる規模</th><th scope="col">根拠</th></tr>
     <tr><td>市街化区域</td><td><b>1000㎡未満</b>（首都圏の既成市街地・近郊整備地帯、近畿圏の既成都市区域・近郊整備区域、中部圏の都市整備区域を含む市町村等では<b>500㎡未満</b>）</td><td>法29条1項1号＋施行令19条1項・2項</td></tr>
     <tr><td>区域区分が定められていない都市計画区域（非線引き）・準都市計画区域</td><td><b>3000㎡未満</b></td><td>法29条1項1号＋施行令19条1項</td></tr>
     <tr><td>市街化調整区域</td><td><b>規模による例外なし</b>（面積が小さくても原則として許可が必要）</td><td>法29条1項1号（同号に市街化調整区域が含まれていない）</td></tr>
@@ -165,7 +176,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>用途地域</th><th>都市計画で定められる数値</th></tr>
+    <tr><th scope="col">用途地域</th><th scope="col">都市計画で定められる数値</th></tr>
     <tr><td>第一種・第二種低層住居専用、第一種・第二種中高層住居専用、田園住居、工業専用</td><td>3/10・4/10・5/10・6/10 のいずれか</td></tr>
     <tr><td>第一種・第二種住居、準住居、準工業</td><td>5/10・6/10・8/10 のいずれか</td></tr>
     <tr><td>近隣商業</td><td>6/10・8/10 のいずれか</td></tr>
@@ -180,7 +191,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>条件</th><th>効果</th></tr>
+    <tr><th scope="col">条件</th><th scope="col">効果</th></tr>
     <tr><td>防火地域内（建蔽率の限度が8/10とされている地域を除く）の耐火建築物等／準防火地域内の耐火建築物等・準耐火建築物等</td><td><b>+1/10</b></td></tr>
     <tr><td>街区の角にある敷地等で特定行政庁が指定するもの（いわゆる角地）</td><td><b>+1/10</b></td></tr>
     <tr><td>上の両方に該当</td><td><b>+2/10</b></td></tr>
@@ -205,7 +216,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>条文</th><th>対象</th><th>許可権者</th><th>市街化区域内の特例</th></tr>
+    <tr><th scope="col">条文</th><th scope="col">対象</th><th scope="col">許可権者</th><th scope="col">市街化区域内の特例</th></tr>
     <tr><td><b>3条</b></td><td>農地・採草放牧地の<b>権利移動</b>（転用しない）</td><td><b>農業委員会</b></td><td><b>なし</b></td></tr>
     <tr><td><b>4条</b></td><td>農地の<b>転用</b>（権利移動を伴わない）</td><td><b>都道府県知事等</b>（＝都道府県知事または指定市町村の長）</td><td>あらかじめ<b>農業委員会に届出</b>で足りる</td></tr>
     <tr><td><b>5条</b></td><td>転用目的の権利移動</td><td><b>都道府県知事等</b></td><td>あらかじめ<b>農業委員会に届出</b>で足りる</td></tr>
@@ -228,7 +239,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>区域</th><th>届出が必要になる面積</th></tr>
+    <tr><th scope="col">区域</th><th scope="col">届出が必要になる面積</th></tr>
     <tr><td>市街化区域</td><td><b>2000㎡以上</b></td></tr>
     <tr><td>市街化区域以外の都市計画区域（市街化調整区域・非線引き）</td><td><b>5000㎡以上</b></td></tr>
     <tr><td>都市計画区域外（準都市計画区域を含む）</td><td><b>10000㎡（1ha）以上</b></td></tr>
@@ -248,7 +259,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>形質の変更</th><th>規模</th></tr>
+    <tr><th scope="col">形質の変更</th><th scope="col">規模</th></tr>
     <tr><td>盛土</td><td>高さ<b>1mを超える崖</b>を生ずるもの</td></tr>
     <tr><td>切土</td><td>高さ<b>2mを超える崖</b>を生ずるもの</td></tr>
     <tr><td>盛土と切土を同時に行う場合</td><td>合わせて高さ<b>2mを超える崖</b>を生ずるもの</td></tr>
@@ -273,7 +284,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>混同しやすいペア</th><th>正しい対応</th></tr>
+    <tr><th scope="col">混同しやすいペア</th><th scope="col">正しい対応</th></tr>
     <tr><td>1000㎡ / 2000㎡</td><td>開発許可（市街化区域）＝1000㎡、国土法の事後届出（市街化区域）＝2000㎡</td></tr>
     <tr><td>3000㎡ / 5000㎡</td><td>開発許可（非線引き・準都市）＝3000㎡、国土法（市街化区域以外の都市計画区域）＝5000㎡</td></tr>
     <tr><td>1ha（10000㎡）</td><td>開発許可（都市計画区域外）＝1ha、国土法（都市計画区域外）＝1ha　※ここだけ一致する</td></tr>
@@ -295,7 +306,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t" style="min-width:600px">
-    <tr><th>問</th><th>肢</th><th>肢で問われたこと</th><th style="white-space:nowrap">正誤</th><th>この記事の対応箇所</th></tr>
+    <tr><th scope="col">問</th><th scope="col">肢</th><th scope="col">肢で問われたこと</th><th style="white-space:nowrap">正誤</th><th scope="col">この記事の対応箇所</th></tr>
     <tr><td>18</td><td>1</td><td>第一種住居地域で、建築物の高さを10mまたは12mのうち都市計画で定めた限度までとする</td><td style="white-space:nowrap">誤り</td><td>2節の高さ：10m・12mの限度は低層住居専用地域と田園住居地域だけ（55条1項）</td></tr>
     <tr><td>19</td><td>2</td><td>規制区域内で森林を宅地にするための切土（高さ3mの崖が生じる）は、着手前に知事の許可が要る</td><td style="white-space:nowrap">正しい</td><td>5節の表：切土は高さ2m超の崖で許可</td></tr>
     <tr><td>20</td><td>3</td><td>市が施行する土地区画整理事業で、事業計画の決定の公告後から換地処分の公告までは、障害となる形質変更に市長の許可が要る</td><td style="white-space:nowrap">正しい</td><td>6節：制限の期間と許可権者（76条1項。市が施行するときは当該市の長）</td></tr>

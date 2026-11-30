@@ -146,6 +146,13 @@
    padding:0 var(--sp-3);margin:0;font-size:var(--fs-sm);word-break:break-word}
 
  .ppx{position:absolute;width:1px;height:1px;opacity:0}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+ td,th{word-break:normal;text-wrap-style:balance}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>

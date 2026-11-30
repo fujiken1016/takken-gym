@@ -82,6 +82,13 @@
  details.q{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:8px 0;padding:0 14px}
  details.q summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-weight:600;font-size:15px;line-height:1.7;padding:8px 0;color:var(--ink)}
  details.q div{padding:4px 0 12px;font-size:15px;line-height:1.9}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ td,th{word-break:normal;text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

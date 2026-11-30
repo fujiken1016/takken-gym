@@ -64,6 +64,17 @@
  .stats.c3>div:last-child{grid-column:1/-1}
  @media(min-width:560px){.stats.c4{grid-template-columns:repeat(4,1fr)}.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c3>div:last-child{grid-column:auto}}
  .rel ul{margin:0;padding:0;list-style:none}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -111,7 +122,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>順番</th><th>やること</th><th>時期の目安</th><th>費用（後述の根拠）</th></tr>
+    <tr><th scope="col">順番</th><th scope="col">やること</th><th scope="col">時期の目安</th><th scope="col">費用（後述の根拠）</th></tr>
     <tr><td>①</td><td>合格発表・合格証書の受け取り</td><td>令和8年度は<b>2026年11月25日（水）</b></td><td>—</td></tr>
     <tr><td>②</td><td><b>登録実務講習</b>（実務経験が2年未満の人<b>だけ</b>）</td><td>修了まで1〜2か月みておく</td><td>実施機関により異なる（例：2万円台）</td></tr>
     <tr><td>③</td><td><b>資格登録</b>の申請（受験地の都道府県知事）</td><td>審査に30日〜5週間程度</td><td><b>37,000円</b></td></tr>
@@ -157,7 +168,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>あなたの状況</th><th>登録実務講習</th><th>根拠</th></tr>
+    <tr><th scope="col">あなたの状況</th><th scope="col">登録実務講習</th><th scope="col">根拠</th></tr>
     <tr><td>宅地建物取引業の<b>実務経験が通算2年以上</b>ある（東京都は「<b>申請時から過去10年以内に</b>2年以上」と案内）</td><td><b>不要</b></td><td>業法18条1項＋規則13条の15</td></tr>
     <tr><td>国・地方公共団体、またはそれらの出資により設立された法人で、宅地建物の取得・処分の業務に通算2年以上従事した</td><td><b>不要</b></td><td>規則13条の16第2号</td></tr>
     <tr><td>上のどちらにも当てはまらない（学生・他業種・宅建業でも実務経験2年未満）</td><td><b>必要</b></td><td>規則13条の16第1号</td></tr>
@@ -250,7 +261,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>手続</th><th>標準額</th><th>根拠</th></tr>
+    <tr><th scope="col">手続</th><th scope="col">標準額</th><th scope="col">根拠</th></tr>
     <tr><td>宅地建物取引士資格試験の実施（受験手数料）</td><td>8,200円</td><td>同政令 別表61の1</td></tr>
     <tr><td><b>資格登録簿への登録</b></td><td><b>37,000円</b></td><td>同 61の2（業法18条1項）</td></tr>
     <tr><td>登録の移転の申請に対する審査</td><td>8,000円</td><td>同 61の3（業法19条の2）</td></tr>
@@ -298,7 +309,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th></th><th>合格から<b>1年以内</b>に交付を受ける</th><th>合格から<b>1年を超えた</b></th></tr>
+    <tr><th scope="col"></th><th scope="col">合格から<b>1年以内</b>に交付を受ける</th><th scope="col">合格から<b>1年を超えた</b></th></tr>
     <tr><td>法定講習</td><td><b>不要</b></td><td><b>必要</b>（申請前6か月以内に受講）</td></tr>
     <tr><td>手続き</td><td>登録完了後、交付申請するだけ</td><td>知事が指定した団体の講習を申し込み、受講してから交付申請</td></tr>
     <tr><td>費用（東京都の例）</td><td>交付手数料 4,500円</td><td><b>16,500円</b>（受講料12,000円＋交付手数料4,500円）</td></tr>
@@ -328,7 +339,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>放置した期間</th><th>そのとき起きること</th><th>根拠</th></tr>
+    <tr><th scope="col">放置した期間</th><th scope="col">そのとき起きること</th><th scope="col">根拠</th></tr>
     <tr><td>合格から<b>1年以内</b>に動く</td><td>法定講習は不要。登録37,000円＋士証4,500円だけで済む（東京都の例）</td><td>業法22条の2第2項ただし書</td></tr>
     <tr><td>合格から<b>1年を超えた</b></td><td>士証の交付前に<b>法定講習</b>（申請前6か月以内）が必要。東京都の例で<b>12,000円</b>と講習1日分が上乗せ</td><td>業法22条の2第2項</td></tr>
     <tr><td>先に登録実務講習だけ修了して<b>10年を超えた</b></td><td>修了証が使えなくなり、登録実務講習を受け直す</td><td>東京都「修了年月日から10年間有効」</td></tr>
@@ -349,7 +360,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>場面</th><th>やること</th><th>期限</th><th>根拠</th></tr>
+    <tr><th scope="col">場面</th><th scope="col">やること</th><th scope="col">期限</th><th scope="col">根拠</th></tr>
     <tr><td>登録事項（氏名・住所・勤務先など）が変わった</td><td>変更の登録を申請</td><td><b>遅滞なく</b></td><td>業法20条</td></tr>
     <tr><td>他県の事務所の業務に従事する／しようとする</td><td>登録の移転を申請（現在の知事を<b>経由</b>して申請。<b>任意</b>）</td><td>—</td><td>業法19条の2</td></tr>
     <tr><td>本人が死亡した</td><td>相続人が届出</td><td>事実を知った日から<b>30日以内</b></td><td>業法21条1号</td></tr>

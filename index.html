@@ -486,6 +486,18 @@
     transition:.3s;z-index:70;max-width:88%;text-align:center;line-height:var(--lh-tight)}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
   .toast.badge-toast{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+  /* J919 組版（K11）：行末の孤立文字・単語の途中折れを抑える（文節で折る＋最終行を短くしない） */
+  h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+  .rt .q,.rt .t,.rt .d,.mode .t,.mode .d,.weak .txt .t,.ichi a,.promo-h,.dlink,.disclaimer{word-break:auto-phrase;text-wrap-style:pretty}
+  .bchip{width:116px;padding:12px 4px}
+  .rt{padding:14px 13px}
+  .dday{word-break:auto-phrase;text-wrap-style:balance}
+  b,strong{font-weight:700}
+  /* J919 K83：不正解の選択肢を一度だけ揺らして気づかせる（0.4秒・動きを減らす設定では無し） */
+  @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+  @media(prefers-reduced-motion:no-preference){.choice.wrong,.ox-btn.wrong{animation:shake .4s ease-in-out 1}}
+  .ichi a{gap:8px;padding:10px}
+  p.page-updated{word-break:keep-all}
 </style>
 
 <div class="app">
@@ -1188,7 +1200,7 @@ const A8={
   smart:{name:"SMART合格講座",code:"4B9XTF+CTF05E+4LOQ+60OXE",px:"www16"},
 };
 function a8href(k){return "https://px.a8.net/svt/ejp?a8mat="+A8[k].code;}
-function a8pixel(k){return '<img class="promo-px" src="https://'+A8[k].px+'.a8.net/0.gif?a8mat='+A8[k].code+'" width="1" height="1" alt="">';}
+function a8pixel(k){return '<img class="promo-px" src="https://'+A8[k].px+'.a8.net/0.gif?a8mat='+A8[k].code+'" width="1" height="1" alt="" loading="lazy">';}
 // 広告カードHTML（PRをファーストビューに表示・rel明示・別タブ）
 function adCard(k,lead,h,s,cta){
   return '<div class="promo-card">'

@@ -93,6 +93,17 @@
  .cmp>div b{display:block;color:var(--brand2)}
  ul.src{margin:0;padding:0;list-style:none}
  ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},{"@type":"ListItem","position":3,"name":"宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類","item":"https://takken.mainichi-lab.com/blog/takken-gyouhou-shutsudai-3nen"}]}
@@ -145,7 +156,7 @@
   <p>結論：3年で最も多いのは混合問題を除くと重要事項説明（35条）の8問。次が37条書面と8種制限の各6問です。</p>
   <figure class="fig">
 <figure class="fig">
-<div class="scroll"><table class="t"><tr><th>テーマ</th><th>令和5年度</th><th>令和6年度</th><th>令和7年度</th><th>3年計</th></tr>
+<div class="scroll"><table class="t"><tr><th scope="col">テーマ</th><th scope="col">令和5年度</th><th scope="col">令和6年度</th><th scope="col">令和7年度</th><th scope="col">3年計</th></tr>
 <tr><td>重要事項説明（35条）</td><td data-label="令和5年度">2（問33・42）</td><td data-label="令和6年度">3（問26・37・41）</td><td data-label="令和7年度">3（問27・37・43）</td><td data-label="3年計">8</td></tr>
 <tr><td>37条書面</td><td data-label="令和5年度">2（問26・43）</td><td data-label="令和6年度">3（問35・40・44）</td><td data-label="令和7年度">1（問29）</td><td data-label="3年計">6</td></tr>
 <tr><td>8種制限（クーリング・オフ、手付金等の保全、損害賠償額の予定など）</td><td data-label="令和5年度">2（問35・39）</td><td data-label="令和6年度">2（問30・34）</td><td data-label="令和7年度">2（問32・40）</td><td data-label="3年計">6</td></tr>
@@ -169,7 +180,7 @@
 
   <h2 id="s3">3. 毎年同じ数のテーマと、年で変わるテーマ</h2>
   <p>結論：8種制限・報酬・住宅瑕疵担保履行法は3年とも同数で、35条・37条書面・営業保証金・免許・混合問題は年によって数が動きます。</p>
-  <div class="scroll"><table class="t"><tr><th>分類</th><th>テーマ</th><th>3年の出題数</th></tr>
+  <div class="scroll"><table class="t"><tr><th scope="col">分類</th><th scope="col">テーマ</th><th scope="col">3年の出題数</th></tr>
 <tr><td>毎年同じ数</td><td data-label="テーマ">8種制限</td><td data-label="3年の出題数">2問・2問・2問</td></tr>
 <tr><td>毎年同じ数</td><td data-label="テーマ">報酬</td><td data-label="3年の出題数">1問・1問・1問</td></tr>
 <tr><td>毎年同じ数</td><td data-label="テーマ">住宅瑕疵担保履行法（問45）</td><td data-label="3年の出題数">1問・1問・1問</td></tr>
@@ -186,7 +197,7 @@
   <h2 id="r8">令和8年度の20問を足して、4年80問にすると</h2>
   <p>試験後の追記です。機構が公表した令和8年度の問題冊子と正解番号で、問26〜45の20問を、上の1節と同じ11テーマに分けました（運営者の分類）。令和8年度の分と、令和5〜8年度の4年計は次のとおりです。</p>
 <figure class="fig">
-<div class="scroll"><table class="t" style="min-width:420px"><tr><th>テーマ</th><th>令和8年度</th><th>4年計</th></tr>
+<div class="scroll"><table class="t" style="min-width:420px"><tr><th scope="col">テーマ</th><th scope="col">令和8年度</th><th scope="col">4年計</th></tr>
 <tr><td>重要事項説明（35条）</td><td data-label="令和8年度">3（問34・36・43）</td><td data-label="4年計">11</td></tr>
 <tr><td>37条書面</td><td data-label="令和8年度">2（問38・40）</td><td data-label="4年計">8</td></tr>
 <tr><td>8種制限</td><td data-label="令和8年度">1（問42）</td><td data-label="4年計">7</td></tr>

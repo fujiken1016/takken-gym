@@ -34,6 +34,15 @@
  .src{font-size:14px;color:var(--muted);line-height:1.8}
  .src a{color:var(--brand2)}
  .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ td,th{word-break:normal;text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+ /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
+ .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

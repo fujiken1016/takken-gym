@@ -86,6 +86,17 @@
  .cmp>div b{display:block;color:var(--brand2)}
  .rel ul,ul.src{margin:0;padding:0;list-style:none}
  ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建業法の引っかけ問題6パターン｜数字・主語・期限の入れ替え","description":"宅建業法のひっかけ問題は、条文の1か所だけを入れ替えて作られています。数字・主語（許可権者）・期限・「できる／しなければならない」・例外の消去・似た制度の取り違えという6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。","inLanguage":"ja","datePublished":"2026-08-13T17:33:03+09:00","dateModified":"2026-11-29","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"},"url":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"}</script>
 <script type="application/ld+json">
@@ -163,7 +174,7 @@
   <h3>条文で確認した数字の一覧</h3>
   <div class="scroll">
   <table class="t">
-    <tr><th>場面</th><th>正しい数字</th><th>根拠</th></tr>
+    <tr><th scope="col">場面</th><th scope="col">正しい数字</th><th scope="col">根拠</th></tr>
     <tr><td>免許の有効期間</td><td><strong>5年</strong></td><td>法3条2項</td></tr>
     <tr><td>宅建士証の有効期間</td><td><strong>5年</strong></td><td>法22条の2第3項</td></tr>
     <tr><td>宅建士証の交付前に受ける法定講習</td><td>交付の<strong>申請前6月以内</strong>に行われるもの（試験合格から1年以内の交付申請なら不要）</td><td>法22条の2第2項</td></tr>
@@ -217,7 +228,7 @@
   <h3>主体を取り違えやすい7場面</h3>
   <div class="scroll">
   <table class="t">
-    <tr><th>誰の話か</th><th>正しい相手方・主体</th><th>根拠</th></tr>
+    <tr><th scope="col">誰の話か</th><th scope="col">正しい相手方・主体</th><th scope="col">根拠</th></tr>
     <tr><td>免許</td><td>2以上の都道府県に事務所＝<strong>国土交通大臣</strong>／1の都道府県のみ＝<strong>都道府県知事</strong>。※本店・支店の場所ではなく<strong>事務所の所在の広がり</strong>で決まる</td><td>法3条1項</td></tr>
     <tr><td>免許換え</td><td>新たな免許を受けたときに従前の免許が<strong>効力を失う</strong>（先に廃業届を出すのではない）</td><td>法7条1項</td></tr>
     <tr><td>宅建士の登録</td><td>試験を受けた（合格した）<strong>都道府県の知事</strong>の登録。勤務地の知事ではない</td><td>法18条1項</td></tr>
@@ -235,7 +246,7 @@
   <h3>時期の一覧</h3>
   <div class="scroll">
   <table class="t">
-    <tr><th>場面</th><th>正しい時期</th><th>根拠</th></tr>
+    <tr><th scope="col">場面</th><th scope="col">正しい時期</th><th scope="col">根拠</th></tr>
     <tr><td>35条書面（重要事項説明）</td><td>契約が成立するまでの間</td><td>法35条1項</td></tr>
     <tr><td>37条書面</td><td>契約成立後、遅滞なく</td><td>法37条1項</td></tr>
     <tr><td>広告の開始時期</td><td>工事完了前は、開発許可・建築確認等の処分があった後でなければ広告できない</td><td>法33条</td></tr>
@@ -293,7 +304,7 @@
   <h3>語尾の一覧</h3>
   <div class="scroll">
   <table class="t">
-    <tr><th>場面</th><th>正しい語尾</th><th>根拠</th></tr>
+    <tr><th scope="col">場面</th><th scope="col">正しい語尾</th><th scope="col">根拠</th></tr>
     <tr><td>登録の移転</td><td>申請することが<strong>できる</strong>（義務ではない）。ただし事務禁止処分の期間中は<strong>できない</strong></td><td>法19条の2</td></tr>
     <tr><td>宅建士証の交付申請</td><td>申請することが<strong>できる</strong></td><td>法22条の2第1項</td></tr>
     <tr><td>変更の登録</td><td>申請し<strong>なければならない</strong>（遅滞なく）</td><td>法20条</td></tr>
@@ -340,7 +351,7 @@
   <p>最後は、名前が似ている制度をすり替えるタイプです。ここは「どっちの話か」を一言で言えるかがすべてです。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th>混同されるペア</th><th>切り分け</th></tr>
+    <tr><th scope="col">混同されるペア</th><th scope="col">切り分け</th></tr>
     <tr><td>変更の届出／変更の登録</td><td><strong>届出＝業者</strong>（30日以内・法9条）、<strong>登録＝宅建士個人</strong>（遅滞なく・法20条）</td></tr>
     <tr><td>免許換え／登録の移転</td><td><strong>免許換え＝業者</strong>の事務所の配置が変わったとき（法7条）、<strong>登録の移転＝宅建士</strong>が他県の事務所に従事するとき（法19条の2・任意）</td></tr>
     <tr><td>営業保証金／弁済業務保証金分担金</td><td>供託所に自ら供託するのが<strong>営業保証金</strong>（主たる事務所1000万円・その他500万円）、保証協会に納付するのが<strong>分担金</strong>（60万円・30万円。事務所新設は2週間以内）※法25条2項・64条の9ほか（2026年9月5日確認）</td></tr>
@@ -375,7 +386,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t" style="min-width:640px">
-    <tr><th>問・肢</th><th>入れ替えられていたこと</th><th>パターン</th><th>この記事の対応箇所</th></tr>
+    <tr><th scope="col">問・肢</th><th scope="col">入れ替えられていたこと</th><th scope="col">パターン</th><th scope="col">この記事の対応箇所</th></tr>
     <tr><td>問26・肢3</td><td>建築確認の前でも、確認を申請中と広告に明示すれば貸借の媒介の広告ができる（誤り）</td><td style="white-space:nowrap">⑤例外の付け足し</td><td>3節の広告の開始時期：許可等の前は売買・交換・貸借のどれも広告できず、「申請中と明示」の例外はない（法33条）</td></tr>
     <tr><td>問28・肢イ</td><td>登録に要る実務経験を「5年以上」とした（誤り）</td><td style="white-space:nowrap">①数字</td><td>数字の表（追加した行）：2年以上</td></tr>
     <tr><td>問28・肢エ</td><td>合格から10年以内に登録しないと合格が無効になる（誤り）</td><td style="white-space:nowrap">①数字</td><td>数字の表（追加した行）：登録の期限は条文にない</td></tr>
@@ -428,6 +439,20 @@
   </div>
 
   <h2 id="matome">まとめ</h2>
+  <figure class="fig">
+  <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">パターン</th><th scope="col">出たら疑うサイン</th><th scope="col">この記事の例</th></tr>
+    <tr><td>1 数字</td><td>5年／3か月／30日／2週間／10日／7日／5日</td><td>専任媒介の期間を6月と定めても無効にならず、期間だけが3月に短縮される</td></tr>
+    <tr><td>2 主語</td><td>国土交通大臣／都道府県知事、業者か宅建士か</td><td>宅建士の登録は、勤務先ではなく合格した試験地の知事に対して行う</td></tr>
+    <tr><td>3 時期</td><td>あらかじめ／契約が成立するまでの間／遅滞なく／○日以内</td><td>工事完了前に許可等が未了なら、広告そのものができない（法33条）</td></tr>
+    <tr><td>4 語尾</td><td>「できる」か「しなければならない」か</td><td>登録の移転は「できる」（任意）</td></tr>
+    <tr><td>5 例外</td><td>常に／必ず／一切／いかなる場合も、「〜を除き」</td><td>業者間でもクーリング・オフはできる、は✕（法78条2項）</td></tr>
+    <tr><td>6 似た制度</td><td>名前が似た制度が並ぶとき</td><td>「どっちの話か」を一言で言えるかを確かめる</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：6パターンの見分け方（本文の各パターンの整理）。条文の根拠は各パターンの節に書いています。</p></figcaption>
+  </figure>
   <ul>
     <li>宅建業法のひっかけ肢は、条文の<strong>1か所だけを入れ替えて</strong>作られる。だから「9割正しい」ように見える</li>
     <li>入れ替えられる場所は6つ——数字／主語／時期／語尾（できる・しなければならない）／例外／似た制度</li>
@@ -443,35 +468,37 @@
   </div>
 
   <div class="rel">
-    <a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<strong>令和8年度の申込は終了</strong>）</a>
-    <a href="/blog/takken-dokusen-gyomu">▸ 宅建士にしかできない仕事</a>
-    <a href="/blog/takken-senniin-kazoekata">▸ 専任の宅建士は何人必要？</a>
-    <a href="/blog/takken-koukoku-kisei">▸ 広告のルール3つ</a>
-    <a href="/blog/takken-baikai-keiyaku">▸ 媒介契約の3種類</a>
-    <a href="/blog/takken-baikai-houshu">▸ 仲介手数料の上限</a>
-    <a href="/blog/takken-kashi-rikou">▸ 新築住宅の瑕疵担保と保証金</a>
-    <a href="/blog/takken-37jo-shomen">▸ 37条書面の記載事項</a>
-    <a href="/blog/takken-kinshi-koui">▸ 宅建業者の禁止行為</a>
-    <a href="/blog/takken-benzai-hoshokin">▸ 弁済業務保証金と保証協会</a>
-    <a href="/blog/takken-eigyo-hoshokin-kanpu">▸ 営業保証金の還付と取戻し</a>
-    <a href="/blog/takken-annaijo-todoke">▸ 案内所の届出と専任の宅建士</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
-    <a href="/blog/takken-8shu-seigen">▸ 宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認</a>
-    <a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a>
-    <a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a>
-    <a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a>
-    <a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a>
-    <a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a>
-    <a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a>
-    <a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a>
-    <a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a>
-    <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
-    <a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a>
-    <a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a>
-    <a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン6社比較）</a>
-    <a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a>
-    <a href="/">▸ 宅建GYMで問題を解く（無料）</a>
-    <a href="/blog/takken-gyouhou-shutsudai-3nen">▸ 宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</a>
+  <ul>
+    <li><a href="/chinkan/">▸ 賃貸不動産経営管理士【2026年度】試験日・宅建との併願ガイド（<strong>令和8年度の申込は終了</strong>）</a></li>
+    <li><a href="/blog/takken-dokusen-gyomu">▸ 宅建士にしかできない仕事</a></li>
+    <li><a href="/blog/takken-senniin-kazoekata">▸ 専任の宅建士は何人必要？</a></li>
+    <li><a href="/blog/takken-koukoku-kisei">▸ 広告のルール3つ</a></li>
+    <li><a href="/blog/takken-baikai-keiyaku">▸ 媒介契約の3種類</a></li>
+    <li><a href="/blog/takken-baikai-houshu">▸ 仲介手数料の上限</a></li>
+    <li><a href="/blog/takken-kashi-rikou">▸ 新築住宅の瑕疵担保と保証金</a></li>
+    <li><a href="/blog/takken-37jo-shomen">▸ 37条書面の記載事項</a></li>
+    <li><a href="/blog/takken-kinshi-koui">▸ 宅建業者の禁止行為</a></li>
+    <li><a href="/blog/takken-benzai-hoshokin">▸ 弁済業務保証金と保証協会</a></li>
+    <li><a href="/blog/takken-eigyo-hoshokin-kanpu">▸ 営業保証金の還付と取戻し</a></li>
+    <li><a href="/blog/takken-annaijo-todoke">▸ 案内所の届出と専任の宅建士</a></li>
+    <li><a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a></li>
+    <li><a href="/blog/takken-8shu-seigen">▸ 宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認</a></li>
+    <li><a href="/blog/takken-houreiseigen-suuji">▸ 法令上の制限「数字」総まとめ（開発許可・建蔽率・農地法・国土法）</a></li>
+    <li><a href="/blog/takken-kosu-mondai">▸ 宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方</a></li>
+    <li><a href="/blog/takken-mon46-50">▸ 宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a></li>
+    <li><a href="/blog/takken-chokuzenki-2kagetsu">▸ 宅建 直前期2か月の勉強法（試験日から逆算する週別プラン）</a></li>
+    <li><a href="/blog/takken-shiken-toujitsu">▸ 宅建試験当日の持ち物・腕時計・時間配分・解く順番</a></li>
+    <li><a href="/blog/takken-hokaisei-2026">▸ 宅建の法改正2026（区分所有法・拘禁刑・相続登記）</a></li>
+    <li><a href="/blog/takken-toukei-2026">▸ 宅建の統計問題【2026年度】問48で1点取る数字まとめ</a></li>
+    <li><a href="/blog/takken-dokugaku-benkyohou">▸ 宅建の独学・勉強法（進め方と順番）</a></li>
+    <li><a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a></li>
+    <li><a href="/blog/takken-saichousen">▸ 宅建に落ちた後の再挑戦戦略｜点数別の立て直し方と来年の年間スケジュール</a></li>
+    <li><a href="/blog/takken-goukakugo">▸ 宅建に合格した後の手続き｜登録実務講習・資格登録・宅建士証の流れと費用</a></li>
+    <li><a href="/courses/">▸ 宅建講座の選び方（通信・通学・オンライン6社比較）</a></li>
+    <li><a href="/kaitou-sokuhou/">▸ 宅建 解答速報・自己採点【2026年度】</a></li>
+    <li><a href="/">▸ 宅建GYMで問題を解く（無料）</a></li>
+    <li><a href="/blog/takken-gyouhou-shutsudai-3nen">▸ 宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</a></li>
+  </ul>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-13">2026年8月13日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>

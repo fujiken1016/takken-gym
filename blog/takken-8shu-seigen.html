@@ -75,6 +75,21 @@
  .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:14px;width:26px;height:26px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.9375rem;font-weight:700;display:flex;align-items:center;justify-content:center}
  .nextact{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px;margin:24px 0;font-size:1.0625rem;line-height:1.85}
  .nextact a{font-weight:600;color:var(--brand2);text-decoration:none}
+  p.page-updated{word-break:keep-all}
+ .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+ .stats div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+ .stats b{display:block;font-size:22px;line-height:1.5;color:var(--brand2)}
+ .stats span{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認","description":"宅建業法の8種制限（33条の2・37条の2〜43条）を、e-Gov法令検索の条文本文つきで一覧にしました。適用場面は「業者が自ら売主」かつ「買主が業者でない」とき。","inLanguage":"ja","datePublished":"2026-09-04","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-8shu-seigen"},"url":"https://takken.mainichi-lab.com/blog/takken-8shu-seigen"}</script>
 <script type="application/ld+json">
@@ -126,7 +141,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>場面</th><th>8種制限</th><th>理由（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
+    <tr><th scope="col">場面</th><th scope="col">8種制限</th><th scope="col">理由（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
     <tr><td>業者が自ら売主／買主は業者でない</td><td><b>働く</b></td><td>33条の2・37条の2〜43条の本文どおり</td></tr>
     <tr><td>業者が自ら売主／買主も業者</td><td>働かない</td><td>78条2項</td></tr>
     <tr><td>業者が媒介・代理をしているだけ</td><td>働かない</td><td>各条が「自ら売主となる」場合を対象にしている</td></tr>
@@ -155,7 +170,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>条文</th><th>規制</th><th>覚える要点（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
+    <tr><th scope="col">条文</th><th scope="col">規制</th><th scope="col">覚える要点（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
     <tr><td>33条の2</td><td>自己の所有に属しない物件の売買契約の制限</td><td>取得契約を締結していれば可。ただし<b>停止条件付きは不可</b></td></tr>
     <tr><td>37条の2</td><td>クーリング・オフ（事務所等以外でした買受けの申込みの撤回等）</td><td>告げられた日から起算して<b>8日</b>／書面を<b>発した時</b>に効力</td></tr>
     <tr><td>38条</td><td>損害賠償額の予定等の制限</td><td>予定と違約金の<b>合算で代金の2割</b>まで／超えた部分だけ無効</td></tr>
@@ -168,7 +183,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>条文</th><th>規制</th><th>覚える要点（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
+    <tr><th scope="col">条文</th><th scope="col">規制</th><th scope="col">覚える要点（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
     <tr><td>40条</td><td>担保責任についての特約の制限</td><td>買主に不利な特約は無効。例外は<b>引渡しの日から2年以上</b>の特約</td></tr>
     <tr><td>41条・41条の2</td><td>手付金等の保全措置</td><td>未完成＝<b>5％以下かつ1000万円以下</b>／完成＝<b>1割以下かつ1000万円以下</b>なら不要</td></tr>
     <tr><td>42条</td><td>割賦販売の契約の解除等の制限</td><td><b>30日以上</b>の期間を定めて<b>書面で</b>催告</td></tr>
@@ -197,6 +212,19 @@
   <p>ただし書の1号は「取得する契約（予約を含み、その効力の発生が条件に係るものを除く）を締結しているとき」です。この括弧書きが出題のポイントで、停止条件付きの取得契約しか結んでいない場合は例外に当たりません。予約は含まれるのに停止条件付きは除かれる、という非対称をそのまま覚えるところです。</p>
   <p>2号は、41条1項に規定する売買（工事完了前の物件の売買）で保全措置が講じられているときです。なお、他人物売買でも買主が宅建業者であれば78条2項でそもそも制限が外れます。</p>
 
+  <figure class="fig">
+  <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">場合</th><th scope="col">他人物売買</th><th scope="col">根拠</th></tr>
+    <tr><td>原則</td><td>自ら売主となる売買契約（予約を含む）を締結してはならない</td><td>33条の2本文</td></tr>
+    <tr><td>例外1：取得する契約を結んでいる</td><td>結べる。ただし停止条件付きの取得契約は含まれない（予約は含まれる）</td><td>33条の2第1号</td></tr>
+    <tr><td>例外2：工事完了前の物件で保全措置済み</td><td>結べる</td><td>33条の2第2号（41条1項の売買）</td></tr>
+    <tr><td>買主が宅建業者</td><td>そもそも制限が外れる</td><td>78条2項</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：33条の2（他人物売買の制限）の原則と例外。出典＝e-Gov法令検索（2026年4月1日時点の本則）。</p></figcaption>
+  </figure>
+
   <h2 id="s4">4. クーリング・オフ①：どこで申し込んだかで決まる（37条の2）</h2>
   <p>8種制限の中で最も分量があり、条件が多い規制です。まず「場所」から順に条文を見ます。</p>
   <blockquote class="jo" data-law="takken" data-art="37_2"><span class="jo-l">宅地建物取引業法37条の2第1項</span><span class="jo-t">宅地建物取引業者が自ら売主となる宅地又は建物の売買契約について、当該宅地建物取引業者の事務所その他国土交通省令・内閣府令で定める場所（以下この条において「事務所等」という。）以外の場所において、当該宅地又は建物の買受けの申込みをした者又は売買契約を締結した買主（事務所等において買受けの申込みをし、事務所等以外の場所において売買契約を締結した買主を除く。）は、次に掲げる場合を除き、書面により、当該買受けの申込みの撤回又は当該売買契約の解除…を行うことができる。この場合において、宅地建物取引業者は、申込みの撤回等に伴う損害賠償又は違約金の支払を請求することができない。</span></blockquote>
@@ -204,6 +232,19 @@
   <p>その「事務所等」の中身は施行規則16条の5にあります。専任の宅建士を置くべき案内所などのほか、次の場所が入っています。</p>
   <blockquote class="jo" data-law="kisoku" data-art="16_5"><span class="jo-l">宅地建物取引業法施行規則16条の5第2号</span><span class="jo-t">当該宅地建物取引業者の相手方がその自宅又は勤務する場所において宅地又は建物の売買契約に関する説明を受ける旨を申し出た場合にあつては、その相手方の自宅又は勤務する場所</span></blockquote>
   <p>ここは条件の向きに注意が要ります。買主の自宅や勤務先が「事務所等」になるのは、買主のほうから説明を受ける旨を申し出た場合です。業者が申出なしに訪ねてきた自宅で申込みをしたのであれば、その場所は事務所等に当たらないため、撤回等ができる側に振れます。</p>
+  <figure class="fig">
+  <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">申込みの場所</th><th scope="col">事務所等に当たるか</th><th scope="col">撤回等</th></tr>
+    <tr><td>事務所等以外</td><td>当たらない</td><td>できる側（出発点）</td></tr>
+    <tr><td>事務所等で申込み、事務所等以外で契約</td><td>申込みの場所は事務所等</td><td>括弧書きで除かれる</td></tr>
+    <tr><td>買主が自宅・勤務先での説明を申し出た</td><td>その場所は事務所等に当たる（施行規則16条の5第2号）</td><td>事務所等での申込みとして扱う</td></tr>
+    <tr><td>業者が申出なしに訪ねた買主の自宅</td><td>当たらない</td><td>できる側</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：クーリング・オフの「場所」の見分け方。基準は契約を結んだ場所ではなく、申込みをした場所です。出典＝e-Gov法令検索（2026年4月1日時点の本則）。</p></figcaption>
+  </figure>
+
   <h2 id="s5">5. クーリング・オフ②：8日の起算と効力の発生（37条の2）</h2>
   <h3>8日を数え始める条件</h3>
   <blockquote class="jo" data-law="takken" data-art="37_2"><span class="jo-l">同項1号</span><span class="jo-t">買受けの申込みをした者又は買主（以下この条において「申込者等」という。）が、国土交通省令・内閣府令の定めるところにより、申込みの撤回等を行うことができる旨及びその申込みの撤回等を行う場合の方法について告げられた場合において、その告げられた日から起算して八日を経過したとき。</span></blockquote>
@@ -217,7 +258,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>状況</th><th>撤回等ができるか</th><th>根拠（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
+    <tr><th scope="col">状況</th><th scope="col">撤回等ができるか</th><th scope="col">根拠（出典＝e-Gov法令検索・2026年4月1日時点）</th></tr>
     <tr><td>買主が申し出た自宅で申込み</td><td>できない</td><td>規則16条の5第2号（事務所等に当たる）</td></tr>
     <tr><td>業者側から訪ねてきた自宅で申込み</td><td>できる</td><td>同号の申出がない</td></tr>
     <tr><td>喫茶店で申込み、後日ホテルで契約</td><td>できる</td><td>申込みの場所が事務所等以外</td></tr>
@@ -259,7 +300,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>比べる点</th><th>38条（損害賠償の予定等）</th><th>39条（手付の額）</th></tr>
+    <tr><th scope="col">比べる点</th><th scope="col">38条（損害賠償の予定等）</th><th scope="col">39条（手付の額）</th></tr>
     <tr><td>2割がかかる対象</td><td>予定額と違約金を合算した額</td><td>受領する手付の額</td></tr>
     <tr><td>超えたときの扱い</td><td>超えた部分だけが無効（2項）</td><td>超える額を受領できない（1項）</td></tr>
     <tr><td>定めが無いとき</td><td>38条は何も定めていない</td><td>手付を受領すれば2項が働く</td></tr>
@@ -275,6 +316,19 @@
   <p>原則は「民法566条に規定するものより買主に不利となる特約をしてはならない」で、例外が<b>「その目的物の引渡しの日から2年以上となる特約をする場合」</b>です。起算点は<b>引渡しの日</b>で、契約の日ではありません。「契約締結の日から2年」は起算点がずれるので、この例外に乗りません。</p>
   <p>また2項により、反する特約は<b>無効</b>です。無効になった結果、民法の原則（不適合を知った時から1年以内の通知）に戻ります。「特約が無効なら責任を負わない」ではありません。</p>
 
+  <figure class="fig">
+  <div class="scroll">
+  <table class="t">
+    <tr><th scope="col">項目</th><th scope="col">内容</th></tr>
+    <tr><td>原則</td><td>民法566条に規定するものより買主に不利となる特約はしてはならない</td></tr>
+    <tr><td>例外</td><td>目的物の引渡しの日から2年以上となる特約は結べる</td></tr>
+    <tr><td>起算点</td><td>引渡しの日（契約の日ではない）</td></tr>
+    <tr><td>反する特約</td><td>無効。民法の原則（不適合を知った時から1年以内の通知）に戻る</td></tr>
+  </table>
+  </div>
+  <figcaption><p>表：40条（契約不適合責任の特約の制限）の読み順。出典＝e-Gov法令検索（2026年4月1日時点の本則）。</p></figcaption>
+  </figure>
+
   <h2 id="s9">9. 手付金等の保全措置（41条・41条の2）</h2>
   <p>ここは「未完成物件か、完成物件か」で条文が分かれ、免除される額も変わります。まず、保全が要らなくなる場合の条文を並べます。</p>
   <blockquote class="jo" data-law="takken" data-art="41"><span class="jo-l">宅地建物取引業法41条1項ただし書</span><span class="jo-t">ただし、当該宅地若しくは建物について買主への所有権移転の登記がされたとき、買主が所有権の登記をしたとき、又は当該宅地建物取引業者が受領しようとする手付金等の額（既に受領した手付金等があるときは、その額を加えた額）が代金の額の百分の五以下であり、かつ、宅地建物取引業者の取引の実情及びその取引の相手方の利益の保護を考慮して政令で定める額以下であるときは、この限りでない。</span></blockquote>
@@ -284,7 +338,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>区分</th><th>保全措置が不要になる額（出典＝e-Gov法令検索・2026年4月1日時点）</th><th>取れる措置</th></tr>
+    <tr><th scope="col">区分</th><th scope="col">保全措置が不要になる額（出典＝e-Gov法令検索・2026年4月1日時点）</th><th scope="col">取れる措置</th></tr>
     <tr><td>工事完了前（未完成）</td><td>代金の<b>5％以下</b>かつ<b>1000万円以下</b></td><td>保証委託契約／保証保険契約</td></tr>
     <tr><td>工事完了後（完成）</td><td>代金の<b>10％以下</b>かつ<b>1000万円以下</b></td><td>上の2つ＋指定保管機関への保管（手付金等寄託契約と質権設定契約）</td></tr>
   </table>
@@ -302,6 +356,14 @@
   <blockquote class="jo" data-law="takken" data-art="43"><span class="jo-l">宅地建物取引業法43条1項</span><span class="jo-t">宅地建物取引業者は、みずから売主として宅地又は建物の割賦販売を行なつた場合には、当該割賦販売に係る宅地又は建物を買主に引き渡すまで（当該宅地又は建物を引き渡すまでに代金の額の十分の三をこえる額の金銭の支払を受けていない場合にあつては、代金の額の十分の三をこえる額の金銭の支払を受けるまで）に、登記その他引渡し以外の売主の義務を履行しなければならない。</span></blockquote>
   <blockquote class="jo" data-law="takken" data-art="43"><span class="jo-l">同条2項</span><span class="jo-t">宅地建物取引業者は、みずから売主として宅地又は建物の割賦販売を行なつた場合において、当該割賦販売に係る宅地又は建物を買主に引き渡し、かつ、代金の額の十分の三をこえる額の金銭の支払を受けた後は、担保の目的で当該宅地又は建物を譲り受けてはならない。</span></blockquote>
   <p>ここでの数字は<b>代金の3割</b>です。引渡しまでに3割を超える支払を受けていない場合は、3割を超える支払を受けるまでに登記その他の義務を履行すればよい、という作りになっています。2項は、引渡し後に3割超を受領した後の担保目的での譲受けを禁止しています。</p>
+
+  <figure class="fig">
+  <div class="stats">
+    <div><b>30日以上</b><span>42条：書面で催告する相当の期間</span></div>
+    <div><b>代金の3割</b><span>43条：登記などの義務を果たす期限と、担保目的の譲受禁止の分かれ目</span></div>
+  </div>
+  <figcaption><p>図：割賦販売の2条文で覚える数字は2つだけです。出典＝e-Gov法令検索（2026年4月1日時点の本則）。</p></figcaption>
+  </figure>
 
   <h2 id="s11">11. 直前期の確認（○×）</h2>
   <p>答えは自分で判断してから開いてください。開くまで表示は変わりません。</p>

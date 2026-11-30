@@ -86,6 +86,17 @@
  .cmp>div b{display:block;color:var(--brand2)}
  .rel ul,ul.src{margin:0;padding:0;list-style:none}
  ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -127,7 +138,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>時刻</th><th>一般申込者</th><th>登録講習修了者（5問免除）</th></tr>
+    <tr><th scope="col">時刻</th><th scope="col">一般申込者</th><th scope="col">登録講習修了者（5問免除）</th></tr>
     <tr><td class="hl">入室</td><td class="hl">12時30分までに入室</td><td>12時40分までに入室</td></tr>
     <tr><td>説明</td><td colspan="2">入室刻限後すぐに、受験上の注意事項等の説明</td></tr>
     <tr><td class="hl">試験時間</td><td class="hl">13時00分〜15時00分（2時間）</td><td>13時10分〜15時00分（1時間50分）</td></tr>
@@ -169,7 +180,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>区分</th><th>該当する物</th><th>扱い</th></tr>
+    <tr><th scope="col">区分</th><th scope="col">該当する物</th><th scope="col">扱い</th></tr>
     <tr><td class="hl">使用厳禁</td><td>スマートフォン・携帯電話・スマートウォッチ・タブレット・イヤホン・スマートグラス・ヘルスウォッチ・活動量計などの無線通信機器類、画面の時計表示が消える物</td><td>アラームを解除して<b>電源を切り</b>、配付された封筒に入れて<b>のり付け</b>し所定の場所へ。所持が判明すると<b>不正行為</b>とみなされます</td></tr>
     <tr><td>不可</td><td>置時計、タイマー（試験用・調理用など）、ストップウォッチ</td><td>動作音がする物があるため一律不可</td></tr>
     <tr><td class="hl">可</td><td>上記以外の時計</td><td>動作音のないものに限る。アラームは解除。電波時計は可</td></tr>
@@ -216,7 +227,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>問番号</th><th>分野</th><th>問数</th></tr>
+    <tr><th scope="col">問番号</th><th scope="col">分野</th><th scope="col">問数</th></tr>
     <tr><td class="num">問1〜14</td><td>権利関係（民法・借地借家法・区分所有法・不動産登記法）</td><td class="num">14問</td></tr>
     <tr><td class="num">問15〜22</td><td>法令上の制限</td><td class="num">8問</td></tr>
     <tr><td class="num">問23〜25</td><td>税・価格の評定</td><td class="num">3問</td></tr>
@@ -230,7 +241,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>順</th><th>解く範囲</th><th>目安時間</th><th>ねらい</th></tr>
+    <tr><th scope="col">順</th><th scope="col">解く範囲</th><th scope="col">目安時間</th><th scope="col">ねらい</th></tr>
     <tr><td class="num">1</td><td>問46〜50（免除科目）</td><td class="num">5分</td><td>知識問題中心で即答できる。ここで手を温める</td></tr>
     <tr><td class="num hl">2</td><td class="hl">問26〜45（宅建業法）</td><td class="num hl">35分</td><td>最大の得点源。頭が一番クリアなうちに終わらせる</td></tr>
     <tr><td class="num">3</td><td>問15〜25（法令上の制限・税）</td><td class="num">20分</td><td>数字の暗記勝負。知らなければ即座に飛ばす</td></tr>

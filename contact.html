@@ -15,12 +15,26 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/legal.css">
 <style>
- label{display:block;font-weight:800;font-size:13.5px;margin:16px 0 6px;color:var(--muted)}
+ label{display:block;font-weight:700;font-size:13.5px;margin:16px 0 6px;color:var(--muted)}
  input,textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;font-size:16px;
   background:var(--surface);color:var(--ink);font-family:inherit}
  textarea{min-height:140px;resize:vertical}
  button{margin-top:18px;width:100%;border:none;cursor:pointer;font-family:inherit}
  .note{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.8}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない／日付は日付のまとまりで折る／余白と太さの是正 */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li{word-break:auto-phrase;text-wrap-style:pretty}
+ p.page-updated{word-break:keep-all}
+ h2:first-of-type{margin-top:30px}
+ /* J919 K83：入力ミスに気づける（シェイク＋文言）／送信結果が分かる（トースト）。動きは prefers-reduced-motion なら無し */
+ .ferr{margin:8px 0 0;font-size:15px;line-height:1.7;font-weight:700;color:#b3203c}
+ .ferr[hidden]{display:none}
+ textarea.invalid{border-color:#b3203c;border-width:2px}
+ @keyframes fshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+ @media(prefers-reduced-motion:no-preference){textarea.invalid.shake{animation:fshake .4s ease-in-out 1}.toast{transition:opacity .25s,transform .25s}}
+ .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,12px);width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:14px 20px;border-radius:12px;font-size:15px;line-height:1.7;font-weight:600;text-align:left;opacity:0;pointer-events:none;z-index:50}
+ .toast.show{opacity:1;transform:translate(-50%,0)}
+ @media(prefers-color-scheme:dark){.ferr{color:#ff8fa3}textarea.invalid{border-color:#ff8fa3}}
 </style>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
@@ -44,19 +58,20 @@
   <h2>メールでのお問い合わせ</h2>
   <div class="card">
     <p style="margin:0">下記アドレス宛に直接メールをお送りください。</p>
-    <p style="margin:8px 0 0"><span class="addr-plain" translate="no" style="display:inline-block;-webkit-user-select:all;user-select:all;font-weight:800;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><span>contact</span><span>&#64;</span><span>mainichi-lab.com</span></span></p>
+    <p style="margin:8px 0 0"><span class="addr-plain" translate="no" style="display:inline-block;-webkit-user-select:all;user-select:all;font-weight:700;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><span>contact</span><span>&#64;</span><span>mainichi-lab.com</span></span></p>
     <p style="margin:6px 0 0;font-size:14px"><a href="mailto:contact@mainichi-lab.com?subject=%E3%80%90%E5%AE%85%E5%BB%BAGYM%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールソフトで開く</a>（開かない場合は、上のアドレスをコピーしてお使いください）</p>
   </div>
 
   <h2>フォームから送信</h2>
   <p class="note">下のフォームに入力して送信すると、お使いのメールソフトが起動し、上記アドレス宛のメールが作成されます（サーバーへは送信されません）。</p>
-  <form id="f" onsubmit="return sendMail(event)">
+  <form id="f" onsubmit="return sendMail(event)" novalidate>
     <label for="name">お名前・ニックネーム（任意）</label>
     <input id="name" type="text" autocomplete="name">
     <label for="from">返信先メールアドレス（任意）</label>
     <input id="from" type="email" autocomplete="email" inputmode="email">
     <label for="body">お問い合わせ内容 <span style="color:#d02a48">*</span></label>
-    <textarea id="body" required></textarea>
+    <textarea id="body" required aria-describedby="bodyErr"></textarea>
+    <p class="ferr" id="bodyErr" role="alert" hidden>お問い合わせ内容が空です。ご用件を入力してから、もう一度押してください。</p>
     <button class="btn" type="submit" style="text-align:center">メールを作成する</button>
   </form>
   <p class="note">※ 送信いただいた内容は、お問い合わせへの対応のみに使用します。個人情報の取り扱いについては<a href="/privacy">プライバシーポリシー</a>をご確認ください。<br>※ 返信が必要な場合は、返信先メールアドレスのご記入をお願いします。内容によっては返信までお時間をいただく場合があります。</p>
@@ -89,13 +104,28 @@
     <div style="margin-top:10px">© 2026 宅建GYM</div>
   </div>
 </main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
+var toastTimer=null;
+function toast(msg){
+  var t=document.getElementById('toast');
+  if(toastTimer)clearTimeout(toastTimer);
+  t.textContent=msg;t.classList.add('show');
+  toastTimer=setTimeout(function(){t.classList.remove('show');toastTimer=null;},6000);
+}
 function sendMail(e){
   e.preventDefault();
   var name=document.getElementById('name').value.trim();
   var from=document.getElementById('from').value.trim();
   var body=document.getElementById('body').value.trim();
-  if(!body){return false;}
+  var ta=document.getElementById('body'),er=document.getElementById('bodyErr');
+  if(!body){
+    er.hidden=false;ta.classList.add('invalid');
+    ta.classList.remove('shake');void ta.offsetWidth;ta.classList.add('shake');
+    ta.focus();
+    return false;
+  }
+  er.hidden=true;ta.classList.remove('invalid','shake');
   var lines=[body,'','---'];
   if(name)lines.push('お名前: '+name);
   if(from)lines.push('返信先: '+from);
@@ -104,6 +134,7 @@ function sendMail(e){
     +'?subject='+encodeURIComponent('【宅建GYM】お問い合わせ')
     +'&body='+encodeURIComponent(lines.join('\n'));
   window.location.href=url;
+  toast('メールソフトを開いています。開かないときは、上のアドレスをコピーしてお使いください。');
   return false;
 }
 </script>

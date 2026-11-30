@@ -34,6 +34,17 @@
  .src{font-size:14px;color:var(--muted);line-height:1.8}
  .src a{color:var(--brand2)}
  .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版・余白（K11）：文節で折る／最初の h2 の上余白／段落間隔を本文の1em以上に */
+ article h2:first-of-type{margin-top:34px}
+ article p{margin:16px 0}
+ .top h1,article :is(h1,h2,h3){word-break:auto-phrase;text-wrap-style:balance}
+ .top .sub{word-break:auto-phrase;text-wrap-style:pretty}
+ article :is(p,li,figcaption){word-break:auto-phrase;text-wrap-style:pretty}
+ table.t :is(td,th){word-break:auto-phrase;text-wrap-style:balance}
+ table.t th,table.t td:first-child{white-space:nowrap}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2〜3字）ので最小幅を確保して横に流す。右端・左端に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:560px}.scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -60,7 +71,7 @@
   <h2>0. 前提として確認しておく試験の形式</h2>
   <div class="scroll">
   <table class="t">
-    <tr><th>項目</th><th>令和8年度（2026年度）</th></tr>
+    <tr><th scope="col">項目</th><th scope="col">令和8年度（2026年度）</th></tr>
     <tr><td>試験日時</td><td>令和8年11月15日（日）13:00〜15:00（120分間）</td></tr>
     <tr><td>出題形式</td><td>四肢択一・50問（賃貸不動産経営管理士講習の修了者は45問）</td></tr>
     <tr><td>法令の基準日</td><td>令和8年4月1日現在で施行されている規定。統計データも同日時点の公表分</td></tr>
@@ -73,7 +84,7 @@
   <h2>1. 6分野の全体像</h2>
   <div class="scroll">
   <table class="t">
-    <tr><th>公式の区分</th><th>中身</th><th>宅建受験者の負担</th></tr>
+    <tr><th scope="col">公式の区分</th><th scope="col">中身</th><th scope="col">宅建受験者の負担</th></tr>
     <tr><td><b>イ</b> 管理受託契約</td><td>賃貸住宅管理業法13条・14条の書面、契約の性質、委託者との関係</td><td>新規（型の感覚だけ流用可）</td></tr>
     <tr><td><b>ロ</b> 維持保全</td><td>建物の構造、給排水・電気・ガス・換気・消防用設備、計画修繕、原状回復</td><td>下地あり／量は多い</td></tr>
     <tr><td><b>ハ</b> 金銭の管理</td><td>家賃・敷金・共益費の収納と分別管理（16条）、滞納対応、会計の基礎</td><td>ほぼ新規</td></tr>
@@ -90,7 +101,7 @@
   <p>賃管士における宅建業法にあたるのがここです。<b>賃貸住宅の管理業務等の適正化に関する法律</b>（令和2年法律第60号）の骨格を、条文の順に押さえます。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th>条</th><th>見出し</th><th>覚えどころ</th></tr>
+    <tr><th scope="col">条</th><th scope="col">見出し</th><th scope="col">覚えどころ</th></tr>
     <tr><td>2条</td><td>定義</td><td>「賃貸住宅」「賃貸住宅管理業」「特定賃貸借契約」「特定転貸事業者」。管理業＝<b>維持保全</b>を行う業務＋（それと併せて行う）<b>金銭の管理</b></td></tr>
     <tr><td>3条</td><td>登録</td><td>国土交通大臣の登録。国土交通省令で定める規模未満は不要。<b>5年ごとの更新</b>。更新申請中に期間が満了しても従前の登録は効力を持つ</td></tr>
     <tr><td>10条・11条</td><td>業務処理の原則／名義貸しの禁止</td><td>宅建業法と同じ構造</td></tr>

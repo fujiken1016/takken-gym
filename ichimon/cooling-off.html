@@ -95,6 +95,16 @@
  h2:first-of-type{margin-top:24px}
  .foot{font-size:0.9375rem;line-height:1.85}
  .foot a{min-height:48px;display:inline-flex;align-items:center;padding:0 8px}
+  p.page-updated{word-break:keep-all}
+ /* J919 K83：不正解の選択肢を一度だけ揺らして気づかせる（0.4秒・動きを減らす設定では無し） */
+ @keyframes tshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+ @media(prefers-reduced-motion:no-preference){.tbtns button.bad{animation:tshake .4s ease-in-out 1}}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ td,th{word-break:normal;text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

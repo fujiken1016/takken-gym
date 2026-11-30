@@ -77,6 +77,17 @@
  .rel li{margin:0;padding:0}
  .rel h2{margin:0 0 8px}
  .rel a{display:block;padding:9px 0;box-sizing:border-box}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -121,7 +132,7 @@
   <p>令和8年度の合格基準点は<strong>50問中33点</strong>（登録講習修了者は45問中28点）で、令和7年度と同じでした。自己採点が32点なら「あと1点」です。問27は選択肢2・3の両方が正解になったので、<a href="/kaitou-sokuhou/#saiten">公式の正解番号で採点し直せます</a>（<a href="/goukaku-happyou/">合格発表のページ</a>）。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th>区分</th><th>問番号</th><th>出題数</th><th>合格者の目安</th></tr>
+    <tr><th scope="col">区分</th><th scope="col">問番号</th><th scope="col">出題数</th><th scope="col">合格者の目安</th></tr>
     <tr><td>権利関係（民法等）</td><td>問1〜14</td><td>14問</td><td>7〜9問</td></tr>
     <tr><td>法令上の制限</td><td>問15〜22</td><td>8問</td><td>5〜6問</td></tr>
     <tr><td>税・その他</td><td>問23〜25</td><td>3問</td><td>2問</td></tr>
@@ -152,7 +163,7 @@
   <p>ここがこの記事の本題です。同じ「不合格」でも、必要なことは3つに分かれます。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th></th><th>A：あと1〜3点</th><th>B：あと5〜10点</th><th>C：それ以上（25点以下）</th></tr>
+    <tr><th scope="col"></th><th scope="col">A：あと1〜3点</th><th scope="col">B：あと5〜10点</th><th scope="col">C：それ以上（25点以下）</th></tr>
     <tr><td>状態の見立て</td><td>知識はほぼ足りている。<strong>取りこぼし</strong>で落ちた</td><td>穴のある科目が1〜2つある。<strong>範囲の抜け</strong></td><td>1周目が終わっていない。<strong>学習量そのものが不足</strong></td></tr>
     <tr><td>最優先でやること</td><td>失点の<strong>原因分類</strong>（次章）。特に個数問題・ひっかけ肢の取りこぼしを潰す</td><td>失点が集中した科目を<strong>1科目だけ</strong>作り直す。全科目を薄く回さない</td><td>教材を絞り、<strong>宅建業法から</strong>順に土台を作り直す</td></tr>
     <tr><td>やらなくていいこと</td><td>テキストの買い替え。全範囲の再学習</td><td>権利関係の深追い（費用対効果が最も悪い）</td><td>過去問12年分などの大量周回（先に理解が要る）</td></tr>
@@ -192,7 +203,7 @@
   <p>失点は、原因によって対処法がまったく違います。答案を見ながら、間違えた問題を次の4つに振り分けてください。ここを飛ばして「勉強時間を増やす」に行くと、また同じところで落ちます。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th>種類</th><th>見分け方</th><th>対処</th></tr>
+    <tr><th scope="col">種類</th><th scope="col">見分け方</th><th scope="col">対処</th></tr>
     <tr><td><strong>①知識がない</strong></td><td>解説を読んで「初めて見た」と思う</td><td>純粋な学習不足。該当分野をテキストに戻って埋める</td></tr>
     <tr><td><strong>②知識はあったのに落とした</strong></td><td>解説を読んで「知ってたのに」と思う</td><td><strong>いちばん改善効率が高い</strong>。個数問題・ひっかけ肢の処理を訓練する</td></tr>
     <tr><td><strong>③時間切れ</strong></td><td>後半の問題で解答が雑、または空欄があった</td><td>解く順番と時間配分の設計。知識の問題ではない</td></tr>
@@ -323,7 +334,7 @@
   <p>宅建は毎年ほぼ同じ暦で動きます。試験は原則として<strong>10月の第3日曜</strong>、合格発表は<strong>11月下旬</strong>。令和8年度は試験が2026年10月18日（日）、合格発表が2026年11月25日（水）でした。この形を前提に、11月スタートで逆算します。</p>
   <div class="scroll">
   <table class="t">
-    <tr><th>時期</th><th>やること</th><th>Aゾーン（あと1〜3点）</th><th>Cゾーン（大きく足りない）</th></tr>
+    <tr><th scope="col">時期</th><th scope="col">やること</th><th scope="col">Aゾーン（あと1〜3点）</th><th scope="col">Cゾーン（大きく足りない）</th></tr>
     <tr><td>11〜12月</td><td>失点の分解と方針決定。教材・講座の情報収集</td><td>休んでよい。分析だけ</td><td><strong>ここから開始</strong>。宅建業法から土台作り</td></tr>
     <tr><td>1〜3月</td><td>学習の再開。基礎の再構築</td><td>2〜3月に再開。②の潰し込み中心</td><td>権利関係と法令上の制限を1周</td></tr>
     <tr><td>4〜6月</td><td>過去問中心に切り替え。6月上旬に官報公告</td><td>過去問を年度別で回す</td><td>科目別過去問を2周</td></tr>

@@ -85,6 +85,17 @@
  ul.src{margin:0;padding:0;list-style:none}
  ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
  .stats span{word-break:auto-phrase}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -138,7 +149,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>改正</th><th>施行日</th><th>令和8年度試験</th></tr>
+    <tr><th scope="col">改正</th><th scope="col">施行日</th><th scope="col">令和8年度試験</th></tr>
     <tr><td>書面の電子交付・押印廃止</td><td class="num">2022年5月18日</td><td class="hl">対象</td></tr>
     <tr><td>相続登記の申請義務化</td><td class="num">2024年4月1日</td><td class="hl">対象</td></tr>
     <tr><td>レインズの受付状況の登録</td><td class="num">2025年1月1日</td><td class="hl">対象</td></tr>
@@ -156,7 +167,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t" style="min-width:560px">
-    <tr><th>肢</th><th>記述の要点</th><th style="white-space:nowrap">正誤</th><th>この記事の整理との突き合わせ</th></tr>
+    <tr><th scope="col">肢</th><th scope="col">記述の要点</th><th style="white-space:nowrap">正誤</th><th scope="col">この記事の整理との突き合わせ</th></tr>
     <tr><td>1</td><td>集会の招集は1週間前まで。通知期間は規約で<b>伸長又は短縮</b>が可能</td><td style="white-space:nowrap">誤り</td><td>35条1項：伸長はできるが短縮はできない（「①の周辺」の招集通知）</td></tr>
     <tr><td>2</td><td>共用部分の変更は、出席しない人を含む<b>全員</b>の各4分の3以上で決する</td><td style="white-space:nowrap">誤り</td><td>17条1項：母数は出席者で、定足数あり（1-3の表）</td></tr>
     <tr><td>3</td><td>建替え決議など処分を伴う決議でも、<b>集会に出席しない無関心な人</b>を母数から除外できる</td><td style="white-space:nowrap">誤り</td><td>62条1項：建替え決議は全体基準のまま（1-1の表）</td></tr>
@@ -194,7 +205,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>項目</th><th>改正前</th><th>改正後（39条1項）</th></tr>
+    <tr><th scope="col">項目</th><th scope="col">改正前</th><th scope="col">改正後（39条1項）</th></tr>
     <tr><td>多数決の母数</td><td>区分所有者の全員</td><td class="hl">出席した区分所有者</td></tr>
     <tr><td>欠席者の扱い</td><td>母数に入る（反対と同じ重み）</td><td class="hl">母数に入らない</td></tr>
     <tr><td>書面・代理人での行使</td><td>—</td><td class="hl">出席者に算入（39条2項）</td></tr>
@@ -223,7 +234,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>決議</th><th>必要な割合</th><th>母数</th></tr>
+    <tr><th scope="col">決議</th><th scope="col">必要な割合</th><th scope="col">母数</th></tr>
     <tr><td>普通決議（39条1項）</td><td class="num">過半数</td><td class="hl">出席者</td></tr>
     <tr><td>共用部分の変更（17条1項）</td><td class="num">4分の3</td><td class="hl">出席者（定足数あり）</td></tr>
     <tr><td>同・瑕疵の除去／バリアフリー（17条5項）</td><td class="num">3分の2</td><td class="hl">出席者</td></tr>
@@ -240,7 +251,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>号</th><th>事由（要旨）</th></tr>
+    <tr><th scope="col">号</th><th scope="col">事由（要旨）</th></tr>
     <tr><td class="num">一</td><td>地震に対する安全性の基準に適合していない（耐震性の不足）</td></tr>
     <tr><td class="num">二</td><td>火災に対する安全性の基準に適合していない</td></tr>
     <tr><td class="num">三</td><td>外壁・外装材等が剝離、落下することにより周辺に危害を生ずるおそれ</td></tr>
@@ -312,7 +323,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>論点</th><th>内容</th></tr>
+    <tr><th scope="col">論点</th><th scope="col">内容</th></tr>
     <tr><td class="hl">施行日</td><td>令和6年（2024年）4月1日</td></tr>
     <tr><td class="hl">申請期限</td><td>不動産を相続で取得したことを<b>知った日から3年以内</b></td></tr>
     <tr><td class="hl">制裁</td><td>正当な理由なく怠ると<b>10万円以下</b>の過料（裁判所が決定。出典＝法務省民事局）</td></tr>
@@ -347,7 +358,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>項目</th><th>いま</th><th>条文</th></tr>
+    <tr><th scope="col">項目</th><th scope="col">いま</th><th scope="col">条文</th></tr>
     <tr><td>宅建士の押印</td><td>廃止された</td><td>35条・37条</td></tr>
     <tr><td>宅建士の記名</td><td class="hl">残っている</td><td>35条5項</td></tr>
     <tr><td>電子提供に相手方の承諾</td><td class="hl">必要</td><td>35条8項・9項ほか</td></tr>

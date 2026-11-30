@@ -131,6 +131,13 @@
  .zones .z .pt{font-size:1.0625rem;font-weight:600;color:var(--brand2);flex:0 0 6.5em;line-height:1.85}
  .zones .z .dc{font-size:1.0625rem;color:var(--ink);line-height:1.85}
  .zones .z.mid{border-color:var(--brand);background:rgba(139,63,240,.06)}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ td,th{word-break:normal;text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の BreadcrumbList / WebPage のみ。可視のFAQ本文(#faq)は読者向けに残す。 -->
 <script type="application/ld+json">

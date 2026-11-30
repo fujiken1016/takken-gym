@@ -77,6 +77,17 @@
  .page-updated{font-size:0.9375rem;line-height:1.85;color:var(--muted);text-align:center;margin:24px 0 8px}
  .foot{font-size:0.9375rem}
  .foot a{min-height:48px;display:inline-flex;align-items:center;padding:0 8px}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -120,7 +131,7 @@
   <figure class="fig">
     <div class="scroll">
     <table class="t">
-      <tr><th>あなたの状況</th><th>1日の目安</th><th>方針</th></tr>
+      <tr><th scope="col">あなたの状況</th><th scope="col">1日の目安</th><th scope="col">方針</th></tr>
       <tr><td class="hl">これから始める</td><td class="num">3〜4時間</td><td>テキスト通読は捨てる。宅建業法の過去問から始めて、解説を読む＝インプットにする</td></tr>
       <tr><td>一通り終わったが点が伸びない</td><td class="num">2〜3時間</td><td>過去問の2周目以降。間違えた問題だけを反復し、正解した問題は捨てる</td></tr>
       <tr><td>模試で30点前後</td><td class="num">2時間</td><td>宅建業法と法令上の制限の取りこぼしを潰す。権利関係は新規学習しない</td></tr>
@@ -164,7 +175,7 @@
   <figure class="fig">
     <div class="scroll">
     <table class="t">
-      <tr><th>分野</th><th>出題数</th><th>目標</th><th>直前期の扱い</th></tr>
+      <tr><th scope="col">分野</th><th scope="col">出題数</th><th scope="col">目標</th><th scope="col">直前期の扱い</th></tr>
       <tr><td class="hl">宅建業法</td><td class="num">20問</td><td class="num hl">18点</td><td>最優先。ここが崩れると他で取り返せない</td></tr>
       <tr><td>法令上の制限</td><td class="num">8問</td><td class="num">6点</td><td>数字の暗記だけで伸びる。費用対効果が高い</td></tr>
       <tr><td>権利関係</td><td class="num">14問</td><td class="num">7点</td><td>頻出テーマのみ。判例の深追いはしない</td></tr>
@@ -195,7 +206,7 @@
   <figure class="fig">
     <div class="scroll">
     <table class="t">
-      <tr><th>週</th><th>時期</th><th>やること</th></tr>
+      <tr><th scope="col">週</th><th scope="col">時期</th><th scope="col">やること</th></tr>
       <tr><td class="hl">第1〜2週</td><td>8月中旬〜8月末</td><td><b>宅建業法を1周</b>。テキストは辞書として使い、過去問を解いて解説を読む形で進める。全体像より「解けるようになる」を優先</td></tr>
       <tr><td class="hl">第3週</td><td>9月上旬</td><td><b>法令上の制限を1周</b>。用途地域・建蔽率・容積率・農地法・国土法の数字を一覧化して覚える</td></tr>
       <tr><td>第4週</td><td>9月中旬</td><td>権利関係の頻出テーマだけ。意思表示・代理・時効・抵当権・賃貸借・借地借家法・相続に絞る。それ以外は飛ばす</td></tr>
@@ -220,7 +231,7 @@
   <figure class="fig">
     <div class="scroll">
     <table class="t">
-      <tr><th>やってはいけないこと</th><th>代わりにやること</th></tr>
+      <tr><th scope="col">やってはいけないこと</th><th scope="col">代わりにやること</th></tr>
       <tr><td class="hl">① 新しいテキスト・問題集を買う</td><td>今ある過去問を、間違いがゼロになるまで回す</td></tr>
       <tr><td class="hl">② 権利関係を深追いする</td><td>過去問で3回以上出たテーマだけに絞る</td></tr>
       <tr><td class="hl">③ 模試の点数に一喜一憂する</td><td>時間配分と落とした分野の2つだけ見る</td></tr>
@@ -273,7 +284,7 @@
   <figure class="fig">
     <div class="scroll">
     <table class="t">
-      <tr><th>残り日数</th><th>主にやること</th><th>やらないこと</th></tr>
+      <tr><th scope="col">残り日数</th><th scope="col">主にやること</th><th scope="col">やらないこと</th></tr>
       <tr><td class="hl">14〜8日前</td><td>間違えた問題の総ざらい（分野を絞らず全部）</td><td>新しい問題集に手を出す</td></tr>
       <tr><td class="hl">7〜4日前</td><td>数字の暗記（法令上の制限の数値・業法の期間と金額）</td><td>権利関係の新規論点</td></tr>
       <tr><td class="hl">3〜1日前</td><td>統計の数値＋当日の動き（順番・持ち物）の確認</td><td>通し演習。疲れが本番まで残る</td></tr>

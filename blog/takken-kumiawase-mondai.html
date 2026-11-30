@@ -47,6 +47,17 @@
  ol.flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:0.90625rem;line-height:1.9}
  ol.flow li:last-child{margin-bottom:0}
  ol.flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:0.875rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -89,7 +100,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>タイプ</th><th>聞かれ方</th><th>答えを出すのに要る判定</th></tr>
+    <tr><th scope="col">タイプ</th><th scope="col">聞かれ方</th><th scope="col">答えを出すのに要る判定</th></tr>
     <tr><td>通常の四肢択一</td><td>正しいものはどれか</td><td>1肢を確定できれば当たることがある</td></tr>
     <tr><td><b>組合せ問題</b></td><td>正しいものの組合せはどれか</td><td><b>2肢の確定</b>で決まることが多い（1肢で決まる場合もある）</td></tr>
     <tr><td>個数問題</td><td>正しいものはいくつあるか</td><td>ア〜エの<b>4肢すべて</b>を確定させないと答えが出ない</td></tr>
@@ -151,7 +162,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>選択肢の並び</th><th>登場回数</th><th>最短で決まる手</th><th>要る判定</th></tr>
+    <tr><th scope="col">選択肢の並び</th><th scope="col">登場回数</th><th scope="col">最短で決まる手</th><th scope="col">要る判定</th></tr>
     <tr><td>ア・イ／ア・ウ／ア・エ／イ・ウ</td><td>ア3／イ2／ウ2／エ1</td><td>アを✕にする、またはエを◯にする</td><td><b>1肢</b></td></tr>
     <tr><td>ア・イ／ア・ウ／イ・エ／ウ・エ</td><td>各2回で均等</td><td>どれか1肢を確定→残り2択の差だけ判定</td><td><b>2肢</b></td></tr>
     <tr><td>ア・イ／ア・ウ／ア・エ／イ・ウ（アが◯だったとき）</td><td>同上</td><td>3択が残るので、イかウをもう1つ確定</td><td>2〜3肢</td></tr>
@@ -210,7 +221,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t" style="min-width:640px">
-    <tr><th>問</th><th>科目・聞き方</th><th>選択肢の並び</th><th>各肢の登場回数</th><th>正解</th></tr>
+    <tr><th scope="col">問</th><th scope="col">科目・聞き方</th><th scope="col">選択肢の並び</th><th scope="col">各肢の登場回数</th><th scope="col">正解</th></tr>
     <tr><td>6</td><td>権利関係（売買と賃貸借）・正しいもの</td><td>1 ア・イ／2 ア・ウ／3 イ・エ／4 ア・ウ・エ</td><td>ア3・イ2・ウ2・エ2</td><td>1（ア・イ）</td></tr>
     <tr><td>28</td><td>宅建士・<b>誤っている</b>もの</td><td>1 ア・イ／2 ア・ウ／3 イ・エ／4 ウ・エ</td><td>各2回</td><td>3（イ・エ）</td></tr>
     <tr><td>31</td><td>免許・宅建士の定義・正しいもの</td><td>1 ア・イ／2 ア・ウ／3 イ・エ／4 ウ・エ</td><td>各2回</td><td>1（ア・イ）</td></tr>

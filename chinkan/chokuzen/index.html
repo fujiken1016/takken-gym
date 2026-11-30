@@ -50,6 +50,15 @@
  .tl li:last-child{border-bottom:0}
  .tl time{flex:0 0 5.2em;font-weight:700;color:var(--brand2)}
  @media(prefers-color-scheme:dark){.bar .b1{background:#a870f7;color:#1b1327}.bar .b2{background:#c193ff;color:#1b1327}.bar .b3{background:#a89fbf;color:#1b1327}}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（リンクの途中折れ＝legal.css の break-all も上書き）。表の中は文節指定なしで均等に */
+ body{word-break:auto-phrase}
+ a{word-break:auto-phrase;overflow-wrap:anywhere}
+ h1,h2,h3{text-wrap-style:balance}
+ td,th{word-break:normal;text-wrap-style:balance}
+ p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+ /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
+ .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

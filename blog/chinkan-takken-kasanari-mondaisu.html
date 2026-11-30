@@ -93,6 +93,17 @@
  .cmp>div b{display:block;color:var(--brand2)}
  ul.src{margin:0;padding:0;list-style:none}
  ul.src li{font-size:14px;line-height:1.8;color:var(--muted);margin:2px 0}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"ブログ記事一覧","item":"https://takken.mainichi-lab.com/blog/"},{"@type":"ListItem","position":3,"name":"賃管士は宅建と何問重なる？過去問150問を分けて数えた（令和5〜7年度）","item":"https://takken.mainichi-lab.com/blog/chinkan-takken-kasanari-mondaisu"}]}
@@ -145,7 +156,7 @@
 
   <h2 id="s2">2. 年度別・分類別の問題数</h2>
   <p>結論：宅建と重なるのは3年で45問（30%）。重ならない賃管法関係が54問（36%）で最大です。</p>
-  <div class="scroll"><table class="t"><tr><th>分類</th><th>令和5年度</th><th>令和6年度</th><th>令和7年度</th><th>3年計</th></tr>
+  <div class="scroll"><table class="t"><tr><th scope="col">分類</th><th scope="col">令和5年度</th><th scope="col">令和6年度</th><th scope="col">令和7年度</th><th scope="col">3年計</th></tr>
 <tr><td>宅建と重なる：民法・借地借家法（賃貸借・委任・保証・相隣関係など）</td><td data-label="令和5年度">9問</td><td data-label="令和6年度">9問</td><td data-label="令和7年度">13問</td><td data-label="3年計">31問</td></tr>
 <tr><td>宅建と重なる：建築基準法・建物の構造・登記・地価・宅建業法・募集広告</td><td data-label="令和5年度">5問</td><td data-label="令和6年度">4問</td><td data-label="令和7年度">5問</td><td data-label="3年計">14問</td></tr>
 <tr class="sum"><td>宅建と重なる 小計</td><td data-label="令和5年度">14問</td><td data-label="令和6年度">13問</td><td data-label="令和7年度">18問</td><td data-label="3年計">45問</td></tr>
@@ -211,7 +222,7 @@
 
   <h2 id="s5">5. 問番号の一覧</h2>
   <p>結論：数え方を確かめられるように、分類ごとの問番号を残します。</p>
-  <div class="scroll"><table class="t"><tr><th>分類</th><th>令和5年度（2023）</th><th>令和6年度（2024）</th><th>令和7年度（2025）</th></tr>
+  <div class="scroll"><table class="t"><tr><th scope="col">分類</th><th scope="col">令和5年度（2023）</th><th scope="col">令和6年度（2024）</th><th scope="col">令和7年度（2025）</th></tr>
 <tr><td>民法・借地借家法</td><td data-label="令和5年度（2023）">問7・19・20・21・22・23・24・25・26</td><td data-label="令和6年度（2024）">問4・5・17・20・21・22・23・24・25</td><td data-label="令和7年度（2025）">問1・2・3・4・5・6・7・12・27・28・29・30・34</td></tr>
 <tr><td>建築基準法・構造・登記・地価・業法・募集広告</td><td data-label="令和5年度（2023）">問12・13・40・44・46</td><td data-label="令和6年度（2024）">問13・14・43・46</td><td data-label="令和7年度（2025）">問35・40・41・46・47</td></tr>
 <tr><td>賃管法・管理受託・サブリース・金銭管理</td><td data-label="令和5年度（2023）">問1〜5・8・18・27〜39</td><td data-label="令和6年度（2024）">問1・2・3・8・18・19・26〜38</td><td data-label="令和7年度（2025）">問8〜11・13〜21・25・31</td></tr>
