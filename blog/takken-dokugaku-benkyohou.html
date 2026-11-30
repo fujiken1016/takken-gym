@@ -87,6 +87,22 @@
  .rel li{margin:0;padding:0}
  .rel h2{margin:0 0 8px}
  .rel a{display:block;padding:9px 0;box-sizing:border-box}
+/* J926 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に）。見た目のみ */
+p.page-updated{word-break:keep-all}
+h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+p,li,figcaption,.toc a,.rel a,.cta-box,.keybox li,.ans li,.ans p,.ans .ev,.ans .q,.cmp>div,.src li,.bars .lbl{word-break:auto-phrase;text-wrap-style:pretty}
+.stats div>span{text-wrap-style:balance}
+td,th{text-wrap-style:balance}
+@media(min-width:601px){td,th{word-break:auto-phrase}}
+article p+p{margin-top:18px}
+.ans p+p{margin-top:18px}
+table.t th:first-child{white-space:nowrap}
+table.t td:first-child{min-width:7.5em}
+.scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+@media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+.ichimon-cta a,.rel a{word-break:auto-phrase;text-wrap-style:balance}
+@media(max-width:359px){.stats.c3{grid-template-columns:1fr}.stats.c3>div:last-child{grid-column:auto}}
+.nb{white-space:nowrap}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -131,9 +147,9 @@
     </ol>
   </div>
 
-  <h2 id="zentai">まず試験の全体像を押さえる</h2>
+  <h2 id="zentai">まず試験の<span class="nb">全体像</span>を押さえる</h2>
   <p>宅建試験は毎年1回、例年10月の第3日曜に実施されます。問題は<strong>50問すべて4択のマークシート</strong>。合格点（合否判定基準）は<strong>事前に公表された固定の基準がなく</strong>、年度ごとに設定されます。実施機関が公表している過去10年（令和7年度まで）の実績は<strong>50問中33〜38点</strong>、合格率は<strong>13.1〜18.7%</strong>です（<a href="/kaitou-sokuhou/">年度別の実績はこちら</a>）。令和8年度（2026年10月18日実施）は<strong>33点・合格率18.6%</strong>でした（<a href="/goukaku-happyou/">合格発表のまとめ</a>）。正しく対策すれば独学でも到達できる水準です。</p>
-  <p class="src" style="margin:-4px 0 16px">出典：一般財団法人不動産適正取引推進機構「<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">試験実施概況（令和7年度以前10年間）</a>」（PDF）・「<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">宅建試験の概要</a>」（2026年9月2日確認）・「<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">令和8年度試験結果の概要</a>」（PDF・2026年11月26日確認）。</p>
+  <p class="src" style="margin:18px 0 16px">出典：一般財団法人不動産適正取引推進機構「<a href="https://www.retio.or.jp/wp-content/uploads/2025/12/10years_result2025.pdf" target="_blank" rel="noopener">試験実施概況（令和7年度以前10年間）</a>」（PDF）・「<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">宅建試験の概要</a>」（2026年9月2日確認）・「<a href="https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf" target="_blank" rel="noopener">令和8年度試験結果の概要</a>」（PDF・2026年11月26日確認）。</p>
   <p>出題は大きく4分野に分かれます。</p>
   <ul>
     <li><strong>宅建業法（20問）</strong>…最重要。得点源にしやすく、満点も狙える</li>
@@ -184,7 +200,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>分野</th><th>出題数</th><th>この記事の目標</th><th>目標点</th></tr>
+    <tr><th scope="col">分野</th><th scope="col">出題数</th><th scope="col">この記事の目標</th><th scope="col">目標点</th></tr>
     <tr><td>宅建業法</td><td>20問</td><td>8割以上</td><td>16〜20点</td></tr>
     <tr><td>法令上の制限</td><td>8問</td><td>7割強</td><td>6点</td></tr>
     <tr><td>税・その他</td><td>8問</td><td>7割前後</td><td>5〜6点</td></tr>
@@ -207,7 +223,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th>段階</th><th>解く範囲</th><th>見るべき数字</th></tr>
+    <tr><th scope="col">段階</th><th scope="col">解く範囲</th><th scope="col">見るべき数字</th></tr>
     <tr><td>1周目</td><td>分野別に全問</td><td>正答率は見ない。最後まで到達すること</td></tr>
     <tr><td>2周目以降</td><td>間違えた問題だけ</td><td>同じ論点を2回続けて正解できたか</td></tr>
     <tr><td>直前期</td><td>50問の通し演習</td><td>2時間で解き終わるか・得点の推移</td></tr>
@@ -244,7 +260,7 @@
   <figure class="fig">
   <div class="scroll">
   <table class="t">
-    <tr><th scope="col" style="white-space:nowrap">時期</th><th>やること</th><th>見る指標</th></tr>
+    <tr><th scope="col" style="white-space:nowrap">時期</th><th scope="col">やること</th><th scope="col">見る指標</th></tr>
     <tr><td style="white-space:nowrap">4月</td><td>宅建業法のテキストを1周し、同じ範囲の一問一答を解く</td><td>業法の一問一答の正答率</td></tr>
     <tr><td style="white-space:nowrap">5月</td><td>法令上の制限・税その他を1周（数字は表にして覚える）</td><td>表を見ずに言える数字の数</td></tr>
     <tr><td style="white-space:nowrap">6月</td><td>権利関係を頻出テーマだけ1周。機構の公式サイトで令和9年度の試験案内を確認</td><td>テキスト1周が終わったか</td></tr>
