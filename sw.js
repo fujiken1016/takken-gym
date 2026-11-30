@@ -1,6 +1,6 @@
-const CACHE = 'takken-gym-v17'; // 2026-09-14 ichimon-daily.js 新設・ichimon-progress.js の見出し探索を直下に限定。 // 2026-09-14 oc.js を全社共通版に統一＋達成度を /ichimon-progress.js に分離。oc.js / jikan.js / ichimon-progress.js を編集したら必ずこの版数を上げる（fetchはキャッシュ優先のため古い版が残る）
+const CACHE = 'takken-gym-v18'; // 2026-11-30 J937 ichimon-progress.js に保存トースト・legal.v2.css 追加。 // 2026-09-14 ichimon-daily.js 新設・ichimon-progress.js の見出し探索を直下に限定。 // 2026-09-14 oc.js を全社共通版に統一＋達成度を /ichimon-progress.js に分離。oc.js / jikan.js / ichimon-progress.js を編集したら必ずこの版数を上げる（fetchはキャッシュ優先のため古い版が残る）
 // URLは必ず200を返す正規形（.html なし）で並べる。.html を書くと308リダイレクトを踏む。
-const ASSETS = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-180.png', '/legal.css', '/jikan.js', '/about', '/privacy', '/disclaimer', '/contact', '/og.png', '/courses/', '/ichimon/', '/ichimon/gyoho', '/ichimon/kenri', '/ichimon/horei', '/ichimon/zei', '/blog/takken-dokugaku-benkyohou', '/blog/takken-benkyo-jikan'];
+const ASSETS = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-180.png', '/legal.css', '/legal.v2.css', '/jikan.js', '/about', '/privacy', '/disclaimer', '/contact', '/og.png', '/courses/', '/ichimon/', '/ichimon/gyoho', '/ichimon/kenri', '/ichimon/horei', '/ichimon/zei', '/blog/takken-dokugaku-benkyohou', '/blog/takken-benkyo-jikan'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

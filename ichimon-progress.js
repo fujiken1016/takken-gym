@@ -37,8 +37,50 @@
   function save(o) {
     try {
       localStorage.setItem(KEY, JSON.stringify(o));
+      return true;
     } catch (e) {
       /* 保存できなくても演習は続けられること優先 */
+      return false;
+    }
+  }
+
+  /* ---- トースト（K83：保存した／できなかったを必ず見せる・2026-11-30 J937） ----
+   * 結果パネルが出た瞬間に端末内へ保存しているが、画面には何も出ず「保存されたのか」が分からなかった。
+   * 画面上部に4.5秒。タップで即消せる。prefers-reduced-motion では動かさず出し消しだけ。
+   * 既に .fx-toast を持つ面（力試し・統計クイズ）では二重にしない。 */
+  var toastTimer = 0;
+  function toast(msg, isErr) {
+    try {
+      if (document.querySelector(".fx-toast")) return;
+      var el = document.getElementById("ip-toast");
+      if (!el) {
+        var st = document.createElement("style");
+        st.textContent =
+          "#ip-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;" +
+          "width:max-content;max-width:min(92vw,440px);padding:14px 18px;border-radius:12px;background:#1f2933;color:#fff;" +
+          "font-size:15px;line-height:1.6;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:pointer;" +
+          "transform:translate(-50%,-12px);opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s .25s}" +
+          "#ip-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}" +
+          "#ip-toast.err{background:#8a1c1c}" +
+          "@media (prefers-reduced-motion:reduce){#ip-toast,#ip-toast.on{transition:none!important}}";
+        document.head.appendChild(st);
+        el = document.createElement("div");
+        el.id = "ip-toast";
+        el.setAttribute("role", "status");
+        el.setAttribute("aria-live", "polite");
+        el.addEventListener("click", function () {
+          el.className = el.className.replace(/\bon\b/, "").trim();
+        });
+        document.body.appendChild(el);
+      }
+      el.textContent = msg;
+      el.className = "on" + (isErr ? " err" : "");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.className = el.className.replace(/\bon\b/, "").trim();
+      }, 4500);
+    } catch (e) {
+      /* 表示できなくても演習は続けられること優先 */
     }
   }
   /* 末尾スラッシュを落として鍵をそろえる（/ichimon/gyoho と /ichimon/gyoho/ を同じ扱いに） */
@@ -94,7 +136,8 @@
       /* 復習周回しかしていない面（全問通しが一度も無い）は分母が無いので保存しない */
       if (!rec.total) return;
       all[k] = rec;
-      save(all);
+      if (save(all)) toast("成績をこの端末に保存しました（登録不要・送信なし）");
+      else toast("成績を保存できませんでした。このブラウザでは端末内の保存が使えません", true);
     }
 
     if (!res.hidden) record();
