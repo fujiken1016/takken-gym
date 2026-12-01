@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>危険負担と同時履行｜履行不能の責任は誰か、代金は払うのかを民法533条・536条・567条で整理 | 宅建GYM</title>
+<meta name="description" content="売買の目的物が引渡し前に地震で壊れたら、代金は払うのか。双方に責めがないときは買主が支払いを拒めます。同時履行の抗弁、危険負担、引渡しで危険が移る567条を、民法の条文の番号つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-kiken-futan">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="危険負担と同時履行｜履行不能の責任は誰か、代金は払うのかを民法533条・536条・567条で整理">
+<meta property="og:description" content="危険負担と同時履行を民法で整理。533条の同時履行、536条の拒める代金と拒めない代金、引渡しで危険が移る567条、解除との組み合わせまで。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-kiken-futan">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-kiken-futan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "危険負担と同時履行｜履行不能の責任は誰か、代金は払うのかを民法533条・536条・567条で整理", "item": "https://takken.mainichi-lab.com/blog/takken-kiken-futan"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "危険負担と同時履行｜履行不能の責任は誰か、代金は払うのかを民法533条・536条・567条で整理", "description": "売買の目的物が引渡し前に地震で壊れたら、代金は払うのか。双方に責めがないときは買主が支払いを拒めます。同時履行の抗弁、危険負担、引渡しで危険が移る567条を、民法の条文の番号つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-12-01T09:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-kiken-futan.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-kiken-futan"}, "url": "https://takken.mainichi-lab.com/blog/takken-kiken-futan"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>危険負担と同時履行</h1>
+  <div class="sub">履行不能のとき、代金は払うのかを条文で整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c5.webp" width="1200" height="675" alt="ベランダに緑のある小さな賃貸マンションのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>契約が成立してから引き渡されるまでの間に、目的物が地震などで壊れたら、買主は代金を払うのか。双方に責めがないときは、買主は代金を拒めて、解除もできます。同時履行の抗弁、危険負担、引渡しで危険が移る567条を、民法の条文の番号つきで整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>双方に責めがない履行不能なら、買主は<b>代金を拒める</b>（536条1項）</li>
+      <li>買主の責めなら<b>代金を拒めず</b>、解除もできない</li>
+      <li>引渡し<b>後</b>の滅失は、買主の負担（567条）</li>
+      <li>敷金の返還と明渡しは、<b>同時履行ではない</b></li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：問われるのは「誰の責めか」</a></li><li><a href="#s2">同時履行の抗弁：相手が出すまで、こちらも出さない</a></li><li><a href="#s3">履行の提供とは、何をすればよいのか</a></li><li><a href="#s4">危険負担：履行不能で、代金はどうなるか</a></li><li><a href="#s5">引渡しで危険が移る：567条</a></li><li><a href="#s6">引っかけの見分け方と、まとめ</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 先に結論：問われるのは「誰の責めか」</h2>
+  <p>契約が成立した後、物が引き渡される前に、地震で壊れたとします。このとき、買主は代金を払うのか。これが危険負担の問題です。</p>
+<figure class="fig">
+<div class="nums"><div><b>533条</b><span>相手が履行を提供するまで、自分の債務を拒める（同時履行）</span></div><div><b>536条1項</b><span>双方に責めがない履行不能なら、債権者は反対給付を拒める</span></div><div><b>536条2項</b><span>債権者の責めによる履行不能なら、反対給付を拒めない</span></div></div>
+<figcaption><p>図1：覚える3つの条文（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第533条・第536条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>履行ができるか：</b>できるなら、同時履行の抗弁（533条）の話</li><li><b>できないなら、誰の責めか：</b>債務者・債権者・双方なし</li><li><b>双方なし：</b>債権者（買主）は代金を拒め、解除もできる（536条1項・542条）</li><li><b>債権者の責め：</b>代金を拒めず、解除もできない（536条2項・543条）</li></ol>
+  <p>最初の分かれ目は、履行ができるかどうかです。できる場合から見ます。</p>
+
+  <h2 id="s2">2. 同時履行の抗弁：相手が出すまで、こちらも出さない</h2>
+  <p>売買のように、お互いに債務を負う契約を双務契約といいます。一方は、相手が履行を提供するまで、自分の債務を拒めます（533条本文）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">同時履行か</th><th scope="col">条文</th></tr>
+<tr><td data-label="場面">売主の物の引渡しと、買主の代金の支払</td><td data-label="同時履行か">同時履行</td><td data-label="条文"><span style='white-space:nowrap'>533条</span></td></tr>
+<tr><td data-label="場面">引渡しと同時に代金を払う約束のときの支払場所</td><td data-label="同時履行か">引渡しの場所で支払う</td><td data-label="条文"><span style='white-space:nowrap'>574条</span></td></tr>
+<tr><td data-label="場面">契約解除後の、互いの原状回復の義務</td><td data-label="同時履行か">同時履行</td><td data-label="条文"><span style='white-space:nowrap'>546条・545条</span></td></tr>
+<tr><td data-label="場面">弁済と、受取証書の交付</td><td data-label="同時履行か">弁済と引換え</td><td data-label="条文"><span style='white-space:nowrap'>486条1項</span></td></tr>
+<tr><td data-label="場面">敷金の返還と、賃借物の返還（明渡し）</td><td data-label="同時履行か">明渡しが先。同時履行ではない</td><td data-label="条文"><span style='white-space:nowrap'>622条の2第1項1号</span></td></tr>
+</table>
+</div>
+<figcaption><p>図2：同時履行になる場面とならない場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第486条・第533条・第545条・第546条・第574条・第622条の2。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>敷金は、賃貸物の返還を受けたときに返す義務が生じます。明渡しが先になる理由は、<a href="/blog/takken-shikikin">賃貸借の敷金と原状回復</a>で詳しく整理しています。</p>
+  <p>例外もあります。相手の債務が、まだ弁済期にないときは、533条は使えません（533条ただし書）。</p>
+
+  <h2 id="s3">3. 履行の提供とは、何をすればよいのか</h2>
+  <p>同時履行の抗弁を止めるには、自分の側が履行を提供します。弁済の提供は、債務の本旨に従って、現実にしなければなりません（493条本文）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="場面">原則</td><td data-label="ルール">債務の本旨に従って、現実に提供する</td><td data-label="条文"><span style='white-space:nowrap'>493条本文</span></td></tr>
+<tr><td data-label="場面">例外</td><td data-label="ルール">債権者があらかじめ受領を拒んだとき、または債権者の行為が必要なとき</td><td data-label="条文"><span style='white-space:nowrap'>493条ただし書</span></td></tr>
+<tr><td data-label="場面">例外の場合の足りる行為</td><td data-label="ルール">弁済の準備をしたことを通知し、受領を催告する</td><td data-label="条文"><span style='white-space:nowrap'>493条ただし書</span></td></tr>
+<tr><td data-label="場面">提供の効果</td><td data-label="ルール">提供の時から、履行しないことによる責任を免れる</td><td data-label="条文"><span style='white-space:nowrap'>492条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：弁済の提供（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第492条・第493条。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>提供をしておけば、遅れても責任を問われません（492条）。解除の前提となる催告との関係は、<a href="/blog/takken-saimu-furikou">債務不履行と契約の解除</a>で整理しています。</p>
+
+  <h2 id="s4">4. 危険負担：履行不能で、代金はどうなるか</h2>
+  <p>同時履行は、履行ができる場面の話でした。履行そのものができなくなると、危険負担の出番です。</p>
+  <p>当事者双方の責めに帰することができない事由で、債務の履行が不能になったとします。このとき債権者は、反対給付の履行を拒めます（536条1項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">履行不能の原因</th><th scope="col">売主の引渡債務</th><th scope="col">買主の代金債務・手段</th><th scope="col">条文</th></tr>
+<tr><td data-label="履行不能の原因">双方の責めなし（地震など）</td><td data-label="売主の引渡債務">請求できなくなる</td><td data-label="買主の代金債務・手段">代金を拒める。解除もできる。損害賠償は不可</td><td data-label="条文">412条の2・536条1項・542条1項1号・415条</td></tr>
+<tr><td data-label="履行不能の原因">債務者（売主）の責め</td><td data-label="売主の引渡債務">請求できなくなる</td><td data-label="買主の代金債務・手段">損害賠償を請求できる。解除もできる</td><td data-label="条文">412条の2・415条・542条1項1号</td></tr>
+<tr><td data-label="履行不能の原因">債権者（買主）の責め</td><td data-label="売主の引渡債務">請求できなくなる</td><td data-label="買主の代金債務・手段">代金を拒めない。解除はできない</td><td data-label="条文"><span style='white-space:nowrap'>536条2項・543条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図4：履行不能の原因別の整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第412条の2・第415条・第536条・第542条・第543条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>双方に責めがないとき、買主は代金を拒めるだけでなく、契約を解除することもできます。解除には、債務者の責めに帰すべき事由は要りません（542条1項1号）。</p>
+  <p>買主の責めで履行不能になったときは、買主は代金を拒めません（536条2項前段）。売主が、自分の債務を免れて利益を得たときは、それを買主に返します（同項後段）。</p>
+  <p>旧法の債権者主義にあたる534条・535条は、現行の民法では削除されています。改正後の536条1項が、債務者主義の考え方を条文にしています（<a href="https://biz.moneyforward.com/contract/basic/21085/" target="_blank" rel="noopener">マネーフォワード クラウド契約「民法536条（危険負担）とは」</a>）。</p>
+
+  <h2 id="s5">5. 引渡しで危険が移る：567条</h2>
+  <p>目的物を引き渡した後に、双方に責めがない事由で滅失したら、どうなるか。これは、危険の移転の問題で、567条が決めています。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">時点</th><th scope="col">双方に責めがない滅失・損傷</th><th scope="col">条文</th></tr>
+<tr><td data-label="時点">引渡しの前</td><td data-label="双方に責めがない滅失・損傷">買主は代金を拒める。解除もできる</td><td data-label="条文">536条1項・542条1項1号</td></tr>
+<tr><td data-label="時点">引渡しの後</td><td data-label="双方に責めがない滅失・損傷">買主は、追完請求・減額・損害賠償・解除ができない。代金も拒めない</td><td data-label="条文"><span style='white-space:nowrap'>567条1項</span></td></tr>
+<tr><td data-label="時点">売主が履行を提供したのに、買主が受領を拒んだ後</td><td data-label="双方に責めがない滅失・損傷">引渡しの後と同じ扱い</td><td data-label="条文"><span style='white-space:nowrap'>567条2項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：危険が移る時点（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第536条・第542条・第567条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>567条の対象は、売買の目的として特定したものに限ります。引渡し、または履行の提供がされたかどうかが、分かれ目です。</p>
+  <p>引渡し後に不適合が見つかったときは、危険の問題ではなく、契約不適合責任になります。整理は<a href="/blog/takken-keiyaku-futekigou">契約不適合責任（民法562条〜）</a>を見てください。</p>
+
+  <h2 id="s6">6. 引っかけの見分け方と、まとめ</h2>
+  <p>誤りの型は、誰の責めかと、引渡しの前後の入れ替えです。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">引渡し前に地震で滅失しても、買主は代金を払う</td><td data-label="正しい整理">買主は代金の支払を拒める（536条1項）</td></tr>
+<tr><td data-label="誤りの文">双方に責めがないときは、買主は解除できない</td><td data-label="正しい整理">解除できる。債務者の帰責事由は要らない（542条1項1号）</td></tr>
+<tr><td data-label="誤りの文">買主の責めで滅失しても、代金を拒める</td><td data-label="正しい整理">拒めない（536条2項）。解除もできない（543条）</td></tr>
+<tr><td data-label="誤りの文">引渡し後に地震で滅失したら、買主は代金を拒める</td><td data-label="正しい整理">拒めない（567条1項）</td></tr>
+<tr><td data-label="誤りの文">敷金の返還と明渡しは、同時履行の関係にある</td><td data-label="正しい整理">明渡しが先（622条の2第1項1号）</td></tr>
+<tr><td data-label="誤りの文">相手の債務が弁済期前でも、同時履行を主張できる</td><td data-label="正しい整理">主張できない（533条ただし書）</td></tr>
+</table>
+</div>
+<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第533条・第536条・第542条・第543条・第567条・第622条の2。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>履行できるなら同時履行。</b>相手が出すまで、こちらも出さない。</li><li><b>履行不能なら誰の責めか。</b>双方なしなら、買主は代金を拒め、解除できる。</li><li><b>引渡しで危険が移る。</b>引渡し後の滅失は、買主の負担。</li></ol>
+  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。解除のルールは<a href="/blog/takken-saimu-furikou">債務不履行と契約の解除</a>、引渡し後の売主の責任は<a href="/blog/takken-keiyaku-futekigou">契約不適合責任（民法562条〜）</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（412条の2・415条・486条・492条・493条・533条・536条・542条・543条・545条・546条・567条・574条・622条の2）。2026年12月1日確認。該当条文は2027年4月1日時点の施行版と本文が同じであることも確認しました。手本として、<a href="https://biz.moneyforward.com/contract/basic/21085/" target="_blank" rel="noopener">マネーフォワード クラウド契約「民法536条（危険負担）とは」</a>（2026年12月1日に開いた）の、結論先出しと条文の1項・2項を分ける構成を参考にし、そこに、原因別の整理表と引渡し前後の表、条文番号の列を足しています。</p>
+  <p class="src">※ 法令の整理です。実際の契約では、契約書の特約（危険負担の定め）と国土交通省の資料を確認してください。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
+    <a href="/blog/takken-keiyaku-futekigou">▸ 契約不適合責任（民法562条〜）</a>
+    <a href="/blog/takken-shikikin">▸ 賃貸借の敷金と原状回復</a>
+    <a href="/blog/takken-kashi-rikou">▸ 新築住宅の瑕疵担保と保証金</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_kiken_futan&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+  </div>
+</article>
+</main>
+</body>
+</html>

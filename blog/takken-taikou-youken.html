@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>登記と対抗要件（民法177条）｜二重譲渡・第三者の範囲・取消し解除時効の前後を整理 | 宅建GYM</title>
+<meta name="description" content="不動産の二重譲渡は、先に登記をした人が勝ちます。では、登記がなくても勝てる第三者とは誰か。背信的悪意者、取消し・解除・時効の前と後で結論がどう変わるか。民法176条・177条と判例の整理を、表で比べて示します。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-taikou-youken">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="登記と対抗要件（民法177条）｜二重譲渡・第三者の範囲・取消し解除時効の前後を整理">
+<meta property="og:description" content="民法177条の対抗要件を整理。二重譲渡は先に登記、善意悪意は問わない、背信的悪意者には登記なしで勝てる、取消し・解除・時効の前後で結論が分かれる点まで。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-taikou-youken">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-taikou-youken.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "登記と対抗要件（民法177条）｜二重譲渡・第三者の範囲・取消し解除時効の前後を整理", "item": "https://takken.mainichi-lab.com/blog/takken-taikou-youken"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "登記と対抗要件（民法177条）｜二重譲渡・第三者の範囲・取消し解除時効の前後を整理", "description": "不動産の二重譲渡は、先に登記をした人が勝ちます。では、登記がなくても勝てる第三者とは誰か。背信的悪意者、取消し・解除・時効の前と後で結論がどう変わるか。民法176条・177条と判例の整理を、表で比べて示します。", "inLanguage": "ja", "datePublished": "2026-12-01T09:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-taikou-youken.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-taikou-youken"}, "url": "https://takken.mainichi-lab.com/blog/takken-taikou-youken"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>登記と対抗要件</h1>
+  <div class="sub">二重譲渡・第三者の範囲・前後の整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="住宅街と開いた参考書のイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>不動産の二重譲渡は、先に登記をした人が勝ちます。では、登記がなくても勝てる第三者とは誰か。背信的悪意者、そして、取消し・解除・時効の前と後で結論がどう変わるか。民法176条・177条と判例の整理を、表で比べて示します。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>不動産は<b>先に登記</b>した方が勝つ（177条）</li>
+      <li>善意・悪意は<b>問わない</b>。背信的悪意者は別</li>
+      <li>不法占拠者などには<b>登記なしで</b>対抗できる</li>
+      <li>取消し後・解除後・時効完成後は<b>登記の先後</b></li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：不動産は、先に登記した人が勝つ</a></li><li><a href="#s2">何を、何で対抗するのか</a></li><li><a href="#s3">第三者に当たる人、当たらない人</a></li><li><a href="#s4">取消しと第三者：前と後で、結論が変わる</a></li><li><a href="#s5">解除・時効と第三者：結論を並べる</a></li><li><a href="#s6">引っかけの見分け方と、まとめ</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 先に結論：不動産は、先に登記した人が勝つ</h2>
+  <p>不動産の売買は、当事者の意思表示だけで効力が生じます（176条）。ただし、第三者に自分のものだと主張するには、登記が要ります（177条）。</p>
+<figure class="fig">
+<div class="nums"><div><b>176条</b><span>物権の移転は、当事者の意思表示だけで効力が生じる</span></div><div><b>177条</b><span>不動産は、登記がなければ第三者に対抗できない</span></div><div><b>先に登記</b><span>二重譲渡の買主どうしは、登記の先後で決まる</span></div></div>
+<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第176条・第177条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>売主Aが、BとCに二重に売る：</b>どちらの契約も有効</li><li><b>登記を見る：</b>先に登記を備えた方が、もう一方に対抗できる（177条）</li><li><b>善意か悪意かは問わない：</b>単なる悪意者も、第三者に含まれる</li><li><b>例外：</b>背信的悪意者などには、登記がなくても対抗できる</li></ol>
+  <p>この記事の中心は、二重譲渡です。そのあとに、取消し・解除・時効の前後で、結論がどう変わるかを見ます。</p>
+
+  <h2 id="s2">2. 何を、何で対抗するのか</h2>
+  <p>対抗とは、「自分が権利者だ」と第三者に主張することです。何で対抗するかは、不動産と動産で違います。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">対象</th><th scope="col">第三者に対抗する要件</th><th scope="col">条文</th></tr>
+<tr><td data-label="対象">不動産の物権の得喪・変更</td><td data-label="第三者に対抗する要件">登記</td><td data-label="条文"><span style='white-space:nowrap'>177条</span></td></tr>
+<tr><td data-label="対象">動産の物権の譲渡</td><td data-label="第三者に対抗する要件">引渡し</td><td data-label="条文"><span style='white-space:nowrap'>178条</span></td></tr>
+<tr><td data-label="対象">当事者どうし</td><td data-label="第三者に対抗する要件">登記は要らない（177条は「第三者」に対抗する場面の規定）</td><td data-label="条文"><span style='white-space:nowrap'>177条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図2：対抗要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第176条から第178条。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>売主と買主の間では、登記がなくても、買主は所有権を主張できます。登記が問題になるのは、第三者が出てきたときです。</p>
+  <p>登記そのものの手続は、<a href="/blog/takken-fudosan-touki">不動産登記法（表題部・権利部・仮登記）</a>で整理しています。借地権の対抗は、<a href="/blog/takken-shakuchiken">借地権の期間と更新</a>を見てください。</p>
+
+  <h2 id="s3">3. 第三者に当たる人、当たらない人</h2>
+  <p>177条の「第三者」は、当事者とその包括承継人以外の人で、その不動産の物権を主張する人です。誰でも入るわけではありません。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">区分</th><th scope="col">誰か</th><th scope="col">登記がなくても対抗できるか</th></tr>
+<tr><td data-label="区分">第三者に当たる</td><td data-label="誰か">同じ不動産を二重に譲り受けた人（善意でも悪意でもよい）</td><td data-label="登記がなくても対抗できるか">できない。先に登記した方が勝つ</td></tr>
+<tr><td data-label="区分">第三者に当たらない</td><td data-label="誰か">当事者と、その包括承継人（相続人、合併後の会社など）</td><td data-label="登記がなくても対抗できるか">そもそも対抗の問題にならない</td></tr>
+<tr><td data-label="区分">第三者に当たらない</td><td data-label="誰か">その不動産の物権と無関係な人（不法占拠者など）</td><td data-label="登記がなくても対抗できるか">できる</td></tr>
+<tr><td data-label="区分">第三者に当たらない</td><td data-label="誰か">詐欺・強迫で登記の申請を妨げた第三者、他人のために登記を申請する義務を負う第三者</td><td data-label="登記がなくても対抗できるか">できる（不動産登記法5条）</td></tr>
+<tr><td data-label="区分">第三者に当たらない</td><td data-label="誰か">背信的悪意者（登記がないことを主張することが信義に反する人）</td><td data-label="登記がなくても対抗できるか">できる（判例）</td></tr>
+</table>
+</div>
+<figcaption><p>図3：第三者の範囲（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第177条、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>第5条、<a href="https://biz.moneyforward.com/contract/basic/20081/" target="_blank" rel="noopener">マネーフォワード クラウド契約「民法177条（対抗要件）とは」</a>。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>177条は、第三者の善意を要求していません。単なる悪意者も、第三者に含まれます。二重譲渡があると知りながら買っても、先に登記をすれば勝てます。</p>
+  <p>背信的悪意者は、単なる悪意を超えて、信義に反する人です。たとえば、先に買った人に高く売りつける目的で、売主から買った人が当たります。このような人には、登記がなくても対抗できます（<a href="https://biz.moneyforward.com/contract/basic/20081/" target="_blank" rel="noopener">マネーフォワード クラウド契約「民法177条（対抗要件）とは」</a>）。</p>
+
+  <h2 id="s4">4. 取消しと第三者：前と後で、結論が変わる</h2>
+  <p>詐欺や強迫で取り消したとき、取消しの前に出た第三者と、後に出た第三者では、扱いが違います。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">第三者が出た時期</th><th scope="col">詐欺・錯誤</th><th scope="col">強迫</th><th scope="col">根拠</th></tr>
+<tr><td data-label="第三者が出た時期">取消しの前</td><td data-label="詐欺・錯誤">善意無過失なら、取消しを対抗されない</td><td data-label="強迫">善意無過失でも、取消しを主張できる</td><td data-label="根拠">95条4項・96条3項</td></tr>
+<tr><td data-label="第三者が出た時期">取消しの後</td><td data-label="詐欺・錯誤">先に登記を備えた方が勝つ（二重譲渡と同じ）</td><td data-label="強迫">先に登記を備えた方が勝つ</td><td data-label="根拠">177条・判例</td></tr>
+</table>
+</div>
+<figcaption><p>図4：取消しと第三者（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第95条・第96条・第177条、<a href="https://takken-success.info/b-90/" target="_blank" rel="noopener">宅建革命「取消し前後の第三者との対抗問題」</a>。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>取消しの前の保護は、<a href="/blog/takken-ishi-hyoji">意思表示の5つの型（錯誤・詐欺・強迫ほか）</a>で整理した「善意無過失」の話です。取消し後は、元に戻した人と買った人が、二重譲渡のような関係になります。</p>
+
+  <h2 id="s5">5. 解除・時効と第三者：結論を並べる</h2>
+  <p>解除と時効でも、前と後で結論が分かれます。解除前は、545条1項ただし書が出発点です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">第三者が出た時期</th><th scope="col">結論</th><th scope="col">根拠</th></tr>
+<tr><td data-label="場面">解除</td><td data-label="第三者が出た時期">解除の前</td><td data-label="結論">第三者が登記を備えていれば、解除した人は対抗できない。第三者の権利を害することはできない</td><td data-label="根拠">545条1項ただし書・{S_B91}</td></tr>
+<tr><td data-label="場面">解除</td><td data-label="第三者が出た時期">解除の後</td><td data-label="結論">先に登記を備えた方が勝つ（二重譲渡と同じ）</td><td data-label="根拠">177条・{S_B91}</td></tr>
+<tr><td data-label="場面">取得時効</td><td data-label="第三者が出た時期">時効完成の前</td><td data-label="結論">時効取得者は、登記がなくても対抗できる</td><td data-label="根拠">判例・{S_B95}</td></tr>
+<tr><td data-label="場面">取得時効</td><td data-label="第三者が出た時期">時効完成の後</td><td data-label="結論">先に登記を備えた方が勝つ（対抗関係）</td><td data-label="根拠">177条・判例・{S_MC}</td></tr>
+</table>
+</div>
+<figcaption><p>図5：解除・時効と第三者（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第162条・第177条・第545条、<a href="https://takken-success.info/b-91/" target="_blank" rel="noopener">宅建革命「解除前後の第三者との対抗問題」</a>、<a href="https://takken-success.info/b-95/" target="_blank" rel="noopener">宅建革命「取得時効完成前に現れた第三者との対抗問題」</a>、<a href="https://www.mc-law.jp/fudousan/23189" target="_blank" rel="noopener">弁護士法人 法律事務所MIRAIO「取得時効と登記」</a>。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>覚え方は、「後に出た第三者は、登記の先後」です。取消し後・解除後・時効完成後の3つが、同じ型になります。</p>
+  <p>取得時効そのものの要件は、<a href="/blog/takken-jikou">時効の完成猶予と更新</a>で整理しています。占有20年、善意無過失なら10年、が基本です（162条）。</p>
+
+  <h2 id="s6">6. 引っかけの見分け方と、まとめ</h2>
+  <p>誤りの型は、善意・悪意の入れ替えと、前・後の入れ替えです。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">二重譲渡の第三者は、善意でなければ登記を備えても勝てない</td><td data-label="正しい整理">善意・悪意は問わない。先に登記をした方が勝つ</td></tr>
+<tr><td data-label="誤りの文">背信的悪意者にも、登記がなければ対抗できない</td><td data-label="正しい整理">背信的悪意者には、登記がなくても対抗できる（判例）</td></tr>
+<tr><td data-label="誤りの文">不法占拠者に対しても、登記がなければ所有権を主張できない</td><td data-label="正しい整理">不法占拠者は第三者に当たらず、登記なしで主張できる</td></tr>
+<tr><td data-label="誤りの文">強迫による取消しも、善意無過失の取消し前の第三者に対抗できない</td><td data-label="正しい整理">強迫は主張できる（96条3項は詐欺のみ）</td></tr>
+<tr><td data-label="誤りの文">取消し後の第三者には、登記がなくても取消しを対抗できる</td><td data-label="正しい整理">取消し後は、登記の先後で決まる</td></tr>
+<tr><td data-label="誤りの文">時効完成前に現れた第三者にも、登記がないと時効取得を主張できない</td><td data-label="正しい整理">時効完成前の第三者には、登記なしで主張できる</td></tr>
+</table>
+</div>
+<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第96条・第177条、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>第5条、<a href="https://takken-success.info/b-90/" target="_blank" rel="noopener">宅建革命「取消し前後の第三者との対抗問題」</a>、<a href="https://takken-success.info/b-95/" target="_blank" rel="noopener">宅建革命「取得時効完成前に現れた第三者との対抗問題」</a>。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>不動産は、先に登記した方が勝つ。</b>善意・悪意は問わない。</li><li><b>登記なしで勝てる人もいる。</b>不法占拠者など、背信的悪意者、不動産登記法5条の人。</li><li><b>後に出た第三者は、登記の先後。</b>取消し後・解除後・時効完成後。</li></ol>
+  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。相続と登記の問題は<a href="/blog/takken-souzoku">相続（法定相続分・遺留分・放棄）</a>、抵当権との関係は<a href="/blog/takken-teitouken">抵当権と法定地上権</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（95条・96条・162条・176条から178条・545条）、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>（5条）。2026年12月1日確認。判例の結論は、<a href="https://biz.moneyforward.com/contract/basic/20081/" target="_blank" rel="noopener">マネーフォワード クラウド契約「民法177条（対抗要件）とは」</a>・<a href="https://takken-success.info/b-90/" target="_blank" rel="noopener">宅建革命「取消し前後の第三者との対抗問題」</a>・<a href="https://takken-success.info/b-91/" target="_blank" rel="noopener">宅建革命「解除前後の第三者との対抗問題」</a>・<a href="https://takken-success.info/b-95/" target="_blank" rel="noopener">宅建革命「取得時効完成前に現れた第三者との対抗問題」</a>・<a href="https://www.mc-law.jp/fudousan/23189" target="_blank" rel="noopener">弁護士法人 法律事務所MIRAIO「取得時効と登記」</a>の整理を参照しました。手本の3記事（2026年12月1日に開いた）は表がなかったので、場面ごとの結論を1枚の表にし、条文と根拠の列を足しています。</p>
+  <p class="src">※ 法令と判例の整理です。実際の紛争では、事実関係と最新の判例の確認が必要です。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-fudosan-touki">▸ 不動産登記法（表題部・権利部・仮登記）</a>
+    <a href="/blog/takken-ishi-hyoji">▸ 意思表示の5つの型（錯誤・詐欺・強迫ほか）</a>
+    <a href="/blog/takken-jikou">▸ 時効の完成猶予と更新</a>
+    <a href="/blog/takken-teitouken">▸ 抵当権と法定地上権</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_taikou_youken&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+  </div>
+</article>
+</main>
+</body>
+</html>
