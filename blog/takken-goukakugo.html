@@ -75,6 +75,26 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1133 CTA型A/C（このページ内だけ・共有CSS不変）*/
+.j18-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.j18-card .row{display:flex;gap:14px;align-items:flex-start}
+.j18-card .cv{flex:0 0 88px;width:88px;height:124px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.j18-card .cv img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.j18-card .mn{min-width:0;flex:1}
+.j18-card .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18-card .chip{display:inline-block;font-size:.875rem;line-height:1.4;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.j18-card .by{font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:2px}
+.j18-card .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink)}
+.cta-box a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
+.cta-box a.j18alt{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:2px;font-size:1rem}
+@media(max-width:360px){.j18-card .row{flex-direction:column}}
+.j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+.j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18-next .pr{font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+.j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
+.cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -98,6 +118,13 @@
   <p>この記事では、その流れを宅地建物取引業法（以下「業法」）と施行規則の条文、および実施機関・都道府県の公式案内で確認したうえで、<b>時系列・費用・期間</b>の順に整理します。金額は根拠が確認できたものだけを載せ、確認できないものは「機関により異なる」と書いています。</p>
 
   <p>先に結論です。<strong>宅建に合格しても、宅地建物取引士になるには「資格登録」と「宅建士証の交付」の2つの手続きが残ります。</strong>合格発表は2026年11月25日（水）で、合格基準点は33点（合格率18.6％）でした。流れは、必要な人だけ登録実務講習を受け、受験地の都道府県知事に資格登録（東京都の例で37,000円）、宅建士証の交付（同4,500円）の順で、最短で合格発表からおおよそ2〜3か月です。登録実務講習が要らないのは、実務経験が通算2年以上ある人などです。登録は義務ではありませんが、合格から1年を超えると宅建士証の交付前に法定講習が必要になり、東京都の例で12,000円と講習1日分が上乗せされます。金額は2026年9月時点の東京都の例で、都道府県・団体により異なります。</p>
+
+  <div class="j18-next" data-aff="MOSHIMO_TAKKENJOB_TOP">
+    <div class="hd">合格したあと、不動産業界で働くつもりの人へ<span class="pr">PR</span></div>
+    <p>宅建Jobエージェントは、不動産業界に特化した転職エージェントです。公式ページには「ご登録者様への転職支援サービスは全て無料」と書かれています（2026年12月1日に確認）。資格手当や登録費用を会社が出すかどうかは会社ごとに違うので、転職の予定がある人は、登録の前に求人側の条件もあわせて見ておくと判断しやすくなります。</p>
+    <a class="j18b" href="//af.moshimo.com/af/c/click?a_id=5867092&amp;p_id=2380&amp;pc_id=5164&amp;pl_id=31115" target="_blank" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade">宅建Jobエージェントの公式ページを見る（無料）→</a>
+    <p style="margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted)">転職の予定が無い人は、この枠は読み飛ばして先へ進んでください。求人数などの数字は事業者の自己申告で、当サイトでは検証していません。</p>
+  </div>
 
   <div class="toc">
     <p>目次</p>

@@ -88,6 +88,26 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1133 CTA型A/C（このページ内だけ・共有CSS不変）*/
+.j18-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.j18-card .row{display:flex;gap:14px;align-items:flex-start}
+.j18-card .cv{flex:0 0 88px;width:88px;height:124px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.j18-card .cv img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.j18-card .mn{min-width:0;flex:1}
+.j18-card .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18-card .chip{display:inline-block;font-size:.875rem;line-height:1.4;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.j18-card .by{font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:2px}
+.j18-card .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink)}
+.cta-box a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
+.cta-box a.j18alt{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:2px;font-size:1rem}
+@media(max-width:360px){.j18-card .row{flex-direction:column}}
+.j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+.j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18-next .pr{font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+.j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
+.cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -252,10 +272,27 @@
   <p>この3つが揃っている人に足りないのは、お金ではなく方法の微調整です。同じ教材で、②の潰し込みと過去問の解き直しに集中すれば届きます。</p>
   <div class="cta-box">
     <b>独学を続ける人へ。</b> 過去問の解き直しに使う本は、令和9年度（2027年）向けの「2027年度版」が2026年10月に発売されています。
-    <a href="https://www.amazon.co.jp/dp/4300123942?tag=mainichilab01-22" target="_blank" rel="sponsored noopener" style="display:flex;align-items:center;min-height:48px;font-weight:700">みんなが欲しかった！宅建士の論点別過去問題集 2027年度版（TAC出版） ↗</a>
-    <a href="https://www.amazon.co.jp/dp/4300123950?tag=mainichilab01-22" target="_blank" rel="sponsored noopener" style="display:flex;align-items:center;min-height:48px;font-weight:700">みんなが欲しかった！宅建士の一問一答式過去問題集 2027年度版（TAC出版） ↗</a>
-    <span style="display:block;font-size:.9375rem;line-height:1.7">Amazonのアソシエイトとして、フジケン（個人事業主）は適格販売により収入を得ています。</span>
+    
+  <div class="j18-card" data-aff="RAKUTEN_TK_SAI1_A">
+    <div class="row">
+      <a class="cv" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="88" height="124" alt="みんなが欲しかった！宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+      <div class="mn"><div class="tt">みんなが欲しかった！宅建士の論点別過去問題集 2027年度版<span class="chip">PR</span></div><div class="by">滝澤ななみ／TAC出版（2026年10月発売）</div></div>
+    </div>
+    <p class="why">向く人：上の「②知識はあったのに落とした」を、苦手な論点ごとにまとめて解き直したい人。向かない人：まだテキストの1周目が終わっていない人は、先にテキストを。</p>
+    <a class="j18b" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで詳細を見る　2,860円（12/1時点）</a>
+    <a class="j18alt" data-aff="AMAZON_TK_SAI1_A" href="https://www.amazon.co.jp/dp/4300123942?tag=mainichilab01-22" target="_blank" rel="sponsored noopener">Amazonで見る ↗</a>
   </div>
+  <div class="j18-card" data-aff="RAKUTEN_TK_SAI2_A">
+    <div class="row">
+      <a class="cv" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！宅建士の一問一答式過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3959/9784300123959_1_28.jpg?_ex=200x200" width="88" height="124" alt="みんなが欲しかった！宅建士の一問一答式過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+      <div class="mn"><div class="tt">みんなが欲しかった！宅建士の一問一答式過去問題集 2027年度版<span class="chip">PR</span></div><div class="by">滝澤ななみ／TAC出版（2026年10月発売）</div></div>
+    </div>
+    <p class="why">向く人：移動中やスキマ時間に、肢（選択肢）単位で○×を繰り返したい人。上で書いた「肢単位の反復」をそのままやる使い方です。向かない人：文章量の多い事例問題で時間が足りない人は、論点別のほうが合います。</p>
+    <a class="j18b" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで詳細を見る　2,310円（12/1時点）</a>
+    <a class="j18alt" data-aff="AMAZON_TK_SAI2_A" href="https://www.amazon.co.jp/dp/4300123950?tag=mainichilab01-22" target="_blank" rel="sponsored noopener">Amazonで見る ↗</a>
+  </div>
+  <span style="display:block;font-size:.9375rem;line-height:1.7">価格は楽天ブックスの2026年12月1日時点の表示で、変わることがあります。Amazonのアソシエイトとして、フジケン（個人事業主）は適格販売により収入を得ています。</span>
+</div>
 
   <h3>講座を検討したほうがよい人</h3>
   <ul>
