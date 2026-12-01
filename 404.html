@@ -7,6 +7,15 @@
 <meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="/legal.v2.css">
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<style>
+/* J1150(K96) 404：入口へ戻るリンクを線画アイコン付きの2列タイルに（手本＝@cosme のタイル=白・小さい角丸・1px枠・弱い影）。このページ内だけ */
+.card p{word-break:auto-phrase;text-wrap:pretty}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.tl a{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:8px;min-height:92px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 2px rgba(40,20,80,.08);color:var(--ink);text-decoration:none;font-size:15px;font-weight:700;line-height:1.4;word-break:auto-phrase}
+.tl a svg{color:var(--brand)}
+.tl a span{text-wrap:balance}
+.tl a:last-child:nth-child(odd){grid-column:1/-1;min-height:72px}
+</style>
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
 <script src="/oc.js" defer></script>
 </head>
@@ -20,13 +29,7 @@
   <div class="card">
     <p>お探しのページは移動したか、削除された可能性があります。<br>
     以下からお探しください。</p>
-    <ul>
-      <li><a href="/">宅建GYM トップ（一問一答・過去問トレーニング）</a></li>
-      <li><a href="/courses/">宅建の通信講座 比較</a></li>
-      <li><a href="/kaitou-sokuhou/">解答速報</a></li>
-      <li><a href="/blog/takken-hokaisei-2026">2026年の宅建 法改正まとめ</a></li>
-      <li><a href="/contact">お問い合わせ</a></li>
-    </ul>
+    <div class="tl"><a href="/"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>宅建GYM トップ</span></a><a href="/courses/"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>宅建の通信講座 比較</span></a><a href="/kaitou-sokuhou/"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>解答速報</span></a><a href="/blog/takken-hokaisei-2026"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>2026年の宅建 法改正まとめ</span></a><a href="/contact"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><path d="M14 10h4"/><path d="M14 14h4"/></svg><span>お問い合わせ</span></a></div>
   </div>
 </main>
 </body>
