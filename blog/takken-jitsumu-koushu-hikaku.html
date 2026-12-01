@@ -127,6 +127,36 @@
 .j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
 .cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"],.cta-box[data-aff="VC_LEC_BOX"] a[data-aff="VC_LEC"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
 .cta-box[data-aff="MOSHIMO_TAKKENJOB"] img{display:block}
+:root{--j49-s:var(--surface);--j49-l:var(--line);--j49-ink:var(--ink);--j49-b:var(--brand);--j49-bt:var(--surface)}
+
+/* ---- J1149 検証のポイント番号枠・マーカー・良い/気になる箱・画面下固定バー（このページ内だけ・共有CSS不変）
+   手本＝マイベスト U5(番号丸バッジ+白カード+灰枠)・U11(マーカー linear-gradient(transparent 60%,橙薄 60%))・U12(良い=暖色枠/気になる=灰枠 角丸4〜6)・U3(画面下固定 64px・主ボタン1本) ---- */
+:root{--j49-warm-bg:#fff9f3;--j49-warm-bd:#f0c391;--j49-mk:rgba(255,218,176,.6)}
+@media(prefers-color-scheme:dark){:root{--j49-warm-bg:rgba(255,170,90,.12);--j49-warm-bd:rgba(255,170,90,.5);--j49-mk:rgba(255,196,120,.24)}}
+body ol.j49-pts{list-style:none;margin:16px 0;padding:0;counter-reset:j49;background:var(--j49-s);border:1px solid var(--j49-l);border-radius:8px}
+body ol.j49-pts>li{counter-increment:j49;position:relative;margin:0;padding:12px 14px 12px 56px;border-top:1px solid var(--j49-l);min-height:52px;line-height:1.9;word-break:auto-phrase;text-wrap:pretty}
+body ol.j49-pts>li:first-child{border-top:0}
+body ol.j49-pts>li::before{content:counter(j49);position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--j49-b);color:var(--j49-bt);font-size:14px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center}
+body ol.j49-pts .t{display:block;font-size:1.0625em;font-weight:700;line-height:1.5;margin-bottom:2px;word-break:auto-phrase;text-wrap:balance}
+mark.j49-mk{background:linear-gradient(transparent 60%,var(--j49-mk) 60%);color:inherit;font-weight:700;padding:0}
+.j49-gc{display:grid;gap:10px;margin:16px 0}
+.j49-gc>div{border:1px solid var(--j49-l);border-radius:6px;padding:12px 14px;background:var(--j49-s)}
+.j49-gc>div.g{background:var(--j49-warm-bg);border-color:var(--j49-warm-bd)}
+.j49-gc .t{display:block;font-weight:700;line-height:1.5;margin:0 0 4px;font-size:1.0625em}
+.j49-gc ul{margin:0;padding-left:1.25em}
+.j49-gc li{margin:3px 0;line-height:1.8;word-break:auto-phrase;text-wrap:pretty}
+@media(min-width:640px){.j49-gc{grid-template-columns:1fr 1fr}}
+.j49-bar{display:none}
+@media(max-width:767px){
+ html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ .j49-bar:not([hidden]){position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));background:var(--j49-s);border-top:1px solid var(--j49-l);box-shadow:0 -1px 2px rgba(0,0,0,.08)}
+ body.j49-on{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ .j49-bar-t{flex:1 1 auto;min-width:0;font-size:14px;font-weight:700;line-height:1.5;color:var(--j49-ink);word-break:auto-phrase;text-wrap:pretty}
+ .j49-bar-b{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:8px;background:var(--j49-b);color:var(--j49-bt);font-size:16px;font-weight:700;line-height:1.3;text-decoration:none;white-space:nowrap;box-shadow:0 3px 0 rgba(0,0,0,.28)}
+ .j49-bar-b:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+ .j49-bar-b:focus-visible{outline:3px solid var(--j49-ink);outline-offset:2px}
+}
+@media print{.j49-bar{display:none!important}body.j49-on{padding-bottom:0}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -157,7 +187,7 @@
     <p>この記事のポイント</p>
     <ul>
       <li>国土交通省の一覧は令和7年12月4日現在で<b>19機関</b>（登録番号2〜33・飛び番）。当サイトの8月の記事は「20機関」と書いていましたが、数え直して19に直しました</li>
-      <li>公式ページで受講料を確認できたのは<b>15機関</b>（11月4日に6、11月18日に7、12月1日に2を追加）。表示額は<b>12,100円〜27,500円</b>で、最安と最高で<b>15,400円</b>の差。割引前の通常額・早期割引・「最安〜」表記が混ざるので、表の注記を読んでください</li>
+      <li>公式ページで受講料を確認できたのは<b>15機関</b>（11月4日に6、11月18日に7、12月1日に2を追加）。表示額は<b><mark class="j49-mk">12,100円〜27,500円</mark></b>で、最安と最高で<b>15,400円</b>の差。割引前の通常額・早期割引・「最安〜」表記が混ざるので、表の注記を読んでください</li>
       <li>法令上の中身（講義・演習おおむね50時間・修了試験）は同じで、<b>差は価格・日程・会場・修了試験の運用</b>に出る</li>
       <li>残り4機関は料金を確認できなかった。<b>理由つきで表2に書いた</b></li>
       <li>12月1日の再確認で<b>TAKKYOが値上がり</b>（表0）</li>
@@ -284,7 +314,7 @@
   <figcaption><p>表1の続き：11月18日に受講料を追加で確認できた7機関と、12月1日に確認できた大原出版・職能研修会。方式・修了試験・修了証の列は、今回は読んでいません。</p></figcaption>
   </figure>
   <h2 id="s3d">6. 価格の差と、費用全体のイメージ</h2>
-  <p>確認できた15機関の表示額は、最安がプライシングジャパンの12,100円（税込）、最高が九州不動産専門学院の通常額27,500円（12月25日までの早期申込は13,200円）です。差は15,400円です（12月1日時点の公式ページの表記をもとにした私の計算）。11月18日はTAKKYOの「最安11,800円〜」が最安でしたが、12月1日に13,800円〜へ上がり、順位が入れ替わりました。</p>
+  <p>確認できた15機関の表示額は、最安がプライシングジャパンの12,100円（税込）、最高が九州不動産専門学院の通常額27,500円（12月25日までの早期申込は13,200円）です。<mark class="j49-mk">差は15,400円</mark>です（12月1日時点の公式ページの表記をもとにした私の計算）。11月18日はTAKKYOの「最安11,800円〜」が最安でしたが、12月1日に13,800円〜へ上がり、順位が入れ替わりました。</p>
   <p>11月4日の6機関だけで見ると、プライシングジャパンの12,100円〜Kenビジネススクールの23,100円でした。ただし、表示額には割引前の通常額・早期割引の額・「最安〜」の表記が混ざっているので、同じ条件の比較ではありません。</p>
   <p>安いから同じ内容とは限らず、会場の数、日程の本数、修了試験を受ける場所、修了証の渡し方が違います。表1の右の3列が、価格以外の差です。</p>
   <p>全体の費用のイメージです。東京都で合格から1年以内に宅建士証まで進む場合、資格登録は37,000円、宅建士証は4,500円で、計41,500円です。これに、この講習の12,100〜27,500円（表示額の最安〜最高）を足すと約53,600〜69,000円です（2026年12月1日時点の金額による私の計算）。登録の実額は都道府県の条例で決まります。<a href="/blog/takken-goukakugo">合格後の手続きの記事</a>の図2は、2026年8月時点の22,000円で試算しています。</p>
@@ -323,16 +353,29 @@
 
   <h2 id="s5">8. 比べるときの軸（私の整理）</h2>
   <p>2026年11月4日時点の公式ページ（方式・修了試験・修了証は11月4日の記載）を読んで、価格以外に差が出ていた点をまとめます。どれが大事かは人によって違うので、優先順位はつけません。</p>
-  <ul>
-    <li><b>日数：</b>スクーリングは<b>2日間</b>（合計12時間）が多く、<b>1日完結</b>の機関もあります（オンライン宅建学校、おおうらの1日コース）。連休が取れない人は、1日か、土日の連続かで考えます。</li>
-    <li><b>会場とオンライン：</b>TACは演習をオンラインで受けられますが、<b>修了試験は校舎へ来校が必須</b>です。KenビジネススクールもZOOM受講でも修了試験は会場です。<b>自宅だけで完結する講習は、今回開いたページからは確認できませんでした</b>。</li>
-    <li><b>修了試験の基準：</b>確認できた範囲では<b>8割以上</b>の機関が多く、プライシングジャパンは各16問以上（80%）、TACは○×30問と記述のそれぞれ8割です。</li>
-    <li><b>不合格のとき：</b>TACは無料で別日程（同一年度1回）、LECは1回に限り無料で再受講、プライシングジャパンは<b>再試験を行わず</b>、受け直すなら有料と書いています。</li>
-    <li><b>修了証：</b>即日交付（プライシングジャパン・おおうら・オンライン宅建学校・クオリティオフィス）、翌日送付（Kenビジネススクール）、PDF（TAC）。登録申請では修了証の<b>原本</b>が要るので、紙で受け取りたいか、PDFを自分で印刷してよいかは、申込み前に確認する点です。</li>
-    <li><b>欠席・遅刻・早退：</b>TAC、おおうら、クオリティオフィスは、欠席・遅刻・早退を認めない、または失格と書いています。日程に確実に出られるかを先に決めます。</li>
-    <li><b>キャンセル：</b>クオリティオフィスは、申込み日当日のキャンセル料1,100円、翌々日から7日以内は受講料の半額と書いています。他の機関の規定は今回確認できていません。</li>
-    <li><b>申込みに必要なもの：</b>合格証書の写しなど。プライシングジャパンは顔写真・振込明細・合格証明書のデータを求め、一部のメールドメインを指定しています。</li>
-  </ul>
+  <ol class="j49-pts" aria-label="比べるときの8つの軸">
+    <li><b class="t">日数</b>スクーリングは<b>2日間</b>（合計12時間）が多く、<b>1日完結</b>の機関もあります（オンライン宅建学校、おおうらの1日コース）。連休が取れない人は、1日か、土日の連続かで考えます。</li>
+    <li><b class="t">会場とオンライン</b>TACは演習をオンラインで受けられますが、<b>修了試験は校舎へ来校が必須</b>です。KenビジネススクールもZOOM受講でも修了試験は会場です。<b>自宅だけで完結する講習は、今回開いたページからは確認できませんでした</b>。</li>
+    <li><b class="t">修了試験の基準</b>確認できた範囲では<b>8割以上</b>の機関が多く、プライシングジャパンは各16問以上（80%）、TACは○×30問と記述のそれぞれ8割です。</li>
+    <li><b class="t">不合格のとき</b>TACは無料で別日程（同一年度1回）、LECは1回に限り無料で再受講、プライシングジャパンは<b>再試験を行わず</b>、受け直すなら有料と書いています。</li>
+    <li><b class="t">修了証</b>即日交付（プライシングジャパン・おおうら・オンライン宅建学校・クオリティオフィス）、翌日送付（Kenビジネススクール）、PDF（TAC）。登録申請では修了証の<b>原本</b>が要るので、紙で受け取りたいか、PDFを自分で印刷してよいかは、申込み前に確認する点です。</li>
+    <li><b class="t">欠席・遅刻・早退</b>TAC、おおうら、クオリティオフィスは、欠席・遅刻・早退を認めない、または失格と書いています。日程に確実に出られるかを先に決めます。</li>
+    <li><b class="t">キャンセル</b>クオリティオフィスは、申込み日当日のキャンセル料1,100円、翌々日から7日以内は受講料の半額と書いています。他の機関の規定は今回確認できていません。</li>
+    <li><b class="t">申込みに必要なもの</b>合格証書の写しなど。プライシングジャパンは顔写真・振込明細・合格証明書のデータを求め、一部のメールドメインを指定しています。</li>
+  </ol>
+  <div class="j49-gc">
+    <div class="g"><b class="t">公式ページで確認できた点</b><ul>
+      <li>受講料は15機関で確認できた（12,100円〜27,500円）</li>
+      <li>1日で終わる機関がある</li>
+      <li>修了証を即日交付する機関がある</li>
+    </ul></div>
+    <div><b class="t">申込み前に確かめたい点</b><ul>
+      <li>オンライン受講でも修了試験は会場の機関がある（TAC・Ken）。自宅だけで完結する講習は確認できなかった</li>
+      <li>割引の期限と額が動いている（12月1日時点）</li>
+      <li>修了証がPDFの機関がある。登録申請には原本が要る</li>
+    </ul></div>
+  </div>
+
 
   <h2 id="s6">9. 時期：いつ申し込むか</h2>
   <figure class="fig">
@@ -381,7 +424,7 @@
 
   <h2 id="s8">11. まとめ</h2>
   <p>登録実務講習は、法令上の中身は同じでも、受講料は12,100円〜27,500円（確認できた15機関の表示額。割引前の通常額・早期割引・「最安〜」の表記を含む）と差があります。さらに、1日完結か2日か、修了試験の会場、修了証の渡し方、不合格時の扱いが機関ごとに違います。</p>
-  <p>申込みの前に、税込の総額・日程の締切・修了証の受け取り方の3つを、その機関の公式ページで確認してください。料金は変わるので、この表は2026年11月4日・11月18日・12月1日時点の写しです。</p>
+  <p>申込みの前に、<mark class="j49-mk">税込の総額・日程の締切・修了証の受け取り方の3つ</mark>を、その機関の公式ページで確認してください。料金は変わるので、この表は2026年11月4日・11月18日・12月1日時点の写しです。</p>
 
   <!-- AFF-SLOT:MOSHIMO_TAKKENJOB begin（J534・2026-11-16。goukakugo と同じリンク・同じ計測。実施機関の比較とは無関係の枠） -->
   <div class="cta-box" data-aff="MOSHIMO_TAKKENJOB">
@@ -431,5 +474,15 @@
   </div>
 </article>
 </main>
+<div class="j49-bar" id="j49-bar" role="region" aria-label="記事の見どころへ移動" hidden><div class="j49-bar-t" id="j49-bar-t"></div><a class="j49-bar-b" id="j49-bar-b" href="#">比較表へ</a></div>
+<script>(function(){var bar=document.getElementById('j49-bar');if(!bar)return;
+var steps=[["s3","15機関の受講料を比べる","比較表へ"],["s6","申込みの時期と割引の期限","時期へ"],["s8","結論を3行で読む","まとめへ"]];var t=document.getElementById('j49-bar-t'),b=document.getElementById('j49-bar-b'),cur=-2,tick=false;
+function upd(){tick=false;var vh=window.innerHeight,n=-1;
+for(var i=0;i<steps.length;i++){var el=document.getElementById(steps[i][0]);if(el&&el.getBoundingClientRect().top>vh*.7){n=i;break;}}
+var show=(window.scrollY||0)>vh*.6&&n>=0;
+if(n!==cur&&n>=0){t.textContent=steps[n][1];b.textContent=steps[n][2];b.setAttribute('href','#'+steps[n][0]);}
+cur=n;bar.hidden=!show;document.body.classList.toggle('j49-on',show);}
+function req(){if(!tick){tick=true;requestAnimationFrame(upd);}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();})();</script>
 </body>
 </html>
