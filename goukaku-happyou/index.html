@@ -88,6 +88,17 @@ p+p{margin-top:16px}
 .twrap td:first-child,.twrap th:first-child{min-width:8em}
 .tw{background:linear-gradient(to right,var(--surface) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll,var(--surface)}
 .bars .yr{width:auto;min-width:6.5em;white-space:nowrap}
+
+/*J1157 CTA型C・D（このページ内だけ・共有CSS不変。J1138 の .j18b と同じ値）*/
+.j18c{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:14px 0}
+.j18c .hd{display:flex;align-items:flex-start;gap:8px;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18c .hd .pr{flex:none;margin-top:3px;white-space:nowrap;font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18c .hd .tx{min-width:0;word-break:auto-phrase;text-wrap:pretty}
+.j18c p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85;word-break:auto-phrase;text-wrap:pretty}
+.j18c p.sm{font-size:.9375rem;line-height:1.7;color:var(--muted);margin:8px 0 0}
+.j18c a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #3f1280;word-break:auto-phrase;text-wrap:balance}
+.j18c a.j18b:active{transform:translateY(3px);box-shadow:0 1px 0 #3f1280}
+@media(prefers-reduced-motion:reduce){.j18c a.j18b:active{transform:none}}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の Article / BreadcrumbList のみ。 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"宅建 合格発表【2026年度】令和8年11月25日9時30分｜確認方法と自分の点数はわかるのか","description":"令和8年度宅建試験の合格発表日・合否の確認手順・合格証書の届き方・不合格者への通知の有無、および令和8年度から始まる得点と解答内容の閲覧サービスを、実施機関の試験案内の原文で確認して整理したページ。","inLanguage":"ja","datePublished":"2026-09-03","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/goukaku-happyou/"},"image":"https://takken.mainichi-lab.com/og.png","author":{"@type":"Organization","name":"宅建GYM"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/"}}</script>
@@ -367,6 +378,13 @@ p+p{margin-top:16px}
   <p>登録実務講習は、どの機関で受けても法令上の中身は同じですが、受講料は確認できた13機関の表示額で11,800円〜27,500円と差があります。国土交通省の一覧（19機関）を数え直して比べた記事はこちらです。 → <a href="/blog/takken-jitsumu-koushu-hikaku">登録実務講習の実施機関を比べる（19機関・受講料の差）</a></p>
   <p>合格の勢いで次の資格も取っておきたい人には、宅建と出題範囲が重なる賃貸不動産経営管理士があります。運営者が条文で確かめながら書いた要点ノートはこちらです。 → <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（Kindle・運営者作成）</a></p>
 
+  <div class="j18c" data-aff="MOSHIMO_TAKKENJOB_HAPPYOU">
+    <div class="hd"><span class="pr">PR</span><span class="tx">合格したあと、不動産業界で働くつもりの人へ</span></div>
+    <p>宅建Jobエージェントは、不動産業界に特化した転職エージェントです。公式ページには「ご登録者様への転職支援サービスは全て無料」と書かれています（<span style="white-space:nowrap">2026年12月2日</span>に確認）。資格手当や登録費用を会社が出すかどうかは会社ごとに違うので、転職の予定がある人は、登録の前に求人側の条件もあわせて見ておくと判断しやすくなります。</p>
+    <a class="j18b" href="//af.moshimo.com/af/c/click?a_id=5867092&amp;p_id=2380&amp;pc_id=5164&amp;pl_id=31115" target="_blank" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade"><span><span style="white-space:nowrap">宅建Jobエージェントの</span><wbr><span style="white-space:nowrap">公式ページを見る（無料）→</span></span></a>
+    <p class="sm">転職の予定が無い人は、この枠は読み飛ばして先へ進んでください。求人数などの数字は事業者の自己申告で、当サイトでは検証していません。</p>
+  </div>
+
   <h2 id="fugoukaku">不合格だった人へ（まず、あと何点だったかを確かめる）</h2>
   <p>宅建の合格率は、機構「試験実施概況（令和7年度以前10年間）」の実測で<b>13.1〜18.7％</b>です。受験者のおよそ5人に4人は不合格になります。令和8年度も合格率は18.6％で、受験者246,440人のうち約20万人が不合格でした。</p>
   <p>その日にやるべきことは、講座を探すことではありません。まず「あと何点足りなかったのか」を確定させることです。あと1点なのか、10点なのかで、翌年の打ち手はまったく別物になります。インターネット申込者は11月26日以降、マイページで自分の得点を確認できます。</p>
@@ -388,6 +406,13 @@ p+p{margin-top:16px}
     <p>宅建講座には、受験経験者・再受講者だけが使える割引や学習経験者向けコースがあります。知らずに通常価格で申し込むと損をするので、決める前に一度見ておいてください（6社の割引率・価格を各社公式ページで実測して比較しています）。</p>
     <a class="mini" href="/blog/takken-ochita-revenge">▸ 宅建に落ちた人へ｜再受講割引・学習経験者向けコース6社比較</a>
   </div>
+  <div class="j18c" data-aff="A8_YOTSUYA_HAPPYOU">
+    <div class="hd"><span class="pr">PR</span><span class="tx">決める前に、資料だけ取り寄せて比べたい人へ</span></div>
+    <p>講座を決める日は、今日でなくて構いません。比べる材料として、資料だけ先に取り寄せる使い方もあります。四谷学院は、通信講座の資料請求が無料です（公式サイトで案内。<span style="white-space:nowrap">2026年11月29日</span>に確認）。申し込みは、資料を見てからで間に合います。</p>
+    <a class="j18b" href="https://px.a8.net/svt/ejp?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" target="_blank" rel="nofollow sponsored noopener"><span><span style="white-space:nowrap">四谷学院 通信講座の</span><wbr><span style="white-space:nowrap">公式サイトへ →</span></span></a>
+    <p class="sm">講座の比較表は <a href="/courses/">宅建講座の選び方（6社比較）</a> にあります。</p>
+  </div>
+
   <p>「独学を続けるか、講座に切り替えるか」を先に決めたい場合は、<a href="/courses/">宅建講座の選び方（6社比較）</a>から入るほうが早いこともあります。宅建GYMの<a href="/">一問一答・力試し</a>はすべて無料・登録不要なので、翌年に向けて手を止めないための道具としてそのまま使えます。</p>
 
   <div class="case">
