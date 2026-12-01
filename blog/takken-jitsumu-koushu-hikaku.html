@@ -102,6 +102,26 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1138 CTA型A（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませる。共有CSS不変・このページ内だけ）*/
+.j18k{display:flow-root;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.j18k .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.j18k .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j18k .tt{font-size:1rem;line-height:1.6;font-weight:700;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k .chip{display:inline-block;font-size:.875rem;line-height:1.4;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.j18k .by{font-size:.875rem;line-height:1.6;color:var(--muted);margin:2px 0 0}
+.j18k .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k a.j18b,.cta-box a.j18b{clear:both;display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:12px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.j18k a.j18alt{clear:both;display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:2px;font-size:1rem}
+.j18-deal{background:var(--tint);border-left:4px solid var(--brand);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:.875rem;line-height:1.8;color:var(--ink)}
+.j18-deal b{display:block;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.j18-deal small{display:block;margin-top:4px;font-size:.875rem;color:var(--muted)}
+.j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+.j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18-next .pr{font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+.j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"],.cta-box[data-aff="VC_LEC_BOX"] a[data-aff="VC_LEC"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -270,6 +290,13 @@
   </div>
   <figcaption><p>図：東京都で合格から1年以内に宅建士証まで進む場合の費用のイメージ（2026年12月1日時点の金額による私の計算）。</p></figcaption>
   </figure>
+
+  <div class="j18-next" data-aff="MOSHIMO_TAKKENJOB_MID">
+    <div class="hd">受講したあと、不動産業界で働くつもりの人へ<span class="pr">PR</span></div>
+    <p>登録実務講習を受けるのは、実務経験が2年未満の人です。まだ業界の外にいて、これから転職を考えている人もいるはずです。宅建Jobエージェントは、不動産業界に特化した転職エージェントで、公式ページには「ご登録者様への転職支援サービスは全て無料」と書かれています（2026年12月1日に確認）。</p>
+    <a class="j18b" href="//af.moshimo.com/af/c/click?a_id=5867092&amp;p_id=2380&amp;pc_id=5164&amp;pl_id=31115" target="_blank" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade"><span><span style="white-space:nowrap">宅建Jobエージェントの</span><wbr><span style="white-space:nowrap">公式ページを見る（無料）→</span></span></a>
+    <p style="margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted)">転職の予定が無い人は、この枠は読み飛ばして先へ進んでください。求人数などの数字は事業者の自己申告で、当サイトでは検証していません。</p>
+  </div>
 
   <h2 id="s4">7. 料金を確認できなかった4機関</h2>
   <p>残りの4機関は、2026年11月4日と11月18日に開いたページから受講料を読み取れませんでした（12月1日には開き直していません）（別の申込ページやダウンロードの案内書にあるか、ページが開けなかったためです）。料金が書かれていないのは「料金がない」という意味ではないので、料金は各機関のページで確認してください。</p>

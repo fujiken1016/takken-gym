@@ -78,6 +78,26 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1138 CTA型A（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませる。共有CSS不変・このページ内だけ）*/
+.j18k{display:flow-root;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.j18k .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.j18k .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j18k .tt{font-size:1rem;line-height:1.6;font-weight:700;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k .chip{display:inline-block;font-size:.875rem;line-height:1.4;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.j18k .by{font-size:.875rem;line-height:1.6;color:var(--muted);margin:2px 0 0}
+.j18k .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k a.j18b,.cta-box a.j18b{clear:both;display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:12px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.j18k a.j18alt{clear:both;display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:2px;font-size:1rem}
+.j18-deal{background:var(--tint);border-left:4px solid var(--brand);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:.875rem;line-height:1.8;color:var(--ink)}
+.j18-deal b{display:block;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.j18-deal small{display:block;margin-top:4px;font-size:.875rem;color:var(--muted)}
+.j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+.j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18-next .pr{font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+.j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"],.cta-box[data-aff="VC_LEC_BOX"] a[data-aff="VC_LEC"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -250,8 +270,24 @@
 
   <div class="cta-box">
     <b>令和9年度向けの教材を選ぶなら。</b> 急いで買う必要はありませんが、買うなら表紙の年度が「2027年度版」のものを選んでください。TAC出版の次の2冊は2026年10月に発売されています（国立国会図書館・楽天ブックスの書誌で確認）。
-    <a href="https://www.amazon.co.jp/dp/4300123934?tag=mainichilab01-22" target="_blank" rel="sponsored noopener" style="display:flex;align-items:center;min-height:48px;font-weight:700">みんなが欲しかった！宅建士の教科書 2027年度版（TAC出版） ↗</a>
-    <a href="https://www.amazon.co.jp/dp/4300123942?tag=mainichilab01-22" target="_blank" rel="sponsored noopener" style="display:flex;align-items:center;min-height:48px;font-weight:700">みんなが欲しかった！宅建士の論点別過去問題集 2027年度版（TAC出版） ↗</a>
+    
+  <div class="j18k" data-aff="RAKUTEN_TK_R9_KYOKASHO_A">
+    <a class="cv" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！宅建士の教科書 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3935/9784300123935_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！宅建士の教科書 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが欲しかった！宅建士の<span style="white-space:nowrap">教科書</span> <span style="white-space:nowrap">2027年度版</span><span class="chip">PR</span></div>
+    <p class="by">滝澤ななみ／TAC出版（2026年10月発売）。レビューはまだ少ないため点数は載せていません。</p>
+    <p class="why"><span style="white-space:nowrap">向く人：</span>令和9年度の試験を、2027年度版のテキストで最初から始めたい人。<span style="white-space:nowrap">向かない人：</span>買い急ぐ必要はありません。この記事のとおり基準日が近づいてから選んでも間に合います。</p>
+    <a class="j18b" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで詳細を見る　3,410円（12/1時点）</a>
+    <a class="j18alt" data-aff="AMAZON_TK_R9_KYOKASHO_A" href="https://www.amazon.co.jp/dp/4300123934?tag=mainichilab01-22" target="_blank" rel="sponsored noopener">Amazonで見る ↗</a>
+  </div>
+  <div class="j18k" data-aff="RAKUTEN_TK_R9_RONTEN_A">
+    <a class="cv" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが欲しかった！宅建士の<span style="white-space:nowrap">論点別過去問題集</span> <span style="white-space:nowrap">2027年度版</span><span class="chip">PR</span></div>
+    <p class="by">滝澤ななみ／TAC出版（2026年10月発売）。レビューはまだ少ないため点数は載せていません。</p>
+    <p class="why"><span style="white-space:nowrap">向く人：</span>テキストを一通り読んだあとに、論点ごとに過去問で確かめたい人。<span style="white-space:nowrap">向かない人：</span>テキストの1周目がまだの人は、先にテキストから。</p>
+    <a class="j18b" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143604?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで詳細を見る　2,860円（12/1時点）</a>
+    <a class="j18alt" data-aff="AMAZON_TK_R9_RONTEN_A" href="https://www.amazon.co.jp/dp/4300123942?tag=mainichilab01-22" target="_blank" rel="sponsored noopener">Amazonで見る ↗</a>
+  </div>
+    <p style="margin:4px 0 0;font-size:.9375rem;line-height:1.7">価格は楽天ブックスの2026年12月1日時点の表示で、変わることがあります。</p>
     <span style="display:block;font-size:.9375rem;line-height:1.7">Amazonのアソシエイトとして、フジケン（個人事業主）は適格販売により収入を得ています。</span>
   </div>
   <h2 id="s8">8. よくある疑問</h2>

@@ -104,6 +104,26 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1138 CTA型A（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませる。共有CSS不変・このページ内だけ）*/
+.j18k{display:flow-root;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.j18k .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.j18k .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j18k .tt{font-size:1rem;line-height:1.6;font-weight:700;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k .chip{display:inline-block;font-size:.875rem;line-height:1.4;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.j18k .by{font-size:.875rem;line-height:1.6;color:var(--muted);margin:2px 0 0}
+.j18k .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink);word-break:auto-phrase;text-wrap-style:pretty}
+.j18k a.j18b,.cta-box a.j18b{clear:both;display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:12px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.j18k a.j18alt{clear:both;display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:2px;font-size:1rem}
+.j18-deal{background:var(--tint);border-left:4px solid var(--brand);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:.875rem;line-height:1.8;color:var(--ink)}
+.j18-deal b{display:block;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.j18-deal small{display:block;margin-top:4px;font-size:.875rem;color:var(--muted)}
+.j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+.j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.j18-next .pr{font-size:.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+.j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+.j18-next a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
+.cta-box[data-aff="MOSHIMO_TAKKENJOB"] a[href*="moshimo"],.cta-box[data-aff="VC_LEC_BOX"] a[data-aff="VC_LEC"]{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:10px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;word-break:auto-phrase;text-wrap:balance}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "宅建の費用はいくら？独学なら受験料込みで約1.7万円、登録して宅建士証まで取ると約5.8万〜8.6万円", "item": "https://takken.mainichi-lab.com/blog/takken-hiyou-sougaku"}]}
@@ -184,9 +204,11 @@
   <figcaption><p>図：LEC初学者向けフルコースの価格（税込。通常価格は2026年11月23日、早期申込割引は12月1日にLEC公式の宅建士講座の一覧で確認。棒はプレミアムの通常価格を100%とした長さ）。</p></figcaption>
   </figure>
   <p class="src">出典：<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>（受験手数料）／当サイト<a href="/courses/">宅建講座の比較ページ</a>（講座・教材の価格と確認日）。価格は変わることがあるので、申込前に必ず公式で確認してください。</p>
-  <div class="cta-box">
+  <div class="cta-box" data-aff="VC_LEC_BOX">
     <b>LECの講座の中身と最新の料金は、公式で確かめられます。</b> 上のLECの価格は、LEC公式の宅建士講座の一覧で確認した金額です。割引は期間が決まっているので、申し込む前に公式ページの表示を見てください。
-    <a data-aff="VC_LEC" href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777672&amp;pid=892677873&amp;vc_url=https%3A%2F%2Fwww.lec-jp.com%2Ftakken%2F" target="_blank" rel="sponsored noopener" style="display:flex;align-items:center;min-height:48px;font-weight:700"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3777672&amp;pid=892677873" height="1" width="0" border="0" alt="">LEC東京リーガルマインド 宅建士講座（公式ページ） ↗</a>
+    
+    <p class="j18-deal" data-j18-until="2026-12-31T23:59:59+09:00"><b>いま（12/31まで）の割引</b>早期申込割引：一般価格から最大20%OFF（2026年12月1日〜12月31日のお申込み）。対象は2027年のプレミアム合格・パーフェクト合格・再チャレンジ合格の各フルコースで、他の割引との併用はできません（受講相談説明会当日申込割引のみ併用可）。<small>LEC公式「宅建士講座 キャンペーン」ページで2026年12月1日に確認。申込時期で割引率が変わることがあります。</small></p>
+    <a data-aff="VC_LEC" href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777672&amp;pid=892677873&amp;vc_url=https%3A%2F%2Fwww.lec-jp.com%2Ftakken%2F" target="_blank" rel="sponsored noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3777672&amp;pid=892677873" height="1" width="0" border="0" alt=""><span><span style="white-space:nowrap">LECの宅建士講座の</span><wbr><span style="white-space:nowrap">公式ページを見る →</span></span></a>
     <span style="display:block;font-size:.9375rem;line-height:1.7">リンクの一部は広告（アフィリエイト）を含みます。</span>
   </div>
 
@@ -273,5 +295,6 @@
   </div>
 </article>
 </main>
+<script>/*J1118 期限つき・確認日つきの「いま得な情報」は、期限を過ぎたら自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-until],[data-j18-checked]").forEach(function(e){var u=e.getAttribute("data-j18-until"),c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=u?Date.parse(u):(c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN);if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>
