@@ -138,6 +138,13 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+ /* J1118 CTA型C「結論＋ボタン」を冒頭（約15%位置）へ。このページ内だけ・共有CSS不変 */
+ .j18-next{background:var(--surface);border:1px solid var(--brand);border-radius:12px;padding:16px 18px;margin:18px 0}
+ .j18-next .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.1875rem;line-height:1.5;margin:0 0 6px}
+ .j18-next .pr{font-size:0.9375rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+ .j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
+ .j18-next .cbtn{display:flex;justify-content:center;width:100%;box-sizing:border-box;margin-top:8px;min-height:48px}
+ .j18-next .sub{display:flex;align-items:center;min-height:48px;margin-top:4px;font-weight:600;color:var(--brand2);text-decoration:none}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の BreadcrumbList / WebPage のみ。可視のFAQ本文(#faq)は読者向けに残す。 -->
 <script type="application/ld+json">
@@ -168,6 +175,15 @@
   </div>
 
   <p class="lead">宅建には事前に公表された固定の合格点がありません。合否判定基準はその年度ごとに設定され、公表されるのは合格発表日です（過去10年の実績は50問中33〜38点）。だからこそ、自己採点の直後にやるべきことは「点数に一喜一憂すること」ではなく、自分の点数がどのゾーンにいるかで動き方を変えることです。このページでは試験日程・過去の合格ライン・採点後の動き方を、出典つきで整理しています。</p>
+
+  <aside class="j18-next" data-cta="C" aria-labelledby="j18nx">
+    <p class="hd" id="j18nx">結果を見たあとの次の一手<span class="pr">PR</span></p>
+    <p>今年の結果が合格なら、手続きの流れと費用を。あと一歩届かなかったなら、来年の講座選びを今のうちに無料で始められます。</p>
+    <a class="cbtn" data-aff="A8_YOTSUYA_TOP" href="https://px.a8.net/svt/ejp?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" target="_blank" rel="nofollow sponsored noopener">四谷学院の資料請求（無料）を見る →</a>
+    <img class="ppx" src="https://www10.a8.net/0.gif?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" width="1" height="1" alt="">
+    <a class="sub" href="/blog/takken-goukakugo">▸ 合格した人：登録実務講習・資格登録の流れと費用</a>
+    <a class="sub" href="/courses/">▸ 6社の料金と向き不向きを比べる</a>
+  </aside>
 
   <div class="toc">
     <a href="#itsu">▸ 解答速報と合格点は「いつ」出るか</a>

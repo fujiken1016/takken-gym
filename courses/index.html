@@ -137,6 +137,31 @@
  .cta-box{font-size:var(--fs-base);line-height:var(--lh-body);color:var(--ink)}
  .cta-box p{margin:0 0 var(--sp-3)}
 
+
+ /* ---- J1118 CTA型C「結論＋ボタン」と型A「書影つきカード」（このページ内だけ・共有CSS不変） ---- */
+ .j18-chip{display:inline-block;font-size:var(--fs-sm);font-weight:600;line-height:var(--lh-ui);color:var(--muted);
+   border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:0 var(--sp-2);margin-left:var(--sp-2);vertical-align:middle}
+ .j18-qp{background:var(--surface);border:1px solid var(--brand);border-radius:var(--r-md);padding:var(--sp-4);margin:var(--sp-5) 0;box-shadow:var(--shadow-sm)}
+ .j18-qp h2{margin:0 0 var(--sp-2);border-left:0;padding-left:0;font-size:var(--fs-h3)}
+ .j18-qp>p{margin:0 0 var(--sp-3)}
+ .j18-qp ol{list-style:none;margin:0;padding:0}
+ .j18-qp li{margin:0;padding:var(--sp-4) 0;border-top:1px solid var(--line)}
+ .j18-qp li:first-child{border-top:0;padding-top:0}
+ .j18-for{display:inline-block;font-size:var(--fs-sm);font-weight:600;color:var(--brand);background:var(--tint);border-radius:var(--r-sm);padding:var(--sp-1) var(--sp-3);line-height:var(--lh-ui)}
+ .j18-qp b.nm{display:block;font-size:var(--fs-lead);line-height:var(--lh-tight);margin:var(--sp-2) 0 var(--sp-1)}
+ .j18-qp .why{display:block;font-size:var(--fs-base);line-height:var(--lh-body);color:var(--ink)}
+ .j18-qp .cbtn{margin-top:var(--sp-3)}
+ .j18-deal{background:var(--tint);border-left:4px solid var(--brand);border-radius:var(--r-sm);padding:var(--sp-3) var(--sp-4);margin:var(--sp-3) 0;font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--ink)}
+ .j18-deal b{display:block;font-size:var(--fs-base);line-height:var(--lh-ui);margin-bottom:var(--sp-1)}
+ .j18-deal small{display:block;margin-top:var(--sp-1);font-size:var(--fs-sm);color:var(--muted)}
+ .j18-deal[hidden]{display:none}
+ .book li.j18-bk{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:var(--sp-4)}
+ .book li.j18-bk>.bbtn{flex:1 1 100%}
+ .j18-cover{flex:0 0 88px;width:88px;height:124px;display:flex;align-items:center;justify-content:center;background:var(--surface-2);border-radius:var(--r-sm);overflow:hidden}
+ .j18-cover img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+ .j18-bk-main{min-width:0;flex:1;display:flex;flex-direction:column;gap:var(--sp-2)}
+ .j18-bk-main .why{font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--muted)}
+ @media(max-width:360px){.book li.j18-bk{flex-direction:column}}
  /* ---- 日付・フッタ ----------------------------------------------------- */
  .page-updated{font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--muted);
    text-align:center;margin:var(--sp-5) 0 var(--sp-2)}
@@ -162,7 +187,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":"宅建講座の比較リスト","description":"宅建（宅地建物取引士）の通信・通学・オンライン講座6社を比較。四谷学院・LEC東京リーガルマインド・資格スクエア・アガルート・SMART合格講座・オンスク.JPの料金帯・学習スタイル・向き不向きを事実ベースで整理しました。","url":"https://takken.mainichi-lab.com/courses/#hikaku","itemListOrder":"https://schema.org/ItemListUnordered","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"四谷学院 通信講座"},{"@type":"ListItem","position":2,"name":"LEC東京リーガルマインド"},{"@type":"ListItem","position":3,"name":"資格スクエア"},{"@type":"ListItem","position":4,"name":"アガルート"},{"@type":"ListItem","position":5,"name":"SMART合格講座"},{"@type":"ListItem","position":6,"name":"オンスク.JP"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"宅建講座の選び方｜通信・通学・オンライン講座6社を比較【2026】 | 宅建GYM","url":"https://takken.mainichi-lab.com/courses/","inLanguage":"ja","datePublished":"2026-08-12","dateModified":"2026-11-29"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"宅建講座の選び方｜通信・通学・オンライン講座6社を比較【2026】 | 宅建GYM","url":"https://takken.mainichi-lab.com/courses/","inLanguage":"ja","datePublished":"2026-08-12","dateModified":"2026-12-01"}</script>
 </head>
 <body>
 <div class="top"><div class="in">
@@ -175,6 +200,22 @@
   <p class="note">掲載基準：当サイトが提携するプログラムのある講座を掲載しており、全ての宅建講座を網羅するものではありません（比較セクションで扱う宅建講座は6社）。掲載内容・料金は変更される場合があるため、最新情報は必ず各公式サイトでご確認ください。ページ後半の「補足」枠のサービスは、公式ページで料金・申込受付期間の最新状況を確認できなかったため、比較の対象には含めていません。</p>
 
   <p class="lead">宅建GYMの無料アプリで基礎を固めたら、次は<b>「どの講座で得点力を伸ばすか」</b>。ここでは、まず気軽に試したい人から本格的に対策したい人まで、学習スタイルと予算で選べるよう<b>宅建講座6社</b>を事実ベースで比較します。誇張はせず、分かっている範囲の情報のみを載せています。</p>
+
+  <section class="j18-qp" aria-labelledby="j18qp" data-cta="C">
+    <h2 id="j18qp">先に結論：目的別に4つ<span class="j18-chip">PR</span></h2>
+    <p class="note" style="margin-top:0">迷ったらこの4つから。くわしい比較はこの下の「タイプ別・6社の比較」にあります。</p>
+    <ol>
+      <li><span class="j18-for">まず無料で資料だけ見たい</span><b class="nm">四谷学院 通信講座</b><span class="why">資料請求は無料。料金は講座で異なるので、取り寄せて見比べる使い方に向いています。</span>
+        <a class="cbtn" data-aff="A8_YOTSUYA_QP" href="https://px.a8.net/svt/ejp?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" target="_blank" rel="nofollow sponsored noopener">無料の資料請求を見る →</a><img class="ppx" src="https://www10.a8.net/0.gif?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" width="1" height="1" alt=""></li>
+      <li><span class="j18-for">まず安く試したい</span><b class="nm">オンスク.JP</b><span class="why">月額 1,078円〜（税込・2026年11月29日に公式で確認）の定額制。独学の補強にも使えます。</span>
+        <a class="cbtn" data-aff="A8_ONSUKU_QP" href="https://px.a8.net/svt/ejp?a8mat=4B9XTF+CR19QA+408S+5YRHE" target="_blank" rel="nofollow sponsored noopener">月額プランを公式で見る →</a><img class="ppx" src="https://www12.a8.net/0.gif?a8mat=4B9XTF+CR19QA+408S+5YRHE" width="1" height="1" alt=""></li>
+      <li><span class="j18-for">通学も使って環境ごと変えたい</span><b class="nm">LEC東京リーガルマインド</b><span class="why">フルコースは148,500円〜（税込・通常価格）と、この中ではいちばん高め。そのぶん通学・模試・直前対策まで入ります。</span>
+        <p class="j18-deal" data-j18-until="2026-12-31T23:59:59+09:00"><b>いま（12/31まで）の割引</b>早期申込割引：一般価格から最大20%OFF（2026年12月1日〜12月31日のお申込み）。対象は2027年のプレミアム合格・パーフェクト合格・再チャレンジ合格の各フルコースで、他の割引との併用はできません。<small>LEC公式「割引制度」ページで2026年12月1日に確認。申込時期で割引率が段階的に変わります。</small></p>
+        <a class="cbtn" data-aff="VC_LEC_QP" href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777672&pid=892677873&vc_url=https%3A%2F%2Fwww.lec-jp.com%2Ftakken%2F" target="_blank" rel="nofollow sponsored noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3777672&pid=892677873" height="1" width="0" border="0" alt="">割引の条件を公式で確認する →</a></li>
+      <li><span class="j18-for">オンラインで合格特典も確認したい</span><b class="nm">アガルート</b><span class="why">合格特典は「フル」のみが対象で、条件があります。申込前に公式の条件を読んでから選んでください。</span>
+        <a class="cbtn" data-aff="A8_AGAROOT_QP" href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+2P1PXE+44M0+5YJRM" target="_blank" rel="nofollow sponsored noopener">特典の条件を公式で見る →</a><img class="ppx" src="https://www13.a8.net/0.gif?a8mat=4BGOWR+2P1PXE+44M0+5YJRM" width="1" height="1" alt=""></li>
+    </ol>
+  </section>
 
   <div class="toc">
     <a href="#hikaku">▸ タイプ別・6社の比較</a>
@@ -214,6 +255,7 @@
       <dt>向いている人</dt><dd>予算を確保でき、通学や体系的なカリキュラムでしっかり学びたい人</dd>
     </dl>
     <p class="note">正直な位置づけとして、<b>このページで紹介している中では価格帯がいちばん高め</b>です。そのぶん通学・自習室・模試・直前対策までそろっており、独学が続かなかった人の受け皿になります。早期申込割引などの割引制度があるほか、「0円模試」（0円〜）や無料の資料請求で先に相性を試せます。料金・日程は改定されるため、申込前に必ず公式で確認してください。</p>
+    <p class="j18-deal" data-j18-until="2026-12-31T23:59:59+09:00"><b>いま（12/31まで）の割引</b>早期申込割引：一般価格から最大20%OFF（2026年12月1日〜12月31日のお申込み）。対象は2027年のプレミアム合格・パーフェクト合格・再チャレンジ合格の各フルコースで、他の割引との併用はできません。<small>LEC公式「割引制度」ページで2026年12月1日に確認。申込時期で割引率が段階的に変わります。</small></p>
     <a class="cbtn" data-aff="VC_LEC" href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777672&pid=892677873&vc_url=https%3A%2F%2Fwww.lec-jp.com%2Ftakken%2F" target="_blank" rel="nofollow sponsored noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3777672&pid=892677873" height="1" width="0" border="0" alt="">LEC東京リーガルマインド 宅建士講座</a>
   </div>
 
@@ -307,11 +349,17 @@
   <div class="book">
     <h3>まずは市販の1冊から、という人に</h3>
     <ul>
-      <li><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の教科書（基本書・3,410円）</span><a class="bbtn" data-aff="RAKUTEN_TEXT1" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る</a></li>
-      <li><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の論点別過去問題集（2,860円）</span><a class="bbtn" data-aff="RAKUTEN_TEXT2" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る</a></li>
-      <li><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の一問一答式過去問題集（2,310円）</span><a class="bbtn" data-aff="RAKUTEN_TEXT3" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る</a></li>
+      <li class="j18-bk"><a class="j18-cover" data-aff="RAKUTEN_TEXT1_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="2027年度版 みんなが欲しかった！ 宅建士の教科書の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3935/9784300123935_1_28.jpg?_ex=200x200" width="88" height="124" alt="2027年度版 みんなが欲しかった！ 宅建士の教科書の表紙" loading="lazy" decoding="async"></a>
+        <div class="j18-bk-main"><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の教科書（基本書。まず通読する1冊目）</span><span class="why">テキストを読んで全体像をつかむ用。</span></div>
+      <a class="bbtn" data-aff="RAKUTEN_TEXT1" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る　3,410円（12/1時点）</a></li>
+      <li class="j18-bk"><a class="j18-cover" data-aff="RAKUTEN_TEXT2_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="2027年度版 みんなが欲しかった！ 宅建士の論点別過去問題集の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="88" height="124" alt="2027年度版 みんなが欲しかった！ 宅建士の論点別過去問題集の表紙" loading="lazy" decoding="async"></a>
+        <div class="j18-bk-main"><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の論点別過去問題集（過去問集（論点別））</span><span class="why">テキストを一周したあと、論点ごとに解いて定着させる用。</span></div>
+      <a class="bbtn" data-aff="RAKUTEN_TEXT2" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る　2,860円（12/1時点）</a></li>
+      <li class="j18-bk"><a class="j18-cover" data-aff="RAKUTEN_TEXT3_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="2027年度版 みんなが欲しかった！ 宅建士の一問一答式過去問題集の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3959/9784300123959_1_28.jpg?_ex=200x200" width="88" height="124" alt="2027年度版 みんなが欲しかった！ 宅建士の一問一答式過去問題集の表紙" loading="lazy" decoding="async"></a>
+        <div class="j18-bk-main"><span class="bl">2027年度版 みんなが欲しかった！ 宅建士の一問一答式過去問題集（一問一答（○×式））</span><span class="why">すき間時間に確認する用。テキストの代わりにはなりません。</span></div>
+      <a class="bbtn" data-aff="RAKUTEN_TEXT3" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener">楽天ブックスで見る　2,310円（12/1時点）</a></li>
     </ul>
-    <p class="note">※ 楽天ブックスの商品ページに移動します（アフィリエイトリンク）。価格は税込・2026年11月15日に楽天ブックスの検索結果で確認したもので、変わることがあります。2027年度版は2026年10月15日ごろ発売済み（令和9年度試験向け）。令和8年度版を中古で買うときは、法改正部分が古い点に注意してください。</p>
+    <p class="note">※ 楽天ブックスの商品ページに移動します（アフィリエイトリンク）。価格は税込・2026年12月1日に楽天ウェブサービスで取得したもので、変わることがあります。2027年度版は2026年10月15日ごろ発売済み（令和9年度試験向け）。令和8年度版を中古で買うときは、法改正部分が古い点に注意してください。</p>
   </div>
 
   <h2 id="choose">迷ったときの選び方</h2>
@@ -346,11 +394,12 @@
     <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-12">2026年8月12日</time>　最終更新：<time datetime="2026-11-16">2026年11月16日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-12">2026年8月12日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div>© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/">フジケン（毎日ラボ）</a></div>
   </div>
 </main>
+<script>/*J1118 期限つき・確認日つきの「いま得な情報」は、期限を過ぎたら自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-until],[data-j18-checked]").forEach(function(e){var u=e.getAttribute("data-j18-until"),c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=u?Date.parse(u):(c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN);if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>
