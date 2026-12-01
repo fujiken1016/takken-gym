@@ -70,6 +70,18 @@ table.t th:first-child{white-space:nowrap}
 table.t td:first-child{min-width:7.5em}
 @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
 .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+/*J1092*/
+ article .yon{margin:22px auto;max-width:480px}
+ article .yon .yt{font-size:15px;font-weight:700;color:var(--muted);margin:0 0 8px;line-height:1.7}
+ article .yon ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
+ article .yon li{margin:0;padding:0;min-width:0;font-size:16px;line-height:1.7}
+ article .yon .pic{position:relative;aspect-ratio:4/5;background-size:200% 200%;background-repeat:no-repeat;border:1px solid var(--line);border-radius:10px;background-color:var(--surface)}
+ article .yon .n{position:absolute;left:6px;top:6px;width:30px;height:30px;border-radius:50%;background:#6a1fc7;color:#fff;font-size:16px;font-weight:700;line-height:30px;text-align:center}
+ article .yon .k{display:inline-block}
+ article .yon .say{font-size:16px;line-height:1.65;font-weight:600;margin:7px 0 0;color:var(--ink)}
+ article .yon figcaption{font-size:14px;line-height:1.8;color:var(--muted);margin-top:10px}
+ article .yon .p1{background-position:0 0}article .yon .p2{background-position:100% 0}article .yon .p3{background-position:0 100%}article .yon .p4{background-position:100% 100%}
+
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -118,6 +130,16 @@ table.t td:first-child{min-width:7.5em}
   </div>
 
   <h2 id="s1">宅建の個数問題とは（通常問題・組合せ問題との違い）</h2>
+  <figure class="yon">
+    <p class="yt">4コマで先にイメージ：ふつうの問題と個数問題の違い</p>
+    <ol>
+      <li><div class="pic p1" role="img" aria-label="パーカー姿の受験生が、問題用紙の1行を落ち着いて読み、人差し指を立てている" style="background-image:url(/blog/img/j1092-kosu-4koma.webp)"><span class="n" aria-hidden="true">1</span></div><p class="say"><span class="k">ふつうの問題は</span><span class="k">「1つ見つければ」</span><span class="k">終わり。</span></p></li>
+      <li><div class="pic p2" role="img" aria-label="受験生が鉛筆で1行にチェックを付け、笑顔で星が輝いている" style="background-image:url(/blog/img/j1092-kosu-4koma.webp)"><span class="n" aria-hidden="true">2</span></div><p class="say"><span class="k">「これが正しい！」</span><span class="k">もう答えが出る。</span></p></li>
+      <li><div class="pic p3" role="img" aria-label="受験生が冷や汗をかき、頭上に疑問符。問題用紙には4行の肢が並んでいる" style="background-image:url(/blog/img/j1092-kosu-4koma.webp)"><span class="n" aria-hidden="true">3</span></div><p class="say"><span class="k">個数問題は</span><span class="k">「いくつ？」。</span><span class="k">4つ全部の</span><span class="k">判定が要る。</span></p></li>
+      <li><div class="pic p4" role="img" aria-label="受験生が4行の肢に◯✕を順に書き込み、親指を立てている" style="background-image:url(/blog/img/j1092-kosu-4koma.webp)"><span class="n" aria-hidden="true">4</span></div><p class="say"><span class="k">ア〜エに◯✕を</span><span class="k">書いてから、</span><span class="k">数える。</span></p></li>
+    </ol>
+    <figcaption>消去法が使えないのが個数問題の難しさです。やり方の全体は、このあとの5ステップで説明します。</figcaption>
+  </figure>
   <p>宅建士試験は、一般財団法人 不動産適正取引推進機構が実施する<b>50問・四肢択一式の筆記試験</b>です（登録講習修了者は一部免除で45問）。マークシートで、4つの選択肢から1つを選ぶ形式そのものは全問共通です。</p>
   <p>ところが、その「4つの選択肢」の中身の作り方には、大きく分けて次の3タイプがあります。</p>
   <figure class="fig">

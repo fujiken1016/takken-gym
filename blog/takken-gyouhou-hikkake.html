@@ -98,6 +98,19 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+/*J1092*/
+ article .tai{margin:22px auto;max-width:560px}
+ article .tai .yt{font-size:15px;font-weight:700;color:var(--muted);margin:0 0 8px;line-height:1.7}
+ article .tai ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
+ article .tai li{margin:0;padding:0;min-width:0;font-size:16px;line-height:1.7}
+ article .tai .pic{aspect-ratio:632/987;background-size:200% 100%;background-repeat:no-repeat;border:1px solid var(--line);border-radius:10px;background-color:var(--surface)}
+ article .tai .l{background-position:0 0}article .tai .r{background-position:100% 0}
+ article .tai .tag{display:inline-block;font-size:14px;font-weight:700;line-height:1.6;padding:1px 10px;border-radius:999px;margin:8px 0 2px;color:#fff}
+ article .tai .ng{background:#b3261e}article .tai .ok{background:#1b6e3d}
+ article .tai .say{font-size:16px;line-height:1.65;font-weight:600;margin:2px 0 0;color:var(--ink)}
+ article .tai .k{display:inline-block}
+ article .tai figcaption{font-size:14px;line-height:1.8;color:var(--muted);margin-top:10px}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"宅建業法の引っかけ問題6パターン｜数字・主語・期限の入れ替え","description":"宅建業法のひっかけ問題は、条文の1か所だけを入れ替えて作られています。数字・主語（許可権者）・期限・「できる／しなければならない」・例外の消去・似た制度の取り違えという6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。","inLanguage":"ja","datePublished":"2026-08-13T17:33:03+09:00","dateModified":"2026-11-30","author":{"@type":"Person","name":"フジケン","url":"https://takken.mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/","logo":{"@type":"ImageObject","url":"https://takken.mainichi-lab.com/icon-512.png"}},"image":"https://takken.mainichi-lab.com/og.png","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"},"url":"https://takken.mainichi-lab.com/blog/takken-gyouhou-hikkake"}</script>
 <script type="application/ld+json">
@@ -139,6 +152,14 @@
   <p>権利関係（民法）は、条文だけでは答えが出ず判例の理解が要るので、問題文が長くなり事例形式になります。一方の宅建業法は、条文が短く、要件と効果がはっきりしています。「三十日以内に」「遅滞なく」「五年」「二週間」——数字と語尾が条文にそのまま書いてある。</p>
   <p>出題者からすると、これは正しい条文を書き写して、<strong>1語だけ差し替えれば✕肢が完成する</strong>ということです。だから業法の誤り肢は、まるごとウソではなく「9割正しくて1か所だけ違う」形で出てきます。読んでいて違和感がないのは当然で、違和感を頼りにしている限り点は安定しません。</p>
   <p>やるべきことは、入れ替えられうる場所を先に知っておいて、<strong>そこだけを指で押さえて読む</strong>ことです。以下の6パターンがその「場所」です。</p>
+  <figure class="tai">
+    <p class="yt">間違い例と正解例：同じ問題文でも、読み方で結果が分かれる</p>
+    <ul>
+      <li><div class="pic l" role="img" aria-label="急いで問題文を流し読みした受験生が、バナナの皮と落とし穴に足を取られて冷や汗をかいている" style="background-image:url(/blog/img/j1092-hikkake-taihi.webp)"></div><span class="tag ng">間違い例</span><p class="say"><span class="k">全体を</span><span class="k">流し読み。</span><span class="k">「だいたい合ってる」</span><span class="k">で進む。</span></p></li>
+      <li><div class="pic r" role="img" aria-label="落ち着いた受験生が虫眼鏡を持ち、問題用紙に付けた3色の付箋を見ながら読んでいる" style="background-image:url(/blog/img/j1092-hikkake-taihi.webp)"></div><span class="tag ok">正解例</span><p class="say"><span class="k">数字・主語・時期に</span><span class="k">印をつけて、</span><span class="k">そこだけ</span><span class="k">条文と照らす。</span></p></li>
+    </ul>
+    <figcaption>✕肢は「9割正しくて1か所だけ違う」形で作られます。違和感を頼りにせず、入れ替えられる場所を先に押さえて読みます。</figcaption>
+  </figure>
   <figure class="fig">
   <div class="stats ">
     <div><b>パターン1</b><span>数字の入れ替え</span></div>
