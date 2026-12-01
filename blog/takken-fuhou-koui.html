@@ -125,6 +125,28 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "不法行為｜709条の要件・使用者責任・工作物責任・共同不法行為・時効を民法709条から724条の2で整理", "item": "https://takken.mainichi-lab.com/blog/takken-fuhou-koui"}]}
@@ -134,149 +156,161 @@
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
-  <h1>不法行為の責任と時効</h1>
-  <div class="sub">709条・使用者責任・工作物責任・共同不法行為・時効を条文で整理</div>
+  <h1>不法行為の<wbr>責任と<wbr>時効</h1>
+  <div class="sub">709条・<wbr>使用者責任・工作物責任・共同不法行為・<wbr>時効を<wbr>条文で<wbr>整理</div>
 </div></div>
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/c2.webp" width="1200" height="675" alt="積み重ねた法律書と虫眼鏡、チェックリストのイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>不法行為は、故意または過失で他人に損害を与えたときの責任です。使用者責任、工作物責任、共同不法行為、過失相殺、3年と20年の時効まで、民法709条から724条の2の番号つきで、誰が責任を負うのかを軸に整理しました。</p>
+  <p>不法行為は、<wbr>故意または<wbr>過失で<wbr>他人に<wbr>損害を<wbr>与えた<wbr>ときの<wbr>責任です。<wbr>使用者責任、<wbr>工作物責任、<wbr>共同不法行為、<wbr>過失相殺、<wbr>3年と<wbr>20年の<wbr>時効まで、<wbr>民法709条から<wbr>724条の<wbr>2の<wbr>番号つきで、<wbr>誰が<wbr>責任を<wbr>負うのかを<wbr>軸に<wbr>整理しました。</p>
 
   <div class="keybox">
-    <p>この記事のポイント</p>
+    <p>この<wbr>記事の<wbr>ポイント</p>
     <ul>
-      <li>709条は<b>故意・過失</b>で権利・利益を侵害した者が賠償</li>
-      <li>使用者は選任・監督の注意で<b>免責</b>（715条）</li>
-      <li>工作物は<b>占有者が先</b>、次に<b>所有者</b>（717条）。所有者に免責の規定なし</li>
-      <li>時効は<b>3年と20年</b>。生命・身体は<b>5年</b>（724条・724条の2）</li>
+      <li>709条は<b>故意・<wbr>過失</b>で<wbr>権利・利益を<wbr>侵害した<wbr>者が<wbr>賠償</li>
+      <li>使用者は<wbr>選任・監督の<wbr>注意で<b>免責</b>（715条）</li>
+      <li>工作物は<b>占有者が<wbr>先</b>、<wbr>次に<b>所有者</b>（717条）。<wbr>所有者に<wbr>免責の<wbr>規定なし</li>
+      <li>時効は<b>3年と<wbr>20年</b>。<wbr>生命・身体は<b>5年</b>（724条・724条の<wbr>2）</li>
     </ul>
   </div>
 
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">先に結論：責任を負う人を、場面で見分ける</a></li><li><a href="#s2">一般の不法行為：709条とその周辺</a></li><li><a href="#s3">他人の行為や物について責任を負う人</a></li><li><a href="#s4">工作物責任（717条）：占有者が先、所有者は無過失</a></li><li><a href="#s5">損害賠償のルールと、時効</a></li><li><a href="#s6">引っかけの見分け方</a></li>
+      <li><a href="#s1">先に<wbr>結論：責任を<wbr>負う<wbr>人を、<wbr>場面で<wbr>見分ける</a></li><li><a href="#s2">一般の<wbr>不法行為：709条と<wbr>その<wbr>周辺</a></li><li><a href="#s3">他人の<wbr>行為や<wbr>物に<wbr>ついて<wbr>責任を<wbr>負う<wbr>人</a></li><li><a href="#s4">工作物責任<wbr>（717条）：占有者が<wbr>先、<wbr>所有者は<wbr>無過失</a></li><li><a href="#s5">損害賠償の<wbr>ルールと、<wbr>時効</a></li><li><a href="#s6">引っかけの<wbr>見分け方</a></li>
     </ol>
   </div>
 
-  <h2 id="s1">1. 先に結論：責任を負う人を、場面で見分ける</h2>
-  <p>故意または過失で他人の権利や利益を侵害した人は、損害を賠償します（709条）。宅建では、この基本形に加えて、誰が責任を負うのかが変わる特殊な型が出ます。</p>
-<figure class="fig">
-<div class="nums"><div><b>709条</b><span>故意・過失で他人の権利・利益を侵害した者が賠償する</span></div><div><b>3つの型</b><span>使用者（715条）・工作物の占有者と所有者（717条）・共同行為者（719条）</span></div><div><b>3年と20年</b><span>知った時から3年、不法行為の時から20年（724条）</span></div></div>
-<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第709条・第715条・第717条・第719条・第724条。2026年12月1日確認）。</p></figcaption>
-</figure>
-<ol class="flow"><li><b>基本形：</b>故意・過失、権利や利益の侵害、損害、因果関係（709条）</li><li><b>他人の行為の責任：</b>子どもなら監督義務者、従業員なら使用者（714条・715条）</li><li><b>物の責任：</b>工作物の瑕疵なら占有者、次に所有者（717条）</li><li><b>複数の加害者：</b>共同不法行為は連帯して賠償（719条）</li></ol>
-  <p>この順に見ます。まず、709条を中心にした基本のルールからです。</p>
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_FUHOU_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_FUHOU_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">不法行為は、<wbr>使用者責任や<wbr>工作物責任などを<wbr>事例で<wbr>問われます。<wbr>論点別の<wbr>問題集で、<wbr>同じ<wbr>論点の<wbr>事例を<wbr>まとめて<wbr>解けます。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>表を、<wbr>事例で<wbr>試したい人。<span class="nw">向かない<wbr>人：</span>民法の<wbr>基本を<wbr>まだ<wbr>読んでいない<wbr>人は、<wbr>先に<wbr>教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
 
-  <h2 id="s2">2. 一般の不法行為：709条とその周辺</h2>
-  <p>709条は、故意または過失によって他人の権利または法律上保護される利益を侵害した者は、損害を賠償する責任を負う、と定めます。</p>
+  <h2 id="s1">1. 先に<wbr>結論：責任を<wbr>負う<wbr>人を、<wbr>場面で<wbr>見分ける</h2>
+  <p>故意または<wbr>過失で<wbr>他人の<wbr>権利や<wbr>利益を<wbr>侵害した<wbr>人は、<wbr>損害を<wbr>賠償します<wbr>（709条）。<wbr>宅建では、<wbr>この<wbr>基本形に<wbr>加えて、<wbr>誰が<wbr>責任を<wbr>負うのかが<wbr>変わる<wbr>特殊な<wbr>型が<wbr>出ます。</p>
 <figure class="fig">
-<div class="scroll">
-<table class="t" style="min-width:0">
-<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
-<tr><td data-label="論点">基本の責任</td><td data-label="ルール">故意・過失で、他人の権利または法律上保護される利益を侵害した者が賠償する</td><td data-label="条文"><span style='white-space:nowrap'>709条</span></td></tr>
-<tr><td data-label="論点">財産以外の損害</td><td data-label="ルール">身体・自由・名誉の侵害でも、財産権の侵害でも、慰謝料などを賠償する</td><td data-label="条文"><span style='white-space:nowrap'>710条</span></td></tr>
-<tr><td data-label="論点">近親者への賠償</td><td data-label="ルール">生命を侵害した者は、被害者の父母・配偶者・子に対して、財産権が侵害されなくても賠償する</td><td data-label="条文"><span style='white-space:nowrap'>711条</span></td></tr>
-<tr><td data-label="論点">責任能力のない未成年者</td><td data-label="ルール">自己の行為の責任を弁識するに足りる知能がなければ、賠償責任を負わない</td><td data-label="条文"><span style='white-space:nowrap'>712条</span></td></tr>
-<tr><td data-label="論点">精神上の障害で責任を弁識する能力を欠く間の加害</td><td data-label="ルール">賠償責任を負わない。ただし、故意または過失で一時的にその状態を招いたときは負う</td><td data-label="条文"><span style='white-space:nowrap'>713条</span></td></tr>
-<tr><td data-label="論点">正当防衛・緊急避難</td><td data-label="ルール">やむを得ず加害行為をしたときは、責任を負わない。ただし、被害者から不法行為者への請求は妨げない</td><td data-label="条文"><span style='white-space:nowrap'>720条</span></td></tr>
-</table>
-</div>
-<figcaption><p>図2：一般の不法行為のルール（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第709条から第713条・第720条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<div class="nums"><div><b>709条</b><span>故意・<wbr>過失で<wbr>他人の<wbr>権利・利益を<wbr>侵害した<wbr>者が<wbr>賠償する</span></div><div><b>3つの<wbr>型</b><span>使用者<wbr>（715条）・工作物の<wbr>占有者と<wbr>所有者<wbr>（717条）・共同行為者<wbr>（719条）</span></div><div><b>3年と<wbr>20年</b><span>知った<wbr>時から<wbr>3年、<wbr>不法行為の<wbr>時から<wbr>20年<wbr>（724条）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第709条・第715条・第717条・第719条・第724条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>胎児は、損害賠償の請求権については、すでに生まれたものとみなされます（721条）。</p>
-  <p>責任能力がないと、本人は賠償責任を負いません。その場合に、誰が責任を負うのかが、次の節の話です。</p>
+<ol class="flow"><li><b>基本形：</b>故意・<wbr>過失、<wbr>権利や<wbr>利益の<wbr>侵害、<wbr>損害、<wbr>因果関係<wbr>（709条）</li><li><b>他人の<wbr>行為の<wbr>責任：</b>子どもなら<wbr>監督義務者、<wbr>従業員なら<wbr>使用者<wbr>（714条・715条）</li><li><b>物の<wbr>責任：</b>工作物の<wbr>瑕疵なら<wbr>占有者、<wbr>次に<wbr>所有者<wbr>（717条）</li><li><b>複数の<wbr>加害者：</b>共同不法行為は<wbr>連帯して<wbr>賠償（719条）</li></ol>
+  <p>この<wbr>順に<wbr>見ます。<wbr>まず、<wbr>709条を<wbr>中心に<wbr>した<wbr>基本の<wbr>ルールからです。</p>
 
-  <h2 id="s3">3. 他人の行為や物について責任を負う人</h2>
-  <p>自分が直接加害したのではないのに、責任を負う場面があります。条文ごとに、免責される場合が違います。</p>
-<figure class="fig">
-<div class="scroll">
-<table class="t" style="min-width:0">
-<tr><th scope="col">条文</th><th scope="col">責任を負う人</th><th scope="col">免責される場合</th></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>714条</span></td><td data-label="責任を負う人">責任無能力者を監督する法定の義務を負う者（および代わって監督する者）</td><td data-label="免責される場合">義務を怠らなかったとき、または怠らなくても損害が生ずべきであったとき</td></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>715条</span></td><td data-label="責任を負う人">ある事業のために他人を使用する者（使用者）。被用者が事業の執行について第三者に加えた損害</td><td data-label="免責される場合">被用者の選任と事業の監督について相当の注意をしたとき、または相当の注意をしても損害が生ずべきであったとき</td></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>716条</span></td><td data-label="責任を負う人">注文者。請負人の仕事についての損害は、原則として責任を負わない</td><td data-label="免責される場合">注文または指図に過失があったときは、責任を負う（免責されない）</td></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>717条</span></td><td data-label="責任を負う人">土地の工作物の占有者。占有者が注意したときは、所有者</td><td data-label="免責される場合">占有者は必要な注意をしたとき。所有者には、この免責の規定がない</td></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>718条</span></td><td data-label="責任を負う人">動物の占有者（および代わって管理する者）</td><td data-label="免責される場合">種類・性質に従い、相当の注意をもって管理したとき</td></tr>
-<tr><td data-label="条文"><span style='white-space:nowrap'>719条</span></td><td data-label="責任を負う人">共同の不法行為をした各自。加害者を知ることができないときも同じ</td><td data-label="免責される場合">条文上の免責の定めはない</td></tr>
-</table>
-</div>
-<figcaption><p>図3：責任を負う人と免責（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第714条から第719条。表は要旨。2026年12月1日確認）。</p></figcaption>
-</figure>
-  <p>715条の使用者は、損害を賠償したあと、被用者に求償できます（715条3項）。求償を妨げない、という書き方です。</p>
-  <p>716条は、請負の注文者の責任です。請負契約の中身は、<a href="/blog/takken-ukeoi-inin">請負と委任の違い</a>で整理しています。</p>
-
-  <h2 id="s4">4. 工作物責任（717条）：占有者が先、所有者は無過失</h2>
-  <p>土地の工作物の設置または保存に瑕疵があって、他人に損害が生じたとき、まず責任を負うのは占有者です。占有者が必要な注意をしたときは、所有者が賠償します。</p>
-<figure class="fig">
-<div class="scroll">
-<table class="t" style="min-width:0">
-<tr><th scope="col">順番</th><th scope="col">責任を負う人</th><th scope="col">条件</th><th scope="col">条文</th></tr>
-<tr><td data-label="順番">1番目</td><td data-label="責任を負う人">工作物の占有者</td><td data-label="条件">瑕疵のために損害が生じた。占有者が必要な注意をしていなかった</td><td data-label="条文"><span style='white-space:nowrap'>717条1項本文</span></td></tr>
-<tr><td data-label="順番">2番目</td><td data-label="責任を負う人">工作物の所有者</td><td data-label="条件">占有者が必要な注意をしたとき。所有者に免責の定めがない</td><td data-label="条文"><span style='white-space:nowrap'>717条1項ただし書</span></td></tr>
-<tr><td data-label="順番">求償</td><td data-label="責任を負う人">占有者または所有者から、損害の原因に責任を負う他の者へ</td><td data-label="条件">原因について他に責任を負う者がいるとき</td><td data-label="条文"><span style='white-space:nowrap'>717条3項</span></td></tr>
-<tr><td data-label="順番">竹木</td><td data-label="責任を負う人">竹木の占有者・所有者</td><td data-label="条件">栽植・支持に瑕疵がある場合に、717条1項の規定を準用する</td><td data-label="条文"><span style='white-space:nowrap'>717条2項</span></td></tr>
-</table>
-</div>
-<figcaption><p>図4：工作物責任の順番（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第717条。表は要旨。2026年12月1日確認。順番を表にする点は<a href="https://takken-success.info/b-100/" target="_blank" rel="noopener">宅建通信講座LETOS「土地工作物責任の重要ポイントと解説」</a>の整理を手本にしました）。</p></figcaption>
-</figure>
-  <p>賃貸マンションの外壁が崩れて、通行人がけがをした場面を考えます。賃借人が占有者、貸主が所有者です。まず占有者が責任を負い、占有者が必要な注意をしていたら、所有者が賠償します。</p>
-  <p>この例は、条文の順番を説明するためのものです。実際の責任は、瑕疵の有無や事実関係で決まります。</p>
-
-  <h2 id="s5">5. 損害賠償のルールと、時効</h2>
-  <p>損害の額は、被害者に過失があるときに、減らせる場合があります。そして、請求できる期間には、2種類の期限があります。</p>
+  <h2 id="s2">2. 一般の<wbr>不法行為：709条と<wbr>その<wbr>周辺</h2>
+  <p>709条は、<wbr>故意または<wbr>過失に<wbr>よって<wbr>他人の<wbr>権利または<wbr>法律上保護される<wbr>利益を<wbr>侵害した者は、<wbr>損害を<wbr>賠償する<wbr>責任を<wbr>負う、<wbr>と<wbr>定めます。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
-<tr><td data-label="論点">過失相殺</td><td data-label="ルール">被害者に過失があったとき、裁判所は、これを考慮して、損害賠償の額を定めることができる</td><td data-label="条文"><span style='white-space:nowrap'>722条2項</span></td></tr>
-<tr><td data-label="論点">名誉毀損</td><td data-label="ルール">裁判所は、被害者の請求により、損害賠償に代えて、または損害賠償とともに、名誉を回復する処分を命じられる</td><td data-label="条文"><span style='white-space:nowrap'>723条</span></td></tr>
-<tr><td data-label="論点">時効（原則）</td><td data-label="ルール">損害と加害者を知った時から3年、または不法行為の時から20年</td><td data-label="条文"><span style='white-space:nowrap'>724条</span></td></tr>
-<tr><td data-label="論点">時効（生命・身体の侵害）</td><td data-label="ルール">知った時から5年（20年は同じ）</td><td data-label="条文"><span style='white-space:nowrap'>724条の2</span></td></tr>
+<tr><td data-label="論点">基本の<wbr>責任</td><td data-label="ルール">故意・<wbr>過失で、<wbr>他人の<wbr>権利または<wbr>法律上保護される<wbr>利益を<wbr>侵害した<wbr>者が<wbr>賠償する</td><td data-label="条文"><span style='white-space:nowrap'>709条</span></td></tr>
+<tr><td data-label="論点">財産以外の<wbr>損害</td><td data-label="ルール">身体・自由・<wbr>名誉の<wbr>侵害でも、<wbr>財産権の<wbr>侵害でも、<wbr>慰謝料などを<wbr>賠償する</td><td data-label="条文"><span style='white-space:nowrap'>710条</span></td></tr>
+<tr><td data-label="論点">近親者への<wbr>賠償</td><td data-label="ルール">生命を<wbr>侵害した者は、<wbr>被害者の<wbr>父母・配偶者・子に<wbr>対して、<wbr>財産権が<wbr>侵害されなくても<wbr>賠償する</td><td data-label="条文"><span style='white-space:nowrap'>711条</span></td></tr>
+<tr><td data-label="論点">責任能力の<wbr>ない<wbr>未成年者</td><td data-label="ルール">自己の<wbr>行為の<wbr>責任を<wbr>弁識するに<wbr>足りる<wbr>知能が<wbr>なければ、<wbr>賠償責任を<wbr>負わない</td><td data-label="条文"><span style='white-space:nowrap'>712条</span></td></tr>
+<tr><td data-label="論点">精神上の<wbr>障害で<wbr>責任を<wbr>弁識する<wbr>能力を<wbr>欠く<wbr>間の<wbr>加害</td><td data-label="ルール">賠償責任を<wbr>負わない。<wbr>ただし、<wbr>故意または<wbr>過失で<wbr>一時的に<wbr>その<wbr>状態を<wbr>招いた<wbr>ときは<wbr>負う</td><td data-label="条文"><span style='white-space:nowrap'>713条</span></td></tr>
+<tr><td data-label="論点">正当防衛・緊急避難</td><td data-label="ルール">やむを<wbr>得ず加害行為を<wbr>した<wbr>ときは、<wbr>責任を<wbr>負わない。<wbr>ただし、<wbr>被害者から<wbr>不法行為者への<wbr>請求は<wbr>妨げない</td><td data-label="条文"><span style='white-space:nowrap'>720条</span></td></tr>
 </table>
 </div>
-<figcaption><p>図5：賠償の額と時効（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第722条から第724条の2。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図2：一般の<wbr>不法行為の<wbr>ルール<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第709条から<wbr>第713条・第720条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>過失相殺は「定めることができる」です。必ず減らす、という意味ではありません。</p>
-  <p>契約違反の損害賠償は、別の時効です。債権は、知った時から5年、行使できる時から10年で消え、生命・身体の侵害は10年が20年になります（166条・167条）。時効の仕組みは、<a href="/blog/takken-jikou">時効の完成猶予と更新</a>で整理しています。</p>
+  <p>胎児は、<wbr>損害賠償の<wbr>請求権に<wbr>ついては、<wbr>すでに<wbr>生まれた<wbr>ものとみなされます<wbr>（721条）。</p>
+  <p>責任能力が<wbr>ないと、<wbr>本人は<wbr>賠償責任を<wbr>負いません。<wbr>その<wbr>場合に、<wbr>誰が<wbr>責任を<wbr>負うのかが、<wbr>次の<wbr>節の<wbr>話です。</p>
 
-  <h2 id="s6">6. 引っかけの見分け方</h2>
-  <p>不法行為は、責任を負う順番と、免責の有無を入れ替える形で出ます。誤りの型を6つにまとめました。</p>
+  <h2 id="s3">3. 他人の<wbr>行為や<wbr>物に<wbr>ついて<wbr>責任を<wbr>負う<wbr>人</h2>
+  <p>自分が<wbr>直接加害したのではないのに、<wbr>責任を<wbr>負う<wbr>場面が<wbr>あります。<wbr>条文ごとに、<wbr>免責される<wbr>場合が<wbr>違います。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
-<tr><td data-label="誤りの文">工作物の所有者は、必要な注意をしたときは、責任を負わない</td><td data-label="正しい整理">所有者には免責の規定がない。占有者が注意したときは、所有者が賠償する（717条1項）</td></tr>
-<tr><td data-label="誤りの文">使用者は、被用者の選任と監督に相当の注意をしても、責任を免れない</td><td data-label="正しい整理">相当の注意をしたときは免れる（715条1項ただし書）</td></tr>
-<tr><td data-label="誤りの文">注文者は、請負人の仕事の損害について、常に責任を負う</td><td data-label="正しい整理">原則は負わない。注文・指図に過失があれば負う（716条）</td></tr>
-<tr><td data-label="誤りの文">共同不法行為の各人は、自分の行為の分だけ責任を負う</td><td data-label="正しい整理">各自が連帯して賠償する（719条1項）</td></tr>
-<tr><td data-label="誤りの文">被害者に過失があれば、裁判所は必ず賠償額を減らす</td><td data-label="正しい整理">考慮して定めることができる（722条2項）</td></tr>
-<tr><td data-label="誤りの文">生命・身体の侵害による賠償請求権の時効は、知った時から3年である</td><td data-label="正しい整理">知った時から5年（724条の2）</td></tr>
+<tr><th scope="col">条文</th><th scope="col">責任を<wbr>負う<wbr>人</th><th scope="col">免責される<wbr>場合</th></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>714条</span></td><td data-label="責任を負う人">責任無能力者を<wbr>監督する<wbr>法定の<wbr>義務を<wbr>負う<wbr>者（および<wbr>代わって<wbr>監督する<wbr>者）</td><td data-label="免責される場合">義務を<wbr>怠らなかった<wbr>とき、<wbr>または<wbr>怠らなくても<wbr>損害が<wbr>生ずべきであった<wbr>とき</td></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>715条</span></td><td data-label="責任を負う人">ある<wbr>事業の<wbr>ために<wbr>他人を<wbr>使用する<wbr>者（使用者）。<wbr>被用者が<wbr>事業の<wbr>執行に<wbr>ついて<wbr>第三者に<wbr>加えた<wbr>損害</td><td data-label="免責される場合">被用者の<wbr>選任と<wbr>事業の<wbr>監督に<wbr>ついて<wbr>相当の<wbr>注意を<wbr>した<wbr>とき、<wbr>または<wbr>相当の<wbr>注意を<wbr>しても<wbr>損害が<wbr>生ずべきであった<wbr>とき</td></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>716条</span></td><td data-label="責任を負う人">注文者。<wbr>請負人の<wbr>仕事に<wbr>ついての<wbr>損害は、<wbr>原則と<wbr>して<wbr>責任を<wbr>負わない</td><td data-label="免責される場合">注文または<wbr>指図に<wbr>過失が<wbr>あった<wbr>ときは、<wbr>責任を<wbr>負う<wbr>（免責されない）</td></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>717条</span></td><td data-label="責任を負う人">土地の<wbr>工作物の<wbr>占有者。<wbr>占有者が<wbr>注意した<wbr>ときは、<wbr>所有者</td><td data-label="免責される場合">占有者は<wbr>必要な<wbr>注意を<wbr>した<wbr>とき。<wbr>所有者には、<wbr>この<wbr>免責の<wbr>規定が<wbr>ない</td></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>718条</span></td><td data-label="責任を負う人">動物の<wbr>占有者<wbr>（および<wbr>代わって<wbr>管理する<wbr>者）</td><td data-label="免責される場合">種類・性質に<wbr>従い、<wbr>相当の<wbr>注意を<wbr>もって<wbr>管理した<wbr>とき</td></tr>
+<tr><td data-label="条文"><span style='white-space:nowrap'>719条</span></td><td data-label="責任を負う人">共同の<wbr>不法行為を<wbr>した<wbr>各自。<wbr>加害者を<wbr>知る<wbr>ことができない<wbr>ときも<wbr>同じ</td><td data-label="免責される場合">条文上の<wbr>免責の<wbr>定めは<wbr>ない</td></tr>
 </table>
 </div>
-<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第715条から第717条・第719条・第722条・第724条の2。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図3：責任を<wbr>負う<wbr>人と<wbr>免責（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第714条から<wbr>第719条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-<ol class="flow"><li><b>709条は故意・過失。</b>権利・利益の侵害、損害。</li><li><b>責任を負う人の型。</b>使用者・占有者→所有者・共同行為者。</li><li><b>時効は3年と20年。</b>生命・身体は5年。</li></ol>
-  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。相殺との関係は<a href="/blog/takken-sousai">相殺（民法505条〜）</a>、債務不履行との違いは<a href="/blog/takken-saimu-furikou">債務不履行と契約の解除</a>で確認してください。</p>
+  <p>715条の<wbr>使用者は、<wbr>損害を<wbr>賠償した<wbr>あと、<wbr>被用者に<wbr>求償できます<wbr>（715条3項）。<wbr>求償を<wbr>妨げない、と<wbr>いう<wbr>書き方です。</p>
+  <p>716条は、<wbr>請負の<wbr>注文者の<wbr>責任です。<wbr>請負契約の<wbr>中身は、<a href="/blog/takken-ukeoi-inin">請負と<wbr>委任の<wbr>違い</a>で<wbr>整理しています。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（166条、167条、709条から724条の2）。2026年12月1日確認。該当条文は2027年4月1日時点の施行版と本文が同じであることも確認しました。手本として、<a href="https://takken-success.info/b-100/" target="_blank" rel="noopener">宅建通信講座LETOS「土地工作物責任の重要ポイントと解説」</a>（2026年12月1日に開いた）の、占有者と所有者の順番を事例で説明する構成を参考にしました。同ページに表はなかったので、この記事では、責任を負う人と免責を並べる表と、時効の表、引っかけの表を足しています。判例の整理（事業の執行についての範囲など）は、原典を開いていないため扱っていません。</p>
-  <p class="src">※ 法令の整理です。実際の事故や紛争では、事実関係の確認と専門家への相談が必要です。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+  <h2 id="s4">4. 工作物責任<wbr>（717条）：占有者が<wbr>先、<wbr>所有者は<wbr>無過失</h2>
+  <p>土地の<wbr>工作物の<wbr>設置または<wbr>保存に<wbr>瑕疵が<wbr>あって、<wbr>他人に<wbr>損害が<wbr>生じた<wbr>とき、<wbr>まず責任を<wbr>負うのは<wbr>占有者です。<wbr>占有者が<wbr>必要な<wbr>注意を<wbr>した<wbr>ときは、<wbr>所有者が<wbr>賠償します。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">順番</th><th scope="col">責任を<wbr>負う<wbr>人</th><th scope="col">条件</th><th scope="col">条文</th></tr>
+<tr><td data-label="順番">1番目</td><td data-label="責任を負う人">工作物の<wbr>占有者</td><td data-label="条件">瑕疵の<wbr>ために<wbr>損害が<wbr>生じた。<wbr>占有者が<wbr>必要な<wbr>注意を<wbr>していなかった</td><td data-label="条文"><span style='white-space:nowrap'>717条1項本文</span></td></tr>
+<tr><td data-label="順番">2番目</td><td data-label="責任を負う人">工作物の<wbr>所有者</td><td data-label="条件">占有者が<wbr>必要な<wbr>注意を<wbr>した<wbr>とき。<wbr>所有者に<wbr>免責の<wbr>定めが<wbr>ない</td><td data-label="条文"><span style='white-space:nowrap'>717条1項ただし書</span></td></tr>
+<tr><td data-label="順番">求償</td><td data-label="責任を負う人">占有者または<wbr>所有者から、<wbr>損害の<wbr>原因に<wbr>責任を<wbr>負う<wbr>他の<wbr>者へ</td><td data-label="条件">原因に<wbr>ついて<wbr>他に<wbr>責任を<wbr>負う<wbr>者が<wbr>いる<wbr>とき</td><td data-label="条文"><span style='white-space:nowrap'>717条3項</span></td></tr>
+<tr><td data-label="順番">竹木</td><td data-label="責任を負う人">竹木の<wbr>占有者・所有者</td><td data-label="条件">栽植・支持に<wbr>瑕疵が<wbr>ある<wbr>場合に、<wbr>717条1項の<wbr>規定を<wbr>準用する</td><td data-label="条文"><span style='white-space:nowrap'>717条2項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図4：工作物責任の<wbr>順番（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第717条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認。<wbr>順番を<wbr>表に<wbr>する<wbr>点は<a href="https://takken-success.info/b-100/" target="_blank" rel="noopener">宅建通信講座LETOS<wbr>「土地工作物責任の<wbr>重要ポイントと<wbr>解説」</a>の<wbr>整理を<wbr>手本に<wbr>しました）。</p></figcaption>
+</figure>
+  <p>賃貸マンションの<wbr>外壁が<wbr>崩れて、<wbr>通行人がけがを<wbr>した<wbr>場面を<wbr>考えます。<wbr>賃借人が<wbr>占有者、<wbr>貸主が<wbr>所有者です。<wbr>まず占有者が<wbr>責任を<wbr>負い、<wbr>占有者が<wbr>必要な<wbr>注意を<wbr>していたら、<wbr>所有者が<wbr>賠償します。</p>
+  <p>この<wbr>例は、<wbr>条文の<wbr>順番を<wbr>説明する<wbr>ための<wbr>ものです。<wbr>実際の<wbr>責任は、<wbr>瑕疵の<wbr>有無や<wbr>事実関係で<wbr>決まります。</p>
+
+  <h2 id="s5">5. 損害賠償の<wbr>ルールと、<wbr>時効</h2>
+  <p>損害の<wbr>額は、<wbr>被害者に<wbr>過失が<wbr>ある<wbr>ときに、<wbr>減らせる<wbr>場合が<wbr>あります。<wbr>そして、<wbr>請求できる<wbr>期間には、<wbr>2種類の<wbr>期限が<wbr>あります。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">過失相殺</td><td data-label="ルール">被害者に<wbr>過失が<wbr>あった<wbr>とき、<wbr>裁判所は、<wbr>これを<wbr>考慮して、<wbr>損害賠償の<wbr>額を<wbr>定める<wbr>ことができる</td><td data-label="条文"><span style='white-space:nowrap'>722条2項</span></td></tr>
+<tr><td data-label="論点">名誉毀損</td><td data-label="ルール">裁判所は、<wbr>被害者の<wbr>請求に<wbr>より、<wbr>損害賠償に<wbr>代えて、<wbr>または<wbr>損害賠償とともに、<wbr>名誉を<wbr>回復する<wbr>処分を<wbr>命じられる</td><td data-label="条文"><span style='white-space:nowrap'>723条</span></td></tr>
+<tr><td data-label="論点">時効（原則）</td><td data-label="ルール">損害と<wbr>加害者を<wbr>知った<wbr>時から<wbr>3年、<wbr>または<wbr>不法行為の<wbr>時から<wbr>20年</td><td data-label="条文"><span style='white-space:nowrap'>724条</span></td></tr>
+<tr><td data-label="論点">時効（生命・身体の<wbr>侵害）</td><td data-label="ルール">知った<wbr>時から<wbr>5年<wbr>（20年は<wbr>同じ）</td><td data-label="条文"><span style='white-space:nowrap'>724条の<wbr>2</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：賠償の<wbr>額と<wbr>時効（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第722条から<wbr>第724条の<wbr>2。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>過失相殺は<wbr>「定める<wbr>ことができる」です。<wbr>必ず<wbr>減らす、と<wbr>いう<wbr>意味では<wbr>ありません。</p>
+  <p>契約違反の<wbr>損害賠償は、<wbr>別の<wbr>時効です。<wbr>債権は、<wbr>知った<wbr>時から<wbr>5年、<wbr>行使できる<wbr>時から<wbr>10年で<wbr>消え、<wbr>生命・身体の<wbr>侵害は<wbr>10年が<wbr>20年に<wbr>なります<wbr>（166条・167条）。<wbr>時効の<wbr>仕組みは、<a href="/blog/takken-jikou">時効の<wbr>完成猶予と<wbr>更新</a>で<wbr>整理しています。</p>
+
+  <h2 id="s6">6. 引っかけの<wbr>見分け方</h2>
+  <p>不法行為は、<wbr>責任を<wbr>負う<wbr>順番と、<wbr>免責の<wbr>有無を<wbr>入れ替える<wbr>形で<wbr>出ます。<wbr>誤りの<wbr>型を<wbr>6つに<wbr>まとめました。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">工作物の<wbr>所有者は、<wbr>必要な<wbr>注意を<wbr>した<wbr>ときは、<wbr>責任を<wbr>負わない</td><td data-label="正しい整理">所有者には<wbr>免責の<wbr>規定が<wbr>ない。<wbr>占有者が<wbr>注意した<wbr>ときは、<wbr>所有者が<wbr>賠償する<wbr>（717条1項）</td></tr>
+<tr><td data-label="誤りの文">使用者は、<wbr>被用者の<wbr>選任と<wbr>監督に<wbr>相当の<wbr>注意を<wbr>しても、<wbr>責任を<wbr>免れない</td><td data-label="正しい整理">相当の<wbr>注意を<wbr>した<wbr>ときは<wbr>免れる<wbr>（715条1項ただし書）</td></tr>
+<tr><td data-label="誤りの文">注文者は、<wbr>請負人の<wbr>仕事の<wbr>損害に<wbr>ついて、<wbr>常に<wbr>責任を<wbr>負う</td><td data-label="正しい整理">原則は<wbr>負わない。<wbr>注文・指図に<wbr>過失が<wbr>あれば<wbr>負う<wbr>（716条）</td></tr>
+<tr><td data-label="誤りの文">共同不法行為の<wbr>各人は、<wbr>自分の<wbr>行為の<wbr>分だけ責任を<wbr>負う</td><td data-label="正しい整理">各自が<wbr>連帯して<wbr>賠償する<wbr>（719条1項）</td></tr>
+<tr><td data-label="誤りの文">被害者に<wbr>過失が<wbr>あれば、<wbr>裁判所は<wbr>必ず賠償額を<wbr>減らす</td><td data-label="正しい整理">考慮して<wbr>定める<wbr>ことができる<wbr>（722条2項）</td></tr>
+<tr><td data-label="誤りの文">生命・身体の<wbr>侵害に<wbr>よる<wbr>賠償請求権の<wbr>時効は、<wbr>知った<wbr>時から<wbr>3年である</td><td data-label="正しい整理">知った<wbr>時から<wbr>5年<wbr>（724条の<wbr>2）</td></tr>
+</table>
+</div>
+<figcaption><p>図6：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第715条から<wbr>第717条・第719条・第722条・第724条の<wbr>2。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>709条は<wbr>故意・過失。</b>権利・利益の<wbr>侵害、<wbr>損害。</li><li><b>責任を<wbr>負う<wbr>人の<wbr>型。</b>使用者・<wbr>占有者→所有者・共同行為者。</li><li><b>時効は<wbr>3年と<wbr>20年。</b>生命・身体は<wbr>5年。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図6の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>6つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>相殺との<wbr>関係は<a href="/blog/takken-sousai">相殺（民法505条〜）</a>、<wbr>債務不履行との<wbr>違いは<a href="/blog/takken-saimu-furikou">債務不履行と<wbr>契約の<wbr>解除</a>で<wbr>確認してください。</p>
+
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（166条、<wbr>167条、<wbr>709条から<wbr>724条の<wbr>2）。<wbr>2026年12月1日確認。<wbr>該当条文は<wbr>2027年4月1日時点の<wbr>施行版と<wbr>本文が<wbr>同じである<wbr>ことも<wbr>確認しました。<wbr>手本と<wbr>して、<a href="https://takken-success.info/b-100/" target="_blank" rel="noopener">宅建通信講座LETOS<wbr>「土地工作物責任の<wbr>重要ポイントと<wbr>解説」</a>（2026年12月1日に<wbr>開いた）の、<wbr>占有者と<wbr>所有者の<wbr>順番を<wbr>事例で<wbr>説明する<wbr>構成を<wbr>参考に<wbr>しました。<wbr>同ページに<wbr>表は<wbr>なかったので、<wbr>この<wbr>記事では、<wbr>責任を<wbr>負う<wbr>人と<wbr>免責を<wbr>並べる<wbr>表と、<wbr>時効の<wbr>表、<wbr>引っかけの<wbr>表を<wbr>足しています。<wbr>判例の<wbr>整理（事業の<wbr>執行に<wbr>ついての<wbr>範囲など）は、<wbr>原典を<wbr>開いていないため扱っていません。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>事故や<wbr>紛争では、<wbr>事実関係の<wbr>確認と<wbr>専門家への<wbr>相談が<wbr>必要です。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-ukeoi-inin">▸ 請負と委任の違い</a>
-    <a href="/blog/takken-sousai">▸ 相殺（民法505条〜）</a>
-    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
-    <a href="/blog/takken-jikou">▸ 時効の完成猶予と更新</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+    <a href="/blog/takken-ukeoi-inin">▸ 請負と<wbr>委任の<wbr>違い</a>
+    <a href="/blog/takken-sousai">▸ 相殺<wbr>（民法505条〜）</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と<wbr>契約の<wbr>解除</a>
+    <a href="/blog/takken-jikou">▸ 時効の<wbr>完成猶予と<wbr>更新</a>
+    <a href="/blog/takken-jimukanri-futou-ritoku">▸ 事務管理と<wbr>不当利得（民法697条〜）</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
-    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_fuhou_koui&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_fuhou_koui&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
   </div>
 </article>
 </main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>

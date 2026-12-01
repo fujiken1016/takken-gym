@@ -125,6 +125,28 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理", "item": "https://takken.mainichi-lab.com/blog/takken-sousai"}]}
@@ -134,147 +156,159 @@
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
-  <h1>相殺の要件と禁止される場合</h1>
-  <div class="sub">双方弁済期・意思表示・禁止3つ・差押えとの先後を条文で整理</div>
+  <h1>相殺の<wbr>要件と<wbr>禁止される<wbr>場合</h1>
+  <div class="sub">双方弁済期・意思表示・禁止3つ・差押えとの<wbr>先後を<wbr>条文で<wbr>整理</div>
 </div></div>
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/c2.webp" width="1200" height="675" alt="積み重ねた法律書と虫眼鏡、チェックリストのイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>お互いに債務を負っているとき、対当額で消す仕組みが相殺です。使える条件、意思表示のしかた、できない場合、差押えとの先後を、民法505条から512条の番号つきで整理しました。</p>
+  <p>お互いに<wbr>債務を<wbr>負っている<wbr>とき、<wbr>対当額で<wbr>消す仕組みが<wbr>相殺です。<wbr>使える<wbr>条件、<wbr>意思表示の<wbr>しかた、<wbr>できない<wbr>場合、<wbr>差押えとの<wbr>先後を、<wbr>民法505条から<wbr>512条の<wbr>番号つきで<wbr>整理しました。</p>
 
   <div class="keybox">
-    <p>この記事のポイント</p>
+    <p>この<wbr>記事の<wbr>ポイント</p>
     <ul>
-      <li>双方の債務が<b>弁済期</b>にあれば相殺できる（505条）</li>
-      <li>意思表示に<b>条件・期限は付けられない</b>。さかのぼって効く（506条）</li>
-      <li><b>悪意の不法行為・人身損害</b>の債務は、加害者側から相殺できない（509条）</li>
-      <li>差押え<b>前</b>に取得した債権なら、相殺を対抗できる（511条）</li>
+      <li>双方の<wbr>債務が<b>弁済期</b>に<wbr>あれば<wbr>相殺できる<wbr>（505条）</li>
+      <li>意思表示に<b>条件・期限は<wbr>付けられない</b>。<wbr>さかの<wbr>ぼって<wbr>効く<wbr>（506条）</li>
+      <li><b>悪意の<wbr>不法行為・<wbr>人身損害</b>の<wbr>債務は、<wbr>加害者側から<wbr>相殺できない<wbr>（509条）</li>
+      <li>差押え<b>前</b>に<wbr>取得した<wbr>債権なら、<wbr>相殺を<wbr>対抗できる<wbr>（511条）</li>
     </ul>
   </div>
 
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">先に結論：相殺は「条件」と「禁止」で考える</a></li><li><a href="#s2">相殺ができる条件：相殺適状</a></li><li><a href="#s3">相殺のしかたと、その効力</a></li><li><a href="#s4">相殺が禁止される場合</a></li><li><a href="#s5">差押えを受けた債権と相殺</a></li><li><a href="#s6">引っかけの見分け方</a></li>
+      <li><a href="#s1">先に<wbr>結論：相殺は<wbr>「条件」と<wbr>「禁止」で<wbr>考える</a></li><li><a href="#s2">相殺が<wbr>できる<wbr>条件：相殺適状</a></li><li><a href="#s3">相殺の<wbr>しかたと、<wbr>その<wbr>効力</a></li><li><a href="#s4">相殺が<wbr>禁止される<wbr>場合</a></li><li><a href="#s5">差押えを<wbr>受けた<wbr>債権と<wbr>相殺</a></li><li><a href="#s6">引っかけの<wbr>見分け方</a></li>
     </ol>
   </div>
 
-  <h2 id="s1">1. 先に結論：相殺は「条件」と「禁止」で考える</h2>
-  <p>相殺は、お互いに債務を負っているとき、対当額で債務を消す仕組みです。使えるかどうかは、まず条件を満たすか、次に禁止に当たらないか、の2段で見ます。</p>
-<figure class="fig">
-<div class="nums"><div><b>双方弁済期</b><span>同種の債務で、どちらも弁済期にある（505条1項）</span></div><div><b>意思表示</b><span>条件・期限は付けられない（506条1項）</span></div><div><b>禁止3つ</b><span>不法行為・差押禁止・差押え後の取得（509条から511条）</span></div></div>
-<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条・第506条・第509条から第511条。2026年12月1日確認）。</p></figcaption>
-</figure>
-<ol class="flow"><li><b>相殺適状か：</b>同種の目的で、双方が弁済期にある（505条1項）</li><li><b>意思表示をする：</b>相手方に伝える。条件・期限は付けない（506条1項）</li><li><b>効力：</b>相殺に適するようになった時にさかのぼる（506条2項）</li><li><b>禁止に当たらないか：</b>不法行為・差押禁止・差押えを確認（509条から511条）</li></ol>
-  <p>この順に見ていきます。まず、条件の部分からです。</p>
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_SOUSAI_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_SOUSAI_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3959/9784300123959_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>一問一答<wbr>式過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">相殺の<wbr>要件と<wbr>禁止は、<wbr>肢（選択肢）<wbr>ごとの<wbr>○×で<wbr>何度も<wbr>回すと、<wbr>条文の<wbr>言い<wbr>回しに<wbr>慣れます。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>引っかけ表を、<wbr>問題で<wbr>反復したい人。<span class="nw">向かない<wbr>人：</span>事例問題で<wbr>時間が<wbr>足りない<wbr>人は、<wbr>論点別の<wbr>ほうが<wbr>合います。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,310円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
 
-  <h2 id="s2">2. 相殺ができる条件：相殺適状</h2>
-  <p>二人が互いに同種の目的を有する債務を負担し、双方の債務が弁済期にあるとき、各債務者は対当額で債務を免れます（505条1項）。この状態を、相殺適状といいます。</p>
+  <h2 id="s1">1. 先に<wbr>結論：相殺は<wbr>「条件」と<wbr>「禁止」で<wbr>考える</h2>
+  <p>相殺は、<wbr>お互いに<wbr>債務を<wbr>負っている<wbr>とき、<wbr>対当額で<wbr>債務を<wbr>消す仕組みです。<wbr>使えるか<wbr>どうかは、<wbr>まず条件を<wbr>満たすか、<wbr>次に<wbr>禁止に<wbr>当たらないか、の<wbr>2段で<wbr>見ます。</p>
+<figure class="fig">
+<div class="nums"><div><b>双方弁済期</b><span>同種の<wbr>債務で、<wbr>どちらも<wbr>弁済期に<wbr>ある<wbr>（505条1項）</span></div><div><b>意思表示</b><span>条件・期限は<wbr>付けられない<wbr>（506条1項）</span></div><div><b>禁止3つ</b><span>不法行為・差押禁止・差押え後の<wbr>取得（509条から<wbr>511条）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第505条・第506条・第509条から<wbr>第511条。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>相殺適状か：</b>同種の<wbr>目的で、<wbr>双方が<wbr>弁済期に<wbr>ある<wbr>（505条1項）</li><li><b>意思表示を<wbr>する：</b>相手方に<wbr>伝える。<wbr>条件・期限は<wbr>付けない<wbr>（506条1項）</li><li><b>効力：</b>相殺に<wbr>適するようになった<wbr>時に<wbr>さかの<wbr>ぼる<wbr>（506条2項）</li><li><b>禁止に<wbr>当たらないか：</b>不法行為・差押禁止・差押えを<wbr>確認（509条から<wbr>511条）</li></ol>
+  <p>この<wbr>順に<wbr>見ていきます。<wbr>まず、<wbr>条件の<wbr>部分からです。</p>
+
+  <h2 id="s2">2. 相殺が<wbr>できる<wbr>条件：相殺適状</h2>
+  <p>二人が<wbr>互いに<wbr>同種の<wbr>目的を<wbr>有する<wbr>債務を<wbr>負担し、<wbr>双方の<wbr>債務が<wbr>弁済期に<wbr>ある<wbr>とき、<wbr>各債務者は<wbr>対当額で<wbr>債務を<wbr>免れます<wbr>（505条1項）。<wbr>この<wbr>状態を、<wbr>相殺適状と<wbr>いいます。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">要件</th><th scope="col">中身</th><th scope="col">たとえば</th></tr>
-<tr><td data-label="要件">債権が対立している</td><td data-label="中身">自分が相手に債権を持ち、相手も自分に債権を持つ</td><td data-label="たとえば">売主Aが買主Bに代金債権、BがAに貸金債権を持つ</td></tr>
-<tr><td data-label="要件">同種の目的</td><td data-label="中身">金銭どうし、など</td><td data-label="たとえば">代金100万円と貸金60万円</td></tr>
-<tr><td data-label="要件">双方が弁済期にある</td><td data-label="中身">どちらの債務も、支払うべき時期が来ている</td><td data-label="たとえば">どちらも期限が来た</td></tr>
-<tr><td data-label="要件">性質が許す</td><td data-label="中身">債務の性質が相殺を許さないときは不可</td><td data-label="たとえば">たとえば、現実に履行しなければ意味がないもの</td></tr>
+<tr><th scope="col">要件</th><th scope="col">中身</th><th scope="col">た<wbr>とえば</th></tr>
+<tr><td data-label="要件">債権が<wbr>対立している</td><td data-label="中身">自分が<wbr>相手に<wbr>債権を<wbr>持ち、<wbr>相手も<wbr>自分に<wbr>債権を<wbr>持つ</td><td data-label="たとえば">売主Aが<wbr>買主Bに<wbr>代金債権、<wbr>Bが<wbr>Aに<wbr>貸金債権を<wbr>持つ</td></tr>
+<tr><td data-label="要件">同種の<wbr>目的</td><td data-label="中身">金銭どうし、<wbr>など</td><td data-label="たとえば">代金100万円と<wbr>貸金60万円</td></tr>
+<tr><td data-label="要件">双方が<wbr>弁済期に<wbr>ある</td><td data-label="中身">どちらの<wbr>債務も、<wbr>支払うべき<wbr>時期が<wbr>来ている</td><td data-label="たとえば">どちらも<wbr>期限が<wbr>来た</td></tr>
+<tr><td data-label="要件">性質が<wbr>許す</td><td data-label="中身">債務の<wbr>性質が<wbr>相殺を<wbr>許さない<wbr>ときは<wbr>不可</td><td data-label="たとえば">た<wbr>とえば、<wbr>現実に<wbr>履行しなければ<wbr>意味が<wbr>ない<wbr>もの</td></tr>
 </table>
 </div>
-<figcaption><p>図2：相殺の要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条第1項。表の「たとえば」は説明のための例で、条文の文言ではありません。2026年12月1日確認。構成は<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール「民法 第505条【相殺の要件等】」</a>を参考にしました）。</p></figcaption>
+<figcaption><p>図2：相殺の<wbr>要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第505条第1項。<wbr>表の<wbr>「たとえば」は<wbr>説明の<wbr>ための<wbr>例で、<wbr>条文の<wbr>文言では<wbr>ありません。<wbr>2026年12月1日確認。<wbr>構成は<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール<wbr>「民法 第505条【相殺の<wbr>要件等】」</a>を<wbr>参考に<wbr>しました）。</p></figcaption>
 </figure>
-  <p>相殺を持ち出す側の債権を自働債権、消される側の債務を受働債権と呼びます。上の例で、Aが代金債権で相殺するなら、代金債権が自働債権、貸金の債務が受働債権です。</p>
-  <p>条文は、自働債権・受働債権という言葉を使っていません。この呼び方は、整理のための用語です。</p>
+  <p>相殺を<wbr>持ち出す側の<wbr>債権を<wbr>自働債権、<wbr>消される<wbr>側の<wbr>債務を<wbr>受働債権と<wbr>呼びます。<wbr>上の<wbr>例で、<wbr>Aが<wbr>代金債権で<wbr>相殺するなら、<wbr>代金債権が<wbr>自働債権、<wbr>貸金の<wbr>債務が<wbr>受働債権です。</p>
+  <p>条文は、<wbr>自働債権・受働債権と<wbr>いう<wbr>言葉を<wbr>使っていません。<wbr>この<wbr>呼び方は、<wbr>整理の<wbr>ための<wbr>用語です。</p>
 
-  <h2 id="s3">3. 相殺のしかたと、その効力</h2>
-  <p>相殺は、当事者の一方から相手方への意思表示でします（506条1項）。契約のように、相手方の承諾は要りません。</p>
+  <h2 id="s3">3. 相殺の<wbr>しかたと、<wbr>その<wbr>効力</h2>
+  <p>相殺は、<wbr>当事者の<wbr>一方から<wbr>相手方<wbr>への<wbr>意思表示でします<wbr>（506条1項）。<wbr>契約のように、<wbr>相手方の<wbr>承諾は<wbr>要りません。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
-<tr><td data-label="論点">意思表示</td><td data-label="ルール">一方から相手方に対して行う。条件や期限を付けることはできない</td><td data-label="条文"><span style='white-space:nowrap'>506条1項</span></td></tr>
-<tr><td data-label="論点">効力の発生時</td><td data-label="ルール">双方の債務が相殺に適するようになった時にさかのぼる</td><td data-label="条文"><span style='white-space:nowrap'>506条2項</span></td></tr>
-<tr><td data-label="論点">履行地が違う</td><td data-label="ルール">相殺はできる。ただし、相殺する側は、生じた損害を賠償する</td><td data-label="条文"><span style='white-space:nowrap'>507条</span></td></tr>
-<tr><td data-label="論点">時効で消えた債権</td><td data-label="ルール">消える前に相殺適状になっていたなら、その債権者は相殺できる</td><td data-label="条文"><span style='white-space:nowrap'>508条</span></td></tr>
-<tr><td data-label="論点">充当</td><td data-label="ルール">複数の債権・債務があるときは、別の合意がなければ、相殺適状になった順に、対当額で消える</td><td data-label="条文"><span style='white-space:nowrap'>512条</span></td></tr>
+<tr><td data-label="論点">意思表示</td><td data-label="ルール">一方から<wbr>相手方に<wbr>対して<wbr>行う。<wbr>条件や<wbr>期限を<wbr>付ける<wbr>ことは<wbr>できない</td><td data-label="条文"><span style='white-space:nowrap'>506条1項</span></td></tr>
+<tr><td data-label="論点">効力の<wbr>発生時</td><td data-label="ルール">双方の<wbr>債務が<wbr>相殺に<wbr>適するようになった<wbr>時に<wbr>さかの<wbr>ぼる</td><td data-label="条文"><span style='white-space:nowrap'>506条2項</span></td></tr>
+<tr><td data-label="論点">履行地が<wbr>違う</td><td data-label="ルール">相殺は<wbr>できる。<wbr>ただし、<wbr>相殺する<wbr>側は、<wbr>生じた<wbr>損害を<wbr>賠償する</td><td data-label="条文"><span style='white-space:nowrap'>507条</span></td></tr>
+<tr><td data-label="論点">時効で<wbr>消えた<wbr>債権</td><td data-label="ルール">消える<wbr>前に<wbr>相殺適状に<wbr>なっていたなら、<wbr>その<wbr>債権者は<wbr>相殺できる</td><td data-label="条文"><span style='white-space:nowrap'>508条</span></td></tr>
+<tr><td data-label="論点">充当</td><td data-label="ルール">複数の<wbr>債権・債務が<wbr>ある<wbr>ときは、<wbr>別の<wbr>合意が<wbr>なければ、<wbr>相殺適状に<wbr>なった<wbr>順に、<wbr>対当額で<wbr>消える</td><td data-label="条文"><span style='white-space:nowrap'>512条</span></td></tr>
 </table>
 </div>
-<figcaption><p>図3：相殺の方法と効力（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第506条から第508条・第512条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図3：相殺の<wbr>方法と<wbr>効力（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第506条から<wbr>第508条・第512条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>さかのぼる基準は、意思表示をした時ではなく、相殺適状になった時です。ここが試験で問われます。</p>
-  <p>時効で消えた債権でも、消える前に相殺適状になっていれば使えます（508条）。消えた後に、新しく適状になる場合は使えません。</p>
+  <p>さかの<wbr>ぼる<wbr>基準は、<wbr>意思表示を<wbr>した<wbr>時ではなく、<wbr>相殺適状に<wbr>なった<wbr>時です。<wbr>ここが<wbr>試験で<wbr>問われます。</p>
+  <p>時効で<wbr>消えた<wbr>債権でも、<wbr>消える<wbr>前に<wbr>相殺適状に<wbr>なっていれば<wbr>使えます<wbr>（508条）。<wbr>消えた<wbr>後に、<wbr>新しく<wbr>適状になる<wbr>場合は<wbr>使えません。</p>
 
-  <h2 id="s4">4. 相殺が禁止される場合</h2>
-  <p>条件を満たしても、相殺できない場合があります。条文は、5つの場面を定めています。</p>
+  <h2 id="s4">4. 相殺が<wbr>禁止される<wbr>場合</h2>
+  <p>条件を<wbr>満たしても、<wbr>相殺できない<wbr>場合が<wbr>あります。<wbr>条文は、<wbr>5つの<wbr>場面を<wbr>定めています。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">禁止される場面</th><th scope="col">結論</th><th scope="col">条文</th></tr>
-<tr><td data-label="禁止される場面">債務の性質が許さない</td><td data-label="結論">相殺できない</td><td data-label="条文"><span style='white-space:nowrap'>505条1項ただし書</span></td></tr>
-<tr><td data-label="禁止される場面">当事者が相殺を禁止・制限する意思表示をした</td><td data-label="結論">第三者には、その第三者が知っていた、または重大な過失で知らなかったときに限り対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>505条2項</span></td></tr>
-<tr><td data-label="禁止される場面">悪意による不法行為に基づく損害賠償の債務</td><td data-label="結論">その債務者は、相殺を債権者に対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条1号</span></td></tr>
-<tr><td data-label="禁止される場面">人の生命・身体の侵害による損害賠償の債務（上と重なるものを除く）</td><td data-label="結論">同じく、相殺を対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条2号</span></td></tr>
-<tr><td data-label="禁止される場面">差押えを禁じた債権</td><td data-label="結論">その債務者は、相殺を債権者に対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>510条</span></td></tr>
+<tr><th scope="col">禁止される<wbr>場面</th><th scope="col">結論</th><th scope="col">条文</th></tr>
+<tr><td data-label="禁止される場面">債務の<wbr>性質が<wbr>許さない</td><td data-label="結論">相殺できない</td><td data-label="条文"><span style='white-space:nowrap'>505条1項ただし書</span></td></tr>
+<tr><td data-label="禁止される場面">当事者が<wbr>相殺を<wbr>禁止・制限する<wbr>意思表示を<wbr>した</td><td data-label="結論">第三者には、<wbr>その<wbr>第三者が<wbr>知っていた、<wbr>または<wbr>重大な<wbr>過失で<wbr>知らなかった<wbr>ときに<wbr>限り対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>505条2項</span></td></tr>
+<tr><td data-label="禁止される場面">悪意に<wbr>よる<wbr>不法行為に<wbr>基づく<wbr>損害賠償の<wbr>債務</td><td data-label="結論">その<wbr>債務者は、<wbr>相殺を<wbr>債権者に<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条1号</span></td></tr>
+<tr><td data-label="禁止される場面">人の<wbr>生命・身体の<wbr>侵害に<wbr>よる<wbr>損害賠償の<wbr>債務（上と<wbr>重なる<wbr>ものを<wbr>除く）</td><td data-label="結論">同じく、<wbr>相殺を<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条2号</span></td></tr>
+<tr><td data-label="禁止される場面">差押えを<wbr>禁じた<wbr>債権</td><td data-label="結論">その<wbr>債務者は、<wbr>相殺を<wbr>債権者に<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>510条</span></td></tr>
 </table>
 </div>
-<figcaption><p>図4：相殺が禁止される場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条・第509条・第510条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図4：相殺が<wbr>禁止される<wbr>場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第505条・第509条・第510条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>509条で相殺できなくなるのは、損害賠償の債務を負う側、つまり加害者です。被害者が、自分の損害賠償債権で相殺するのは、この条文では禁じられていません。</p>
-  <p>ただし、債権者がその債権を他人から譲り受けたときは、509条の禁止は外れます（509条ただし書）。不法行為の考え方は、<a href="/blog/takken-fuhou-koui">不法行為（709条〜）</a>で確認できます。</p>
+  <p>509条で<wbr>相殺できなくなるのは、<wbr>損害賠償の<wbr>債務を<wbr>負う<wbr>側、<wbr>つまり<wbr>加害者です。<wbr>被害者が、<wbr>自分の<wbr>損害賠償債権で<wbr>相殺するのは、<wbr>この<wbr>条文では<wbr>禁じられていません。</p>
+  <p>ただし、<wbr>債権者が<wbr>その<wbr>債権を<wbr>他人から<wbr>譲り受けた<wbr>ときは、<wbr>509条の<wbr>禁止は<wbr>外れます<wbr>（509条ただし書）。<wbr>不法行為の<wbr>考え方は、<a href="/blog/takken-fuhou-koui">不法行為<wbr>（709条〜）</a>で<wbr>確認できます。</p>
 
-  <h2 id="s5">5. 差押えを受けた債権と相殺</h2>
-  <p>債権が差し押さえられたとき、第三債務者が、自分の債権で相殺できるかが問題になります。511条は、差押えの前か後かで分けます。</p>
+  <h2 id="s5">5. 差押えを<wbr>受けた<wbr>債権と<wbr>相殺</h2>
+  <p>債権が<wbr>差し押さえられた<wbr>とき、<wbr>第三債務者が、<wbr>自分の<wbr>債権で<wbr>相殺できるかが<wbr>問題に<wbr>なります。<wbr>511条は、<wbr>差押えの<wbr>前か<wbr>後かで<wbr>分けます。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">自分の債権を取得した時期</th><th scope="col">差押債権者に相殺を対抗できるか</th><th scope="col">条文</th></tr>
-<tr><td data-label="自分の債権を取得した時期">差押えの前</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
-<tr><td data-label="自分の債権を取得した時期">差押えの後</td><td data-label="差押債権者に相殺を対抗できるか">原則できない</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
-<tr><td data-label="自分の債権を取得した時期">差押えの後だが、差押え前の原因に基づいて生じたもの</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条2項本文</span></td></tr>
-<tr><td data-label="自分の債権を取得した時期">差押えの後に、他人の債権を取得した</td><td data-label="差押債権者に相殺を対抗できるか">できない（前の原因があっても）</td><td data-label="条文"><span style='white-space:nowrap'>511条2項ただし書</span></td></tr>
+<tr><th scope="col">自分の<wbr>債権を<wbr>取得した<wbr>時期</th><th scope="col">差押債権者に<wbr>相殺を<wbr>対抗できるか</th><th scope="col">条文</th></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの<wbr>前</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの<wbr>後</td><td data-label="差押債権者に相殺を対抗できるか">原則できない</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの<wbr>後だが、<wbr>差押え前の<wbr>原因に<wbr>基づいて<wbr>生じた<wbr>もの</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条2項本文</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの<wbr>後に、<wbr>他人の<wbr>債権を<wbr>取得した</td><td data-label="差押債権者に相殺を対抗できるか">できない<wbr>（前の<wbr>原因が<wbr>あっても）</td><td data-label="条文"><span style='white-space:nowrap'>511条2項ただし書</span></td></tr>
 </table>
 </div>
-<figcaption><p>図5：差押えと相殺（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第511条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図5：差押えと<wbr>相殺（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第511条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>基準は、差押えの前に債権を取得していたかどうかです。弁済期が先に来るかどうかは、条文の基準に入っていません。</p>
-  <p>差押え後に、他人から債権を買い取って相殺することは、できません。この点が、2項ただし書です。</p>
+  <p>基準は、<wbr>差押えの<wbr>前に<wbr>債権を<wbr>取得していたか<wbr>どうかです。<wbr>弁済期が<wbr>先に<wbr>来るか<wbr>どうかは、<wbr>条文の<wbr>基準に<wbr>入っていません。</p>
+  <p>差押え後に、<wbr>他人から<wbr>債権を<wbr>買い<wbr>取って<wbr>相殺する<wbr>ことは、<wbr>できません。<wbr>この<wbr>点が、<wbr>2項ただし書です。</p>
 
-  <h2 id="s6">6. 引っかけの見分け方</h2>
-  <p>相殺の問題は、「できる」「できない」を入れ替える形で出ます。誤りの型を6つにまとめました。</p>
+  <h2 id="s6">6. 引っかけの<wbr>見分け方</h2>
+  <p>相殺の<wbr>問題は、<wbr>「できる」<wbr>「できない」を<wbr>入れ替える<wbr>形で<wbr>出ます。<wbr>誤りの<wbr>型を<wbr>6つに<wbr>まとめました。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
-<tr><td data-label="誤りの文">相殺は、相手方の承諾がなければ効力を生じない</td><td data-label="正しい整理">一方から相手方への意思表示でできる（506条1項）</td></tr>
-<tr><td data-label="誤りの文">相殺の意思表示には、停止条件を付けられる</td><td data-label="正しい整理">条件・期限は付けられない（506条1項）</td></tr>
-<tr><td data-label="誤りの文">相殺の効力は、意思表示をした時から生じる</td><td data-label="正しい整理">相殺適状になった時にさかのぼる（506条2項）</td></tr>
-<tr><td data-label="誤りの文">被害者は、不法行為の加害者に対する債権で、加害者への損害賠償債務を相殺できない</td><td data-label="正しい整理">禁止されるのは加害者側。被害者側からの相殺は禁止されていない（509条）</td></tr>
-<tr><td data-label="誤りの文">差押え後に取得した債権でも、差押え前の原因に基づくなら、他人から譲り受けても相殺できる</td><td data-label="正しい整理">他人の債権を取得したときは不可（511条2項ただし書）</td></tr>
-<tr><td data-label="誤りの文">時効で消えた債権は、いつでも相殺に使える</td><td data-label="正しい整理">消える前に相殺適状だったときに限る（508条）</td></tr>
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">相殺は、<wbr>相手方の<wbr>承諾が<wbr>なければ<wbr>効力を<wbr>生じない</td><td data-label="正しい整理">一方から<wbr>相手方<wbr>への<wbr>意思表示で<wbr>できる<wbr>（506条1項）</td></tr>
+<tr><td data-label="誤りの文">相殺の<wbr>意思表示には、<wbr>停止条件を<wbr>付けられる</td><td data-label="正しい整理">条件・期限は<wbr>付けられない<wbr>（506条1項）</td></tr>
+<tr><td data-label="誤りの文">相殺の<wbr>効力は、<wbr>意思表示を<wbr>した<wbr>時から<wbr>生じる</td><td data-label="正しい整理">相殺適状に<wbr>なった<wbr>時に<wbr>さかの<wbr>ぼる<wbr>（506条2項）</td></tr>
+<tr><td data-label="誤りの文">被害者は、<wbr>不法行為の<wbr>加害者に<wbr>対する<wbr>債権で、<wbr>加害者への<wbr>損害賠償債務を<wbr>相殺できない</td><td data-label="正しい整理">禁止されるのは<wbr>加害者側。<wbr>被害者側からの<wbr>相殺は<wbr>禁止されていない<wbr>（509条）</td></tr>
+<tr><td data-label="誤りの文">差押え後に<wbr>取得した<wbr>債権でも、<wbr>差押え前の<wbr>原因に<wbr>基づくなら、<wbr>他人から<wbr>譲り受けても<wbr>相殺できる</td><td data-label="正しい整理">他人の<wbr>債権を<wbr>取得した<wbr>ときは<wbr>不可（511条2項ただし書）</td></tr>
+<tr><td data-label="誤りの文">時効で<wbr>消えた<wbr>債権は、<wbr>いつでも<wbr>相殺に<wbr>使える</td><td data-label="正しい整理">消える<wbr>前に<wbr>相殺適状だった<wbr>ときに<wbr>限る<wbr>（508条）</td></tr>
 </table>
 </div>
-<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第506条・第508条・第509条・第511条。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図6：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第506条・第508条・第509条・第511条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-<ol class="flow"><li><b>双方が弁済期。</b>同種の債務なら相殺できる。</li><li><b>意思表示に条件・期限なし。</b>さかのぼって効く。</li><li><b>禁止は3つ。</b>不法行為・差押禁止・差押え後の取得。</li></ol>
-  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。債権の譲渡との関係は<a href="/blog/takken-saiken-joto">債権譲渡（民法466条〜）</a>、連帯保証と相殺の関係は<a href="/blog/takken-hoshou-renzai">保証・連帯保証と極度額</a>で確認してください。</p>
+<ol class="flow"><li><b>双方が<wbr>弁済期。</b>同種の<wbr>債務なら<wbr>相殺できる。</li><li><b>意思表示に<wbr>条件・期限なし。</b>さかの<wbr>ぼって<wbr>効く。</li><li><b>禁止は<wbr>3つ。</b>不法行為・差押禁止・差押え後の<wbr>取得。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図6の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>6つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>債権の<wbr>譲渡との<wbr>関係は<a href="/blog/takken-saiken-joto">債権譲渡<wbr>（民法466条〜）</a>、<wbr>連帯保証と<wbr>相殺の<wbr>関係は<a href="/blog/takken-hoshou-renzai">保証・連帯保証と<wbr>極度額</a>で<wbr>確認してください。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（505条から512条の2）。2026年12月1日確認。該当条文は2027年4月1日時点の施行版と本文が同じであることも確認しました。手本として、<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール「民法 第505条【相殺の要件等】」</a>（2026年12月1日に開いた）の、条文を先に出してから要件を番号で並べる構成を参考にしました。同じページは文章中心で表がなかったので、この記事では、場面ごとの表と、差押えの前後で分ける表、引っかけの表を足しています。</p>
-  <p class="src">※ 法令の整理です。実際の取引では、契約書の文言と事実関係を確認してください。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（505条から<wbr>512条の<wbr>2）。<wbr>2026年12月1日確認。<wbr>該当条文は<wbr>2027年4月1日時点の<wbr>施行版と<wbr>本文が<wbr>同じである<wbr>ことも<wbr>確認しました。<wbr>手本と<wbr>して、<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール<wbr>「民法 第505条【相殺の<wbr>要件等】」</a>（2026年12月1日に<wbr>開いた）の、<wbr>条文を<wbr>先に<wbr>出してから<wbr>要件を<wbr>番号で<wbr>並べる<wbr>構成を<wbr>参考に<wbr>しました。<wbr>同じ<wbr>ページは<wbr>文章中心で<wbr>表が<wbr>なかったので、<wbr>この<wbr>記事では、<wbr>場面ごとの<wbr>表と、<wbr>差押えの<wbr>前後で<wbr>分ける<wbr>表、<wbr>引っかけの<wbr>表を<wbr>足しています。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>取引では、<wbr>契約書の<wbr>文言と<wbr>事実関係を<wbr>確認してください。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-saiken-joto">▸ 債権譲渡（民法466条〜）</a>
-    <a href="/blog/takken-fuhou-koui">▸ 不法行為（709条〜）</a>
-    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と極度額</a>
-    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+    <a href="/blog/takken-saiken-joto">▸ 債権譲渡<wbr>（民法466条〜）</a>
+    <a href="/blog/takken-fuhou-koui">▸ 不法行為<wbr>（709条〜）</a>
+    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と<wbr>極度額</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と<wbr>契約の<wbr>解除</a>
+    <a href="/blog/takken-rentai-saimu">▸ 連帯債務<wbr>（民法436条〜）</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
-    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_sousai&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_sousai&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
   </div>
 </article>
 </main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>

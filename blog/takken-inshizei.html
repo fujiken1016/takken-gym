@@ -125,6 +125,28 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "印紙税｜不動産売買契約書の軽減税額と請負契約書・領収書・過怠税を、印紙税法と措置法91条で整理", "item": "https://takken.mainichi-lab.com/blog/takken-inshizei"}]}
@@ -134,65 +156,75 @@
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
-  <h1>印紙税の税額と軽減措置</h1>
-  <div class="sub">不動産売買契約書・請負契約書・領収書・過怠税を整理</div>
+  <h1>印紙税の<wbr>税額と<wbr>軽減措置</h1>
+  <div class="sub">不動産売買契約書・請負契約書・領収書・過怠税を<wbr>整理</div>
 </div></div>
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="住宅街と開いた参考書のイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>不動産の売買契約書にかかる印紙税には、令和9年3月31日までに作成されるものに軽減措置があります。誰が納めるか、本則と軽減後の税額、建設工事の請負契約書、領収書、貼り忘れの過怠税までを、印紙税法と租税特別措置法91条の番号つきで整理しました。</p>
+  <p>不動産の<wbr>売買契約書に<wbr>かかる<wbr>印紙税には、<wbr>令和9年3月31日までに<wbr>作成される<wbr>ものに<wbr>軽減措置が<wbr>あります。<wbr>誰が<wbr>納めるか、<wbr>本則と<wbr>軽減後の<wbr>税額、<wbr>建設工事の<wbr>請負契約書、<wbr>領収書、<wbr>貼り<wbr>忘れの<wbr>過怠税までを、<wbr>印紙税法と<wbr>租税特別措置法91条の<wbr>番号つきで<wbr>整理しました。</p>
 
   <div class="keybox">
-    <p>この記事のポイント</p>
+    <p>この<wbr>記事の<wbr>ポイント</p>
     <ul>
-      <li>納めるのは<b>課税文書の作成者</b>。共同作成は連帯（3条）</li>
-      <li>不動産売買契約書の軽減は<b>令和9年3月31日まで</b>、契約金額<b>10万円超</b>が対象</li>
-      <li>電子データの契約書は<b>文書に含まれない</b>とされる</li>
-      <li>貼り忘れの過怠税は<b>3倍</b>、自主申告なら<b>1.1倍</b>（20条）</li>
+      <li>納めるのは<b>課税文書の<wbr>作成者</b>。<wbr>共同作成は<wbr>連帯（3条）</li>
+      <li>不動産売買契約書の<wbr>軽減は<b>令和9年3月31日まで</b>、<wbr>契約金額<b>10万円超</b>が<wbr>対象</li>
+      <li>電子データの<wbr>契約書は<b>文書に<wbr>含まれない</b>と<wbr>される</li>
+      <li>貼り<wbr>忘れの<wbr>過怠税は<b>3倍</b>、<wbr>自主申告なら<b>1.1倍</b>（20条）</li>
     </ul>
   </div>
 
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">先に結論：作成者が納め、軽減は令和9年3月31日まで</a></li><li><a href="#s2">誰が納めるか、何に課税されるか</a></li><li><a href="#s3">不動産売買契約書（第1号）の税額</a></li><li><a href="#s4">請負契約書（第2号）と、建設工事の軽減</a></li><li><a href="#s5">領収書（第17号）と、貼り忘れの過怠税</a></li><li><a href="#s6">引っかけの見分け方</a></li>
+      <li><a href="#s1">先に<wbr>結論：作成者が<wbr>納め、<wbr>軽減は<wbr>令和9年3月31日まで</a></li><li><a href="#s2">誰が<wbr>納めるか、<wbr>何に<wbr>課税されるか</a></li><li><a href="#s3">不動産売買契約書<wbr>（第1号）の<wbr>税額</a></li><li><a href="#s4">請負契約書<wbr>（第2号）と、<wbr>建設工事の<wbr>軽減</a></li><li><a href="#s5">領収書<wbr>（第17号）と、<wbr>貼り<wbr>忘れの<wbr>過怠税</a></li><li><a href="#s6">引っかけの<wbr>見分け方</a></li>
     </ol>
   </div>
 
-  <h2 id="s1">1. 先に結論：作成者が納め、軽減は令和9年3月31日まで</h2>
-  <p>印紙税は、契約書や領収書などの文書を作ったときにかかる税です。不動産の売買契約書は、この課税文書の1つです。</p>
-<figure class="fig">
-<div class="nums"><div><b>作成者</b><span>課税文書の作成者が納める。共同で作れば連帯（3条）</span></div><div><b>令和9年3月31日</b><span>不動産売買契約書の軽減措置は、この日までに作成されるもの（措置法91条）</span></div><div><b>3倍</b><span>納めなかったとき、過怠税は本来の額の3倍（20条1項）</span></div></div>
-<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>第3条・第20条、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索「租税特別措置法」</a>第91条。2026年12月1日確認）。</p></figcaption>
-</figure>
-<ol class="flow"><li><b>課税文書か：</b>印紙税法の別表第一に載っている文書か（2条）</li><li><b>どの号か：</b>不動産の譲渡は第1号、請負は第2号、領収書は第17号</li><li><b>契約金額はいくらか：</b>金額の区分で税額が決まる</li><li><b>軽減はあるか：</b>不動産の売買と建設工事の請負は、令和9年3月31日まで軽減</li><li><b>貼って消す：</b>印紙を貼り、消印をする（8条）</li></ol>
-  <p>この順に見ます。まず、誰が納めるのかからです。</p>
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_INSHI_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_INSHI_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3959/9784300123959_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>一問一答<wbr>式過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">印紙税は、<wbr>金額の<wbr>区分や<wbr>軽減の<wbr>期限など、<wbr>数字で<wbr>問われます。<wbr>選択肢ごとの<wbr>○×で、<wbr>すき間時間に<wbr>反復しやすい形です。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>数字を、<wbr>問題で<wbr>定着させたい人。<span class="nw">向かない<wbr>人：</span>税の<wbr>全体像が<wbr>まだない<wbr>人は、<wbr>先に<wbr>テキストを。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,310円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
 
-  <h2 id="s2">2. 誰が納めるか、何に課税されるか</h2>
-  <p>課税文書の作成者は、その文書について印紙税を納める義務があります（3条1項）。一つの課税文書を二人以上が共同で作ったときは、連帯して納めます（3条2項）。</p>
+  <h2 id="s1">1. 先に<wbr>結論：作成者が<wbr>納め、<wbr>軽減は<wbr>令和9年3月31日まで</h2>
+  <p>印紙税は、<wbr>契約書や<wbr>領収書などの<wbr>文書を<wbr>作った<wbr>ときに<wbr>かかる<wbr>税です。<wbr>不動産の<wbr>売買契約書は、<wbr>この<wbr>課税文書の<wbr>1つです。</p>
+<figure class="fig">
+<div class="nums"><div><b>作成者</b><span>課税文書の<wbr>作成者が<wbr>納める。<wbr>共同で<wbr>作れば<wbr>連帯（3条）</span></div><div><b>令和9年3月31日</b><span>不動産売買契約書の<wbr>軽減措置は、<wbr>この<wbr>日までに<wbr>作成される<wbr>もの<wbr>（措置法91条）</span></div><div><b>3倍</b><span>納めなかった<wbr>とき、<wbr>過怠税は<wbr>本来の<wbr>額の<wbr>3倍<wbr>（20条1項）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>第3条・第20条、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索<wbr>「租税特別措置法」</a>第91条。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>課税文<wbr>書か：</b>印紙税法の<wbr>別表第一に<wbr>載っている<wbr>文書か<wbr>（2条）</li><li><b>どの<wbr>号か：</b>不動産の<wbr>譲渡は<wbr>第1号、<wbr>請負は<wbr>第2号、<wbr>領収書は<wbr>第17号</li><li><b>契約金額は<wbr>いくらか：</b>金額の<wbr>区分で<wbr>税額が<wbr>決まる</li><li><b>軽減は<wbr>あるか：</b>不動産の<wbr>売買と<wbr>建設工事の<wbr>請負は、<wbr>令和9年3月31日まで<wbr>軽減</li><li><b>貼って<wbr>消す：</b>印紙を<wbr>貼り、<wbr>消印を<wbr>する<wbr>（8条）</li></ol>
+  <p>この<wbr>順に<wbr>見ます。<wbr>まず、<wbr>誰が<wbr>納めるのかからです。</p>
+
+  <h2 id="s2">2. 誰が<wbr>納めるか、<wbr>何に<wbr>課税されるか</h2>
+  <p>課税文書の<wbr>作成者は、<wbr>その<wbr>文書に<wbr>ついて<wbr>印紙税を<wbr>納める<wbr>義務が<wbr>あります<wbr>（3条1項）。<wbr>一つの<wbr>課税文書を<wbr>二人以上が<wbr>共同で<wbr>作った<wbr>ときは、<wbr>連帯して<wbr>納めます<wbr>（3条2項）。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">結論</th><th scope="col">根拠</th></tr>
-<tr><td data-label="論点">納める人</td><td data-label="結論">課税文書の作成者</td><td data-label="根拠">印紙税法3条1項</td></tr>
-<tr><td data-label="論点">売主と買主が共同で作る売買契約書</td><td data-label="結論">双方が連帯して納める。当事者間で負担を決めても、双方が連帯して納める形になる</td><td data-label="根拠">印紙税法3条2項、国税庁の質疑応答事例</td></tr>
-<tr><td data-label="論点">納め方</td><td data-label="結論">相当する額の印紙を、作成の時までに貼る。貼った印紙と文書にかけて、消印をする</td><td data-label="根拠">印紙税法8条</td></tr>
-<tr><td data-label="論点">電子データの契約書</td><td data-label="結論">電磁的記録は、印紙税法上の「文書」に含まれないとされる</td><td data-label="根拠">国税庁の質疑応答事例</td></tr>
+<tr><td data-label="論点">納める<wbr>人</td><td data-label="結論">課税文書の<wbr>作成者</td><td data-label="根拠">印紙税法3条1項</td></tr>
+<tr><td data-label="論点">売主と<wbr>買主が<wbr>共同で<wbr>作る<wbr>売買契約書</td><td data-label="結論">双方が<wbr>連帯して<wbr>納める。<wbr>当事者間で<wbr>負担を<wbr>決めても、<wbr>双方が<wbr>連帯して<wbr>納める<wbr>形に<wbr>なる</td><td data-label="根拠">印紙税法3条2項、<wbr>国税庁の<wbr>質疑応答事例</td></tr>
+<tr><td data-label="論点">納め方</td><td data-label="結論">相当する<wbr>額の<wbr>印紙を、<wbr>作成の<wbr>時までに<wbr>貼る。<wbr>貼った<wbr>印紙と<wbr>文書に<wbr>かけて、<wbr>消印を<wbr>する</td><td data-label="根拠">印紙税法8条</td></tr>
+<tr><td data-label="論点">電子データの<wbr>契約書</td><td data-label="結論">電磁的記録は、<wbr>印紙税法上の<wbr>「文書」に<wbr>含まれないとされる</td><td data-label="根拠">国税庁の<wbr>質疑応答事例</td></tr>
 </table>
 </div>
-<figcaption><p>図2：納税義務者と納め方（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>第3条・第8条、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「土地売買契約書の印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「変更契約書に電磁的記録（電子契約）を引用する旨の記載がある場合」</a>。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図2：納税義務者と<wbr>納め方<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>第3条・第8条、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「土地売買契約書の<wbr>印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「変更契約書に<wbr>電磁的記録<wbr>（電子契約）を<wbr>引用する<wbr>旨の<wbr>記載が<wbr>ある<wbr>場合」</a>。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>電子契約が課税されない、という点は、国税庁の質疑応答事例の説明を根拠にしています。個別の事案への回答なので、実際の契約は税務署か専門家に確認してください。</p>
-  <p>印紙税がかかるのは、紙などの文書を作ったときです。電子データだけで契約を結ぶ場合の扱いは、上の根拠で確認してください。</p>
+  <p>電子契約が<wbr>課税されない、と<wbr>いう<wbr>点は、<wbr>国税庁の<wbr>質疑応答事例の<wbr>説明を<wbr>根拠に<wbr>しています。<wbr>個別の<wbr>事案への<wbr>回答なので、<wbr>実際の<wbr>契約は<wbr>税務署か<wbr>専門家に<wbr>確認してください。</p>
+  <p>印紙税が<wbr>かかるのは、<wbr>紙などの<wbr>文書を<wbr>作った<wbr>ときです。<wbr>電子データだけで<wbr>契約を<wbr>結ぶ<wbr>場合の<wbr>扱いは、<wbr>上の<wbr>根拠で<wbr>確認してください。</p>
 
-  <h2 id="s3">3. 不動産売買契約書（第1号）の税額</h2>
-  <p>不動産の譲渡に関する契約書は、別表第一の第1号に当たります。本則の税額に対して、契約金額が10万円を超えるものは、軽減された税額になります。</p>
+  <h2 id="s3">3. 不動産売買契約書<wbr>（第1号）の<wbr>税額</h2>
+  <p>不動産の<wbr>譲渡に<wbr>関する<wbr>契約書は、<wbr>別表第一の<wbr>第1号に<wbr>当たります。<wbr>本則の<wbr>税額に<wbr>対して、<wbr>契約金額が<wbr>10万円を<wbr>超える<wbr>ものは、<wbr>軽減された<wbr>税額に<wbr>なります。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">契約金額</th><th scope="col">本則（第1号）</th><th scope="col">軽減後（令和9年3月31日まで）</th></tr>
-<tr><td data-label="契約金額">10万円以下</td><td data-label="本則（第1号）">200円</td><td data-label="軽減後（令和9年3月31日まで）">軽減なし（200円）</td></tr>
+<tr><th scope="col">契約金額</th><th scope="col">本則（第1号）</th><th scope="col">軽減後<wbr>（令和9年3月31日まで）</th></tr>
+<tr><td data-label="契約金額">10万円以下</td><td data-label="本則（第1号）">200円</td><td data-label="軽減後（令和9年3月31日まで）">軽減なし<wbr>（200円）</td></tr>
 <tr><td data-label="契約金額">10万円超50万円以下</td><td data-label="本則（第1号）">400円</td><td data-label="軽減後（令和9年3月31日まで）">200円</td></tr>
 <tr><td data-label="契約金額">50万円超100万円以下</td><td data-label="本則（第1号）">1,000円</td><td data-label="軽減後（令和9年3月31日まで）">500円</td></tr>
 <tr><td data-label="契約金額">100万円超500万円以下</td><td data-label="本則（第1号）">2,000円</td><td data-label="軽減後（令和9年3月31日まで）">1,000円</td></tr>
@@ -205,18 +237,18 @@
 <tr><td data-label="契約金額">50億円超</td><td data-label="本則（第1号）">60万円</td><td data-label="軽減後（令和9年3月31日まで）">48万円</td></tr>
 </table>
 </div>
-<figcaption><p>図3：不動産譲渡契約書の印紙税（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>別表第一第1号、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索「租税特別措置法」</a>第91条第1項、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm" target="_blank" rel="noopener">国税庁タックスアンサー「不動産譲渡契約書の印紙税の軽減措置」</a>。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図3：不動産譲渡契約書の<wbr>印紙税<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>別表第一第1号、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索<wbr>「租税特別措置法」</a>第91条第1項、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm" target="_blank" rel="noopener">国税庁タックスアンサー<wbr>「不動産譲渡契約書の<wbr>印紙税の<wbr>軽減措置」</a>。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>契約金額の記載がない契約書は、一通200円です。契約金額が1万円未満の契約書は、非課税です（別表第一第1号）。</p>
-  <p>建物と定期借地権のように、複数の内容が1通にまとまっているときは、金額を合計します。国税庁の例では、建物4,000万円と借地権2,000万円の合計6,000万円で、税額は3万円です。</p>
+  <p>契約金額の<wbr>記載が<wbr>ない<wbr>契約書は、<wbr>一通200円です。<wbr>契約金額が<wbr>1万円未満の<wbr>契約書は、<wbr>非課税です<wbr>（別表第一第1号）。</p>
+  <p>建物と<wbr>定期借地権のように、<wbr>複数の<wbr>内容が<wbr>1通に<wbr>まとまっている<wbr>ときは、<wbr>金額を<wbr>合計します。<wbr>国税庁の<wbr>例では、<wbr>建物4,000万円と<wbr>借地権2,000万円の<wbr>合計6,000万円で、<wbr>税額は<wbr>3万円です。</p>
 
-  <h2 id="s4">4. 請負契約書（第2号）と、建設工事の軽減</h2>
-  <p>請負に関する契約書は、第2号です。第1号とは、金額の区分が違います。軽減は、建設業法の建設工事の請負契約書に限られます。</p>
+  <h2 id="s4">4. 請負契約書<wbr>（第2号）と、<wbr>建設工事の<wbr>軽減</h2>
+  <p>請負に<wbr>関する<wbr>契約書は、<wbr>第2号です。<wbr>第1号とは、<wbr>金額の<wbr>区分が<wbr>違います。<wbr>軽減は、<wbr>建設業法の<wbr>建設工事の<wbr>請負契約書に<wbr>限られます。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">契約金額</th><th scope="col">本則（第2号）</th><th scope="col">軽減後（建設工事・令和9年3月31日まで）</th></tr>
-<tr><td data-label="契約金額">100万円以下</td><td data-label="本則（第2号）">200円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">軽減なし（200円）</td></tr>
+<tr><th scope="col">契約金額</th><th scope="col">本則（第2号）</th><th scope="col">軽減後<wbr>（建設工事・令和9年3月31日まで）</th></tr>
+<tr><td data-label="契約金額">100万円以下</td><td data-label="本則（第2号）">200円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">軽減なし<wbr>（200円）</td></tr>
 <tr><td data-label="契約金額">100万円超200万円以下</td><td data-label="本則（第2号）">400円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">200円</td></tr>
 <tr><td data-label="契約金額">200万円超300万円以下</td><td data-label="本則（第2号）">1,000円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">500円</td></tr>
 <tr><td data-label="契約金額">300万円超500万円以下</td><td data-label="本則（第2号）">2,000円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">1,000円</td></tr>
@@ -226,66 +258,67 @@
 <tr><td data-label="契約金額">1億円超5億円以下</td><td data-label="本則（第2号）">10万円</td><td data-label="軽減後（建設工事・令和9年3月31日まで）">6万円</td></tr>
 </table>
 </div>
-<figcaption><p>図4：請負契約書の印紙税（5億円以下まで。出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>別表第一第2号、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索「租税特別措置法」</a>第91条第2項。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図4：請負契約書の<wbr>印紙税<wbr>（5億円以下まで。<wbr>出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>別表第一第2号、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索<wbr>「租税特別措置法」</a>第91条第2項。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>5億円を超える区分は、第1号の表と同じ額です。軽減が使えるのは、契約金額が100万円を超えるものだけです（措置法91条2項）。</p>
-  <p>請負契約の内容そのものは、<a href="/blog/takken-ukeoi-inin">請負と委任の違い</a>で整理しています。契約金額の記載がない請負契約書は、一通200円です。</p>
+  <p>5億円を<wbr>超える<wbr>区分は、<wbr>第1号の<wbr>表と<wbr>同じ額です。<wbr>軽減が<wbr>使えるのは、<wbr>契約金額が<wbr>100万円を<wbr>超える<wbr>ものだけです<wbr>（措置法91条2項）。</p>
+  <p>請負契約の<wbr>内容その<wbr>ものは、<a href="/blog/takken-ukeoi-inin">請負と<wbr>委任の<wbr>違い</a>で<wbr>整理しています。<wbr>契約金額の<wbr>記載が<wbr>ない<wbr>請負契約書は、<wbr>一通200円です。</p>
 
-  <h2 id="s5">5. 領収書（第17号）と、貼り忘れの過怠税</h2>
-  <p>売買代金や手付金の受取書は、第17号の売上代金に係る受取書に当たります。手付も、売上代金に含まれます（別表第一第17号の定義）。</p>
+  <h2 id="s5">5. 領収書<wbr>（第17号）と、<wbr>貼り<wbr>忘れの<wbr>過怠税</h2>
+  <p>売買代金や<wbr>手付金の<wbr>受取書は、<wbr>第17号の<wbr>売上代金に<wbr>係る<wbr>受取書に<wbr>当たります。<wbr>手付も、<wbr>売上代金に<wbr>含まれます<wbr>（別表第一第17号の<wbr>定義）。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">結論</th><th scope="col">条文</th></tr>
-<tr><td data-label="論点">受取金額が5万円未満の受取書</td><td data-label="結論">非課税</td><td data-label="条文"><span style='white-space:nowrap'>別表第一第17号</span></td></tr>
-<tr><td data-label="論点">営業に関しない受取書</td><td data-label="結論">非課税</td><td data-label="条文"><span style='white-space:nowrap'>別表第一第17号</span></td></tr>
-<tr><td data-label="論点">印紙を貼らなかった</td><td data-label="結論">本来の印紙税額と、その2倍の合計（3倍）の過怠税</td><td data-label="条文"><span style='white-space:nowrap'>20条1項</span></td></tr>
-<tr><td data-label="論点">貼らなかったと自分から申し出た（調査の予知前）</td><td data-label="結論">本来の印紙税額と、その10%の合計（1.1倍）</td><td data-label="条文"><span style='white-space:nowrap'>20条2項</span></td></tr>
-<tr><td data-label="論点">貼ったが消印をしなかった</td><td data-label="結論">消されていない印紙の額面金額相当の過怠税</td><td data-label="条文"><span style='white-space:nowrap'>20条3項</span></td></tr>
-<tr><td data-label="論点">過怠税が少額のとき</td><td data-label="結論">合計が1,000円に満たなければ1,000円（自主申告のみの場合を除く）</td><td data-label="条文"><span style='white-space:nowrap'>20条4項・5項</span></td></tr>
+<tr><td data-label="論点">受取金額が<wbr>5万円未満の<wbr>受取書</td><td data-label="結論">非課税</td><td data-label="条文"><span style='white-space:nowrap'>別表第一第17号</span></td></tr>
+<tr><td data-label="論点">営業に<wbr>関しない<wbr>受取書</td><td data-label="結論">非課税</td><td data-label="条文"><span style='white-space:nowrap'>別表第一第17号</span></td></tr>
+<tr><td data-label="論点">印紙を<wbr>貼らなかった</td><td data-label="結論">本来の<wbr>印紙税額と、<wbr>その<wbr>2倍の<wbr>合計（3倍）の<wbr>過怠税</td><td data-label="条文"><span style='white-space:nowrap'>20条1項</span></td></tr>
+<tr><td data-label="論点">貼らなかったと<wbr>自分から<wbr>申し出た<wbr>（調査の<wbr>予知前）</td><td data-label="結論">本来の<wbr>印紙税額と、<wbr>その<wbr>10%の<wbr>合計（1.1倍）</td><td data-label="条文"><span style='white-space:nowrap'>20条2項</span></td></tr>
+<tr><td data-label="論点">貼ったが<wbr>消印を<wbr>しなかった</td><td data-label="結論">消されていない<wbr>印紙の<wbr>額面金額相当の<wbr>過怠税</td><td data-label="条文"><span style='white-space:nowrap'>20条3項</span></td></tr>
+<tr><td data-label="論点">過怠税が<wbr>少額の<wbr>とき</td><td data-label="結論">合計が<wbr>1,000円に<wbr>満たなければ<wbr>1,000円<wbr>（自主申告のみの<wbr>場合を<wbr>除く）</td><td data-label="条文"><span style='white-space:nowrap'>20条4項・5項</span></td></tr>
 </table>
 </div>
-<figcaption><p>図5：領収書の非課税と過怠税（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>別表第一第17号・第20条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図5：領収書の<wbr>非課税と<wbr>過怠税<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>別表第一第17号・第20条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>売買契約書とは別に、代金や手付金の領収書にも、印紙税がかかる場合があります。契約書と領収書は、別の号です。</p>
-  <p>過怠税の「3倍」は、本来の額に、その2倍を足した額です。本来の額を含めた合計で、3倍になります。</p>
+  <p>売買契約書とは<wbr>別に、<wbr>代金や<wbr>手付金の<wbr>領収書にも、<wbr>印紙税が<wbr>かかる<wbr>場合が<wbr>あります。<wbr>契約書と<wbr>領収書は、<wbr>別の<wbr>号です。</p>
+  <p>過怠税の<wbr>「3倍」は、<wbr>本来の<wbr>額に、<wbr>その<wbr>2倍を<wbr>足した額です。<wbr>本来の<wbr>額を<wbr>含めた<wbr>合計で、<wbr>3倍に<wbr>なります。</p>
 
-  <h2 id="s6">6. 引っかけの見分け方</h2>
-  <p>印紙税は、誰が納めるかと、軽減の範囲を入れ替える形で出ます。誤りの型を6つにまとめました。</p>
+  <h2 id="s6">6. 引っかけの<wbr>見分け方</h2>
+  <p>印紙税は、<wbr>誰が<wbr>納めるかと、<wbr>軽減の<wbr>範囲を<wbr>入れ替える<wbr>形で<wbr>出ます。<wbr>誤りの<wbr>型を<wbr>6つに<wbr>まとめました。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
-<tr><td data-label="誤りの文">売買契約書の印紙税は、売主だけが納める</td><td data-label="正しい整理">作成者全員が連帯して納める（3条2項）</td></tr>
-<tr><td data-label="誤りの文">印紙税を買主が負担すると契約書に書けば、売主に納税義務はない</td><td data-label="正しい整理">当事者間の負担の取り決めに関係なく、双方が連帯して納める形になる（国税庁の質疑応答事例）</td></tr>
-<tr><td data-label="誤りの文">契約金額が10万円以下の不動産売買契約書も、軽減される</td><td data-label="正しい整理">軽減は、契約金額が10万円を超えるもの（措置法91条1項）</td></tr>
-<tr><td data-label="誤りの文">軽減措置は、令和9年3月31日までに契約した不動産に使える</td><td data-label="正しい整理">その日までに作成される契約書が対象（作成の時で決まる）</td></tr>
-<tr><td data-label="誤りの文">電子データで契約書を作っても、印紙が要る</td><td data-label="正しい整理">電磁的記録は文書に含まれないとされる（国税庁の質疑応答事例）</td></tr>
-<tr><td data-label="誤りの文">印紙を貼れば、消印は不要である</td><td data-label="正しい整理">消さなければ、額面金額相当の過怠税（20条3項）</td></tr>
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">売買契約書の<wbr>印紙税は、<wbr>売主だけが<wbr>納める</td><td data-label="正しい整理">作成者全員が<wbr>連帯して<wbr>納める<wbr>（3条2項）</td></tr>
+<tr><td data-label="誤りの文">印紙税を<wbr>買主が<wbr>負担すると<wbr>契約書に<wbr>書けば、<wbr>売主に<wbr>納税義務は<wbr>ない</td><td data-label="正しい整理">当事者間の<wbr>負担の<wbr>取り<wbr>決めに<wbr>関係なく、<wbr>双方が<wbr>連帯して<wbr>納める<wbr>形に<wbr>なる<wbr>（国税庁の<wbr>質疑応答事例）</td></tr>
+<tr><td data-label="誤りの文">契約金額が<wbr>10万円以下の<wbr>不動産売買契約書も、<wbr>軽減される</td><td data-label="正しい整理">軽減は、<wbr>契約金額が<wbr>10万円を<wbr>超える<wbr>もの<wbr>（措置法91条1項）</td></tr>
+<tr><td data-label="誤りの文">軽減措置は、<wbr>令和9年3月31日までに<wbr>契約した<wbr>不動産に<wbr>使える</td><td data-label="正しい整理">その<wbr>日までに<wbr>作成される<wbr>契約書が<wbr>対象（作成の<wbr>時で<wbr>決まる）</td></tr>
+<tr><td data-label="誤りの文">電子データで<wbr>契約書を<wbr>作っても、<wbr>印紙が<wbr>要る</td><td data-label="正しい整理">電磁的記録は<wbr>文書に<wbr>含まれないとされる<wbr>（国税庁の<wbr>質疑応答事例）</td></tr>
+<tr><td data-label="誤りの文">印紙を<wbr>貼れば、<wbr>消印は<wbr>不要である</td><td data-label="正しい整理">消さなければ、<wbr>額面金額相当の<wbr>過怠税<wbr>（20条3項）</td></tr>
 </table>
 </div>
-<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>第3条・第20条、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索「租税特別措置法」</a>第91条、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「土地売買契約書の印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「変更契約書に電磁的記録（電子契約）を引用する旨の記載がある場合」</a>。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図6：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>第3条・第20条、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索<wbr>「租税特別措置法」</a>第91条、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「土地売買契約書の<wbr>印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「変更契約書に<wbr>電磁的記録<wbr>（電子契約）を<wbr>引用する<wbr>旨の<wbr>記載が<wbr>ある<wbr>場合」</a>。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-<ol class="flow"><li><b>納めるのは作成者。</b>共同作成は連帯。</li><li><b>軽減は令和9年3月31日まで。</b>10万円超が対象。</li><li><b>貼り忘れは3倍。</b>自主申告なら1.1倍。</li></ol>
-  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。取引の税金は、<a href="/blog/takken-fudosan-shutokuzei">不動産取得税の計算と軽減</a>も合わせて見てください。売買の流れの中の契約書は、<a href="/blog/takken-37jo-shomen">37条書面の記載事項</a>で確認できます。</p>
+<ol class="flow"><li><b>納めるのは<wbr>作成者。</b>共同作成は<wbr>連帯。</li><li><b>軽減は<wbr>令和9年3月31日まで。</b>10万円超が<wbr>対象。</li><li><b>貼り<wbr>忘れは<wbr>3倍。</b>自主申告なら<wbr>1.1倍。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図6の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>6つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>取引の<wbr>税金は、<a href="/blog/takken-fudosan-shutokuzei">不動産取得税の<wbr>計算と<wbr>軽減</a>も<wbr>合わせて<wbr>見てください。<wbr>売買の<wbr>流れの<wbr>中の<wbr>契約書は、<a href="/blog/takken-37jo-shomen">37条書面の<wbr>記載事項</a>で<wbr>確認できます。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索「印紙税法」</a>（3条・8条・20条・別表第一）、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索「租税特別措置法」</a>（91条）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm" target="_blank" rel="noopener">国税庁タックスアンサー「不動産譲渡契約書の印紙税の軽減措置」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「土地売買契約書の印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例「変更契約書に電磁的記録（電子契約）を引用する旨の記載がある場合」</a>。2026年12月1日確認。2027年4月1日時点の施行版でも、第1号・第2号の税額と91条は同じです。令和9年4月1日以後に作成する契約書は、その時点の条文で確認してください。電子契約の扱いは、個別の質疑応答事例に基づく説明です。</p>
-  <p class="src">※ 税額や軽減の適用は、文書の内容や作成日で変わります。実際の契約書は、税務署や専門家に確認してください。本記事は受験者向けの情報整理で、税務相談ではありません。</p>
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/342AC0000000023" target="_blank" rel="noopener">e-Gov法令検索<wbr>「印紙税法」</a>（3条・8条・20条・別表第一）、<a href="https://laws.e-gov.go.jp/law/332AC0000000026" target="_blank" rel="noopener">e-Gov法令検索<wbr>「租税特別措置法」</a>（91条）、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm" target="_blank" rel="noopener">国税庁タックスアンサー<wbr>「不動産譲渡契約書の<wbr>印紙税の<wbr>軽減措置」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「土地売買契約書の<wbr>印紙税」</a>、<a href="https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm" target="_blank" rel="noopener">国税庁 質疑応答事例<wbr>「変更契約書に<wbr>電磁的記録<wbr>（電子契約）を<wbr>引用する<wbr>旨の<wbr>記載が<wbr>ある<wbr>場合」</a>。<wbr>2026年12月1日確認。<wbr>2027年4月1日時点の<wbr>施行版でも、<wbr>第1号・第2号の<wbr>税額と<wbr>91条は<wbr>同じです。<wbr>令和9年4月1日以後に<wbr>作成する<wbr>契約書は、<wbr>その<wbr>時点の<wbr>条文で<wbr>確認してください。<wbr>電子契約の<wbr>扱いは、<wbr>個別の<wbr>質疑応答事例に<wbr>基づく<wbr>説明です。</p>
+  <p class="src">※ 税額や<wbr>軽減の<wbr>適用は、<wbr>文書の<wbr>内容や<wbr>作成日で<wbr>変わります。<wbr>実際の<wbr>契約書は、<wbr>税務署や<wbr>専門家に<wbr>確認してください。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>税務相談では<wbr>ありません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-ukeoi-inin">▸ 請負と委任の違い</a>
-    <a href="/blog/takken-fudosan-shutokuzei">▸ 不動産取得税の計算と軽減</a>
-    <a href="/blog/takken-37jo-shomen">▸ 37条書面の記載事項</a>
-    <a href="/blog/takken-baikai-houshu">▸ 仲介手数料の上限</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+    <a href="/blog/takken-ukeoi-inin">▸ 請負と<wbr>委任の<wbr>違い</a>
+    <a href="/blog/takken-fudosan-shutokuzei">▸ 不動産取得税の<wbr>計算と<wbr>軽減</a>
+    <a href="/blog/takken-37jo-shomen">▸ 37条書面の<wbr>記載事項</a>
+    <a href="/blog/takken-baikai-houshu">▸ 仲介手数料の<wbr>上限</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
-    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_inshizei&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_inshizei&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
   </div>
 </article>
 </main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>

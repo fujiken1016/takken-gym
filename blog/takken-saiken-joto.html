@@ -125,6 +125,28 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "債権譲渡｜譲渡制限特約・対抗要件（通知と承諾・確定日付）・債務者の抗弁を民法466条から469条で整理", "item": "https://takken.mainichi-lab.com/blog/takken-saiken-joto"}]}
@@ -134,144 +156,156 @@
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
-  <h1>債権譲渡の対抗要件と譲渡制限</h1>
-  <div class="sub">譲渡は有効。債務者には通知か承諾、第三者には確定日付</div>
+  <h1>債権譲渡の<wbr>対抗要件と<wbr>譲渡制限</h1>
+  <div class="sub">譲渡は<wbr>有効。<wbr>債務者には<wbr>通知か<wbr>承諾、<wbr>第三者には<wbr>確定日付</div>
 </div></div>
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="住宅街と開いた参考書のイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>債権は、自由に譲り渡せます。譲渡を禁じる特約があっても、譲渡そのものは有効です。債務者に主張するには通知か承諾、第三者に主張するには確定日付のある証書が要ります。民法466条から469条の番号つきで整理しました。</p>
+  <p>債権は、<wbr>自由に<wbr>譲り渡せます。<wbr>譲渡を<wbr>禁じる<wbr>特約が<wbr>あっても、<wbr>譲渡その<wbr>ものは<wbr>有効です。<wbr>債務者に<wbr>主張するには<wbr>通知か<wbr>承諾、<wbr>第三者に<wbr>主張するには<wbr>確定日付の<wbr>ある<wbr>証書が<wbr>要ります。<wbr>民法466条から<wbr>469条の<wbr>番号つきで<wbr>整理しました。</p>
 
   <div class="keybox">
-    <p>この記事のポイント</p>
+    <p>この<wbr>記事の<wbr>ポイント</p>
     <ul>
-      <li>譲渡制限があっても<b>譲渡は有効</b>（466条2項）</li>
-      <li>悪意・重過失の譲受人には、債務者が<b>履行を拒める</b>（466条3項）</li>
-      <li>債務者には<b>通知か承諾</b>、第三者には<b>確定日付</b>（467条）</li>
-      <li>債務者は<b>具備時までの抗弁</b>と相殺を対抗できる（468条・469条）</li>
+      <li>譲渡制限が<wbr>あっても<b>譲渡は<wbr>有効</b>（466条2項）</li>
+      <li>悪意・<wbr>重過失の<wbr>譲受人には、<wbr>債務者が<b>履行を<wbr>拒める</b>（466条3項）</li>
+      <li>債務者には<b>通知か<wbr>承諾</b>、<wbr>第三者には<b>確定日付</b>（467条）</li>
+      <li>債務者は<b>具備時までの<wbr>抗弁</b>と<wbr>相殺を<wbr>対抗できる<wbr>（468条・469条）</li>
     </ul>
   </div>
 
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">先に結論：譲渡は有効、でも対抗には手続きが要る</a></li><li><a href="#s2">譲渡制限の意思表示があるとき</a></li><li><a href="#s3">債務者と第三者への対抗要件</a></li><li><a href="#s4">二重譲渡と、法人の債権譲渡登記</a></li><li><a href="#s5">債務者の抗弁と、相殺</a></li><li><a href="#s6">将来債権の譲渡と、引っかけの見分け方</a></li>
+      <li><a href="#s1">先に<wbr>結論：譲渡は<wbr>有効、<wbr>でも<wbr>対抗には<wbr>手続きが<wbr>要る</a></li><li><a href="#s2">譲渡制限の<wbr>意思表示が<wbr>ある<wbr>とき</a></li><li><a href="#s3">債務者と<wbr>第三者への<wbr>対抗要件</a></li><li><a href="#s4">二重譲渡と、<wbr>法人の<wbr>債権譲渡登記</a></li><li><a href="#s5">債務者の<wbr>抗弁と、<wbr>相殺</a></li><li><a href="#s6">将来債権の<wbr>譲渡と、<wbr>引っかけの<wbr>見分け方</a></li>
     </ol>
   </div>
 
-  <h2 id="s1">1. 先に結論：譲渡は有効、でも対抗には手続きが要る</h2>
-  <p>債権は、譲り渡すことができます（466条1項）。譲渡を禁止する特約があっても、譲渡そのものは有効です（同条2項）。</p>
-<figure class="fig">
-<div class="nums"><div><b>有効</b><span>譲渡制限の意思表示があっても、譲渡の効力は妨げられない（466条2項）</span></div><div><b>通知か承諾</b><span>債務者への対抗要件（467条1項）</span></div><div><b>確定日付</b><span>債務者以外の第三者への対抗要件（467条2項）</span></div></div>
-<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第466条・第467条。2026年12月1日確認）。</p></figcaption>
-</figure>
-<ol class="flow"><li><b>譲渡できるか：</b>原則できる。特約があっても有効（466条）</li><li><b>債務者に主張するには：</b>譲渡人の通知か、債務者の承諾（467条1項）</li><li><b>第三者に主張するには：</b>確定日付のある証書による通知か承諾（467条2項）</li><li><b>債務者は何を言えるか：</b>対抗要件具備時までの抗弁と相殺（468条・469条）</li></ol>
-  <p>この順に見ます。まず、譲渡を制限する特約からです。</p>
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_SAIKEN_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_SAIKEN_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">債権譲渡は、<wbr>対抗要件の<wbr>組み合わせを<wbr>事例で<wbr>問われます。<wbr>論点別の<wbr>問題集なら、<wbr>民法の<wbr>問題を<wbr>同じ<wbr>論点で<wbr>まとめて<wbr>解けます。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>内容を<wbr>事例で<wbr>確認したい人。<span class="nw">向かない<wbr>人：</span>民法を<wbr>まだ<wbr>通読していない<wbr>人は、<wbr>先に<wbr>教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
 
-  <h2 id="s2">2. 譲渡制限の意思表示があるとき</h2>
-  <p>当事者が債権の譲渡を禁止し、または制限する旨の意思表示をしても、譲渡は有効です（466条2項）。ただし、債務者を守る規定が置かれています。</p>
+  <h2 id="s1">1. 先に<wbr>結論：譲渡は<wbr>有効、<wbr>でも<wbr>対抗には<wbr>手続きが<wbr>要る</h2>
+  <p>債権は、<wbr>譲り渡すことができます<wbr>（466条1項）。<wbr>譲渡を<wbr>禁止する<wbr>特約が<wbr>あっても、<wbr>譲渡その<wbr>ものは<wbr>有効です<wbr>（同条2項）。</p>
+<figure class="fig">
+<div class="nums"><div><b>有効</b><span>譲渡制限の<wbr>意思表示が<wbr>あっても、<wbr>譲渡の<wbr>効力は<wbr>妨げられない<wbr>（466条2項）</span></div><div><b>通知か<wbr>承諾</b><span>債務者への<wbr>対抗要件<wbr>（467条1項）</span></div><div><b>確定日付</b><span>債務者以外の<wbr>第三者への<wbr>対抗要件<wbr>（467条2項）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第466条・第467条。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>譲渡できるか：</b>原則できる。<wbr>特約が<wbr>あっても<wbr>有効（466条）</li><li><b>債務者に<wbr>主張するには：</b>譲渡人の<wbr>通知か、<wbr>債務者の<wbr>承諾（467条1項）</li><li><b>第三者に<wbr>主張するには：</b>確定日付の<wbr>ある<wbr>証書に<wbr>よる<wbr>通知か<wbr>承諾（467条2項）</li><li><b>債務者は<wbr>何を<wbr>言えるか：</b>対抗要件具備時までの<wbr>抗弁と<wbr>相殺（468条・469条）</li></ol>
+  <p>この<wbr>順に<wbr>見ます。<wbr>まず、<wbr>譲渡を<wbr>制限する<wbr>特約からです。</p>
+
+  <h2 id="s2">2. 譲渡制限の<wbr>意思表示が<wbr>ある<wbr>とき</h2>
+  <p>当事者が<wbr>債権の<wbr>譲渡を<wbr>禁止し、<wbr>または<wbr>制限する<wbr>旨の<wbr>意思表示を<wbr>しても、<wbr>譲渡は<wbr>有効です<wbr>（466条2項）。<wbr>ただし、<wbr>債務者を<wbr>守る<wbr>規定が<wbr>置かれています。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">場面</th><th scope="col">結論</th><th scope="col">条文</th></tr>
-<tr><td data-label="場面">譲渡制限があっても譲渡した</td><td data-label="結論">譲渡の効力は妨げられない</td><td data-label="条文"><span style='white-space:nowrap'>466条2項</span></td></tr>
-<tr><td data-label="場面">譲受人が、制限を知っていた、または重大な過失で知らなかった</td><td data-label="結論">債務者は履行を拒める。譲渡人への弁済などを、その譲受人に対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>466条3項</span></td></tr>
-<tr><td data-label="場面">悪意・重過失の譲受人が、相当の期間を定めて譲渡人への履行を催告し、履行がない</td><td data-label="結論">債務者は、履行を拒めなくなる</td><td data-label="条文"><span style='white-space:nowrap'>466条4項</span></td></tr>
-<tr><td data-label="場面">金銭債権で、制限つきのものが譲渡された</td><td data-label="結論">債務者は、全額を債務の履行地の供託所に供託できる。還付を請求できるのは譲受人だけ</td><td data-label="条文"><span style='white-space:nowrap'>466条の2</span></td></tr>
-<tr><td data-label="場面">譲渡人に破産手続開始の決定があった</td><td data-label="結論">全額を譲り受け、対抗要件を備えた譲受人は、悪意・重過失でも、債務者に供託させられる</td><td data-label="条文"><span style='white-space:nowrap'>466条の3</span></td></tr>
-<tr><td data-label="場面">預貯金債権</td><td data-label="結論">制限の意思表示を、悪意・重過失の譲受人などに対抗できる。466条2項の例外</td><td data-label="条文"><span style='white-space:nowrap'>466条の5第1項</span></td></tr>
+<tr><td data-label="場面">譲渡制限が<wbr>あっても<wbr>譲渡した</td><td data-label="結論">譲渡の<wbr>効力は<wbr>妨げられない</td><td data-label="条文"><span style='white-space:nowrap'>466条2項</span></td></tr>
+<tr><td data-label="場面">譲受人が、<wbr>制限を<wbr>知っていた、<wbr>または<wbr>重大な<wbr>過失で<wbr>知らなかった</td><td data-label="結論">債務者は<wbr>履行を<wbr>拒める。<wbr>譲渡人への<wbr>弁済などを、<wbr>その<wbr>譲受人に<wbr>対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>466条3項</span></td></tr>
+<tr><td data-label="場面">悪意・<wbr>重過失の<wbr>譲受人が、<wbr>相当の<wbr>期間を<wbr>定めて<wbr>譲渡人への<wbr>履行を<wbr>催告し、<wbr>履行が<wbr>ない</td><td data-label="結論">債務者は、<wbr>履行を<wbr>拒めなくなる</td><td data-label="条文"><span style='white-space:nowrap'>466条4項</span></td></tr>
+<tr><td data-label="場面">金銭債権で、<wbr>制限つきの<wbr>ものが<wbr>譲渡された</td><td data-label="結論">債務者は、<wbr>全額を<wbr>債務の<wbr>履行地の<wbr>供託所に<wbr>供託できる。<wbr>還付を<wbr>請求できるのは<wbr>譲受人だけ</td><td data-label="条文"><span style='white-space:nowrap'>466条の<wbr>2</span></td></tr>
+<tr><td data-label="場面">譲渡人に<wbr>破産手続開始の<wbr>決定が<wbr>あった</td><td data-label="結論">全額を<wbr>譲り受け、<wbr>対抗要件を<wbr>備えた<wbr>譲受人は、<wbr>悪意・<wbr>重過失でも、<wbr>債務者に<wbr>供託させられる</td><td data-label="条文"><span style='white-space:nowrap'>466条の<wbr>3</span></td></tr>
+<tr><td data-label="場面">預貯金債権</td><td data-label="結論">制限の<wbr>意思表示を、<wbr>悪意・<wbr>重過失の<wbr>譲受人などに<wbr>対抗できる。<wbr>466条2項の<wbr>例外</td><td data-label="条文"><span style='white-space:nowrap'>466条の<wbr>5第1項</span></td></tr>
 </table>
 </div>
-<figcaption><p>図2：譲渡制限の意思表示と、債務者・譲受人の立場（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第466条から第466条の5。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図2：譲渡制限の<wbr>意思表示と、<wbr>債務者・譲受人の<wbr>立場（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第466条から<wbr>第466条の<wbr>5。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>覚え方は、「譲渡は有効。ただし、悪意・重過失の譲受人には、債務者が履行を拒める」です。</p>
-  <p>差押えは別です。譲渡制限つきの債権を差し押さえた債権者には、466条3項は適用されません（466条の4第1項）。</p>
+  <p>覚え方は、<wbr>「譲渡は<wbr>有効。<wbr>ただし、<wbr>悪意・<wbr>重過失の<wbr>譲受人には、<wbr>債務者が<wbr>履行を<wbr>拒める」です。</p>
+  <p>差押えは<wbr>別です。<wbr>譲渡制限つきの<wbr>債権を<wbr>差し押さえた<wbr>債権者には、<wbr>466条3項は<wbr>適用されません<wbr>（466条の<wbr>4第1項）。</p>
 
-  <h2 id="s3">3. 債務者と第三者への対抗要件</h2>
-  <p>債権を譲り受けても、手続きをしないと、主張できる相手が限られます。467条は、相手ごとに必要なものを分けています。</p>
+  <h2 id="s3">3. 債務者と<wbr>第三者への<wbr>対抗要件</h2>
+  <p>債権を<wbr>譲り受けても、<wbr>手続きを<wbr>しないと、<wbr>主張できる<wbr>相手が<wbr>限られます。<wbr>467条は、<wbr>相手ごとに<wbr>必要な<wbr>ものを<wbr>分けています。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">主張する相手</th><th scope="col">必要なもの</th><th scope="col">条文</th></tr>
-<tr><td data-label="主張する相手">債務者</td><td data-label="必要なもの">譲渡人が債務者に通知する、または、債務者が承諾する</td><td data-label="条文"><span style='white-space:nowrap'>467条1項</span></td></tr>
-<tr><td data-label="主張する相手">債務者以外の第三者（二重の譲受人など）</td><td data-label="必要なもの">通知または承諾を、確定日付のある証書でする</td><td data-label="条文"><span style='white-space:nowrap'>467条2項</span></td></tr>
+<tr><th scope="col">主張する<wbr>相手</th><th scope="col">必要な<wbr>もの</th><th scope="col">条文</th></tr>
+<tr><td data-label="主張する相手">債務者</td><td data-label="必要なもの">譲渡人が<wbr>債務者に<wbr>通知する、<wbr>または、<wbr>債務者が<wbr>承諾する</td><td data-label="条文"><span style='white-space:nowrap'>467条1項</span></td></tr>
+<tr><td data-label="主張する相手">債務者以外の<wbr>第三者<wbr>（二重の<wbr>譲受人など）</td><td data-label="必要なもの">通知または<wbr>承諾を、<wbr>確定日付の<wbr>ある<wbr>証書でする</td><td data-label="条文"><span style='white-space:nowrap'>467条2項</span></td></tr>
 </table>
 </div>
-<figcaption><p>図3：債権譲渡の対抗要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第467条。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図3：債権譲渡の<wbr>対抗要件<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第467条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>通知をするのは、譲渡人です。譲受人が自分で通知しても、この条文の通知にはなりません。</p>
-  <p>債務者に対する対抗要件は、確定日付が要りません。確定日付が要るのは、債務者以外の第三者に対抗するときです。</p>
-  <p>たとえば、賃貸人が賃料債権を譲渡したとします。通知も承諾もない間は、譲受人は、賃借人に対して譲渡を主張できません。これは467条1項から導ける整理です。</p>
+  <p>通知を<wbr>するのは、<wbr>譲渡人です。<wbr>譲受人が<wbr>自分で<wbr>通知しても、<wbr>この<wbr>条文の<wbr>通知には<wbr>なりません。</p>
+  <p>債務者に<wbr>対する<wbr>対抗要件は、<wbr>確定日付が<wbr>要りません。<wbr>確定日付が<wbr>要るのは、<wbr>債務者以外の<wbr>第三者に<wbr>対抗する<wbr>ときです。</p>
+  <p>た<wbr>とえば、<wbr>賃貸人が<wbr>賃料債権を<wbr>譲渡したとします。<wbr>通知も<wbr>承諾も<wbr>ない間は、<wbr>譲受人は、<wbr>賃借人に<wbr>対して<wbr>譲渡を<wbr>主張できません。<wbr>これは<wbr>467条1項から<wbr>導ける<wbr>整理です。</p>
 
-  <h2 id="s4">4. 二重譲渡と、法人の債権譲渡登記</h2>
-  <p>同じ債権が二重に譲渡されることがあります。条文は、第三者に対抗するには確定日付のある証書が要る、とだけ定めています（467条2項）。</p>
+  <h2 id="s4">4. 二重譲渡と、<wbr>法人の<wbr>債権譲渡登記</h2>
+  <p>同じ<wbr>債権が<wbr>二重に<wbr>譲渡される<wbr>ことがあります。<wbr>条文は、<wbr>第三者に<wbr>対抗するには<wbr>確定日付の<wbr>ある<wbr>証書が<wbr>要る、とだけ<wbr>定めています<wbr>（467条2項）。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">整理</th><th scope="col">出どころ</th></tr>
-<tr><td data-label="論点">二重譲渡の優劣</td><td data-label="整理">確定日付のある通知・承諾の先後で決まる、と一般に説明される。先後の基準は判例で示されたもので、この記事では判例番号は扱わない</td><td data-label="出どころ">判例（原典は未確認）</td></tr>
-<tr><td data-label="論点">法人が金銭債権を譲渡し、債権譲渡登記をした</td><td data-label="整理">債務者以外の第三者には、確定日付のある証書による通知があったものとみなす。登記の日付が確定日付になる</td><td data-label="出どころ">特例法4条1項</td></tr>
-<tr><td data-label="論点">登記後、債務者に対して主張するには</td><td data-label="整理">登記事項証明書を交付して通知する、または債務者が承諾する</td><td data-label="出どころ">特例法4条2項</td></tr>
+<tr><td data-label="論点">二重譲渡の<wbr>優劣</td><td data-label="整理">確定日付の<wbr>ある<wbr>通知・承諾の<wbr>先後で<wbr>決まる、と<wbr>一般に<wbr>説明される。<wbr>先後の<wbr>基準は<wbr>判例で<wbr>示された<wbr>もので、<wbr>この<wbr>記事では<wbr>判例番号は<wbr>扱わない</td><td data-label="出どころ">判例（原典は<wbr>未確認）</td></tr>
+<tr><td data-label="論点">法人が<wbr>金銭債権を<wbr>譲渡し、<wbr>債権譲渡登記を<wbr>した</td><td data-label="整理">債務者以外の<wbr>第三者には、<wbr>確定日付の<wbr>ある<wbr>証書に<wbr>よる<wbr>通知が<wbr>あった<wbr>ものとみなす。<wbr>登記の<wbr>日付が<wbr>確定日付に<wbr>なる</td><td data-label="出どころ">特例法4条1項</td></tr>
+<tr><td data-label="論点">登記後、<wbr>債務者に<wbr>対して<wbr>主張するには</td><td data-label="整理">登記事項証明書を<wbr>交付して<wbr>通知する、<wbr>または<wbr>債務者が<wbr>承諾する</td><td data-label="出どころ">特例法4条2項</td></tr>
 </table>
 </div>
-<figcaption><p>図4：二重譲渡と債権譲渡登記（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第467条、<a href="https://laws.e-gov.go.jp/law/410AC0000000104" target="_blank" rel="noopener">e-Gov法令検索「動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律」</a>第4条第1項・第2項。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図4：二重譲渡と<wbr>債権譲渡登記<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第467条、<a href="https://laws.e-gov.go.jp/law/410AC0000000104" target="_blank" rel="noopener">e-Gov法令検索<wbr>「動産及び債権の<wbr>譲渡の<wbr>対抗要件に<wbr>関する<wbr>民法の<wbr>特例等に<wbr>関する<wbr>法律」</a>第4条第1項・第2項。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>債権譲渡登記は、法人が金銭の支払を目的とする債権を譲渡する場合の制度です。個人の債権譲渡には使えません。</p>
-  <p>登記だけでは、債務者に対しては主張できません。債務者には、登記事項証明書を渡した通知が要ります。</p>
+  <p>債権譲渡登記は、<wbr>法人が<wbr>金銭の<wbr>支払を<wbr>目的と<wbr>する<wbr>債権を<wbr>譲渡する<wbr>場合の<wbr>制度です。<wbr>個人の<wbr>債権譲渡には<wbr>使えません。</p>
+  <p>登記だけでは、<wbr>債務者に<wbr>対しては<wbr>主張できません。<wbr>債務者には、<wbr>登記事項証明書を<wbr>渡した<wbr>通知が<wbr>要ります。</p>
 
-  <h2 id="s5">5. 債務者の抗弁と、相殺</h2>
-  <p>債権が譲渡されても、債務者の立場は、なるべく変わらないように守られます。468条と469条が、その中身です。</p>
+  <h2 id="s5">5. 債務者の<wbr>抗弁と、<wbr>相殺</h2>
+  <p>債権が<wbr>譲渡されても、<wbr>債務者の<wbr>立場は、<wbr>なるべく<wbr>変わらないように<wbr>守られます。<wbr>468条と<wbr>469条が、<wbr>その<wbr>中身です。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">債務者ができること</th><th scope="col">内容</th><th scope="col">条文</th></tr>
-<tr><td data-label="債務者ができること">抗弁の対抗</td><td data-label="内容">対抗要件具備時までに、譲渡人に対して生じた事由を、譲受人に対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>468条1項</span></td></tr>
-<tr><td data-label="債務者ができること">相殺（具備時より前に取得した債権）</td><td data-label="内容">譲渡人に対する債権による相殺を、譲受人に対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>469条1項</span></td></tr>
-<tr><td data-label="債務者ができること">相殺（具備時より後に取得した債権）</td><td data-label="内容">その債権が、具備時より前の原因に基づくもの、または譲受人の取得した債権の発生原因である契約に基づくものなら、対抗できる。ただし、具備時より後に他人の債権を取得したときは不可</td><td data-label="条文"><span style='white-space:nowrap'>469条2項</span></td></tr>
+<tr><th scope="col">債務者が<wbr>できる<wbr>こと</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="債務者ができること">抗弁の<wbr>対抗</td><td data-label="内容">対抗要件具備時までに、<wbr>譲渡人に<wbr>対して<wbr>生じた<wbr>事由を、<wbr>譲受人に<wbr>対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>468条1項</span></td></tr>
+<tr><td data-label="債務者ができること">相殺（具備時より<wbr>前に<wbr>取得した<wbr>債権）</td><td data-label="内容">譲渡人に<wbr>対する<wbr>債権に<wbr>よる<wbr>相殺を、<wbr>譲受人に<wbr>対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>469条1項</span></td></tr>
+<tr><td data-label="債務者ができること">相殺（具備時より<wbr>後に<wbr>取得した<wbr>債権）</td><td data-label="内容">その<wbr>債権が、<wbr>具備時より<wbr>前の<wbr>原因に<wbr>基づく<wbr>もの、<wbr>または<wbr>譲受人の<wbr>取得した<wbr>債権の<wbr>発生原因である<wbr>契約に<wbr>基づく<wbr>ものなら、<wbr>対抗できる。<wbr>ただし、<wbr>具備時より<wbr>後に<wbr>他人の<wbr>債権を<wbr>取得した<wbr>ときは<wbr>不可</td><td data-label="条文"><span style='white-space:nowrap'>469条2項</span></td></tr>
 </table>
 </div>
-<figcaption><p>図5：債務者の抗弁と相殺（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第468条・第469条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図5：債務者の<wbr>抗弁と<wbr>相殺（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第468条・第469条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>「対抗要件具備時」とは、譲渡人の通知、または債務者の承諾があった時です（466条の6第3項で定義されています）。この時点が、基準の線です。</p>
-  <p>相殺の考え方は、<a href="/blog/takken-sousai">相殺（民法505条〜）</a>で整理しています。差押えと相殺の511条とよく似た構造です。</p>
+  <p>「対抗要件具備時」とは、<wbr>譲渡人の<wbr>通知、<wbr>または<wbr>債務者の<wbr>承諾が<wbr>あった<wbr>時です<wbr>（466条の<wbr>6第3項で<wbr>定義されています）。<wbr>この<wbr>時点が、<wbr>基準の<wbr>線です。</p>
+  <p>相殺の<wbr>考え方は、<a href="/blog/takken-sousai">相殺（民法505条〜）</a>で<wbr>整理しています。<wbr>差押えと<wbr>相殺の<wbr>511条と<wbr>よく<wbr>似た<wbr>構造です。</p>
 
-  <h2 id="s6">6. 将来債権の譲渡と、引っかけの見分け方</h2>
-  <p>まだ発生していない債権も、譲渡できます（466条の6第1項）。たとえば、将来の賃料債権です。</p>
+  <h2 id="s6">6. 将来債権の<wbr>譲渡と、<wbr>引っかけの<wbr>見分け方</h2>
+  <p>まだ<wbr>発生していない<wbr>債権も、<wbr>譲渡できます<wbr>（466条の<wbr>6第1項）。<wbr>たとえば、<wbr>将来の<wbr>賃料債権です。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
-<tr><td data-label="誤りの文">譲渡禁止の特約があれば、債権の譲渡は無効である</td><td data-label="正しい整理">有効。債務者が履行を拒めるのは、悪意・重過失の譲受人に対してである（466条2項・3項）</td></tr>
-<tr><td data-label="誤りの文">債務者に対抗するにも、確定日付のある証書が必要である</td><td data-label="正しい整理">債務者への対抗は、通知か承諾でよい。確定日付は第三者への対抗要件（467条）</td></tr>
-<tr><td data-label="誤りの文">譲受人が債務者に通知すれば、対抗要件を備える</td><td data-label="正しい整理">通知をするのは譲渡人（467条1項）</td></tr>
-<tr><td data-label="誤りの文">債権の譲渡は、その意思表示の時に債権が発生していなければならない</td><td data-label="正しい整理">発生していなくてもよい（466条の6第1項）</td></tr>
-<tr><td data-label="誤りの文">譲渡制限つきの預貯金債権も、他の債権と同じく、制限は対抗できない</td><td data-label="正しい整理">預貯金債権は、悪意・重過失の譲受人に制限を対抗できる（466条の5）</td></tr>
-<tr><td data-label="誤りの文">債務者は、譲渡の通知を受けた後に取得した債権では、決して相殺できない</td><td data-label="正しい整理">具備時より前の原因に基づく債権などは、相殺できる場合がある（469条2項）</td></tr>
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">譲渡禁止の<wbr>特約が<wbr>あれば、<wbr>債権の<wbr>譲渡は<wbr>無効である</td><td data-label="正しい整理">有効。<wbr>債務者が<wbr>履行を<wbr>拒めるのは、<wbr>悪意・<wbr>重過失の<wbr>譲受人に<wbr>対してである<wbr>（466条2項・3項）</td></tr>
+<tr><td data-label="誤りの文">債務者に<wbr>対抗するにも、<wbr>確定日付の<wbr>ある<wbr>証書が<wbr>必要である</td><td data-label="正しい整理">債務者への<wbr>対抗は、<wbr>通知か<wbr>承諾で<wbr>よい。<wbr>確定日付は<wbr>第三者への<wbr>対抗要件<wbr>（467条）</td></tr>
+<tr><td data-label="誤りの文">譲受人が<wbr>債務者に<wbr>通知すれば、<wbr>対抗要件を<wbr>備える</td><td data-label="正しい整理">通知を<wbr>するのは<wbr>譲渡人<wbr>（467条1項）</td></tr>
+<tr><td data-label="誤りの文">債権の<wbr>譲渡は、<wbr>その意思<wbr>表示の<wbr>時に<wbr>債権が<wbr>発生していなければならない</td><td data-label="正しい整理">発生していなくても<wbr>よい<wbr>（466条の<wbr>6第1項）</td></tr>
+<tr><td data-label="誤りの文">譲渡制限つきの<wbr>預貯金債権も、<wbr>他の<wbr>債権と<wbr>同じく、<wbr>制限は<wbr>対抗できない</td><td data-label="正しい整理">預貯金債権は、<wbr>悪意・<wbr>重過失の<wbr>譲受人に<wbr>制限を<wbr>対抗できる<wbr>（466条の<wbr>5）</td></tr>
+<tr><td data-label="誤りの文">債務者は、<wbr>譲渡の<wbr>通知を<wbr>受けた<wbr>後に<wbr>取得した<wbr>債権では、<wbr>決して<wbr>相殺できない</td><td data-label="正しい整理">具備時より<wbr>前の<wbr>原因に<wbr>基づく<wbr>債権などは、<wbr>相殺できる<wbr>場合が<wbr>ある<wbr>（469条2項）</td></tr>
 </table>
 </div>
-<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第466条・第466条の5・第466条の6・第467条・第469条。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図6：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第466条・第466条の<wbr>5・第466条の<wbr>6・第467条・第469条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-<ol class="flow"><li><b>譲渡は有効。</b>特約があっても妨げられない。</li><li><b>債務者には通知か承諾。</b>通知するのは譲渡人。</li><li><b>第三者には確定日付。</b>二重譲渡で効く。</li></ol>
-  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。不動産の対抗要件との違いは<a href="/blog/takken-taikou-youken">登記と対抗要件（民法177条）</a>、代理人がした契約の扱いは<a href="/blog/takken-dairi">代理（無権代理・表見代理）</a>で確認してください。</p>
+<ol class="flow"><li><b>譲渡は<wbr>有効。</b>特約が<wbr>あっても<wbr>妨げられない。</li><li><b>債務者には<wbr>通知か承諾。</b>通知するのは<wbr>譲渡人。</li><li><b>第三者には<wbr>確定日付。</b>二重譲渡で<wbr>効く。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図6の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>6つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>不動産の<wbr>対抗要件との<wbr>違いは<a href="/blog/takken-taikou-youken">登記と<wbr>対抗要件<wbr>（民法177条）</a>、<wbr>代理人が<wbr>した<wbr>契約の<wbr>扱いは<a href="/blog/takken-dairi">代理（無権代理・<wbr>表見代理）</a>で<wbr>確認してください。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（466条から469条）、<a href="https://laws.e-gov.go.jp/law/410AC0000000104" target="_blank" rel="noopener">e-Gov法令検索「動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律」</a>（4条）。2026年12月1日確認。民法の該当条文は、2027年4月1日時点の施行版と本文が同じであることも確認しました。二重譲渡の先後を決める基準は条文ではなく判例で示されたものですが、判例の原典（裁判所のサイト）をこの記事のために開いていないので、判例番号は書いていません。法務省の債権譲渡登記の案内ページは、2026年12月1日に取得できませんでした（取得失敗：法務省ページ・403）。</p>
-  <p class="src">※ 法令の整理です。実際の債権譲渡では、契約書の文言と登記の要否を確認してください。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（466条から<wbr>469条）、<a href="https://laws.e-gov.go.jp/law/410AC0000000104" target="_blank" rel="noopener">e-Gov法令検索<wbr>「動産及び債権の<wbr>譲渡の<wbr>対抗要件に<wbr>関する<wbr>民法の<wbr>特例等に<wbr>関する<wbr>法律」</a>（4条）。<wbr>2026年12月1日確認。<wbr>民法の<wbr>該当条文は、<wbr>2027年4月1日時点の<wbr>施行版と<wbr>本文が<wbr>同じである<wbr>ことも<wbr>確認しました。<wbr>二重譲渡の<wbr>先後を<wbr>決める<wbr>基準は<wbr>条文ではなく<wbr>判例で<wbr>示された<wbr>ものですが、<wbr>判例の<wbr>原典（裁判所の<wbr>サイト）を<wbr>この<wbr>記事の<wbr>ために<wbr>開いていないので、<wbr>判例番号は<wbr>書いていません。<wbr>法務省の<wbr>債権譲渡登記の<wbr>案内ページは、<wbr>2026年12月1日に<wbr>取得できませんでした<wbr>（取得失敗：法務省ページ・403）。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>債権譲渡では、<wbr>契約書の<wbr>文言と<wbr>登記の<wbr>要否を<wbr>確認してください。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-sousai">▸ 相殺（民法505条〜）</a>
-    <a href="/blog/takken-taikou-youken">▸ 登記と対抗要件（民法177条）</a>
-    <a href="/blog/takken-dairi">▸ 代理（無権代理・表見代理）</a>
-    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と極度額</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+    <a href="/blog/takken-sousai">▸ 相殺<wbr>（民法505条〜）</a>
+    <a href="/blog/takken-taikou-youken">▸ 登記と<wbr>対抗要件<wbr>（民法177条）</a>
+    <a href="/blog/takken-dairi">▸ 代理<wbr>（無権代理・<wbr>表見代理）</a>
+    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と<wbr>極度額</a>
+    <a href="/blog/takken-tanpo-bukken">▸ 留置権・先取特権・質権の<wbr>違い</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
-    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_saiken_joto&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_saiken_joto&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
   </div>
 </article>
 </main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>

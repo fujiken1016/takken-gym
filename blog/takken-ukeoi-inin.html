@@ -125,6 +125,28 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "請負と委任の違い｜報酬・解除・担保責任・終了事由を民法632条から656条で比べる", "item": "https://takken.mainichi-lab.com/blog/takken-ukeoi-inin"}]}
@@ -134,159 +156,170 @@
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
-  <h1>請負と委任の違い</h1>
-  <div class="sub">完成か処理か。報酬・解除・終了事由を条文で比べる</div>
+  <h1>請負と<wbr>委任の<wbr>違い</h1>
+  <div class="sub">完成か<wbr>処理か。<wbr>報酬・解除・終了事由を<wbr>条文で<wbr>比べる</div>
 </div></div>
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/c5.webp" width="1200" height="675" alt="ベランダに緑のある小さな賃貸マンションのイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>請負は仕事の完成を、委任は事務の処理を約束する契約です。この違いから、報酬をもらえる条件、途中で解除したときの扱い、不適合の通知期間、死亡や破産で終わるかどうかが分かれます。民法632条から656条の番号つきで、並べて整理しました。</p>
+  <p>請負は<wbr>仕事の<wbr>完成を、<wbr>委任は<wbr>事務の<wbr>処理を<wbr>約束する<wbr>契約です。<wbr>この<wbr>違いから、<wbr>報酬を<wbr>もらえる<wbr>条件、<wbr>途中で<wbr>解除した<wbr>ときの<wbr>扱い、<wbr>不適合の<wbr>通知期間、<wbr>死亡や<wbr>破産で<wbr>終わるか<wbr>どうかが<wbr>分かれます。<wbr>民法632条から<wbr>656条の<wbr>番号つきで、<wbr>並べて<wbr>整理しました。</p>
 
   <div class="keybox">
-    <p>この記事のポイント</p>
+    <p>この<wbr>記事の<wbr>ポイント</p>
     <ul>
-      <li>請負は<b>完成</b>、委任は<b>処理</b>を約束する</li>
-      <li>委任の報酬は<b>特約があるときだけ</b>（648条）</li>
-      <li>請負の注文者は完成しない間<b>損害を賠償して解除</b>、委任は<b>いつでも</b>解除</li>
-      <li>委任は<b>死亡・破産・受任者の後見開始</b>で終了</li>
+      <li>請負は<b>完成</b>、<wbr>委任は<b>処理</b>を<wbr>約束する</li>
+      <li>委任の<wbr>報酬は<b>特約が<wbr>ある<wbr>ときだけ</b>（648条）</li>
+      <li>請負の<wbr>注文者は<wbr>完成しない<wbr>間<b>損害を<wbr>賠償して<wbr>解除</b>、<wbr>委任は<b>いつでも</b>解除</li>
+      <li>委任は<b>死亡・破産・受任者の<wbr>後見開始</b>で<wbr>終了</li>
     </ul>
   </div>
 
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">先に結論：請負は「完成」、委任は「処理」</a></li><li><a href="#s2">2つの契約を並べる</a></li><li><a href="#s3">請負の報酬と、途中で終わったとき</a></li><li><a href="#s4">請負の担保責任：材料と指図、そして1年</a></li><li><a href="#s5">委任の義務と、費用・報酬</a></li><li><a href="#s6">委任の解除と終了、そして引っかけの見分け方</a></li>
+      <li><a href="#s1">先に<wbr>結論：請負は<wbr>「完成」、<wbr>委任は<wbr>「処理」</a></li><li><a href="#s2">2つの<wbr>契約を<wbr>並べる</a></li><li><a href="#s3">請負の<wbr>報酬と、<wbr>途中で<wbr>終わった<wbr>とき</a></li><li><a href="#s4">請負の<wbr>担保責任：材料と<wbr>指図、<wbr>そして<wbr>1年</a></li><li><a href="#s5">委任の<wbr>義務と、<wbr>費用・報酬</a></li><li><a href="#s6">委任の<wbr>解除と<wbr>終了、<wbr>そして<wbr>引っかけの<wbr>見分け方</a></li>
     </ol>
   </div>
 
-  <h2 id="s1">1. 先に結論：請負は「完成」、委任は「処理」</h2>
-  <p>請負は、仕事を完成させる契約です。委任は、法律行為などの事務を処理する契約です。報酬の条件も、解除のしかたも、ここから分かれます。</p>
-<figure class="fig">
-<div class="nums"><div><b>完成</b><span>請負は仕事の完成と引き換えに報酬（632条）</span></div><div><b>無報酬</b><span>委任は特約がなければ報酬なし（648条1項）</span></div><div><b>いつでも</b><span>委任は各当事者がいつでも解除できる（651条1項）</span></div></div>
-<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第632条・第648条・第651条。2026年12月1日確認）。</p></figcaption>
-</figure>
-<ol class="flow"><li><b>契約の目的を見る：</b>結果（完成）を約束するか、処理そのものを約束するか</li><li><b>報酬を見る：</b>請負は引渡しと同時、委任は事務を履行した後（633条・648条2項）</li><li><b>解除を見る：</b>請負は注文者だけが完成前に（641条）、委任は双方がいつでも（651条）</li><li><b>終了を見る：</b>委任は死亡・破産などで終わる（653条）</li></ol>
-  <p>この順に、条文で確かめていきます。まず、2つの契約の定義と、並べた全体像です。</p>
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_UKEOI_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_UKEOI_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">請負と<wbr>委任の<wbr>違いは、<wbr>民法の<wbr>論点別に<wbr>並んだ<wbr>問題集で<wbr>解くと、<wbr>条文の<wbr>表で<wbr>見た<wbr>違いが<wbr>問題の<wbr>形で<wbr>確かめられます。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>表を<wbr>読んで、<wbr>問題で<wbr>試したい人。<span class="nw">向かない<wbr>人：</span>テキストを<wbr>一度も<wbr>読んでいない<wbr>人は、<wbr>先に<wbr>教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
 
-  <h2 id="s2">2. 2つの契約を並べる</h2>
-  <p>請負は、当事者の一方が仕事を完成することを約し、相手方がその結果に報酬を払うことを約して成立します（632条）。委任は、法律行為をすることを委託し、相手方が承諾して成立します（643条）。</p>
+  <h2 id="s1">1. 先に<wbr>結論：請負は<wbr>「完成」、<wbr>委任は<wbr>「処理」</h2>
+  <p>請負は、<wbr>仕事を<wbr>完成させる<wbr>契約です。<wbr>委任は、<wbr>法律行為などの<wbr>事務を<wbr>処理する<wbr>契約です。<wbr>報酬の<wbr>条件も、<wbr>解除の<wbr>しかたも、<wbr>ここから<wbr>分かれます。</p>
 <figure class="fig">
-<div class="scroll">
-<table class="t" style="min-width:0">
-<tr><th scope="col">比べる点</th><th scope="col">請負</th><th scope="col">委任</th></tr>
-<tr><td data-label="比べる点">約束の中身</td><td data-label="請負">仕事の完成（632条）</td><td data-label="委任">法律行為の委託。法律行為でない事務は準委任（643条・656条）</td></tr>
-<tr><td data-label="比べる点">報酬</td><td data-label="請負">仕事の結果に対して払う。引渡しと同時（633条）</td><td data-label="委任">特約がなければ請求できない。あれば事務の履行後（648条1項・2項）</td></tr>
-<tr><td data-label="比べる点">注意義務</td><td data-label="請負">条文に定めなし</td><td data-label="委任">善良な管理者の注意（644条）</td></tr>
-<tr><td data-label="比べる点">注文者・委任者の解除</td><td data-label="請負">完成しない間、損害を賠償して解除（641条）</td><td data-label="委任">いつでも解除。不利な時期なら賠償（651条）</td></tr>
-<tr><td data-label="比べる点">当事者の死亡</td><td data-label="請負">条文上は終了事由でない</td><td data-label="委任">死亡で終了（653条1号）</td></tr>
-</table>
-</div>
-<figcaption><p>図2：請負と委任の比較（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第632条から第656条。表は要旨。2026年12月1日確認。比較の観点は<a href="https://biz.moneyforward.com/contract/basic/19225/" target="_blank" rel="noopener">マネーフォワード クラウド契約「請負契約とは？委任契約の違いやメリット、収入印紙などをわかりやすく解説」</a>を手本にし、ここに条文番号の列と、解除・終了事由の行を足しました）。</p></figcaption>
+<div class="nums"><div><b>完成</b><span>請負は<wbr>仕事の<wbr>完成と<wbr>引き換えに<wbr>報酬（632条）</span></div><div><b>無報酬</b><span>委任は<wbr>特約が<wbr>なければ<wbr>報酬なし<wbr>（648条1項）</span></div><div><b>いつでも</b><span>委任は<wbr>各当事者が<wbr>いつでも<wbr>解除できる<wbr>（651条1項）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第632条・第648条・第651条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>委任は「法律行為」の委託です。法律行為でない事務の委託は、準委任として、委任の規定が準用されます（656条）。</p>
-  <p>不動産の媒介の依頼は、一般に委任に近い契約と説明されます。ただし、民法の条文に「媒介は準委任」と書かれているわけではありません。</p>
+<ol class="flow"><li><b>契約の<wbr>目的を<wbr>見る：</b>結果（完成）を<wbr>約束するか、<wbr>処理その<wbr>ものを<wbr>約束するか</li><li><b>報酬を<wbr>見る：</b>請負は<wbr>引渡しと<wbr>同時、<wbr>委任は<wbr>事務を<wbr>履行した<wbr>後（633条・648条2項）</li><li><b>解除を<wbr>見る：</b>請負は<wbr>注文者だけが<wbr>完成前に<wbr>（641条）、<wbr>委任は<wbr>双方が<wbr>いつでも<wbr>（651条）</li><li><b>終了を<wbr>見る：</b>委任は<wbr>死亡・破産などで<wbr>終わる<wbr>（653条）</li></ol>
+  <p>この<wbr>順に、<wbr>条文で<wbr>確かめて<wbr>いきます。<wbr>まず、<wbr>2つの<wbr>契約の<wbr>定義と、<wbr>並べた<wbr>全体像です。</p>
 
-  <h2 id="s3">3. 請負の報酬と、途中で終わったとき</h2>
-  <p>請負の報酬は、仕事の目的物の引渡しと同時に払います（633条）。物の引渡しが要らないときは、後払いの規定（624条1項）が準用されます。</p>
+  <h2 id="s2">2. 2つの<wbr>契約を<wbr>並べる</h2>
+  <p>請負は、<wbr>当事者の<wbr>一方が<wbr>仕事を<wbr>完成する<wbr>ことを<wbr>約し、<wbr>相手方が<wbr>その<wbr>結果に<wbr>報酬を<wbr>払う<wbr>ことを<wbr>約して<wbr>成立します<wbr>（632条）。<wbr>委任は、<wbr>法律行為を<wbr>する<wbr>ことを<wbr>委託し、<wbr>相手方が<wbr>承諾して<wbr>成立します<wbr>（643条）。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">場面</th><th scope="col">報酬の扱い</th><th scope="col">条文</th></tr>
-<tr><td data-label="場面">完成した</td><td data-label="報酬の扱い">引渡しと同時に払う</td><td data-label="条文"><span style='white-space:nowrap'>633条</span></td></tr>
-<tr><td data-label="場面">注文者の責めでない事由で完成できなくなった</td><td data-label="報酬の扱い">可分な部分の給付で注文者が利益を受けるなら、その部分を完成とみなし、利益の割合で報酬を請求できる</td><td data-label="条文"><span style='white-space:nowrap'>634条1号</span></td></tr>
-<tr><td data-label="場面">完成前に請負が解除された</td><td data-label="報酬の扱い">同じく、利益の割合に応じて報酬を請求できる</td><td data-label="条文"><span style='white-space:nowrap'>634条2号</span></td></tr>
-<tr><td data-label="場面">注文者が破産手続開始の決定を受けた</td><td data-label="報酬の扱い">請負人または破産管財人が解除できる。請負人の解除は、仕事を完成した後はできない</td><td data-label="条文"><span style='white-space:nowrap'>642条1項</span></td></tr>
+<tr><th scope="col">比べる<wbr>点</th><th scope="col">請負</th><th scope="col">委任</th></tr>
+<tr><td data-label="比べる点">約束の<wbr>中身</td><td data-label="請負">仕事の<wbr>完成（632条）</td><td data-label="委任">法律行為の<wbr>委託。<wbr>法律行為でない<wbr>事務は<wbr>準委任<wbr>（643条・656条）</td></tr>
+<tr><td data-label="比べる点">報酬</td><td data-label="請負">仕事の<wbr>結果に<wbr>対して<wbr>払う。<wbr>引渡しと<wbr>同時（633条）</td><td data-label="委任">特約が<wbr>なければ<wbr>請求できない。<wbr>あれば<wbr>事務の<wbr>履行後<wbr>（648条1項・2項）</td></tr>
+<tr><td data-label="比べる点">注意義務</td><td data-label="請負">条文に<wbr>定めなし</td><td data-label="委任">善良な<wbr>管理者の<wbr>注意（644条）</td></tr>
+<tr><td data-label="比べる点">注文者・委任者の<wbr>解除</td><td data-label="請負">完成しない間、<wbr>損害を<wbr>賠償して<wbr>解除（641条）</td><td data-label="委任">いつでも<wbr>解除。<wbr>不利な<wbr>時期なら<wbr>賠償（651条）</td></tr>
+<tr><td data-label="比べる点">当事者の<wbr>死亡</td><td data-label="請負">条文上は<wbr>終了事由でない</td><td data-label="委任">死亡で<wbr>終了（653条1号）</td></tr>
 </table>
 </div>
-<figcaption><p>図3：請負の報酬が問題になる場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第633条・第634条・第642条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図2：請負と<wbr>委任の<wbr>比較（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第632条から<wbr>第656条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認。<wbr>比較の<wbr>観点は<a href="https://biz.moneyforward.com/contract/basic/19225/" target="_blank" rel="noopener">マネーフォワード クラウド契約<wbr>「請負契約とは？<wbr>委任契約の<wbr>違いや<wbr>メリット、<wbr>収入印紙などを<wbr>わかりやすく<wbr>解説」</a>を<wbr>手本にし、<wbr>ここに<wbr>条文番号の<wbr>列と、<wbr>解除・終了事由の<wbr>行を<wbr>足しました）。</p></figcaption>
 </figure>
-  <p>注文者は、請負人が仕事を完成しない間は、いつでも損害を賠償して解除できます（641条）。請負人の側から、いつでも解除できる条文はありません。</p>
-  <p>635条は削除されています。古い問題集で「635条」と出てきても、今は使えません。</p>
+  <p>委任は<wbr>「法律行為」の<wbr>委託です。<wbr>法律行為でない<wbr>事務の<wbr>委託は、<wbr>準委任と<wbr>して、<wbr>委任の<wbr>規定が<wbr>準用されます<wbr>（656条）。</p>
+  <p>不動産の<wbr>媒介の<wbr>依頼は、<wbr>一般に<wbr>委任に<wbr>近い<wbr>契約と<wbr>説明されます。<wbr>ただし、<wbr>民法の<wbr>条文に<wbr>「媒介は<wbr>準委任」と<wbr>書かれているわけでは<wbr>ありません。</p>
 
-  <h2 id="s4">4. 請負の担保責任：材料と指図、そして1年</h2>
-  <p>引き渡された目的物が、契約の内容に合わないとき、注文者は追完や減額を求められます。この仕組みは、売買の規定が請負にも準用されて使われます（559条）。</p>
+  <h2 id="s3">3. 請負の<wbr>報酬と、<wbr>途中で<wbr>終わった<wbr>とき</h2>
+  <p>請負の<wbr>報酬は、<wbr>仕事の<wbr>目的物の<wbr>引渡しと<wbr>同時に<wbr>払います<wbr>（633条）。<wbr>物の<wbr>引渡しが<wbr>要らない<wbr>ときは、<wbr>後払いの<wbr>規定（624条1項）が<wbr>準用されます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">報酬の<wbr>扱い</th><th scope="col">条文</th></tr>
+<tr><td data-label="場面">完成した</td><td data-label="報酬の扱い">引渡しと<wbr>同時に<wbr>払う</td><td data-label="条文"><span style='white-space:nowrap'>633条</span></td></tr>
+<tr><td data-label="場面">注文者の<wbr>責めでない<wbr>事由で<wbr>完成できなくなった</td><td data-label="報酬の扱い">可分な<wbr>部分の<wbr>給付で<wbr>注文者が<wbr>利益を<wbr>受けるなら、<wbr>その<wbr>部分を<wbr>完成と<wbr>みなし、<wbr>利益の<wbr>割合で<wbr>報酬を<wbr>請求できる</td><td data-label="条文"><span style='white-space:nowrap'>634条1号</span></td></tr>
+<tr><td data-label="場面">完成前に<wbr>請負が<wbr>解除された</td><td data-label="報酬の扱い">同じく、<wbr>利益の<wbr>割合に<wbr>応じて<wbr>報酬を<wbr>請求できる</td><td data-label="条文"><span style='white-space:nowrap'>634条2号</span></td></tr>
+<tr><td data-label="場面">注文者が<wbr>破産手続開始の<wbr>決定を<wbr>受けた</td><td data-label="報酬の扱い">請負人または<wbr>破産管財人が<wbr>解除できる。<wbr>請負人の<wbr>解除は、<wbr>仕事を<wbr>完成した<wbr>後は<wbr>できない</td><td data-label="条文"><span style='white-space:nowrap'>642条1項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：請負の<wbr>報酬が<wbr>問題に<wbr>なる<wbr>場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第633条・第634条・第642条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>注文者は、<wbr>請負人が<wbr>仕事を<wbr>完成しない間は、<wbr>いつでも<wbr>損害を<wbr>賠償して<wbr>解除できます<wbr>（641条）。<wbr>請負人の<wbr>側から、<wbr>いつでも<wbr>解除できる<wbr>条文は<wbr>ありません。</p>
+  <p>635条は<wbr>削除されています。<wbr>古い<wbr>問題集で<wbr>「635条」と<wbr>出てきても、<wbr>今は<wbr>使えません。</p>
+
+  <h2 id="s4">4. 請負の<wbr>担保責任：材料と<wbr>指図、<wbr>そして<wbr>1年</h2>
+  <p>引き渡された<wbr>目的物が、<wbr>契約の<wbr>内容に<wbr>合わない<wbr>とき、<wbr>注文者は<wbr>追完や<wbr>減額を<wbr>求められます。<wbr>この<wbr>仕組みは、<wbr>売買の<wbr>規定が<wbr>請負にも<wbr>準用されて<wbr>使われます<wbr>（559条）。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
-<tr><td data-label="論点">注文者が供した材料や指図による不適合</td><td data-label="ルール">追完・減額・損害賠償・解除のどれも求められない。ただし、請負人が不適当だと知りながら告げなかったときは別</td><td data-label="条文"><span style='white-space:nowrap'>636条</span></td></tr>
-<tr><td data-label="論点">通知の期間</td><td data-label="ルール">種類・品質の不適合を知った時から1年以内に通知しないと、追完・減額・損害賠償・解除ができない</td><td data-label="条文"><span style='white-space:nowrap'>637条1項</span></td></tr>
-<tr><td data-label="論点">通知の期間が使えないとき</td><td data-label="ルール">引渡しの時に、請負人が不適合を知っていた、または重大な過失で知らなかった</td><td data-label="条文"><span style='white-space:nowrap'>637条2項</span></td></tr>
+<tr><td data-label="論点">注文者が<wbr>供した<wbr>材料や<wbr>指図に<wbr>よる<wbr>不適合</td><td data-label="ルール">追完・減額・損害賠償・解除の<wbr>どれも<wbr>求められない。<wbr>ただし、<wbr>請負人が<wbr>不適当だと<wbr>知りながら<wbr>告げなかった<wbr>ときは<wbr>別</td><td data-label="条文"><span style='white-space:nowrap'>636条</span></td></tr>
+<tr><td data-label="論点">通知の<wbr>期間</td><td data-label="ルール">種類・品質の<wbr>不適合を<wbr>知った<wbr>時から<wbr>1年以内に<wbr>通知しないと、<wbr>追完・減額・損害賠償・解除が<wbr>できない</td><td data-label="条文"><span style='white-space:nowrap'>637条1項</span></td></tr>
+<tr><td data-label="論点">通知の<wbr>期間が<wbr>使えない<wbr>とき</td><td data-label="ルール">引渡しの<wbr>時に、<wbr>請負人が<wbr>不適合を<wbr>知っていた、<wbr>または<wbr>重大な<wbr>過失で<wbr>知らなかった</td><td data-label="条文"><span style='white-space:nowrap'>637条2項</span></td></tr>
 </table>
 </div>
-<figcaption><p>図4：請負の担保責任（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第559条・第636条・第637条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図4：請負の<wbr>担保責任<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第559条・第636条・第637条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>1年の通知がかかるのは、種類・品質の不適合です。売買の同じ論点は、<a href="/blog/takken-keiyaku-futekigou">契約不適合責任（民法562条〜）</a>で整理しています。</p>
-  <p>請負の1年は、注文者が不適合を知った時から数えます。引渡しの時からではありません。</p>
+  <p>1年の<wbr>通知が<wbr>かかるのは、<wbr>種類・品質の<wbr>不適合です。<wbr>売買の<wbr>同じ<wbr>論点は、<a href="/blog/takken-keiyaku-futekigou">契約不適合責任<wbr>（民法562条〜）</a>で<wbr>整理しています。</p>
+  <p>請負の<wbr>1年は、<wbr>注文者が<wbr>不適合を<wbr>知った<wbr>時から<wbr>数えます。<wbr>引渡しの<wbr>時からでは<wbr>ありません。</p>
 
-  <h2 id="s5">5. 委任の義務と、費用・報酬</h2>
-  <p>受任者は、委任の本旨に従い、善良な管理者の注意をもって事務を処理します（644条）。報酬がない委任でも、この注意義務は同じです。</p>
+  <h2 id="s5">5. 委任の<wbr>義務と、<wbr>費用・報酬</h2>
+  <p>受任者は、<wbr>委任の<wbr>本旨に<wbr>従い、<wbr>善良な<wbr>管理者の<wbr>注意を<wbr>もって<wbr>事務を<wbr>処理します<wbr>（644条）。<wbr>報酬が<wbr>ない<wbr>委任でも、<wbr>この<wbr>注意義務は<wbr>同じです。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">受任者の義務・権利</th><th scope="col">内容</th><th scope="col">条文</th></tr>
-<tr><td data-label="受任者の義務・権利">報告</td><td data-label="内容">請求があればいつでも状況を報告。終了後は遅滞なく経過と結果を報告</td><td data-label="条文"><span style='white-space:nowrap'>645条</span></td></tr>
-<tr><td data-label="受任者の義務・権利">受け取った物の引渡し</td><td data-label="内容">金銭その他の物、収取した果実を委任者に引き渡す。自己の名で取得した権利も移転</td><td data-label="条文"><span style='white-space:nowrap'>646条</span></td></tr>
-<tr><td data-label="受任者の義務・権利">復受任者の選任</td><td data-label="内容">委任者の許諾、またはやむを得ない事由があるときだけ</td><td data-label="条文"><span style='white-space:nowrap'>644条の2第1項</span></td></tr>
-<tr><td data-label="受任者の義務・権利">費用の前払</td><td data-label="内容">委任者に請求できる</td><td data-label="条文"><span style='white-space:nowrap'>649条</span></td></tr>
-<tr><td data-label="受任者の義務・権利">費用の償還</td><td data-label="内容">必要と認められる費用と、支出の日以後の利息を請求できる</td><td data-label="条文"><span style='white-space:nowrap'>650条1項</span></td></tr>
-<tr><td data-label="受任者の義務・権利">報酬</td><td data-label="内容">特約があるときだけ。成果に対して払う約束なら、成果の引渡しと同時</td><td data-label="条文"><span style='white-space:nowrap'>648条・648条の2</span></td></tr>
+<tr><th scope="col">受任者の<wbr>義務・権利</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="受任者の義務・権利">報告</td><td data-label="内容">請求が<wbr>あればいつでも<wbr>状況を<wbr>報告。<wbr>終了後は<wbr>遅滞なく<wbr>経過と<wbr>結果を<wbr>報告</td><td data-label="条文"><span style='white-space:nowrap'>645条</span></td></tr>
+<tr><td data-label="受任者の義務・権利">受け取った<wbr>物の<wbr>引渡し</td><td data-label="内容">金銭その他の<wbr>物、<wbr>収取した<wbr>果実を<wbr>委任者に<wbr>引き渡す。<wbr>自己の<wbr>名で<wbr>取得した<wbr>権利も<wbr>移転</td><td data-label="条文"><span style='white-space:nowrap'>646条</span></td></tr>
+<tr><td data-label="受任者の義務・権利">復受任者の<wbr>選任</td><td data-label="内容">委任者の<wbr>許諾、<wbr>または<wbr>やむを<wbr>得ない<wbr>事由が<wbr>ある<wbr>ときだけ</td><td data-label="条文"><span style='white-space:nowrap'>644条の<wbr>2第1項</span></td></tr>
+<tr><td data-label="受任者の義務・権利">費用の<wbr>前払</td><td data-label="内容">委任者に<wbr>請求できる</td><td data-label="条文"><span style='white-space:nowrap'>649条</span></td></tr>
+<tr><td data-label="受任者の義務・権利">費用の<wbr>償還</td><td data-label="内容">必要と<wbr>認められる<wbr>費用と、<wbr>支出の<wbr>日以後の<wbr>利息を<wbr>請求できる</td><td data-label="条文"><span style='white-space:nowrap'>650条1項</span></td></tr>
+<tr><td data-label="受任者の義務・権利">報酬</td><td data-label="内容">特約が<wbr>ある<wbr>ときだけ。<wbr>成果に<wbr>対して<wbr>払う<wbr>約束なら、<wbr>成果の<wbr>引渡しと<wbr>同時</td><td data-label="条文"><span style='white-space:nowrap'>648条・648条の<wbr>2</span></td></tr>
 </table>
 </div>
-<figcaption><p>図5：委任の受任者の義務と権利（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第644条から第650条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図5：委任の<wbr>受任者の<wbr>義務と<wbr>権利（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第644条から<wbr>第650条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>報酬の特約があっても、事務を履行した後でなければ請求できません（648条2項）。期間で報酬を定めたときは、期間が経過した後です。</p>
-  <p>履行の途中で終わったときや、委任者の責めでない事由で履行できなくなったときは、履行の割合に応じて報酬を請求できます（648条3項）。</p>
+  <p>報酬の<wbr>特約が<wbr>あっても、<wbr>事務を<wbr>履行した後でなければ<wbr>請求できません<wbr>（648条2項）。<wbr>期間で<wbr>報酬を<wbr>定めた<wbr>ときは、<wbr>期間が<wbr>経過した後です。</p>
+  <p>履行の<wbr>途中で<wbr>終わった<wbr>ときや、<wbr>委任者の<wbr>責めでない<wbr>事由で<wbr>履行できなくなった<wbr>ときは、<wbr>履行の<wbr>割合に<wbr>応じて<wbr>報酬を<wbr>請求できます<wbr>（648条3項）。</p>
 
-  <h2 id="s6">6. 委任の解除と終了、そして引っかけの見分け方</h2>
-  <p>委任は、各当事者がいつでも解除できます（651条1項）。ただし、相手方に不利な時期に解除したときなどは、損害賠償が必要です。</p>
+  <h2 id="s6">6. 委任の<wbr>解除と<wbr>終了、<wbr>そして<wbr>引っかけの<wbr>見分け方</h2>
+  <p>委任は、<wbr>各当事者が<wbr>いつでも<wbr>解除できます<wbr>（651条1項）。<wbr>ただし、<wbr>相手方に<wbr>不利な<wbr>時期に<wbr>解除した<wbr>ときなどは、<wbr>損害賠償が<wbr>必要です。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
 <tr><th scope="col">場面</th><th scope="col">結論</th><th scope="col">条文</th></tr>
-<tr><td data-label="場面">解除した人が賠償するとき</td><td data-label="結論">相手方に不利な時期に解除したとき。または、受任者の利益（専ら報酬を得ることを除く）も目的とする委任を、委任者が解除したとき。やむを得ない事由があれば賠償は不要</td><td data-label="条文"><span style='white-space:nowrap'>651条2項</span></td></tr>
-<tr><td data-label="場面">委任が終了する事由</td><td data-label="結論">委任者または受任者の死亡／委任者または受任者の破産手続開始／受任者の後見開始</td><td data-label="条文"><span style='white-space:nowrap'>653条</span></td></tr>
-<tr><td data-label="場面">終了を相手方に対抗できる条件</td><td data-label="結論">通知したとき、または相手方が知っていたとき</td><td data-label="条文"><span style='white-space:nowrap'>655条</span></td></tr>
-<tr><td data-label="場面">終了後に急迫の事情があるとき</td><td data-label="結論">委任者側が処理できるようになるまで、受任者などが必要な処分をする</td><td data-label="条文"><span style='white-space:nowrap'>654条</span></td></tr>
+<tr><td data-label="場面">解除した<wbr>人が<wbr>賠償する<wbr>とき</td><td data-label="結論">相手方に<wbr>不利な<wbr>時期に<wbr>解除した<wbr>とき。<wbr>または、<wbr>受任者の<wbr>利益（専ら報酬を<wbr>得る<wbr>ことを<wbr>除く）も<wbr>目的と<wbr>する<wbr>委任を、<wbr>委任者が<wbr>解除した<wbr>とき。<wbr>やむを<wbr>得ない<wbr>事由が<wbr>あれば<wbr>賠償は<wbr>不要</td><td data-label="条文"><span style='white-space:nowrap'>651条2項</span></td></tr>
+<tr><td data-label="場面">委任が<wbr>終了する<wbr>事由</td><td data-label="結論">委任者または<wbr>受任者の<wbr>死亡／委任者または<wbr>受任者の<wbr>破産手続開始／受任者の<wbr>後見開始</td><td data-label="条文"><span style='white-space:nowrap'>653条</span></td></tr>
+<tr><td data-label="場面">終了を<wbr>相手方に<wbr>対抗できる<wbr>条件</td><td data-label="結論">通知した<wbr>とき、<wbr>または<wbr>相手方が<wbr>知っていた<wbr>とき</td><td data-label="条文"><span style='white-space:nowrap'>655条</span></td></tr>
+<tr><td data-label="場面">終了後に<wbr>急迫の<wbr>事情が<wbr>ある<wbr>とき</td><td data-label="結論">委任者側が<wbr>処理できるようになるまで、<wbr>受任者などが<wbr>必要な<wbr>処分を<wbr>する</td><td data-label="条文"><span style='white-space:nowrap'>654条</span></td></tr>
 </table>
 </div>
-<figcaption><p>図6：委任の解除と終了（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第651条・第653条から第655条。表は要旨。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図6：委任の<wbr>解除と<wbr>終了（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第651条・第653条から<wbr>第655条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-  <p>委任者の後見開始は、終了事由に入っていません。終了するのは、受任者の後見開始です。</p>
+  <p>委任者の<wbr>後見開始は、<wbr>終了事由に<wbr>入っていません。<wbr>終了するのは、<wbr>受任者の<wbr>後見開始です。</p>
 <figure class="fig">
 <div class="scroll">
 <table class="t" style="min-width:0">
-<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
-<tr><td data-label="誤りの文">請負の注文者は、完成後も、損害を賠償すればいつでも解除できる</td><td data-label="正しい整理">完成しない間だけ（641条）</td></tr>
-<tr><td data-label="誤りの文">委任は、特約がなくても報酬を請求できる</td><td data-label="正しい整理">特約がなければ請求できない（648条1項）</td></tr>
-<tr><td data-label="誤りの文">請負の不適合の通知期間は、引渡しの時から1年である</td><td data-label="正しい整理">不適合を知った時から1年（637条1項）</td></tr>
-<tr><td data-label="誤りの文">委任者が後見開始の審判を受けると、委任は終了する</td><td data-label="正しい整理">受任者が受けたときに終了する（653条3号）</td></tr>
-<tr><td data-label="誤りの文">委任の解除は、やむを得ない事由がなければできない</td><td data-label="正しい整理">各当事者がいつでもできる。賠償が要る場合がある（651条）</td></tr>
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">請負の<wbr>注文者は、<wbr>完成後も、<wbr>損害を<wbr>賠償すれば<wbr>いつでも<wbr>解除できる</td><td data-label="正しい整理">完成しない間だけ<wbr>（641条）</td></tr>
+<tr><td data-label="誤りの文">委任は、<wbr>特約が<wbr>なくても<wbr>報酬を<wbr>請求できる</td><td data-label="正しい整理">特約が<wbr>なければ<wbr>請求できない<wbr>（648条1項）</td></tr>
+<tr><td data-label="誤りの文">請負の<wbr>不適合の<wbr>通知期間は、<wbr>引渡しの<wbr>時から<wbr>1年である</td><td data-label="正しい整理">不適合を<wbr>知った<wbr>時から<wbr>1年<wbr>（637条1項）</td></tr>
+<tr><td data-label="誤りの文">委任者が<wbr>後見開始の<wbr>審判を<wbr>受けると、<wbr>委任は<wbr>終了する</td><td data-label="正しい整理">受任者が<wbr>受けた<wbr>ときに<wbr>終了する<wbr>（653条3号）</td></tr>
+<tr><td data-label="誤りの文">委任の<wbr>解除は、<wbr>やむを<wbr>得ない<wbr>事由が<wbr>なければ<wbr>できない</td><td data-label="正しい整理">各当事者が<wbr>いつでも<wbr>できる。<wbr>賠償が<wbr>要る<wbr>場合が<wbr>ある<wbr>（651条）</td></tr>
 </table>
 </div>
-<figcaption><p>図7：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第637条・第641条・第648条・第651条・第653条。2026年12月1日確認）。</p></figcaption>
+<figcaption><p>図7：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第637条・第641条・第648条・第651条・第653条。<wbr>2026年12月1日確認）。</p></figcaption>
 </figure>
-<ol class="flow"><li><b>請負は完成、委任は処理。</b>報酬の条件が違う。</li><li><b>解除は請負は注文者だけ、委任は双方。</b></li><li><b>終了事由は委任にだけある。</b>死亡・破産・受任者の後見開始。</li></ol>
-  <p>次にやることは、図7の右の列を隠して、左の5つの誤りを言い直すことです。解除の一般ルールは<a href="/blog/takken-saimu-furikou">債務不履行と契約の解除</a>、代理人との関係は<a href="/blog/takken-dairi">代理（無権代理・表見代理）</a>で確認してください。</p>
+<ol class="flow"><li><b>請負は<wbr>完成、<wbr>委任は<wbr>処理。</b>報酬の<wbr>条件が<wbr>違う。</li><li><b>解除は<wbr>請負は<wbr>注文者だけ、<wbr>委任は<wbr>双方。</b></li><li><b>終了事由は<wbr>委任にだけある。</b>死亡・破産・受任者の<wbr>後見開始。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図7の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>5つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>解除の<wbr>一般ルールは<a href="/blog/takken-saimu-furikou">債務不履行と<wbr>契約の<wbr>解除</a>、<wbr>代理人との<wbr>関係は<a href="/blog/takken-dairi">代理（無権代理・<wbr>表見代理）</a>で<wbr>確認してください。</p>
 
-  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（559条、632条から656条）。2026年12月1日確認。該当条文は2027年4月1日時点の施行版と本文が同じであることも確認しました。手本として、<a href="https://biz.moneyforward.com/contract/basic/19225/" target="_blank" rel="noopener">マネーフォワード クラウド契約「請負契約とは？委任契約の違いやメリット、収入印紙などをわかりやすく解説」</a>（2026年12月1日に開いた）の、請負・委任・準委任を成果の要否や報酬で並べる比較表を参考にしました。同じ記事は契約実務の視点だったので、この記事では、宅建の学習用に条文番号の列と、解除・終了事由の行、引っかけの表を足しています。</p>
-  <p class="src">※ 法令の整理です。実際の契約では、契約書の文言と契約の実態を確認してください。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（559条、<wbr>632条から<wbr>656条）。<wbr>2026年12月1日確認。<wbr>該当条文は<wbr>2027年4月1日時点の<wbr>施行版と<wbr>本文が<wbr>同じである<wbr>ことも<wbr>確認しました。<wbr>手本と<wbr>して、<a href="https://biz.moneyforward.com/contract/basic/19225/" target="_blank" rel="noopener">マネーフォワード クラウド契約<wbr>「請負契約とは？<wbr>委任契約の<wbr>違いや<wbr>メリット、<wbr>収入印紙などを<wbr>わかりやすく<wbr>解説」</a>（2026年12月1日に<wbr>開いた）の、<wbr>請負・委任・準委任を<wbr>成果の<wbr>要否や<wbr>報酬で<wbr>並べる<wbr>比較表を<wbr>参考に<wbr>しました。<wbr>同じ<wbr>記事は<wbr>契約実務の<wbr>視点だったので、<wbr>この<wbr>記事では、<wbr>宅建の<wbr>学習用に<wbr>条文番号の<wbr>列と、<wbr>解除・終了事由の<wbr>行、<wbr>引っかけの<wbr>表を<wbr>足しています。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>契約では、<wbr>契約書の<wbr>文言と<wbr>契約の<wbr>実態を<wbr>確認してください。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
 
   <div class="rel">
-    <a href="/blog/takken-keiyaku-futekigou">▸ 契約不適合責任（民法562条〜）</a>
-    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
-    <a href="/blog/takken-dairi">▸ 代理（無権代理・表見代理）</a>
-    <a href="/blog/takken-baikai-keiyaku">▸ 媒介契約の3種類</a>
-    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+    <a href="/blog/takken-keiyaku-futekigou">▸ 契約不適合責任<wbr>（民法562条〜）</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と<wbr>契約の<wbr>解除</a>
+    <a href="/blog/takken-dairi">▸ 代理<wbr>（無権代理・<wbr>表見代理）</a>
+    <a href="/blog/takken-baikai-keiyaku">▸ 媒介契約の<wbr>3種類</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
   </div>
 
   <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
   <div class="foot">
-    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_ukeoi_inin&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_ukeoi_inin&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
   </div>
 </article>
 </main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
 </body>
 </html>

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>留置権・質権・先取特権の違い｜占有・優先弁済・物上代位・登記を民法295条〜366条で比べる | 宅建GYM</title>
+<meta name="description" content="抵当権以外の担保物権、留置権・質権・先取特権は、占有が要るか、優先弁済を受けられるか、物上代位があるかが違います。流質契約の禁止、動産質と不動産質、先取特権の登記まで、民法295条から366条の番号つきで1枚に並べました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-tanpo-bukken">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="留置権・質権・先取特権の違い｜占有・優先弁済・物上代位・登記を民法295条〜366条で比べる">
+<meta property="og:description" content="留置権・質権・先取特権を比較。留置権は占有を続ける限り留置でき優先弁済はない（295条）。質権は占有が成立要件（344条）で流質禁止（349条）。先取特権は物上代位に差押えが要る（304条）。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-tanpo-bukken">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-tanpo-bukken.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1136 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "留置権・質権・先取特権の違い｜占有・優先弁済・物上代位・登記を民法295条〜366条で比べる", "item": "https://takken.mainichi-lab.com/blog/takken-tanpo-bukken"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "留置権・質権・先取特権の違い｜占有・優先弁済・物上代位・登記を民法295条〜366条で比べる", "description": "抵当権以外の担保物権、留置権・質権・先取特権は、占有が要るか、優先弁済を受けられるか、物上代位があるかが違います。流質契約の禁止、動産質と不動産質、先取特権の登記まで、民法295条から366条の番号つきで1枚に並べました。", "inLanguage": "ja", "datePublished": "2026-12-01T09:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-tanpo-bukken.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-tanpo-bukken"}, "url": "https://takken.mainichi-lab.com/blog/takken-tanpo-bukken"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>留置権・質権・先取特権の<wbr>違い</h1>
+  <div class="sub">占有・優先弁済・物上代位・登記を<wbr>条文で<wbr>比べる</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c2.webp" width="1200" height="675" alt="勉強机に開いたノートとカレンダー、コーヒーが並ぶイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>抵当権以外の<wbr>担保物権、<wbr>留置権・質権・先取特権は、<wbr>占有が<wbr>要るか、<wbr>優先弁済を<wbr>受けられるか、<wbr>物上代位が<wbr>あるかが<wbr>違います。<wbr>流質契約の<wbr>禁止、<wbr>動産質と<wbr>不動産質、<wbr>先取特権の<wbr>登記まで、<wbr>民法295条から<wbr>366条の<wbr>番号つきで<wbr>1枚に<wbr>並べました。</p>
+
+  <div class="keybox">
+    <p>この<wbr>記事の<wbr>ポイント</p>
+    <ul>
+      <li>留置権は<b>占有を<wbr>続ける<wbr>限り</b>留置できる。<wbr>優先弁済の<wbr>規定は<wbr>ない<wbr>（295条）</li>
+      <li>質権は<b>引渡しが<wbr>要件</b>。<wbr>流質契約は<wbr>禁止（344条・349条）</li>
+      <li>先取特権の<wbr>物上代位は<b>払渡し前の<wbr>差押え</b>が<wbr>要る<wbr>（304条）</li>
+      <li>不動産の<wbr>先取特権の<wbr>登記は、<wbr>保存は<b>直ちに</b>、<wbr>工事は<b>始める<wbr>前に</b></li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に<wbr>結論：3つの<wbr>違いは<wbr>「占有」と<wbr>「優先弁済」と<wbr>「物上代位」</a></li><li><a href="#s2">留置権<wbr>（295条〜302条）</a></li><li><a href="#s3">質権（342条〜366条）</a></li><li><a href="#s4">先取特権<wbr>（303条〜341条）</a></li><li><a href="#s5">3つを<wbr>1枚に<wbr>並べる</a></li><li><a href="#s6">引っかけの<wbr>見分け方</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_TANPO_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_TANPO_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の教科書 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3935/9784300123935_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の教科書 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>教科書 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">担保物権は、<wbr>抵当権・留置権・質権・先取特権を<wbr>1つの<wbr>地図で<wbr>見ると<wbr>整理しやすい<wbr>分野です。<wbr>基本書で<wbr>全体像を<wbr>読んでから、<wbr>この<wbr>記事の<wbr>比較表に<wbr>戻る<wbr>使い方です。<span class="nw">向く<wbr>人：</span>担保物権の<wbr>全体像が<wbr>まだない人。<span class="nw">向かない<wbr>人：</span>すでに<wbr>過去問を<wbr>回している人。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">3,410円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に<wbr>結論：3つの<wbr>違いは<wbr>「占有」と<wbr>「優先弁済」と<wbr>「物上代位」</h2>
+  <p>抵当権の<wbr>ほかにも、<wbr>債権を<wbr>守る<wbr>担保物権が<wbr>あります。<wbr>留置権・質権・先取特権の<wbr>3つです。<wbr>違いは、<wbr>占有の<wbr>要否、<wbr>優先弁済の<wbr>有無、<wbr>物上代位の<wbr>有無で<wbr>見分けます。</p>
+<figure class="fig">
+<div class="nums"><div><b>留置</b><span>留置権は、<wbr>弁済を<wbr>受けるまで<wbr>物を<wbr>手元に<wbr>置ける<wbr>権利（295条）。<wbr>優先弁済の<wbr>規定は<wbr>ない</span></div><div><b>占有</b><span>質権は、<wbr>物を<wbr>受け取って<wbr>占有し、<wbr>優先弁済を<wbr>受ける<wbr>（342条・344条）</span></div><div><b>差押え</b><span>先取特権の<wbr>物上代位は、<wbr>払渡し前の<wbr>差押えが<wbr>要る<wbr>（304条）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第295条・第304条・第342条・第344条。<wbr>令和8年6月24日施行の<wbr>条文。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>法律で<wbr>当然に<wbr>生じる：</b>留置権と<wbr>先取特権<wbr>（法定担保物権）</li><li><b>契約で<wbr>設定する：</b>質権（約定担保物権）。<wbr>物の<wbr>引渡しが<wbr>効力の<wbr>発生要件<wbr>（344条）</li><li><b>優先弁済を<wbr>受ける：</b>質権と<wbr>先取特権。<wbr>留置権は<wbr>留置するだけ</li></ol>
+  <p>抵当権は<a href="/blog/takken-teitouken">抵当権と<wbr>法定地上権</a>で<wbr>整理しています。<wbr>ここでは、<wbr>それ以外の<wbr>3つを<wbr>並べます。</p>
+
+  <h2 id="s2">2. 留置権<wbr>（295条〜302条）</h2>
+  <p>留置権は、<wbr>他人の<wbr>物を<wbr>占有している<wbr>人が、<wbr>その物に<wbr>関して<wbr>生じた<wbr>債権の<wbr>弁済を<wbr>受けるまで、<wbr>物を<wbr>返さずに<wbr>手元に<wbr>置ける<wbr>権利です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">成立</td><td data-label="ルール">他人の<wbr>物の<wbr>占有者が、<wbr>その物に<wbr>関して<wbr>生じた<wbr>債権を<wbr>持つ。<wbr>債権が<wbr>弁済期に<wbr>ない<wbr>ときは<wbr>成立しない</td><td data-label="条文"><span style='white-space:nowrap'>295条1項</span></td></tr>
+<tr><td data-label="論点">不法行為に<wbr>よる<wbr>占有</td><td data-label="ルール">占有が<wbr>不法行為に<wbr>よって<wbr>始まった<wbr>場合は、<wbr>成立しない</td><td data-label="条文"><span style='white-space:nowrap'>295条2項</span></td></tr>
+<tr><td data-label="論点">不可分性</td><td data-label="ルール">債権の<wbr>全部の<wbr>弁済を<wbr>受けるまで、<wbr>留置物の<wbr>全部に<wbr>権利を<wbr>行使できる</td><td data-label="条文"><span style='white-space:nowrap'>296条</span></td></tr>
+<tr><td data-label="論点">果実</td><td data-label="ルール">収取して、<wbr>自分の<wbr>債権の<wbr>弁済に<wbr>充てられる。<wbr>まず利息、<wbr>残りは<wbr>元本</td><td data-label="条文"><span style='white-space:nowrap'>297条</span></td></tr>
+<tr><td data-label="論点">保管</td><td data-label="ルール">善良な<wbr>管理者の<wbr>注意で<wbr>占有する。<wbr>債務者の<wbr>承諾なく、<wbr>使用・賃貸・担保提供は<wbr>できない<wbr>（保存に<wbr>必要な<wbr>使用は<wbr>可）</td><td data-label="条文"><span style='white-space:nowrap'>298条1項・2項</span></td></tr>
+<tr><td data-label="論点">費用</td><td data-label="ルール">必要費は<wbr>償還させられる。<wbr>有益費は<wbr>価格の<wbr>増加が<wbr>現存する<wbr>場合に<wbr>限る</td><td data-label="条文"><span style='white-space:nowrap'>299条</span></td></tr>
+<tr><td data-label="論点">時効</td><td data-label="ルール">留置権の<wbr>行使は、<wbr>債権の<wbr>消滅時効の<wbr>進行を<wbr>妨げない</td><td data-label="条文"><span style='white-space:nowrap'>300条</span></td></tr>
+<tr><td data-label="論点">消滅</td><td data-label="ルール">相当の<wbr>担保を<wbr>供して<wbr>消滅を<wbr>請求される。<wbr>占有を<wbr>失うと<wbr>消滅する</td><td data-label="条文"><span style='white-space:nowrap'>301条・302条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図2：留置権の<wbr>要点（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第295条から<wbr>第302条。<wbr>表は<wbr>要旨。<wbr>構成は<a href="https://takken-success.info/news/takken-ryuchiken/" target="_blank" rel="noopener">宅建通信講座LETOS<wbr>「留置権」</a>の、<wbr>成立要件と<wbr>消滅事由を<wbr>分ける<wbr>整理を<wbr>手本に<wbr>しました。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>た<wbr>とえば、<wbr>時計を<wbr>修理した<wbr>人が、<wbr>修理代金の<wbr>支払いを<wbr>受けるまで、<wbr>時計を<wbr>返さずに<wbr>おく<wbr>場合です。</p>
+  <p>留置権の<wbr>行使中も、<wbr>債権の<wbr>時効は<wbr>進みます<wbr>（300条）。<wbr>ここは<wbr>引っかけの<wbr>定番です。</p>
+
+  <h2 id="s3">3. 質権<wbr>（342条〜366条）</h2>
+  <p>質権は、<wbr>債権の<wbr>担保と<wbr>して、<wbr>債務者または<wbr>第三者から<wbr>物を<wbr>受け取って<wbr>占有し、<wbr>他の<wbr>債権者に<wbr>先立って<wbr>弁済を<wbr>受ける<wbr>権利です<wbr>（342条）。<wbr>契約で<wbr>設定します。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">設定</td><td data-label="ルール">質権者に<wbr>目的物を<wbr>引き渡す<wbr>ことで、<wbr>効力が<wbr>生じる</td><td data-label="条文"><span style='white-space:nowrap'>344条</span></td></tr>
+<tr><td data-label="論点">代理占有</td><td data-label="ルール">質権設定者に、<wbr>自分に<wbr>代わって<wbr>占有させる<wbr>ことは<wbr>できない</td><td data-label="条文"><span style='white-space:nowrap'>345条</span></td></tr>
+<tr><td data-label="論点">被担保債権の<wbr>範囲</td><td data-label="ルール">元本・利息・違約金・実行費用・保存費用・損害賠償。<wbr>別段の<wbr>定めが<wbr>あれば<wbr>別</td><td data-label="条文"><span style='white-space:nowrap'>346条</span></td></tr>
+<tr><td data-label="論点">留置</td><td data-label="ルール">弁済を<wbr>受けるまで<wbr>質物を<wbr>留置できる。<wbr>ただし優先する<wbr>債権者には<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>347条</span></td></tr>
+<tr><td data-label="論点">流質契約の<wbr>禁止</td><td data-label="ルール">弁済期前の<wbr>契約で、<wbr>質物の<wbr>所有権を<wbr>取得させる<wbr>約束などは<wbr>できない</td><td data-label="条文"><span style='white-space:nowrap'>349条</span></td></tr>
+<tr><td data-label="論点">留置権・先取特権の<wbr>規定の<wbr>準用</td><td data-label="ルール">296条から<wbr>300条と<wbr>304条<wbr>（不<wbr>可分性・果実・保管・費用・時効・物上代位）</td><td data-label="条文"><span style='white-space:nowrap'>350条</span></td></tr>
+<tr><td data-label="論点">動産質の<wbr>対抗要件</td><td data-label="ルール">継続して<wbr>質物を<wbr>占有しなければ、<wbr>第三者に<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>352条</span></td></tr>
+<tr><td data-label="論点">不動産質</td><td data-label="ルール">使用収益が<wbr>できる。<wbr>管理の<wbr>費用と<wbr>不動産の<wbr>負担を<wbr>負い、<wbr>利息は<wbr>請求できない。<wbr>存続期間は<wbr>10年が<wbr>上限</td><td data-label="条文">356条から<wbr>358条・360条</td></tr>
+<tr><td data-label="論点">権利質</td><td data-label="ルール">財産権を<wbr>目的に<wbr>できる。<wbr>債権が<wbr>目的なら、<wbr>第三債務者への<wbr>通知か<wbr>承諾が<wbr>対抗要件<wbr>（467条に<wbr>従う）</td><td data-label="条文"><span style='white-space:nowrap'>362条・364条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：質権の<wbr>要点（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第342条から<wbr>第366条。<wbr>表は<wbr>要旨。<wbr>356条から<wbr>358条は、<wbr>別段の<wbr>定めや<wbr>担保不動産収益執行の<wbr>開始が<wbr>ある<wbr>とき<wbr>適用しない<wbr>（359条）。<wbr>構成は<a href="https://tochidai.info/takken/pledge/" target="_blank" rel="noopener">宅建士試験<wbr>「質権と<wbr>留置権の<wbr>違い」</a>の、<wbr>質権と<wbr>留置権を<wbr>対比する<wbr>整理を<wbr>参考に<wbr>しました。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>流質契約の<wbr>禁止は、<wbr>貸す側が<wbr>質物を<wbr>安く<wbr>取り上げるのを<wbr>防ぐ<wbr>規定です。<wbr>弁済期の<wbr>前に<wbr>結ぶ<wbr>約束が<wbr>対象です。</p>
+  <p>債権の<wbr>質入れでは、<wbr>債権譲渡の<wbr>対抗要件の<wbr>考え方を<wbr>使います。<a href="/blog/takken-saiken-joto">債権譲渡<wbr>（民法466条〜）</a>が、<wbr>そのまま<wbr>役に<wbr>立ちます。</p>
+
+  <h2 id="s4">4. 先取特権<wbr>（303条〜341条）</h2>
+  <p>先取特権は、<wbr>法律が<wbr>定めた<wbr>債権を<wbr>持つ人が、<wbr>債務者の<wbr>財産から、<wbr>他の<wbr>債権者に<wbr>先立って<wbr>弁済を<wbr>受ける<wbr>権利です<wbr>（303条）。<wbr>契約は<wbr>要りません。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">種類</th><th scope="col">対象</th><th scope="col">生じる<wbr>原因（条文）</th></tr>
+<tr><td data-label="種類">一般の<wbr>先取特権</td><td data-label="対象">債務者の<wbr>総財産</td><td data-label="生じる原因（条文）">共益の<wbr>費用・雇用関係・子の<wbr>監護の<wbr>費用・葬式の<wbr>費用・<wbr>日用品の<wbr>供給（306条）</td></tr>
+<tr><td data-label="種類">動産の<wbr>先取特権</td><td data-label="対象">債務者の<wbr>特定の<wbr>動産</td><td data-label="生じる原因（条文）">不動産の<wbr>賃貸借・旅館の<wbr>宿泊・運輸・動産の<wbr>保存・動産の<wbr>売買・<wbr>種苗や<wbr>肥料の<wbr>供給・農業の<wbr>労務・工業の<wbr>労務（311条）</td></tr>
+<tr><td data-label="種類">不動産の<wbr>先取特権</td><td data-label="対象">債務者の<wbr>特定の<wbr>不動産</td><td data-label="生じる原因（条文）">不動産の<wbr>保存・<wbr>不動産の<wbr>工事・<wbr>不動産の<wbr>売買（325条）</td></tr>
+</table>
+</div>
+<figcaption><p>図4：先取特権の<wbr>3種類<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第303条・第306条・第311条・第325条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>不動産の<wbr>先取特権は、<wbr>登記が<wbr>絡みます。<wbr>次の<wbr>表で<wbr>整理します。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">物上代位</td><td data-label="ルール">目的物の<wbr>売却・賃貸・滅失・損傷で<wbr>債務者が<wbr>受ける<wbr>金銭などにも<wbr>行使できる。<wbr>払渡し・<wbr>引渡しの<wbr>前に<wbr>差押えが<wbr>必要</td><td data-label="条文"><span style='white-space:nowrap'>304条1項</span></td></tr>
+<tr><td data-label="論点">一般の<wbr>先取特権の<wbr>対抗</td><td data-label="ルール">不動産に<wbr>ついて<wbr>登記が<wbr>なくても、<wbr>特別担保を<wbr>持たない<wbr>債権者に<wbr>対抗できる。<wbr>登記を<wbr>した<wbr>第三者には<wbr>対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>336条</span></td></tr>
+<tr><td data-label="論点">不動産保存の<wbr>先取特権</td><td data-label="ルール">保存行為が<wbr>完了した後、<wbr>直ちに<wbr>登記する</td><td data-label="条文"><span style='white-space:nowrap'>337条</span></td></tr>
+<tr><td data-label="論点">不動産工事の<wbr>先取特権</td><td data-label="ルール">工事を<wbr>始める<wbr>前に、<wbr>費用の<wbr>予算額を<wbr>登記する。<wbr>予算額を<wbr>超える<wbr>部分は<wbr>存在しない</td><td data-label="条文"><span style='white-space:nowrap'>338条1項</span></td></tr>
+<tr><td data-label="論点">登記した<wbr>保存・工事の<wbr>先取特権</td><td data-label="ルール">抵当権に<wbr>先立って<wbr>行使できる</td><td data-label="条文"><span style='white-space:nowrap'>339条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：物上代位と<wbr>登記（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第304条・第336条から<wbr>第339条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>登記の<wbr>時期が、<wbr>保存は<wbr>「直ちに」、<wbr>工事は<wbr>「始める<wbr>前に」と<wbr>違います。<wbr>ここで<wbr>入れ替わる<wbr>問題が<wbr>出ます。</p>
+
+  <h2 id="s5">5. 3つを<wbr>1枚に<wbr>並べる</h2>
+  <p>占有、<wbr>優先弁済、<wbr>物上代位の<wbr>3列で、<wbr>3つを<wbr>比べます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">留置権</th><th scope="col">質権</th><th scope="col">先取特権</th></tr>
+<tr><td data-label="項目">成り<wbr>立ち</td><td data-label="留置権">法律で<wbr>当然に<wbr>生じる</td><td data-label="質権">契約で<wbr>設定する</td><td data-label="先取特権">法律で<wbr>当然に<wbr>生じる</td></tr>
+<tr><td data-label="項目">占有</td><td data-label="留置権">占有している<wbr>間だけ。<wbr>失うと<wbr>消滅（302条。<wbr>承諾を<wbr>得た賃貸・質入れは<wbr>除く）</td><td data-label="質権">引渡しが<wbr>効力の<wbr>発生要件。<wbr>継続占有が<wbr>動産質の<wbr>対抗要件<wbr>（344条・352条）</td><td data-label="先取特権">成立の<wbr>要件ではない</td></tr>
+<tr><td data-label="項目">優先弁済</td><td data-label="留置権">規定なし。<wbr>留置して<wbr>弁済を<wbr>促す</td><td data-label="質権">あり<wbr>（342条）</td><td data-label="先取特権">あり<wbr>（303条）</td></tr>
+<tr><td data-label="項目">物上代位</td><td data-label="留置権">規定なし</td><td data-label="質権">あり<wbr>（350条で<wbr>304条を<wbr>準用）</td><td data-label="先取特権">あり<wbr>（304条）</td></tr>
+<tr><td data-label="項目">流質</td><td data-label="留置権">—</td><td data-label="質権">禁止（349条）</td><td data-label="先取特権">—</td></tr>
+</table>
+</div>
+<figcaption><p>図6：3つの<wbr>比較（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第295条から<wbr>第304条・第342条から<wbr>第352条。<wbr>表は<wbr>要旨。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>留置権だけが、<wbr>物上代位も<wbr>優先弁済も、<wbr>条文に<wbr>ありません。<wbr>この<wbr>1点が、<wbr>択一の<wbr>最初の<wbr>分かれ目です。</p>
+
+  <h2 id="s6">6. 引っかけの<wbr>見分け方</h2>
+  <p>担保物権の<wbr>問題は、<wbr>3つの<wbr>性質を<wbr>入れ替える<wbr>形で<wbr>出ます。<wbr>誤りの<wbr>型を<wbr>6つに<wbr>まとめました。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">留置権者は、<wbr>債務者の<wbr>承諾なしに<wbr>留置物を<wbr>賃貸できる</td><td data-label="正しい整理">承諾が<wbr>要る。<wbr>保存に<wbr>必要な<wbr>使用は<wbr>例外（298条2項）</td></tr>
+<tr><td data-label="誤りの文">留置権を<wbr>行使している<wbr>間は、<wbr>債権の<wbr>消滅時効は<wbr>進まない</td><td data-label="正しい整理">進行を<wbr>妨げない<wbr>（300条）</td></tr>
+<tr><td data-label="誤りの文">不法行為で<wbr>物を<wbr>占有した<wbr>人も、<wbr>留置権を<wbr>主張できる</td><td data-label="正しい整理">占有が<wbr>不法行為に<wbr>よって<wbr>始まった<wbr>ときは、<wbr>成立しない<wbr>（295条2項）</td></tr>
+<tr><td data-label="誤りの文">質権の<wbr>設定契約で、<wbr>弁済が<wbr>なければ<wbr>質物の<wbr>所有権を<wbr>質権者に<wbr>移すと<wbr>決められる</td><td data-label="正しい整理">弁済期前の<wbr>契約では<wbr>決められない<wbr>（349条）</td></tr>
+<tr><td data-label="誤りの文">動産質権者は、<wbr>占有を<wbr>失っても、<wbr>質権を<wbr>第三者に<wbr>対抗できる</td><td data-label="正しい整理">継続して<wbr>占有しなければ<wbr>対抗できない<wbr>（352条）</td></tr>
+<tr><td data-label="誤りの文">一般の<wbr>先取特権は、<wbr>不動産に<wbr>登記が<wbr>なければ、<wbr>一般債権者にも<wbr>対抗できない</td><td data-label="正しい整理">登記が<wbr>なくても、<wbr>特別担保を<wbr>持たない<wbr>債権者に<wbr>対抗できる<wbr>（336条）</td></tr>
+</table>
+</div>
+<figcaption><p>図7：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第295条・第298条・第300条・第336条・第349条・第352条。<wbr>2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>留置権は<wbr>留置だけ。</b>優先弁済・物上代位の<wbr>規定は<wbr>ない。</li><li><b>質権は<wbr>占有と<wbr>流質禁止。</b>動産質は<wbr>継続占有で<wbr>対抗。</li><li><b>先取特権は<wbr>法定。</b>物上代位は<wbr>差押え、<wbr>登記は<wbr>保存と<wbr>工事で<wbr>時期が<wbr>違う。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図7の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>6つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>登記の<wbr>基本は<a href="/blog/takken-fudosan-touki">不動産登記法<wbr>（表題部・権利部・仮登記）</a>で<wbr>確認してください。</p>
+
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（295条から<wbr>304条、<wbr>306条、<wbr>311条、<wbr>325条、<wbr>336条から<wbr>339条、<wbr>342条から<wbr>366条）。<wbr>2026年12月1日確認。<wbr>令和8年6月24日施行の<wbr>条文で、<wbr>2027年4月1日時点の<wbr>施行版も<wbr>本文が<wbr>同じである<wbr>ことを<wbr>確認しました。<wbr>手本と<wbr>して、<a href="https://takken-success.info/news/takken-ryuchiken/" target="_blank" rel="noopener">宅建通信講座LETOS<wbr>「留置権」</a>と<a href="https://tochidai.info/takken/pledge/" target="_blank" rel="noopener">宅建士試験<wbr>「質権と<wbr>留置権の<wbr>違い」</a>（いずれも<wbr>2026年12月1日に<wbr>開いた）の、<wbr>留置権と<wbr>質権を<wbr>対比する<wbr>構成を<wbr>参考に<wbr>しました。<wbr>両ページに<wbr>先取特権の<wbr>比較表は<wbr>なかったので、<wbr>先取特権の<wbr>部分は<wbr>条文から<wbr>作っています。<wbr>判例の<wbr>整理と、<wbr>抵当権・根抵当権は、<wbr>この<wbr>記事では<wbr>扱っていません。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>担保の<wbr>設定では、<wbr>個別の<wbr>契約と<wbr>登記の<wbr>確認が<wbr>必要です。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-teitouken">▸ 抵当権と<wbr>法定地上権</a>
+    <a href="/blog/takken-saiken-joto">▸ 債権譲渡<wbr>（民法466条〜）</a>
+    <a href="/blog/takken-fudosan-touki">▸ 不動産登記法<wbr>（表題部・権利部・仮登記）</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_tanpo_bukken&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
+  </div>
+</article>
+</main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+</body>
+</html>
