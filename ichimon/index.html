@@ -72,12 +72,15 @@
  .qlist .ans{display:inline-block;font-weight:700;color:var(--ink);margin-right:6px}
  .alist{list-style:none;margin:12px 0 0;padding:0}
  .alist li{margin:0 0 10px}
- .acard{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;
-  padding:14px 16px;text-decoration:none;color:var(--ink);border-left:4px solid var(--brand)}
+ .acard{display:block;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 20px;text-decoration:none;color:var(--ink)}
+ /* J1141: 左の色帯は border-left だと角で三日月に細る→内側の棒（角丸なし・上下12px内側）にする */
+ .acard::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--c,var(--brand))}
  .acard .at{font-size:1.0625rem;font-weight:700;color:var(--brand2);display:block;line-height:1.85}
  .acard .ad{font-size:0.9375rem;color:var(--muted);display:block;margin-top:5px;line-height:1.85}
  /* 論点別カード＝分野別カードと区別する（角丸の帯＋分野バッジ） */
- .acard.topic{border-left-width:6px;background:transparent}
+ .acard.topic{background:transparent}
+ .acard.topic::before{width:6px}
  .acard.topic .fld{display:inline-block;font-size:0.9375rem;font-weight:700;color:var(--muted);
   border:1px solid var(--line);border-radius:999px;padding:3px 9px;margin-bottom:8px;line-height:1.3}
  /* ここから: 共通CSS(legal.css)のスケールをこのページ内だけ上書きする。
@@ -142,24 +145,24 @@
   <h2>分野別の一問一答（○×84問）</h2>
   <p>まずは分野を選んで、その分野の問題をひととおり解く入口です。</p>
   <ul class="alist">
-    <li><a class="acard" href="/ichimon/gyoho" style="border-left-color:#7a2fe0"><span class="at">宅建業法の一問一答（○×24問）</span><span class="ad">本試験の出題は20問（問26〜45）。免許・宅建士・35条書面・37条書面・8種制限・報酬額の制限など、条文の数字と主語がそのまま問われるので、○×で「どこが入れ替えられているか」を高速に見抜く練習が効きます。</span></a></li>
-    <li><a class="acard" href="/ichimon/kenri" style="border-left-color:#e0692f"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">本試験の出題は14問（問1〜14）。民法を中心に、借地借家法・区分所有法・不動産登記法まで範囲が広く、深追いすると時間が溶ける分野です。</span></a></li>
-    <li><a class="acard" href="/ichimon/horei" style="border-left-color:#2f9e6a"><span class="at">法令上の制限の一問一答（○×18問）</span><span class="ad">本試験の出題は8問（問15〜22）。都市計画法・建築基準法から各2問程度、盛土規制法・土地区画整理法・農地法・国土利用計画法などから各1問程度が出ます。</span></a></li>
-    <li><a class="acard" href="/ichimon/zei" style="border-left-color:#c0398f"><span class="at">税・その他の一問一答（○×16問）</span><span class="ad">本試験の出題は8問（税2問＋地価公示または鑑定評価1問＋5問免除科目5問）。1テーマあたりの出題は少ないぶん、押さえる論点を絞れば得点しやすい分野です。</span></a></li>
+    <li><a class="acard" href="/ichimon/gyoho" style="--c:#7a2fe0"><span class="at">宅建業法の一問一答（○×24問）</span><span class="ad">本試験の出題は20問（問26〜45）。免許・宅建士・35条書面・37条書面・8種制限・報酬額の制限など、条文の数字と主語がそのまま問われるので、○×で「どこが入れ替えられているか」を高速に見抜く練習が効きます。</span></a></li>
+    <li><a class="acard" href="/ichimon/kenri" style="--c:#e0692f"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">本試験の出題は14問（問1〜14）。民法を中心に、借地借家法・区分所有法・不動産登記法まで範囲が広く、深追いすると時間が溶ける分野です。</span></a></li>
+    <li><a class="acard" href="/ichimon/horei" style="--c:#2f9e6a"><span class="at">法令上の制限の一問一答（○×18問）</span><span class="ad">本試験の出題は8問（問15〜22）。都市計画法・建築基準法から各2問程度、盛土規制法・土地区画整理法・農地法・国土利用計画法などから各1問程度が出ます。</span></a></li>
+    <li><a class="acard" href="/ichimon/zei" style="--c:#c0398f"><span class="at">税・その他の一問一答（○×16問）</span><span class="ad">本試験の出題は8問（税2問＋地価公示または鑑定評価1問＋5問免除科目5問）。1テーマあたりの出題は少ないぶん、押さえる論点を絞れば得点しやすい分野です。</span></a></li>
   </ul>
 
   <h2>論点別の問題（頻出テーマを深掘り）</h2>
   <p>よく検索される論点は、分野ページから切り出して専用の問題ページにしています。○×だけでなく<b>計算して選ぶ形式</b>のページもあります。1つの論点を続けて解けるので、「ここだけ苦手」を潰すのに向いています。</p>
   <ul class="alist">
-    <li><a class="acard topic" href="/ichimon/cooling-off" style="border-left-color:#7a2fe0"><span class="fld">宅建業法</span><span class="at">クーリング・オフの問題（○×17問）</span><span class="ad">宅建業法37条の2の頻出論点だけを集中演習。事務所等の範囲・8日の起算日・特約の有効性まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/hoshu" style="border-left-color:#7a2fe0"><span class="fld">宅建業法・計算</span><span class="at">報酬計算の問題（計算して選ぶ13問）</span><span class="ad">速算式（3%＋6万円）・消費税の課税/免税・代理の2倍・賃貸の借賃1か月・権利金・800万円以下の空家等の特例（令和6年改正）まで。解説に根拠告示つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/ishihyoji" style="border-left-color:#e0692f"><span class="fld">権利関係</span><span class="at">意思表示の問題（○×18問）</span><span class="ad">権利関係の最頻出テーマを集中演習。心裡留保・虚偽表示・錯誤（動機の錯誤・重過失）・詐欺・強迫と、第三者保護が「善意」か「善意無過失」かの横断比較表つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/dairi" style="border-left-color:#e0692f"><span class="fld">権利関係</span><span class="at">代理の問題（○×24問）</span><span class="ad">民法99条〜118条の代理を集中演習。顕名・復代理・自己契約と双方代理・代理権の消滅事由・表見代理の3類型（109/110/112条）・無権代理の催告権/取消権/無権代理人の責任まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/jikou" style="border-left-color:#e0692f"><span class="fld">権利関係</span><span class="at">時効の問題（○×24問）</span><span class="ad">取得時効は占有開始時の善意無過失で10年か20年、消滅時効は知った時から5年・行使できる時から10年。完成猶予と更新の違い、援用権者、時効利益の放棄まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/teitouken" style="border-left-color:#e0692f"><span class="fld">権利関係</span><span class="at">抵当権の問題（○×24問）</span><span class="ad">効力の及ぶ範囲・順位は登記の前後・順位変更は登記が効力要件・物上代位の差押え・代価弁済と抵当権消滅請求・法定地上権・一括競売・引渡猶予6か月まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/nochiho" style="border-left-color:#2f9e6a"><span class="fld">法令上の制限</span><span class="at">農地法の問題（○×14問）</span><span class="ad">ほぼ毎年1問出る農地法だけを集中演習。3条・4条・5条の許可権者、市街化区域内の特例、相続の扱い、4ha超の大臣協議まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/kaihatsu" style="border-left-color:#2f9e6a"><span class="fld">法令上の制限</span><span class="at">開発許可の問題（○×22問）</span><span class="ad">都市計画法29条の頻出論点だけを集中演習。市街化区域1,000㎡・三大都市圏500㎡・市街化調整区域は規模不問という面積基準、農林漁業用と公益上必要な建築物の例外、変更/廃止/承継、工事完了公告前後の建築制限まで、解説に根拠条文つき。</span></a></li>
-    <li><a class="acard topic" href="/ichimon/kenpei-yoseki" style="border-left-color:#2f9e6a"><span class="fld">法令上の制限・計算</span><span class="at">建蔽率・容積率の計算問題（計算して選ぶ13問）</span><span class="ad">角地＋1/10・防火地域内の耐火建築物＋1/10・両方で＋2/10・建蔽率8割地域の適用除外・前面道路の幅員×法定乗数（住居系4/10、その他6/10）と指定容積率の小さい方・2地域にまたがる加重平均まで。解説に建築基準法52条/53条の根拠つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/cooling-off" style="--c:#7a2fe0"><span class="fld">宅建業法</span><span class="at">クーリング・オフの問題（○×17問）</span><span class="ad">宅建業法37条の2の頻出論点だけを集中演習。事務所等の範囲・8日の起算日・特約の有効性まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/hoshu" style="--c:#7a2fe0"><span class="fld">宅建業法・計算</span><span class="at">報酬計算の問題（計算して選ぶ13問）</span><span class="ad">速算式（3%＋6万円）・消費税の課税/免税・代理の2倍・賃貸の借賃1か月・権利金・800万円以下の空家等の特例（令和6年改正）まで。解説に根拠告示つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/ishihyoji" style="--c:#e0692f"><span class="fld">権利関係</span><span class="at">意思表示の問題（○×18問）</span><span class="ad">権利関係の最頻出テーマを集中演習。心裡留保・虚偽表示・錯誤（動機の錯誤・重過失）・詐欺・強迫と、第三者保護が「善意」か「善意無過失」かの横断比較表つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/dairi" style="--c:#e0692f"><span class="fld">権利関係</span><span class="at">代理の問題（○×24問）</span><span class="ad">民法99条〜118条の代理を集中演習。顕名・復代理・自己契約と双方代理・代理権の消滅事由・表見代理の3類型（109/110/112条）・無権代理の催告権/取消権/無権代理人の責任まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/jikou" style="--c:#e0692f"><span class="fld">権利関係</span><span class="at">時効の問題（○×24問）</span><span class="ad">取得時効は占有開始時の善意無過失で10年か20年、消滅時効は知った時から5年・行使できる時から10年。完成猶予と更新の違い、援用権者、時効利益の放棄まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/teitouken" style="--c:#e0692f"><span class="fld">権利関係</span><span class="at">抵当権の問題（○×24問）</span><span class="ad">効力の及ぶ範囲・順位は登記の前後・順位変更は登記が効力要件・物上代位の差押え・代価弁済と抵当権消滅請求・法定地上権・一括競売・引渡猶予6か月まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/nochiho" style="--c:#2f9e6a"><span class="fld">法令上の制限</span><span class="at">農地法の問題（○×14問）</span><span class="ad">ほぼ毎年1問出る農地法だけを集中演習。3条・4条・5条の許可権者、市街化区域内の特例、相続の扱い、4ha超の大臣協議まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/kaihatsu" style="--c:#2f9e6a"><span class="fld">法令上の制限</span><span class="at">開発許可の問題（○×22問）</span><span class="ad">都市計画法29条の頻出論点だけを集中演習。市街化区域1,000㎡・三大都市圏500㎡・市街化調整区域は規模不問という面積基準、農林漁業用と公益上必要な建築物の例外、変更/廃止/承継、工事完了公告前後の建築制限まで、解説に根拠条文つき。</span></a></li>
+    <li><a class="acard topic" href="/ichimon/kenpei-yoseki" style="--c:#2f9e6a"><span class="fld">法令上の制限・計算</span><span class="at">建蔽率・容積率の計算問題（計算して選ぶ13問）</span><span class="ad">角地＋1/10・防火地域内の耐火建築物＋1/10・両方で＋2/10・建蔽率8割地域の適用除外・前面道路の幅員×法定乗数（住居系4/10、その他6/10）と指定容積率の小さい方・2地域にまたがる加重平均まで。解説に建築基準法52条/53条の根拠つき。</span></a></li>
   </ul>
 
   <h2>一問一答の使い方</h2>

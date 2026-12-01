@@ -217,7 +217,7 @@
       var n = liveStreak(st, today);
       var doneToday = st.last === today;
       var html =
-        '<h2 class="sn-t">今日の10問</h2>' +
+        '<h2 class="sn-t" style="border-left:0;padding-left:0">今日の10問</h2>' +
         '<p class="d10-no">' + jpDate(today) + "・第" + setNo(today) + "回（全" + FIELDS.length + "分野の○×から日替わり）</p>" +
         '<ul class="d10-chips"><li>連続<b>' + n + "</b>日</li><li>最高<b>" + (st.best || 0) + "</b>日</li></ul>";
       var label;
@@ -291,7 +291,7 @@
       var c = S.items[S.i],
         total = S.items.length;
       box.innerHTML =
-        '<h2 class="sn-t">今日の10問</h2>' +
+        '<h2 class="sn-t" style="border-left:0;padding-left:0">今日の10問</h2>' +
         '<div class="tr"><div class="tbar"><span>第 <b>' + (S.i + 1) + "</b> / " + total + " 問</span><span>正解 <b>" + S.ok + "</b></span></div>" +
         '<div class="tmeter"><i style="width:' + Math.round((S.i / total) * 100) + '%"></i></div>' +
         '<p class="d10-fld">' + esc(c.f) + "</p>" +
@@ -358,7 +358,7 @@
       var total = S.items.length,
         rate = Math.round((S.ok / total) * 100);
       var html =
-        '<h2 class="sn-t">今日の10問の結果</h2>' +
+        '<h2 class="sn-t" style="border-left:0;padding-left:0">今日の10問の結果</h2>' +
         '<div class="tr tres"><div class="big">' + rate + "%</div>" +
         '<p class="d10-no">' + total + "問中 " + S.ok + "問 正解" + (S.mode === "replay" ? "（解き直し・記録は変わりません）" : "") + "</p>" +
         '<ul class="d10-chips" style="justify-content:center"><li>連続<b>' + liveStreak(st, dayKey()) + "</b>日</li><li>最高<b>" + (st.best || 0) + "</b>日</li></ul></div>";

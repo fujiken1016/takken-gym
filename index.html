@@ -144,6 +144,7 @@
   .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
   .sec{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:0 2px 4px}
   .sec h2{font-size:var(--fs-h2);font-weight:700;line-height:var(--lh-tight);letter-spacing:.01em;flex:0 1 auto}
+  .sec h2 .h2sub{font-size:var(--fs-base);font-weight:600;color:var(--muted);letter-spacing:0}
   .sec .lnk{font-size:var(--fs-sm);color:var(--brand);font-weight:600;flex-shrink:0}
   .sec .lnk a{display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:none}
   .eyebrow{font-size:var(--fs-sm);font-weight:600;color:var(--muted);letter-spacing:.02em;line-height:var(--lh-ui)}
@@ -169,10 +170,11 @@
   .ring .lbl span{font-size:var(--fs-sm);opacity:.95;display:block;letter-spacing:.06em;font-weight:600}
   .cta{margin-top:16px;width:100%;min-height:48px;background:#fff;color:var(--hero-a);font-weight:700;font-size:var(--fs-lead);
     padding:14px 16px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:9px;
-    box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .12s;line-height:var(--lh-ui)}
-  .cta:active{transform:scale(.98)}
+    box-shadow:0 4px 0 rgba(15,8,30,.34),0 10px 22px rgba(0,0,0,.16);transition:transform .12s,box-shadow .12s;line-height:var(--lh-ui)}
+  .cta:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(15,8,30,.34)}  /* J1141: 下辺の影＝押せる手がかり（Duolingo/マイベストの型）・押すと沈む */
   .cta .hint{font-weight:600;font-size:var(--fs-sm);opacity:.7}
   .cta.resume{background:rgba(15,8,30,.78);color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none;margin-top:12px;font-size:var(--fs-base);padding:12px 16px}
+  .cta.resume:active{transform:scale(.98);box-shadow:none}
 
   /* WEAK POINT */
   .weak{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);
@@ -184,11 +186,13 @@
   .weak .go{background:var(--brand);color:var(--on-brand);font-weight:700;font-size:var(--fs-sm);min-height:48px;padding:0 18px;border-radius:var(--r-pill);flex-shrink:0}
 
   /* 状態別の入口（商戦期ルーター） */
-  .dday{font-size:var(--fs-sm);font-weight:600;color:var(--brand);text-align:right;line-height:var(--lh-ui);margin-left:auto}
+  .dday{font-size:var(--fs-sm);font-weight:600;color:var(--brand);text-align:left;line-height:var(--lh-ui);flex:1 0 100%;margin:2px 0 0}  /* J1141: 補足文は見出しの下に左寄せ（右寄せ2行で見出し行を押し下げていた） */
   .routes{display:flex;flex-direction:column;gap:10px}
   .rt{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);
-    border-left:4px solid var(--line-strong);border-radius:var(--r-sm);padding:14px;min-height:60px;
+    border-left:1px solid var(--line);position:relative;border-radius:var(--r-sm);padding:14px 14px 14px 17px;min-height:60px;
     text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .12s,border-color .2s}
+  .rt::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:var(--line-strong)}  /* J1141: 左バーは角丸に沿って三日月にならないよう内側の棒に */
+  .rt.top::before{background:var(--brand)}
   .rt:active{transform:scale(.99)}
   .rt:hover{border-color:var(--brand)}
   .rt .ic{font-size:var(--fs-h3);line-height:1;flex-shrink:0;width:28px;text-align:center}
@@ -197,7 +201,7 @@
   .rt .t{display:block;font-size:var(--fs-base);font-weight:700;line-height:var(--lh-tight);margin-top:4px}
   .rt .d{display:block;font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);margin-top:4px}
   .rt .chev{color:var(--muted);font-size:var(--fs-lead);font-weight:700;flex-shrink:0}
-  .rt.top{border-left-color:var(--brand);background:var(--brand-soft)}
+  .rt.top{background:var(--brand-soft)}
   .rt.top .t{font-size:var(--fs-lead)}
   .rt .now{display:inline-block;font-size:var(--fs-sm);font-weight:600;color:var(--on-brand);background:var(--brand);
     border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.02em}
@@ -470,6 +474,8 @@
     padding:10px 12px;text-decoration:none;color:var(--ink);font-size:var(--fs-base);font-weight:600;line-height:var(--lh-tight);
     border-bottom:1px solid var(--line)}
   .ichi a:last-child{border-bottom:0;color:var(--brand)}
+  .ichi a .ichi-t{display:block;min-width:0}
+  .ichi a .ichi-t small{display:block;font-size:var(--fs-sm);font-weight:400;color:var(--muted);line-height:var(--lh-body);margin-top:2px}  /* J1141: 4行に潰れていた長い行を、題名＋補足の2段に */
   .ichi a .n{font-size:var(--fs-sm);color:var(--muted);font-weight:600;flex-shrink:0}
 
   .disclaimer{font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);text-align:center;padding:2px 10px}
@@ -490,7 +496,7 @@
   h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
   .rt .q,.rt .t,.rt .d,.mode .t,.mode .d,.weak .txt .t,.ichi a,.promo-h,.dlink,.disclaimer{word-break:auto-phrase;text-wrap-style:pretty}
   .bchip{width:116px;padding:12px 4px}
-  .rt{padding:14px 13px}
+  .rt{padding:14px 13px 14px 16px}
   .dday{word-break:auto-phrase;text-wrap-style:balance}
   b,strong{font-weight:700}
   /* J919 K83：不正解の選択肢を一度だけ揺らして気づかせる（0.4秒・動きを減らす設定では無し） */
@@ -563,20 +569,20 @@
       </div>
 
       <div>
-        <div class="sec"><h2>分野別の一問一答（○×）</h2><span class="lnk"><a href="/ichimon/" style="color:inherit;text-decoration:none">すべて ›</a></span></div>
+        <div class="sec"><h2>分野別の一問一答<span class="h2sub">（○×）</span></h2><span class="lnk"><a href="/ichimon/" style="color:inherit;text-decoration:none">すべて ›</a></span></div>
         <div class="card ichi">
           <a href="/ichimon/gyoho">宅建業法の一問一答<span class="n">24問 ›</span></a>
           <a href="/ichimon/kenri">権利関係の一問一答<span class="n">26問 ›</span></a>
           <a href="/ichimon/horei">法令上の制限の一問一答<span class="n">18問 ›</span></a>
           <a href="/ichimon/zei">税・その他の一問一答<span class="n">16問 ›</span></a>
-          <a href="/chikaradameshi/">宅建 力試し（50点換算の判定つき）／50問の本番モードは印刷・PDF保存もできます<span class="n">12問 ›</span></a>
-          <a href="/toukei-quiz/">統計クイズ2026（問48の暗記チェック）<span class="n">12問 ›</span></a>
+          <a href="/chikaradameshi/"><span class="ichi-t">宅建 力試し<small>50点換算の判定つき。50問の本番モードは印刷・PDF保存もできます</small></span><span class="n">12問 ›</span></a>
+          <a href="/toukei-quiz/"><span class="ichi-t">統計クイズ2026<small>問48の暗記チェック</small></span><span class="n">12問 ›</span></a>
           <a href="/toujitsu-check/">試験当日の持ち物チェック＆タイムライン<span class="n">無料 ›</span></a>
-          <a href="/jikan-haibun/">時間配分・解く順番シミュレータ（作った時間割は模試に持ち込めます）<span class="n">無料 ›</span></a>
-          <a href="/ichimon/dairi">代理の問題（無権代理・表見代理・代理権の消滅）<span class="n">24問 ›</span></a>
-          <a href="/ichimon/jikou">時効の問題（取得時効・消滅時効・完成猶予と更新）<span class="n">24問 ›</span></a>
-          <a href="/ichimon/teitouken">抵当権の問題（法定地上権・抵当権消滅請求・物上代位）<span class="n">24問 ›</span></a>
-          <a href="/ichimon/">論点別の問題（代理／時効／抵当権／意思表示／クーリング・オフ／報酬計算／農地法／開発許可／建蔽率・容積率）<span class="n">9本 ›</span></a>
+          <a href="/jikan-haibun/"><span class="ichi-t">時間配分・解く順番シミュレータ<small>作った時間割は模試に持ち込めます</small></span><span class="n">無料 ›</span></a>
+          <a href="/ichimon/dairi"><span class="ichi-t">代理の問題<small>無権代理・表見代理・代理権の消滅</small></span><span class="n">24問 ›</span></a>
+          <a href="/ichimon/jikou"><span class="ichi-t">時効の問題<small>取得時効・消滅時効・完成猶予と更新</small></span><span class="n">24問 ›</span></a>
+          <a href="/ichimon/teitouken"><span class="ichi-t">抵当権の問題<small>法定地上権・抵当権消滅請求・物上代位</small></span><span class="n">24問 ›</span></a>
+          <a href="/ichimon/"><span class="ichi-t">論点別の問題<small>代理／時効／抵当権／意思表示／クーリング・オフ／報酬計算／農地法／開発許可／建蔽率・容積率</small></span><span class="n">9本 ›</span></a>
           <a href="/ichimon/">分野別 一問一答の一覧を見る ›</a>
           <a href="/chinkan/ichimon/">賃貸不動産経営管理士の一問一答<span class="n">30問 ›</span></a>
         </div>

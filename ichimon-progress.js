@@ -189,7 +189,7 @@
     box.className = "sn";
 
     var html =
-      '<h2 class="sn-t">あなたの達成度</h2>' +
+      '<h2 class="sn-t" style="border-left:0;padding-left:0">あなたの達成度</h2>' +
       '<p class="sn-lead">解いた結果はこの端末の中だけに残ります。' +
       "会員登録もメールアドレスも不要で、どこにも送信していません。</p>";
 
