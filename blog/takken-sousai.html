@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理 | 宅建GYM</title>
+<meta name="description" content="相殺は、お互いの債務を対当額で消す仕組みです。使える条件、意思表示のしかた、できない場合（不法行為・差押禁止・差押え後に取得した債権）、差押えとの先後まで、民法505条から512条の番号つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-sousai">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理">
+<meta property="og:description" content="相殺を民法で整理。双方の債務が弁済期にあること、条件・期限は付けられない、悪意の不法行為と人身損害の債務は相殺不可、差押え前に取得した債権なら可。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-sousai">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-sousai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理", "item": "https://takken.mainichi-lab.com/blog/takken-sousai"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理", "description": "相殺は、お互いの債務を対当額で消す仕組みです。使える条件、意思表示のしかた、できない場合（不法行為・差押禁止・差押え後に取得した債権）、差押えとの先後まで、民法505条から512条の番号つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-12-01T09:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-sousai.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-sousai"}, "url": "https://takken.mainichi-lab.com/blog/takken-sousai"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>相殺の要件と禁止される場合</h1>
+  <div class="sub">双方弁済期・意思表示・禁止3つ・差押えとの先後を条文で整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c2.webp" width="1200" height="675" alt="積み重ねた法律書と虫眼鏡、チェックリストのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>お互いに債務を負っているとき、対当額で消す仕組みが相殺です。使える条件、意思表示のしかた、できない場合、差押えとの先後を、民法505条から512条の番号つきで整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>双方の債務が<b>弁済期</b>にあれば相殺できる（505条）</li>
+      <li>意思表示に<b>条件・期限は付けられない</b>。さかのぼって効く（506条）</li>
+      <li><b>悪意の不法行為・人身損害</b>の債務は、加害者側から相殺できない（509条）</li>
+      <li>差押え<b>前</b>に取得した債権なら、相殺を対抗できる（511条）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：相殺は「条件」と「禁止」で考える</a></li><li><a href="#s2">相殺ができる条件：相殺適状</a></li><li><a href="#s3">相殺のしかたと、その効力</a></li><li><a href="#s4">相殺が禁止される場合</a></li><li><a href="#s5">差押えを受けた債権と相殺</a></li><li><a href="#s6">引っかけの見分け方</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 先に結論：相殺は「条件」と「禁止」で考える</h2>
+  <p>相殺は、お互いに債務を負っているとき、対当額で債務を消す仕組みです。使えるかどうかは、まず条件を満たすか、次に禁止に当たらないか、の2段で見ます。</p>
+<figure class="fig">
+<div class="nums"><div><b>双方弁済期</b><span>同種の債務で、どちらも弁済期にある（505条1項）</span></div><div><b>意思表示</b><span>条件・期限は付けられない（506条1項）</span></div><div><b>禁止3つ</b><span>不法行為・差押禁止・差押え後の取得（509条から511条）</span></div></div>
+<figcaption><p>図1：覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条・第506条・第509条から第511条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>相殺適状か：</b>同種の目的で、双方が弁済期にある（505条1項）</li><li><b>意思表示をする：</b>相手方に伝える。条件・期限は付けない（506条1項）</li><li><b>効力：</b>相殺に適するようになった時にさかのぼる（506条2項）</li><li><b>禁止に当たらないか：</b>不法行為・差押禁止・差押えを確認（509条から511条）</li></ol>
+  <p>この順に見ていきます。まず、条件の部分からです。</p>
+
+  <h2 id="s2">2. 相殺ができる条件：相殺適状</h2>
+  <p>二人が互いに同種の目的を有する債務を負担し、双方の債務が弁済期にあるとき、各債務者は対当額で債務を免れます（505条1項）。この状態を、相殺適状といいます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">要件</th><th scope="col">中身</th><th scope="col">たとえば</th></tr>
+<tr><td data-label="要件">債権が対立している</td><td data-label="中身">自分が相手に債権を持ち、相手も自分に債権を持つ</td><td data-label="たとえば">売主Aが買主Bに代金債権、BがAに貸金債権を持つ</td></tr>
+<tr><td data-label="要件">同種の目的</td><td data-label="中身">金銭どうし、など</td><td data-label="たとえば">代金100万円と貸金60万円</td></tr>
+<tr><td data-label="要件">双方が弁済期にある</td><td data-label="中身">どちらの債務も、支払うべき時期が来ている</td><td data-label="たとえば">どちらも期限が来た</td></tr>
+<tr><td data-label="要件">性質が許す</td><td data-label="中身">債務の性質が相殺を許さないときは不可</td><td data-label="たとえば">たとえば、現実に履行しなければ意味がないもの</td></tr>
+</table>
+</div>
+<figcaption><p>図2：相殺の要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条第1項。表の「たとえば」は説明のための例で、条文の文言ではありません。2026年12月1日確認。構成は<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール「民法 第505条【相殺の要件等】」</a>を参考にしました）。</p></figcaption>
+</figure>
+  <p>相殺を持ち出す側の債権を自働債権、消される側の債務を受働債権と呼びます。上の例で、Aが代金債権で相殺するなら、代金債権が自働債権、貸金の債務が受働債権です。</p>
+  <p>条文は、自働債権・受働債権という言葉を使っていません。この呼び方は、整理のための用語です。</p>
+
+  <h2 id="s3">3. 相殺のしかたと、その効力</h2>
+  <p>相殺は、当事者の一方から相手方への意思表示でします（506条1項）。契約のように、相手方の承諾は要りません。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">意思表示</td><td data-label="ルール">一方から相手方に対して行う。条件や期限を付けることはできない</td><td data-label="条文"><span style='white-space:nowrap'>506条1項</span></td></tr>
+<tr><td data-label="論点">効力の発生時</td><td data-label="ルール">双方の債務が相殺に適するようになった時にさかのぼる</td><td data-label="条文"><span style='white-space:nowrap'>506条2項</span></td></tr>
+<tr><td data-label="論点">履行地が違う</td><td data-label="ルール">相殺はできる。ただし、相殺する側は、生じた損害を賠償する</td><td data-label="条文"><span style='white-space:nowrap'>507条</span></td></tr>
+<tr><td data-label="論点">時効で消えた債権</td><td data-label="ルール">消える前に相殺適状になっていたなら、その債権者は相殺できる</td><td data-label="条文"><span style='white-space:nowrap'>508条</span></td></tr>
+<tr><td data-label="論点">充当</td><td data-label="ルール">複数の債権・債務があるときは、別の合意がなければ、相殺適状になった順に、対当額で消える</td><td data-label="条文"><span style='white-space:nowrap'>512条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：相殺の方法と効力（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第506条から第508条・第512条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>さかのぼる基準は、意思表示をした時ではなく、相殺適状になった時です。ここが試験で問われます。</p>
+  <p>時効で消えた債権でも、消える前に相殺適状になっていれば使えます（508条）。消えた後に、新しく適状になる場合は使えません。</p>
+
+  <h2 id="s4">4. 相殺が禁止される場合</h2>
+  <p>条件を満たしても、相殺できない場合があります。条文は、5つの場面を定めています。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">禁止される場面</th><th scope="col">結論</th><th scope="col">条文</th></tr>
+<tr><td data-label="禁止される場面">債務の性質が許さない</td><td data-label="結論">相殺できない</td><td data-label="条文"><span style='white-space:nowrap'>505条1項ただし書</span></td></tr>
+<tr><td data-label="禁止される場面">当事者が相殺を禁止・制限する意思表示をした</td><td data-label="結論">第三者には、その第三者が知っていた、または重大な過失で知らなかったときに限り対抗できる</td><td data-label="条文"><span style='white-space:nowrap'>505条2項</span></td></tr>
+<tr><td data-label="禁止される場面">悪意による不法行為に基づく損害賠償の債務</td><td data-label="結論">その債務者は、相殺を債権者に対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条1号</span></td></tr>
+<tr><td data-label="禁止される場面">人の生命・身体の侵害による損害賠償の債務（上と重なるものを除く）</td><td data-label="結論">同じく、相殺を対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>509条2号</span></td></tr>
+<tr><td data-label="禁止される場面">差押えを禁じた債権</td><td data-label="結論">その債務者は、相殺を債権者に対抗できない</td><td data-label="条文"><span style='white-space:nowrap'>510条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図4：相殺が禁止される場面（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第505条・第509条・第510条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>509条で相殺できなくなるのは、損害賠償の債務を負う側、つまり加害者です。被害者が、自分の損害賠償債権で相殺するのは、この条文では禁じられていません。</p>
+  <p>ただし、債権者がその債権を他人から譲り受けたときは、509条の禁止は外れます（509条ただし書）。不法行為の考え方は、<a href="/blog/takken-fuhou-koui">不法行為（709条〜）</a>で確認できます。</p>
+
+  <h2 id="s5">5. 差押えを受けた債権と相殺</h2>
+  <p>債権が差し押さえられたとき、第三債務者が、自分の債権で相殺できるかが問題になります。511条は、差押えの前か後かで分けます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">自分の債権を取得した時期</th><th scope="col">差押債権者に相殺を対抗できるか</th><th scope="col">条文</th></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの前</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの後</td><td data-label="差押債権者に相殺を対抗できるか">原則できない</td><td data-label="条文"><span style='white-space:nowrap'>511条1項</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの後だが、差押え前の原因に基づいて生じたもの</td><td data-label="差押債権者に相殺を対抗できるか">できる</td><td data-label="条文"><span style='white-space:nowrap'>511条2項本文</span></td></tr>
+<tr><td data-label="自分の債権を取得した時期">差押えの後に、他人の債権を取得した</td><td data-label="差押債権者に相殺を対抗できるか">できない（前の原因があっても）</td><td data-label="条文"><span style='white-space:nowrap'>511条2項ただし書</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：差押えと相殺（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第511条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>基準は、差押えの前に債権を取得していたかどうかです。弁済期が先に来るかどうかは、条文の基準に入っていません。</p>
+  <p>差押え後に、他人から債権を買い取って相殺することは、できません。この点が、2項ただし書です。</p>
+
+  <h2 id="s6">6. 引っかけの見分け方</h2>
+  <p>相殺の問題は、「できる」「できない」を入れ替える形で出ます。誤りの型を6つにまとめました。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">相殺は、相手方の承諾がなければ効力を生じない</td><td data-label="正しい整理">一方から相手方への意思表示でできる（506条1項）</td></tr>
+<tr><td data-label="誤りの文">相殺の意思表示には、停止条件を付けられる</td><td data-label="正しい整理">条件・期限は付けられない（506条1項）</td></tr>
+<tr><td data-label="誤りの文">相殺の効力は、意思表示をした時から生じる</td><td data-label="正しい整理">相殺適状になった時にさかのぼる（506条2項）</td></tr>
+<tr><td data-label="誤りの文">被害者は、不法行為の加害者に対する債権で、加害者への損害賠償債務を相殺できない</td><td data-label="正しい整理">禁止されるのは加害者側。被害者側からの相殺は禁止されていない（509条）</td></tr>
+<tr><td data-label="誤りの文">差押え後に取得した債権でも、差押え前の原因に基づくなら、他人から譲り受けても相殺できる</td><td data-label="正しい整理">他人の債権を取得したときは不可（511条2項ただし書）</td></tr>
+<tr><td data-label="誤りの文">時効で消えた債権は、いつでも相殺に使える</td><td data-label="正しい整理">消える前に相殺適状だったときに限る（508条）</td></tr>
+</table>
+</div>
+<figcaption><p>図6：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第506条・第508条・第509条・第511条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>双方が弁済期。</b>同種の債務なら相殺できる。</li><li><b>意思表示に条件・期限なし。</b>さかのぼって効く。</li><li><b>禁止は3つ。</b>不法行為・差押禁止・差押え後の取得。</li></ol>
+  <p>次にやることは、図6の右の列を隠して、左の6つの誤りを言い直すことです。債権の譲渡との関係は<a href="/blog/takken-saiken-joto">債権譲渡（民法466条〜）</a>、連帯保証と相殺の関係は<a href="/blog/takken-hoshou-renzai">保証・連帯保証と極度額</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（505条から512条の2）。2026年12月1日確認。該当条文は2027年4月1日時点の施行版と本文が同じであることも確認しました。手本として、<a href="https://www.crear-ac.co.jp/shoshi/takuitsu_minpou/minpou_0505-00/" target="_blank" rel="noopener">クレアール「民法 第505条【相殺の要件等】」</a>（2026年12月1日に開いた）の、条文を先に出してから要件を番号で並べる構成を参考にしました。同じページは文章中心で表がなかったので、この記事では、場面ごとの表と、差押えの前後で分ける表、引っかけの表を足しています。</p>
+  <p class="src">※ 法令の整理です。実際の取引では、契約書の文言と事実関係を確認してください。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-saiken-joto">▸ 債権譲渡（民法466条〜）</a>
+    <a href="/blog/takken-fuhou-koui">▸ 不法行為（709条〜）</a>
+    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と極度額</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_sousai&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+  </div>
+</article>
+</main>
+</body>
+</html>
