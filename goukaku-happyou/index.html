@@ -99,6 +99,9 @@ p+p{margin-top:16px}
 .j18c a.j18b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;margin-top:8px;padding:10px 14px;border-radius:8px;background:#6a1fc7;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #3f1280;word-break:auto-phrase;text-wrap:balance}
 .j18c a.j18b:active{transform:translateY(3px);box-shadow:0 1px 0 #3f1280}
 @media(prefers-reduced-motion:reduce){.j18c a.j18b:active{transform:none}}
+/* J1160(K95): 表のセルの日付・数字と単位（10月18|日・14|問）の間で行が割れていた→数字＋単位を nowrap の塊にする */
+.pd,.pt,.cta-box{word-break:auto-phrase}
+.nb{white-space:nowrap}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の Article / BreadcrumbList のみ。 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"宅建 合格発表【2026年度】令和8年11月25日9時30分｜確認方法と自分の点数はわかるのか","description":"令和8年度宅建試験の合格発表日・合否の確認手順・合格証書の届き方・不合格者への通知の有無、および令和8年度から始まる得点と解答内容の閲覧サービスを、実施機関の試験案内の原文で確認して整理したページ。","inLanguage":"ja","datePublished":"2026-09-03","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://takken.mainichi-lab.com/goukaku-happyou/"},"image":"https://takken.mainichi-lab.com/og.png","author":{"@type":"Organization","name":"宅建GYM"},"publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/"}}</script>
@@ -151,10 +154,10 @@ p+p{margin-top:16px}
     <table>
       <thead><tr><th scope="col">項目</th><th scope="col">令和8年度（全体）</th><th scope="col">うち登録講習修了者</th></tr></thead>
       <tbody>
-        <tr><td class="hl">合格基準点</td><td class="hl">50問中33問以上正解</td><td class="hl">45問中28問以上正解</td></tr>
-        <tr><td>申込者数</td><td>307,254人</td><td>58,162人</td></tr>
-        <tr><td>受験者数</td><td>246,440人（受験率80.2％）</td><td>51,816人（89.1％）</td></tr>
-        <tr><td>合格者数</td><td>45,847人</td><td>12,531人</td></tr>
+        <tr><td class="hl">合格基準点</td><td class="hl"><span class="nb">50問</span>中<span class="nb">33問</span>以上正解</td><td class="hl"><span class="nb">45問</span>中<span class="nb">28問</span>以上正解</td></tr>
+        <tr><td>申込者数</td><td><span class="nb">307,254人</span></td><td><span class="nb">58,162人</span></td></tr>
+        <tr><td>受験者数</td><td><span class="nb">246,440人</span>（受験率80.2％）</td><td><span class="nb">51,816人</span>（89.1％）</td></tr>
+        <tr><td>合格者数</td><td><span class="nb">45,847人</span></td><td><span class="nb">12,531人</span></td></tr>
         <tr><td>合格率</td><td>18.6％（男17.7％・女20.2％）</td><td>24.2％</td></tr>
         <tr><td>合格者の平均年齢</td><td>35.1歳</td><td>—</td></tr>
       </tbody>
@@ -197,11 +200,11 @@ p+p{margin-top:16px}
     <table>
       <thead><tr><th scope="col">タイミング</th><th scope="col">何が起きるか</th></tr></thead>
       <tbody>
-        <tr><td>10月18日（日）15:00</td><td>本試験 終了。夕方から各社の解答速報（予想）が順次</td></tr>
-        <tr><td>10月18日〜11月24日</td><td>出回る合格ラインはすべて<b>各社の予想</b>。公式な数字はまだ存在しない</td></tr>
-        <tr><td class="hl">11月25日（水）9:30</td><td class="hl">合格者受験番号・合否判定基準・正解番号を機構が公表（確定）</td></tr>
-        <tr><td>11月25日（水）</td><td>合格者へ合格証書等を簡易書留で<b>発送</b>（到着は後日）</td></tr>
-        <tr><td>11月26日（木）〜</td><td>インターネット申込者はマイページで自分の得点と解答内容を閲覧可（令和8年度開始予定の新サービス・下記）</td></tr>
+        <tr><td><span class="nb">10月18日</span>（日）15:00</td><td>本試験 終了。夕方から各社の解答速報（予想）が順次</td></tr>
+        <tr><td><span class="nb">10月18日</span>〜<span class="nb">11月24日</span></td><td>出回る合格ラインはすべて<b>各社の予想</b>。公式な数字はまだ存在しない</td></tr>
+        <tr><td class="hl"><span class="nb">11月25日</span>（水）9:30</td><td class="hl">合格者受験番号・合否判定基準・正解番号を機構が公表（確定）</td></tr>
+        <tr><td><span class="nb">11月25日</span>（水）</td><td>合格者へ合格証書等を簡易書留で<b>発送</b>（到着は後日）</td></tr>
+        <tr><td><span class="nb">11月26日</span>（木）〜</td><td>インターネット申込者はマイページで自分の得点と解答内容を閲覧可（令和8年度開始予定の新サービス・下記）</td></tr>
       </tbody>
     </table>
   </div>
@@ -298,7 +301,7 @@ p+p{margin-top:16px}
   <p>誰が何を見られるのかは、申込みのしかたで分かれます。</p>
   <div class="tw twrap">
     <table>
-      <thead><tr><th scope="col">受験のしかた</th><th scope="col">11月25日9:30〜 機構ホームページ</th><th scope="col">11月26日〜 マイページ（予定）</th></tr></thead>
+      <thead><tr><th scope="col">受験のしかた</th><th scope="col"><span class="nb">11月25日</span>9:30〜 機構ホームページ</th><th scope="col"><span class="nb">11月26日</span>〜 マイページ（予定）</th></tr></thead>
       <tbody>
         <tr><td>インターネットで申し込んだ</td><td>合格者受験番号・合否判定基準・正解番号を確認できる</td><td class="hl">対象。得点・解答内容・合格証書番号などを閲覧できる予定</td></tr>
         <tr><td>郵送で申し込んだ</td><td>同じく確認できる</td><td>対象外</td></tr>

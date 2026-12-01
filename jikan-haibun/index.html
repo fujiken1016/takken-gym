@@ -80,6 +80,9 @@
   .res{border:1px solid #999;break-inside:avoid}
  }
   p.page-updated{word-break:keep-all}
+/* J1160(K95): 表のセルの日付・数字と単位（10月18|日・14|問）の間で行が割れていた→数字＋単位を nowrap の塊にする */
+.pd,.pt,.cta-box{word-break:auto-phrase}
+.nb{white-space:nowrap}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -147,7 +150,7 @@
     <p class="lead" id="resLead"></p>
     <div class="scroll">
       <table>
-        <thead><tr><th>順</th><th>解く範囲</th><th>問数</th><th>時刻</th><th>持ち時間</th><th>1問</th></tr></thead>
+        <thead><tr><th>順</th><th>解く範囲</th><th>問数</th><th>時刻</th><th>持ち時間</th><th><span class="nb">1問</span></th></tr></thead>
         <tbody id="resBody"></tbody>
       </table>
     </div>
@@ -176,11 +179,11 @@
     <table>
       <thead><tr><th>問番号</th><th>分野</th><th>問数</th></tr></thead>
       <tbody>
-        <tr><td>問1〜14</td><td>権利関係（民法・借地借家法・区分所有法・不動産登記法）</td><td>14問</td></tr>
-        <tr><td>問15〜22</td><td>法令上の制限</td><td>8問</td></tr>
-        <tr><td>問23〜25</td><td>税・価格の評定</td><td>3問</td></tr>
-        <tr><td>問26〜45</td><td>宅建業法</td><td>20問</td></tr>
-        <tr><td>問46〜50</td><td>免除科目（住宅金融支援機構・景品表示法・統計・土地・建物）</td><td>5問</td></tr>
+        <tr><td>問1〜14</td><td>権利関係（民法・借地借家法・区分所有法・不動産登記法）</td><td><span class="nb">14問</span></td></tr>
+        <tr><td>問15〜22</td><td>法令上の制限</td><td><span class="nb">8問</span></td></tr>
+        <tr><td>問23〜25</td><td>税・価格の評定</td><td><span class="nb">3問</span></td></tr>
+        <tr><td>問26〜45</td><td>宅建業法</td><td><span class="nb">20問</span></td></tr>
+        <tr><td>問46〜50</td><td>免除科目（住宅金融支援機構・景品表示法・統計・土地・建物）</td><td><span class="nb">5問</span></td></tr>
       </tbody>
     </table>
   </div>
