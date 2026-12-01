@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>債務不履行と契約の解除｜催告解除・無催告解除・損害賠償を民法の条文で整理 | 宅建GYM</title>
+<meta name="description" content="債務不履行があったときの損害賠償と解除を、民法412条から548条の条文で整理しました。催告による解除と催告によらない解除の違い、帰責事由は解除に不要な点、解除の効果、手付解除との違いまで。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-saimu-furikou">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="債務不履行と契約の解除｜催告解除・無催告解除・損害賠償を民法の条文で整理">
+<meta property="og:description" content="債務不履行と解除を民法の条文で整理。履行遅滞の始まり、損害賠償の範囲、催告解除と無催告解除、解除の効果、手付解除との違いを、表と引っかけ6つで確認。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-saimu-furikou">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-saimu-furikou.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:15px;line-height:1.95}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "債務不履行と契約の解除｜催告解除・無催告解除・損害賠償を民法の条文で整理", "item": "https://takken.mainichi-lab.com/blog/takken-saimu-furikou"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "債務不履行と契約の解除｜催告解除・無催告解除・損害賠償を民法の条文で整理", "description": "債務不履行があったときの損害賠償と解除を、民法412条から548条の条文で整理しました。催告による解除と催告によらない解除の違い、帰責事由は解除に不要な点、解除の効果、手付解除との違いまで。", "inLanguage": "ja", "datePublished": "2026-12-01T09:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-saimu-furikou.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-saimu-furikou"}, "url": "https://takken.mainichi-lab.com/blog/takken-saimu-furikou"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>債務不履行と <span style="white-space:nowrap">契約の解除</span></h1>
+  <div class="sub">催告・無催告・効果を民法の条文で整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c2.webp" width="1200" height="675" alt="積み重ねた法律書と虫眼鏡、チェックリストのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>債務不履行があったときの損害賠償と解除を、民法の条文で整理しました。催告による解除と催告によらない解除、帰責事由が解除に不要な点、解除の効果、手付解除との違いまでを、条文の番号つきでまとめます。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>解除は<b>催告</b>（541条）と<b>無催告</b>（542条）の2本</li>
+      <li>解除に<b>帰責事由はいらない</b>。債権者の責任のときだけ不可（543条）</li>
+      <li>解除しても<b>損害賠償は請求できる</b>（545条4項）</li>
+      <li>手付解除では、損害賠償は<b>請求できない</b>（557条2項）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：解除への道は2本、帰責事由はいらない</a></li><li><a href="#s2">履行遅滞は、いつから始まるか</a></li><li><a href="#s3">損害賠償：範囲、填補賠償、金銭債務の特則</a></li><li><a href="#s4">催告による解除：期間を定めて、軽微でなければ</a></li><li><a href="#s5">催告によらない解除：5つの場合と、一部の解除</a></li><li><a href="#s6">解除の効果：原状回復と、3つの注意点</a></li><li><a href="#s7">手付解除との違いと、引っかけの見分け方</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 先に結論：解除への道は2本、帰責事由はいらない</h2>
+  <p>契約の相手が約束を守らないとき、使える手段は、損害賠償の請求と、契約の解除です。この2つは、別々の手段で、同時に使えます（545条4項）。</p>
+<figure class="fig">
+<div class="nums"><div><b>催告</b><span>相当の期間を定めて催促し、過ぎたら解除できる（541条）</span></div><div><b>無催告</b><span>履行不能や拒絶など、5つの場合は、催告なしで直ちに解除（542条）</span></div><div><b>帰責事由</b><span>解除の要件ではない。債権者に責任があるときだけ解除不可（543条）</span></div></div>
+<figcaption><p>図1：解除の2本の道と帰責事由（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第541条・第542条・第543条・第545条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>債務不履行：</b>約束どおりに履行しない、または履行できない（415条）</li><li><b>解除の道を選ぶ：</b>催告するか、催告なしで直ちにか（541条・542条）</li><li><b>解除の意思表示：</b>相手方に伝える。撤回はできない（540条）</li><li><b>効果：</b>原状回復の義務。損害賠償の請求は妨げられない（545条）</li></ol>
+  <p>この流れが、全体の骨組みです。以下で、1つずつ条文を確認します。</p>
+
+  <h2 id="s2">2. 履行遅滞は、いつから始まるか</h2>
+  <p>期限に遅れたことの責任は、期限の種類で、始まる時が変わります（412条）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">期限の定め</th><th scope="col">遅滞の責任が始まる時</th><th scope="col">条文</th></tr>
+<tr><td data-label="期限の定め">確定期限がある（○月○日）</td><td data-label="遅滞の責任が始まる時">その期限が到来した時</td><td data-label="条文"><span style='white-space:nowrap'>412条1項</span></td></tr>
+<tr><td data-label="期限の定め">不確定期限がある（○○が死んだら）</td><td data-label="遅滞の責任が始まる時">期限の到来後に履行の請求を受けた時、または期限の到来を知った時の、早いほう</td><td data-label="条文"><span style='white-space:nowrap'>412条2項</span></td></tr>
+<tr><td data-label="期限の定め">期限の定めがない</td><td data-label="遅滞の責任が始まる時">履行の請求を受けた時</td><td data-label="条文"><span style='white-space:nowrap'>412条3項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図2：履行遅滞の始まり（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第412条。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>履行が不能のときは、債権者は履行そのものを請求できません（412条の2第1項）。契約の時にすでに不能だったときでも、損害賠償は請求できます（同条2項）。</p>
+
+  <h2 id="s3">3. 損害賠償：範囲、填補賠償、金銭債務の特則</h2>
+  <p>債務者が本旨に従った履行をしないときは、債権者は損害賠償を請求できます。ただし、債務者に責任のない事由があるときは、免れます（415条1項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">賠償の範囲</td><td data-label="内容">通常生ずべき損害。特別の事情による損害は、予見すべきだったとき</td><td data-label="条文"><span style='white-space:nowrap'>416条</span></td></tr>
+<tr><td data-label="論点">履行に代わる損害賠償（填補賠償）</td><td data-label="内容">履行不能のとき／履行を拒絶する意思が明確なとき／契約が解除された、または解除権が発生したとき</td><td data-label="条文"><span style='white-space:nowrap'>415条2項</span></td></tr>
+<tr><td data-label="論点">金銭債務の賠償額</td><td data-label="内容">法定利率か、高いなら約定利率。損害の証明は不要</td><td data-label="条文"><span style='white-space:nowrap'>419条1項・2項</span></td></tr>
+<tr><td data-label="論点">金銭債務と不可抗力</td><td data-label="内容">不可抗力は抗弁にならない</td><td data-label="条文"><span style='white-space:nowrap'>419条3項</span></td></tr>
+<tr><td data-label="論点">賠償額の予定</td><td data-label="内容">予定できる。履行の請求や解除を妨げない。違約金は予定と推定</td><td data-label="条文"><span style='white-space:nowrap'>420条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：損害賠償の論点（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第415条・第416条・第419条・第420条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>賠償額の予定は、宅建業では、売主が業者で買主が業者でないときに、代金の10分の2を超えられません。<a href="/blog/takken-8shu-seigen">宅建の8種制限</a>の損害賠償額の予定等の制限で確認してください。</p>
+
+  <h2 id="s4">4. 催告による解除：期間を定めて、軽微でなければ</h2>
+  <p>債務者が履行しないときは、相手方が相当の期間を定めて催告します。その期間内に履行がなければ、解除できます（541条本文）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">要件</th><th scope="col">内容</th></tr>
+<tr><td data-label="要件">債務の不履行がある</td><td data-label="内容">履行遅滞、履行の一部不足など</td></tr>
+<tr><td data-label="要件">相当の期間を定めて催告する</td><td data-label="内容">期間を定めない催告でも、相当の期間が過ぎれば足りる、とされることが多い（解釈）</td></tr>
+<tr><td data-label="要件">その期間内に履行がない</td><td data-label="内容">期間内に履行されれば、解除できない</td></tr>
+<tr><td data-label="要件">不履行が軽微でない</td><td data-label="内容">期間経過時の不履行が、契約と取引上の社会通念に照らして軽微なら、解除できない（541条ただし書）</td></tr>
+</table>
+</div>
+<figcaption><p>図4：催告による解除の要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第541条。解釈の行は一般的な理解。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>賃料の不払いの場面で、3か月分ほどの滞納が一つの目安とされます。1か月分では、信頼関係を壊すほどとはいえず、無催告での解除は認められにくい、というのが実務の整理です（<a href="https://www.zennichi.or.jp/?p=36624" target="_blank" rel="noopener">全日本不動産協会の解説記事「賃料不払いと契約の解除」</a>）。</p>
+  <p>解除の要件に、債務者の帰責事由はありません。債務者に責任がなくても、解除はできます。</p>
+
+  <h2 id="s5">5. 催告によらない解除：5つの場合と、一部の解除</h2>
+  <p>催告をしても意味がない場面では、直ちに解除できます。542条1項に、5つの場合が並んでいます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場合</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="場合">全部の履行不能</td><td data-label="内容">債務の全部が履行できない</td><td data-label="条文"><span style='white-space:nowrap'>542条1項1号</span></td></tr>
+<tr><td data-label="場合">全部の履行拒絶</td><td data-label="内容">債務者が全部の履行を拒絶する意思を明確に表示</td><td data-label="条文"><span style='white-space:nowrap'>同項2号</span></td></tr>
+<tr><td data-label="場合">一部の不能・拒絶</td><td data-label="内容">残りだけでは契約の目的を達せない</td><td data-label="条文"><span style='white-space:nowrap'>同項3号</span></td></tr>
+<tr><td data-label="場合">定期行為</td><td data-label="内容">特定の日時や期間内に履行しなければ目的を達せない場合に、その時期を過ぎた</td><td data-label="条文"><span style='white-space:nowrap'>同項4号</span></td></tr>
+<tr><td data-label="場合">見込みがないこと</td><td data-label="内容">催告しても、目的を達する履行がされる見込みがないことが明らか</td><td data-label="条文"><span style='white-space:nowrap'>同項5号</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：無催告解除の5つの場合（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第542条第1項。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>一部だけの不能や拒絶なら、契約の一部を、催告なしで解除できます（542条2項）。</p>
+  <p>債務不履行が、債権者の責めに帰すべき事由によるときは、541条も542条も使えません（543条）。</p>
+
+  <h2 id="s6">6. 解除の効果：原状回復と、3つの注意点</h2>
+  <p>解除をすると、各当事者は、相手を原状に戻す義務を負います（545条1項）。受け取ったものを、返します。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">解除の方法</td><td data-label="内容">相手方に対する意思表示。撤回はできない</td><td data-label="条文"><span style='white-space:nowrap'>540条</span></td></tr>
+<tr><td data-label="論点">原状回復</td><td data-label="内容">互いに返す。ただし、第三者の権利を害することはできない</td><td data-label="条文"><span style='white-space:nowrap'>545条1項</span></td></tr>
+<tr><td data-label="論点">金銭を返すとき</td><td data-label="内容">受領した時からの利息をつける</td><td data-label="条文"><span style='white-space:nowrap'>545条2項</span></td></tr>
+<tr><td data-label="論点">金銭以外の物を返すとき</td><td data-label="内容">受領した時以後の果実も返す</td><td data-label="条文"><span style='white-space:nowrap'>545条3項</span></td></tr>
+<tr><td data-label="論点">損害賠償</td><td data-label="内容">解除しても、請求できる</td><td data-label="条文"><span style='white-space:nowrap'>545条4項</span></td></tr>
+<tr><td data-label="論点">同時履行</td><td data-label="内容">互いの返還は、同時に行う</td><td data-label="条文"><span style='white-space:nowrap'>546条</span></td></tr>
+<tr><td data-label="論点">当事者が数人</td><td data-label="内容">解除は、全員から、全員に対してのみ</td><td data-label="条文"><span style='white-space:nowrap'>544条</span></td></tr>
+<tr><td data-label="論点">解除権の消滅</td><td data-label="内容">目的物を、故意・過失で著しく損傷した等</td><td data-label="条文"><span style='white-space:nowrap'>548条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図6：解除の効果と、周辺のルール（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第540条・第544条から第548条。表は要旨。2026年12月1日確認）。</p></figcaption>
+</figure>
+  <p>解除権の行使に期間の定めがないときは、相手方は期間を定めて、解除するかどうか答えるように催告できます。期間内に通知がなければ、解除権は消滅します（547条）。</p>
+
+  <h2 id="s7">7. 手付解除との違いと、引っかけの見分け方</h2>
+  <p>売買の手付解除は、債務不履行の解除とは別の制度です。ここを混ぜた出題が、宅建では多く見られます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">比べる点</th><th scope="col">債務不履行による解除</th><th scope="col">手付による解除</th></tr>
+<tr><td data-label="比べる点">きっかけ</td><td data-label="債務不履行による解除">相手の不履行</td><td data-label="手付による解除">相手の不履行は不要</td></tr>
+<tr><td data-label="比べる点">できる時期</td><td data-label="債務不履行による解除">不履行があれば、いつでも</td><td data-label="手付による解除">相手方が履行に着手するまで（557条1項）</td></tr>
+<tr><td data-label="比べる点">損害賠償</td><td data-label="債務不履行による解除">請求できる（545条4項）</td><td data-label="手付による解除">請求できない（557条2項）</td></tr>
+<tr><td data-label="比べる点">やり方</td><td data-label="債務不履行による解除">催告または無催告（541条・542条）</td><td data-label="手付による解除">買主は放棄、売主は倍額を現実に提供（557条1項）</td></tr>
+</table>
+</div>
+<figcaption><p>図7：2つの解除の比較（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第541条・第542条・第545条・第557条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">債務者に帰責事由がなければ、解除できない</td><td data-label="正しい整理">要件ではない。債権者に帰責事由があるときだけ不可（543条）</td></tr>
+<tr><td data-label="誤りの文">軽微な不履行でも、催告すれば解除できる</td><td data-label="正しい整理">期間経過時に軽微なら、解除できない（541条ただし書）</td></tr>
+<tr><td data-label="誤りの文">履行不能のときも、先に催告が必要</td><td data-label="正しい整理">直ちに解除できる（542条1項1号）</td></tr>
+<tr><td data-label="誤りの文">解除すると、損害賠償は請求できない</td><td data-label="正しい整理">請求できる（545条4項）</td></tr>
+<tr><td data-label="誤りの文">解除の意思表示は、あとで撤回できる</td><td data-label="正しい整理">撤回できない（540条2項）</td></tr>
+<tr><td data-label="誤りの文">金銭債務は、不可抗力なら賠償しなくてよい</td><td data-label="正しい整理">不可抗力は抗弁にならない（419条3項）</td></tr>
+</table>
+</div>
+<figcaption><p>図8：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第419条・第540条から第543条・第545条。2026年12月1日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>解除は2本。</b>催告か、5つの場合の無催告。</li><li><b>帰責事由は解除の要件ではない。</b>債権者の責任のときだけ不可。</li><li><b>解除でも賠償は請求できる。</b>手付解除では、請求できない。</li></ol>
+  <p>次にやることは、図8の右の列を隠して、6つの誤りを言い直すことです。売買の契約の側からは、<a href="/blog/takken-8shu-seigen">宅建の8種制限</a>の手付の章と、<a href="/blog/takken-hoshou-renzai">保証・連帯保証と極度額</a>の保証の章を続けて読むと、つながります。時間の経過による権利の変動は、<a href="/blog/takken-jikou">時効の完成猶予と更新</a>で確認できます。</p>
+
+  <p class="src">一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（412条・412条の2・415条・416条・419条・420条・540条から548条・557条）。令和9年4月1日までの版と同じ条文を、e-Govの改正履歴で確認し、2026年12月1日確認。手本：<a href="https://www.zennichi.or.jp/?p=36624" target="_blank" rel="noopener">全日本不動産協会の解説記事「賃料不払いと契約の解除」</a>（催告解除を原則、無催告を例外とする順番と、賃料3か月の目安。2026年12月1日に開いた）。ここに条文番号の列と手付解除の比較表を足しました。</p>
+  <p class="src">※ 法令の整理です。個別の契約の解除は、契約書や事情で結論が変わります。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-8shu-seigen">▸ 宅建の8種制限</a>
+    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と極度額</a>
+    <a href="/blog/takken-jikou">▸ 時効の完成猶予と更新</a>
+    <a href="/blog/takken-shikikin">▸ 賃貸借の敷金と原状回復</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_saimu_furikou&amp;utm_content=footer">フジケン（毎日ラボ）</a></div>
+  </div>
+</article>
+</main>
+</body>
+</html>
