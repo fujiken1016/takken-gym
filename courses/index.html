@@ -180,6 +180,51 @@
  h1,h2,h3{text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  td,th{word-break:normal;text-wrap-style:balance}
+ /* ---- J1146 マイベスト型 比較表（左2列固定・横スクロール）と カードの良い／確認したい点（このページ内だけ・共有CSS不変） ---- */
+ :root{--j46-warm:#fff1e3;--j46-cool:#ece6f8}
+ @media(prefers-color-scheme:dark){:root{--j46-warm:rgba(255,170,90,.2);--j46-cool:rgba(168,112,247,.22)}}
+ .j46-h{font-size:var(--fs-h3);font-weight:700;line-height:var(--lh-tight);margin:var(--sp-4) 0 var(--sp-2);color:var(--ink)}
+ .j46-lead{font-size:var(--fs-sm);line-height:1.7;color:var(--muted);margin:0 0 var(--sp-2)}
+ .j46-wrap{position:relative;margin:var(--sp-2) 0 var(--sp-2)}
+ .j46-sc{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface)}
+ .j46-sc:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+ .j46-wrap::after{content:"";position:absolute;top:1px;bottom:1px;right:1px;width:22px;border-radius:0 7px 7px 0;background:linear-gradient(90deg,transparent,var(--surface) 85%);pointer-events:none;transition:opacity .2s}
+ .j46-wrap.end::after{opacity:0}
+ table.j46{border-collapse:separate;border-spacing:0;width:100%;min-width:1184px;font-size:var(--fs-sm);line-height:1.6}
+ .j46 th,.j46 td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;background:var(--surface);font-weight:400;color:var(--ink)}
+ .j46 tbody tr:last-child td{border-bottom:0}
+ .j46 td,.j46 th{word-break:auto-phrase;text-wrap-style:pretty}
+ .j46 thead th{font-size:.875rem;font-weight:700;line-height:1.4;white-space:nowrap;vertical-align:middle;height:44px;padding-top:8px;padding-bottom:8px}
+ .j46 th.g-money{background:var(--j46-warm)}
+ .j46 th.g-body{background:var(--j46-cool)}
+ .j46 th.g-key,.j46 th.g-go{background:var(--surface-2)}
+ .j46 .c1,.j46 .c2{position:sticky;z-index:2}
+ .j46 thead .c1,.j46 thead .c2{z-index:3}
+ .j46 .c1{left:0;width:30px;min-width:30px;max-width:30px;padding:10px 0 10px 6px;text-align:center}
+ .j46 .w1{min-width:168px}.j46 .w2{min-width:186px}.j46 .w3{min-width:196px}.j46 .w4{min-width:200px}.j46 .w5{min-width:210px}.j46 .w6{min-width:64px}
+ .j46 .c2{left:30px;width:108px;min-width:108px;max-width:108px;padding-left:6px;padding-right:6px;font-size:var(--fs-sm);line-height:1.5;font-weight:700;box-shadow:2px 0 0 var(--line-strong)}
+ .j46 .c2 small{display:block;font-size:.875rem;font-weight:400;line-height:1.5;color:var(--muted);margin-top:2px}
+ .j46 .nw{white-space:nowrap}
+ .j46 .no{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--tint);color:var(--brand);font-size:.875rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+ .j46 td.pr,.j46 th.pr{text-align:right;font-variant-numeric:tabular-nums}
+ .j46 td.pr b{display:block;font-size:var(--fs-base);font-weight:700;line-height:1.4;white-space:nowrap}
+ .j46 td.pr small{display:block;white-space:nowrap;font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:2px}
+ .j46 td.pr .ask{font-size:var(--fs-sm);font-weight:700;color:var(--muted);white-space:normal}
+ .j46 .none{color:var(--muted)}
+ .j46 td.go{padding:0 6px}
+ .j46 td.go a{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;font-size:var(--fs-sm);font-weight:700;color:var(--brand);text-decoration:none;white-space:nowrap}
+ .j46 .deal{display:block}
+ .j46 .deal[hidden]{display:none}
+ .j46-foot{font-size:var(--fs-sm);line-height:1.7;color:var(--muted);margin:var(--sp-2) 0 var(--sp-4)}
+ .j46-gb{display:grid;gap:var(--sp-2);margin:var(--sp-3) 0}
+ .j46-gb>div{border-radius:var(--r-sm);padding:var(--sp-3);font-size:var(--fs-sm);line-height:1.7;color:var(--ink)}
+ .j46-gb b{display:block;font-size:var(--fs-sm);font-weight:700;line-height:1.4;margin-bottom:var(--sp-1)}
+ .j46-gb .good{background:var(--tint);border:1px solid var(--brand)}
+ .j46-gb .chk{background:var(--surface-2);border:1px solid var(--line-strong)}
+ .badge-row .j46-no{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-size:var(--fs-sm);font-weight:700;line-height:1;flex:none}
+ .course{scroll-margin-top:var(--sp-4)}
+ @media(min-width:640px){.j46-gb{grid-template-columns:1fr 1fr}}
+ @media(min-width:1220px){.j46-wrap{width:1170px;margin-left:calc((100% - 1170px)/2)}.j46-wrap::after{display:none}table.j46{min-width:0}}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -227,14 +272,34 @@
 
   <h2 id="hikaku">タイプ別・6社の比較</h2>
 
-  <div class="course pick">
-    <div class="badge-row"><span class="rank">はじめての通信講座に</span><span class="tag">資料請求無料</span></div>
+  <h3 class="j46-h" id="j46-table">6社をひと目で比べる</h3>
+  <p class="j46-lead">スマホでは表を横にスクロールできます（左の講座名は動きません）。番号は下のカードと同じ並びで、優劣の順位ではありません。</p>
+  <div class="j46-wrap" id="j46-wrap">
+   <div class="j46-sc" id="j46-sc" role="region" aria-label="宅建講座6社の比較表（横にスクロールできます）" tabindex="0">
+    <table class="j46">
+     <thead><tr><th class="c1 g-key" scope="col"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">番号</span></th><th class="c2 g-key" scope="col">講座</th><th class="pr g-money w1" scope="col">料金の目安（税込）</th><th class="g-body w2" scope="col">学び方</th><th class="g-body w3" scope="col">無料で試せる</th><th class="g-money w4" scope="col">割引・特典</th><th class="g-body w5" scope="col">向いている人</th><th class="g-go w6" scope="col">詳細</th></tr></thead>
+     <tbody>
+      <tr><td class="c1"><span class="no" aria-hidden="true">1</span></td><th scope="row" class="c2">四谷学院<small>通信講座</small></th><td class="pr"><span class="ask">講座により異なる</span><small>資料請求で確認</small></td><td>通信（テキスト＋映像）。55段階の段階式</td><td>資料請求（無料）</td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td>初心者で、段階を踏んで着実に進めたい人</td><td class="go"><a href="#c-yotsuya" aria-label="四谷学院通信講座のカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+      <tr><td class="c1"><span class="no" aria-hidden="true">2</span></td><th scope="row" class="c2">LEC<small><span class="nw">東京リーガル</span><span class="nw">マインド</span></small></th><td class="pr"><b>148,500円〜</b><small>〜181,500円<br>（フルコース）</small></td><td>通学（全国の本校）とWeb通信を選べる</td><td>資料請求（無料）・0円模試（0円〜）</td><td><span class="deal" data-j18-until="2026-12-31T23:59:59+09:00">早期申込割引 最大20%OFF（12/31まで）</span><span class="deal alt" hidden><span class="none" aria-label="このページでは確認できていません">—</span></span></td><td>予算を確保し、通学や体系的なカリキュラムで学びたい人</td><td class="go"><a href="#c-lec" aria-label="LEC東京リーガルマインドのカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+      <tr><td class="c1"><span class="no" aria-hidden="true">3</span></td><th scope="row" class="c2"><span class="nw">資格スクエア</span></th><td class="pr"><b>66,000円〜</b><small>〜77,000円<br>（コンプリート講座）</small></td><td>オンライン特化。過去問分析・学習ツール</td><td>資料請求・無料講義体験</td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td>体系立ったカリキュラムで合格を狙いたい人</td><td class="go"><a href="#c-square" aria-label="資格スクエアのカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+      <tr><td class="c1"><span class="no" aria-hidden="true">4</span></td><th scope="row" class="c2"><span class="nw">アガルート</span></th><td class="pr"><b>54,780円〜</b><small>〜129,800円<br>（入門・中上級）</small></td><td>すべてオンライン。質問対応・受講相談あり</td><td>無料体験（登録1分）・オンライン受講相談</td><td>合格特典（フルのみ・条件あり）／乗り換え20%・受験経験者10%OFFは対象を要確認</td><td>通学せずオンラインで学びたい人</td><td class="go"><a href="#c-agaroot" aria-label="アガルートのカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+      <tr><td class="c1"><span class="no" aria-hidden="true">5</span></td><th scope="row" class="c2">SMART<small>合格講座</small></th><td class="pr"><span class="ask">講座により異なる</span><small>講座一覧で確認</small></td><td>オンライン試験対策講座</td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td>宅建など国家資格の試験対策に絞って学びたい人</td><td class="go"><a href="#c-smart" aria-label="SMART合格講座のカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+      <tr><td class="c1"><span class="no" aria-hidden="true">6</span></td><th scope="row" class="c2"><span class="nw">オンスク.JP</span></th><td class="pr"><b>月額1,078円〜</b><small>ウケホーダイ（定額）</small></td><td>月額定額で多数の資格が学び放題。動画＋問題演習アプリ</td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td><span class="none" aria-label="このページでは確認できていません">—</span></td><td>低コストで気軽に始めたい人・独学の補強に使いたい人</td><td class="go"><a href="#c-onsuku" aria-label="オンスク.JPのカードへ移動">カード<span aria-hidden="true">↓</span></a></td></tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+  <p class="j46-foot">料金は各公式サイトで2026年11月29日に確認した通常価格（税込）です。「—」は、このページでは確認できていない項目で、「ない」という意味ではありません。割引・特典の条件は申込前に必ず公式で確認してください。</p>
+
+  <div class="course pick" id="c-yotsuya">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">1</span><span class="rank">はじめての通信講座に</span><span class="tag">資料請求無料</span></div>
     <h3>四谷学院 通信講座</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">講座により異なる</span>
       <span class="dt2">まずは無料の資料請求で確認できます。</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>資料請求が無料。55段階の段階式で、順番に進められます。</div><div class="chk"><b>確認したい点</b>料金は講座によって異なり、資料請求をして初めて確認できます。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>通信講座（テキスト＋映像）。「55段階」の段階式カリキュラム</dd>
       <dt>向いている人</dt><dd>初心者で、段階を踏んで着実に進めたい人</dd>
@@ -244,14 +309,15 @@
     <img class="ppx" src="https://www10.a8.net/0.gif?a8mat=4B9XTF+CPUEIQ+5IEI+5ZMCH" width="1" height="1" alt="">
   </div>
 
-  <div class="course">
-    <div class="badge-row"><span class="rank">大手・通学もできる</span><span class="tag">通学＋Web通信</span></div>
+  <div class="course" id="c-lec">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">2</span><span class="rank">大手・通学もできる</span><span class="tag">通学＋Web通信</span></div>
     <h3>LEC東京リーガルマインド</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">148,500円〜181,500円</span>
       <span class="dt2">初学者向けのフルコース（税込・通常価格。パーフェクト合格コース148,500円〜／プレミアム合格コース181,500円〜。2026年11月29日に公式の講座一覧で確認）。短期集中の「ウルトラ合格 大逆転」は55,000円〜。</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>通学・自習室・模試・直前対策までそろい、早期申込割引（12/31まで）もあります。</div><div class="chk"><b>確認したい点</b>このページの6社の中では価格帯がいちばん高めです（フルコース148,500円〜）。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>全国の本校での通学講義とWeb通信を選べる大手資格スクール</dd>
       <dt>向いている人</dt><dd>予算を確保でき、通学や体系的なカリキュラムでしっかり学びたい人</dd>
@@ -261,14 +327,15 @@
     <a class="cbtn" data-aff="VC_LEC" href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777672&pid=892677873&vc_url=https%3A%2F%2Fwww.lec-jp.com%2Ftakken%2F" target="_blank" rel="nofollow sponsored noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3777672&pid=892677873" height="1" width="0" border="0" alt="">LEC東京リーガルマインド 宅建士講座</a>
   </div>
 
-  <div class="course">
-    <div class="badge-row"><span class="rank">オンラインでしっかり</span><span class="tag">資格スクール</span></div>
+  <div class="course" id="c-square">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">3</span><span class="rank">オンラインでしっかり</span><span class="tag">資格スクール</span></div>
     <h3>資格スクエア</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">66,000円〜77,000円</span>
       <span class="dt2">宅建コンプリート講座（製本テキストなし66,000円／あり77,000円。税込・通常価格。2026年11月29日に公式の講座ページで確認）。資料請求・無料講義体験あり。</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>資料請求と無料講義体験があります。製本テキストなしなら66,000円からです。</div><div class="chk"><b>確認したい点</b>製本テキストの有無で料金が11,000円変わります（66,000円／77,000円）。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>オンライン特化の資格スクール。過去問分析・オンライン学習ツール</dd>
       <dt>向いている人</dt><dd>体系立ったカリキュラムでしっかり合格を狙いたい人</dd>
@@ -278,14 +345,15 @@
   </div>
 
   <!-- AFF-SLOT:A8_AGAROOT begin -->
-    <div class="course">
-    <div class="badge-row"><span class="rank">オンラインで合格特典も見たい人に</span><span class="tag">オンライン専門・無料体験あり</span></div>
+    <div class="course" id="c-agaroot">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">4</span><span class="rank">オンラインで合格特典も見たい人に</span><span class="tag">オンライン専門・無料体験あり</span></div>
     <h3>アガルート（アガルートアカデミー）</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">54,780円〜129,800円</span>
       <span class="dt2">2027年合格目標の入門カリキュラム（ライト54,780円／フル107,800円）・中上級カリキュラム（ライト76,780円／フル129,800円）。お試しの「キックオフ宅建士」は10,780円。いずれも税込・通常価格（税抜は順に49,800円／98,000円／69,800円／118,000円／9,800円）。2026年11月29日に公式の講座ページで確認。</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>すべてオンラインで、質問対応と最短10分の受講相談があります。</div><div class="chk"><b>確認したい点</b>合格特典は「フル」のみが対象で、合格体験記の提出や氏名の公表などの条件があります。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>すべてオンラインで受講。質問対応と、最短10分からのオンライン受講相談あり</dd>
       <dt>向いている人</dt><dd>通学せずオンラインで学びたい人。他校から乗り換える人（20%OFF）や受験経験者（10%OFF）は割引の対象になるか確認する価値があります</dd>
@@ -297,13 +365,14 @@
   
   <!-- AFF-SLOT:A8_AGAROOT end -->
 
-  <div class="course">
-    <div class="badge-row"><span class="rank">試験対策特化</span><span class="tag">国家資格対応</span></div>
+  <div class="course" id="c-smart">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">5</span><span class="rank">試験対策特化</span><span class="tag">国家資格対応</span></div>
     <h3>SMART合格講座</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">講座により異なる</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>宅建など国家資格の試験対策に絞って学べます。</div><div class="chk"><b>確認したい点</b>料金は講座によって異なり、公式の講座一覧で確認する必要があります。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>オンライン試験対策講座（（一財）全日本情報学習振興協会）</dd>
       <dt>向いている人</dt><dd>宅建など国家資格の試験対策に絞って学びたい人</dd>
@@ -312,14 +381,15 @@
     <img class="ppx" src="https://www16.a8.net/0.gif?a8mat=4B9XTF+CTF05E+4LOQ+60OXE" width="1" height="1" alt="">
   </div>
 
-  <div class="course">
-    <div class="badge-row"><span class="rank">まず試す</span><span class="tag">月額制・スマホ完結</span></div>
+  <div class="course" id="c-onsuku">
+    <div class="badge-row"><span class="j46-no" aria-hidden="true">6</span><span class="rank">まず試す</span><span class="tag">月額制・スマホ完結</span></div>
     <h3>オンスク.JP</h3>
     <div class="price">
       <span class="lb">料金の目安</span>
       <span class="vl">月額 1,078円〜（税込・2026-11-29 公式で確認）</span>
       <span class="dt2">ウケホーダイ（月額定額プラン）。</span>
     </div>
+    <div class="j46-gb"><div class="good"><b>良い点</b>月額1,078円〜と低コストで、独学の補強にも使えます。</div><div class="chk"><b>確認したい点</b>月額制のため、使う期間が長いほど費用が積み上がります。</div></div>
     <dl class="spec">
       <dt>学習スタイル</dt><dd>月額定額で多数の資格が学び放題。動画＋問題演習アプリ</dd>
       <dt>向いている人</dt><dd>低コストで気軽に始めたい人、独学の補強に使いたい人</dd>
@@ -403,5 +473,6 @@
   </div>
 </main>
 <script>/*J1118 期限つき・確認日つきの「いま得な情報」は、期限を過ぎたら自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-until],[data-j18-checked]").forEach(function(e){var u=e.getAttribute("data-j18-until"),c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=u?Date.parse(u):(c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN);if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+<script>/*J1146 比較表：右端までスクロールしたら見切れのフェードを消す／期限切れの割引セルは「—」を出す*/(function(){try{var sc=document.getElementById("j46-sc"),w=document.getElementById("j46-wrap");if(sc&&w){var f=function(){w.classList.toggle("end",sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)};sc.addEventListener("scroll",f,{passive:true});window.addEventListener("resize",f);f();}var n=Date.now();document.querySelectorAll(".j46 .deal[data-j18-until]").forEach(function(e){var t=Date.parse(e.getAttribute("data-j18-until"));if(t&&n>t){e.hidden=true;var a=e.parentNode.querySelector(".deal.alt");if(a)a.hidden=false;}});}catch(x){}})();</script>
 </body>
 </html>
