@@ -112,6 +112,19 @@
  h1,h2,h3{text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  td,th{word-break:normal;text-wrap-style:balance}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -133,7 +146,18 @@
   <p>宅建（宅地建物取引士）試験の権利関係で毎年ねらわれる<b>代理（民法99条〜118条）</b>だけを、○×24問の一問一答に絞ったページです。<b>顕名・代理権の範囲・復代理・自己契約と双方代理・表見代理（109条／110条／112条）・無権代理と相手方の3つの権利</b>まで、条文ごとに「誰の主観を見るのか」を確かめられます。○か×を選ぶとその場で正誤と<b>根拠条文つきの解説</b>が出て、<b>自動では進みません</b>。無料・登録不要。</p>
   <div class="note"><p>このページで扱うのは<b>民法の代理</b>です。宅建業法の「代理契約」（媒介契約との違い・報酬額が媒介の2倍になる話）は別物なので、そちらは<a href="/ichimon/hoshu">報酬計算の問題（計算13問）</a>と<a href="/ichimon/gyoho">宅建業法の一問一答</a>で扱っています。</p></div>
 
-  <h2>一問一答をはじめる（24問）</h2>
+    <details class="j37toc"><summary>このページの内容（7項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">一問一答をはじめる（24問）</a>
+      <a href="#j37-2">まずここ：無権代理で相手方がとれる3つの手段</a>
+      <a href="#j37-3">表見代理の3類型（109条・110条・112条）</a>
+      <a href="#j37-4">代理はどこが問われるか</a>
+      <a href="#j37-5">全24問リスト（答え・根拠条文つき）</a>
+      <a href="#j37-6">まとめ：迷ったらこの順で判断する</a>
+      <a href="#j37-7">ほかの一問一答・問題ページ</a>
+    </nav></details>
+
+  <h2 id="j37-1">一問一答をはじめる（24問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">24</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -154,7 +178,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>まずここ：無権代理で相手方がとれる3つの手段</h2>
+  <h2 id="j37-2">まずここ：無権代理で相手方がとれる3つの手段</h2>
   <p>無権代理は「本人が追認するか」を待つ状態になります。そのあいだ相手方が何をできるかは条文ごとに要件が違い、<b>善意であることが必要なのはどれか</b>が本試験の定番です。表の右列だけは丸暗記してください。</p>
   <p class="swipe">※ 表は横にスワイプできます（右端に根拠条文）</p>
   <div class="tblw">
@@ -169,7 +193,7 @@
   </div>
   <div class="note"><p>覚え方：<b>「催告だけは悪意でもできる」</b>。催告は本人に態度をはっきりさせるだけで本人を害さないから要件が緩く、取消し・責任追及は相手方が利益を得る side なので善意が要る、と押さえると入れ替えに引っかかりません。なお、無権代理人が<b>行為能力の制限を受けていた</b>ときは、相手方が善意無過失でも責任追及できません（117条2項3号）。</p></div>
 
-  <h2>表見代理の3類型（109条・110条・112条）</h2>
+  <h2 id="j37-3">表見代理の3類型（109条・110条・112条）</h2>
   <p>無権代理であっても、本人に落ち度があり相手方が信じてよい事情があれば、本人が責任を負うのが表見代理です。<b>3つとも「第三者は善意無過失」が必要</b>で、違うのは「何を信じたか」だけです。</p>
   <div class="tblw">
   <table>
@@ -182,10 +206,10 @@
   </table>
   </div>
 
-  <h2>代理はどこが問われるか</h2>
+  <h2 id="j37-4">代理はどこが問われるか</h2>
   <ul class="tags"><li>顕名の要否（99条・100条）</li><li>制限行為能力者を代理人にできるか（102条）</li><li>権限の定めのない代理人（103条）</li><li>任意代理と法定代理の復代理（104条・105条）</li><li>代理権の濫用（107条）</li><li>自己契約・双方代理の例外（108条）</li><li>表見代理3類型（109・110・112条）</li><li>代理権の消滅事由の主語（111条）</li><li>追認の遡及効（116条）</li><li>催告権・取消権・責任追及（114〜117条）</li></ul>
 
-  <h2>全24問リスト（答え・根拠条文つき）</h2>
+  <h2 id="j37-5">全24問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ24問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。解説の条文は<b>令和8年度試験の基準日（2026年4月1日現在施行）の民法</b>を e-Gov 法令検索で確認しています。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">代理人がその権限内において本人のためにすることを示してした意思表示は、本人に対して直接にその効力を生ずる。</p>
@@ -262,7 +286,7 @@
         <p class="exp"><b class="ans">× 誤り</b>「前項の規定は、次に掲げる場合には、適用しない。……三 他人の代理人として契約をした者が<b>行為能力の制限を受けていた</b>とき」（民法117条2項3号）。制限行為能力者である無権代理人は責任を負わない。</p></details></li>
   </ol>
 
-  <h2>まとめ：迷ったらこの順で判断する</h2>
+  <h2 id="j37-6">まとめ：迷ったらこの順で判断する</h2>
   <ul>
     <li><b>①顕名があるか</b>：あれば本人に帰属（99条）。なければ代理人自身の行為（100条本文）。ただし相手方が悪意・有過失なら本人に帰属（100条ただし書）。</li>
     <li><b>②代理権の範囲内か</b>：範囲内でも、濫用（107条）・自己契約／双方契約／利益相反（108条）は無権代理とみなされる。ただし<b>債務の履行と本人の事前許諾</b>は除く。</li>
@@ -271,7 +295,7 @@
     <li><b>⑤本人に責任を負わせられないか</b>：109条・110条・112条のどれかに当てはまり、第三者が善意無過失なら表見代理として本人が責任を負う。</li>
   </ul>
 
-  <h2>ほかの一問一答・問題ページ</h2>
+  <h2 id="j37-7">ほかの一問一答・問題ページ</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/ishihyoji"><span class="at">意思表示の問題（○×18問）</span><span class="ad">心裡留保・虚偽表示・錯誤・詐欺・強迫。代理行為の瑕疵（101条）は代理人を基準に判断します。</span></a></li>
     <li><a class="acard" href="/ichimon/kenri"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">代理を含む権利関係全体を横断演習。本試験の出題は14問（問1〜14）。</span></a></li>

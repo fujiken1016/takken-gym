@@ -112,6 +112,19 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -132,7 +145,18 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 抵当権の一問一答</p>
   <p>宅建（宅地建物取引士）試験の権利関係でほぼ毎年出る<b>抵当権（民法369条〜398条）</b>だけを、○×24問の一問一答に絞ったページです。<b>効力の及ぶ範囲・順位と登記・物上代位・代価弁済と抵当権消滅請求・法定地上権・一括競売・引渡猶予6か月</b>まで、条文ごとに「誰が動くのか」を確かめられます。○か×を選ぶとその場で正誤と<b>根拠条文つきの解説</b>が出て、<b>自動では進みません</b>。無料・登録不要。</p>
 
-  <h2>一問一答をはじめる（24問）</h2>
+    <details class="j37toc"><summary>このページの内容（7項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">一問一答をはじめる（24問）</a>
+      <a href="#j37-2">まずここ：第三取得者がとれる3つの手段</a>
+      <a href="#j37-3">土地と建物のどちらの話か（法定地上権・一括競売・引渡猶予）</a>
+      <a href="#j37-4">抵当権はどこが問われるか</a>
+      <a href="#j37-5">全24問リスト（答え・根拠条文つき）</a>
+      <a href="#j37-6">まとめ：迷ったらこの順で判断する</a>
+      <a href="#j37-7">ほかの一問一答・問題ページ</a>
+    </nav></details>
+
+  <h2 id="j37-1">一問一答をはじめる（24問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">24</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -153,7 +177,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>まずここ：第三取得者がとれる3つの手段</h2>
+  <h2 id="j37-2">まずここ：第三取得者がとれる3つの手段</h2>
   <p>抵当権がついた不動産を買った人（第三取得者）が、抵当権を外すか競売に備えるための手段は3つあります。<b>どちらから動くのか</b>と<b>誰ができないのか</b>の2点が本試験の狙いどころです。</p>
   <p class="swipe">※ 表は横にスワイプできます（右端に根拠条文）</p>
   <div class="tblw">
@@ -168,7 +192,7 @@
   </div>
   <div class="note"><p>覚え方：<b>「代価弁済は抵当権者から、消滅請求は買主から」</b>。主語が逆になっている選択肢が定番です。あわせて「<b>債務者・保証人は消滅請求できない</b>」（380条）は、そのまま1点になるので丸暗記してください。</p></div>
 
-  <h2>土地と建物のどちらの話か（法定地上権・一括競売・引渡猶予）</h2>
+  <h2 id="j37-3">土地と建物のどちらの話か（法定地上権・一括競売・引渡猶予）</h2>
   <p>抵当権は<b>土地と建物が別の不動産である</b>ことを前提に組み立てられています。どの条文が土地の話でどれが建物の話かを取り違えると、まとめて失点します。</p>
   <div class="tblw">
   <table>
@@ -183,10 +207,10 @@
   </table>
   </div>
 
-  <h2>抵当権はどこが問われるか</h2>
+  <h2 id="j37-4">抵当権はどこが問われるか</h2>
   <ul class="tags"><li>占有を移転しない担保（369条）</li><li>抵当地上の建物には及ばない（370条）</li><li>不履行後の果実（371条）</li><li>順位は登記の前後（373条）</li><li>順位変更は登記が効力要件（374条2項）</li><li>利息は最後の2年分（375条）</li><li>物上代位と払渡前の差押え（372条・304条）</li><li>代価弁済（378条）</li><li>抵当権消滅請求の主体（379〜383条）</li><li>法定地上権の4要件（388条）</li><li>一括競売と優先権の範囲（389条）</li><li>引渡猶予6か月（395条）</li><li>抵当権の消滅時効（396条）</li></ul>
 
-  <h2>全24問リスト（答え・根拠条文つき）</h2>
+  <h2 id="j37-5">全24問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ24問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。解説の条文は<b>令和8年度試験の基準日（2026年4月1日現在施行）の民法</b>を e-Gov 法令検索で確認しています。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">抵当権は、債務者又は第三者が占有を移転しないで債務の担保に供した不動産について、他の債権者に先立って弁済を受ける権利である。</p>
@@ -263,7 +287,7 @@
         <p class="exp"><b class="ans">× 誤り</b>「地上権又は永小作権を抵当権の目的とした地上権者又は永小作人は、その権利を放棄しても、これをもって<b>抵当権者に対抗することができない</b>」（民法398条）。放棄によって抵当権者の担保を失わせることはできない。</p></details></li>
   </ol>
 
-  <h2>まとめ：迷ったらこの順で判断する</h2>
+  <h2 id="j37-6">まとめ：迷ったらこの順で判断する</h2>
   <ul>
     <li><b>①土地の話か建物の話か</b>：土地の抵当権は建物に及ばない（370条）。引渡猶予6か月は建物だけ（395条）。</li>
     <li><b>②順位の話なら登記を見る</b>：順位は登記の前後（373条）。順位の変更は<b>登記が効力発生要件</b>（374条2項）。</li>
@@ -272,7 +296,7 @@
     <li><b>⑤物上代位は差押えの時期</b>：払渡し・引渡しの<b>前</b>に差し押さえる必要がある（372条・304条1項ただし書）。</li>
   </ul>
 
-  <h2>ほかの一問一答・問題ページ</h2>
+  <h2 id="j37-7">ほかの一問一答・問題ページ</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/jikou"><span class="at">時効の問題（○×24問）</span><span class="ad">取得時効10年/20年・消滅時効5年/10年・完成猶予と更新。抵当権の消滅時効（396条）ともつながります。</span></a></li>
     <li><a class="acard" href="/ichimon/kenri"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">抵当権を含む権利関係全体を横断演習。本試験の出題は14問（問1〜14）。</span></a></li>

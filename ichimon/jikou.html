@@ -112,6 +112,19 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -132,7 +145,18 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 時効の一問一答</p>
   <p>宅建（宅地建物取引士）試験の権利関係で繰り返し出る<b>時効（民法144条〜166条・187条）</b>だけを、○×24問の一問一答に絞ったページです。<b>取得時効の10年と20年／消滅時効の5年と10年／完成猶予と更新の違い／援用と放棄</b>まで、数字と要件を1問ずつ確かめられます。○か×を選ぶとその場で正誤と<b>根拠条文つきの解説</b>が出て、<b>自動では進みません</b>。無料・登録不要。</p>
 
-  <h2>一問一答をはじめる（24問）</h2>
+    <details class="j37toc"><summary>このページの内容（7項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">一問一答をはじめる（24問）</a>
+      <a href="#j37-2">まずここ：時効の期間は「起算点が2つある」で整理する</a>
+      <a href="#j37-3">完成猶予か、更新か（147条〜152条）</a>
+      <a href="#j37-4">時効はどこが問われるか</a>
+      <a href="#j37-5">全24問リスト（答え・根拠条文つき）</a>
+      <a href="#j37-6">まとめ：迷ったらこの順で判断する</a>
+      <a href="#j37-7">ほかの一問一答・問題ページ</a>
+    </nav></details>
+
+  <h2 id="j37-1">一問一答をはじめる（24問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">24</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -153,7 +177,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>まずここ：時効の期間は「起算点が2つある」で整理する</h2>
+  <h2 id="j37-2">まずここ：時効の期間は「起算点が2つある」で整理する</h2>
   <p>2020年4月施行の改正で、消滅時効は<b>主観的起算点（知った時）から5年</b>と<b>客観的起算点（行使できる時）から10年</b>の二本立てになりました。取得時効は、占有開始時に善意無過失かどうかで10年か20年に分かれます。数字だけを覚えると必ず入れ替えられるので、<b>「どこから数えるか」とセットで</b>覚えます。</p>
   <p class="swipe">※ 表は横にスワイプできます（右端に根拠条文）</p>
   <div class="tblw">
@@ -172,7 +196,7 @@
   </div>
   <div class="note"><p>覚え方：<b>「知って5年、行使できて10年、所有権は消えない」</b>。5年と10年は<b>早く到来したほう</b>で時効が完成します。そして「所有権は消滅時効にかからない」は結論だけで1点になるので、ここは丸暗記して構いません。</p></div>
 
-  <h2>完成猶予か、更新か（147条〜152条）</h2>
+  <h2 id="j37-3">完成猶予か、更新か（147条〜152条）</h2>
   <p>旧法の「中断・停止」は、改正で<b>更新（振り出しに戻る）</b>と<b>完成猶予（その間は完成しない）</b>に整理されました。事由ごとに「猶予だけか、更新まであるか」が違い、ここが本試験でいちばん狙われます。</p>
   <div class="tblw">
   <table>
@@ -189,10 +213,10 @@
   </div>
   <div class="note"><p>整理のコツ：<b>更新（ゼロに戻る）まで行くのは「判決で確定したとき」「執行が最後まで進んだとき」「承認」の3つだけ</b>。仮差押え・催告・協議の合意は<b>時間稼ぎ（猶予）にしかならない</b>と押さえると、選択肢の入れ替えに強くなります。</p></div>
 
-  <h2>時効はどこが問われるか</h2>
+  <h2 id="j37-4">時効はどこが問われるか</h2>
   <ul class="tags"><li>時効の遡及効（144条）</li><li>援用権者の範囲（145条）</li><li>時効利益の事前放棄の禁止（146条）</li><li>取得時効10年／20年の分かれ目（162条）</li><li>占有の承継と瑕疵（187条）</li><li>占有の中止・侵奪（164条）</li><li>消滅時効の5年／10年（166条1項）</li><li>所有権は消滅時効にかからない</li><li>生命・身体の侵害は20年（167条）</li><li>完成猶予と更新の区別（147〜152条）</li><li>催告は6か月・再度の催告は無効（150条）</li><li>承認は行為能力不要（152条2項）</li></ul>
 
-  <h2>全24問リスト（答え・根拠条文つき）</h2>
+  <h2 id="j37-5">全24問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ24問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。解説の条文は<b>令和8年度試験の基準日（2026年4月1日現在施行）の民法</b>を e-Gov 法令検索で確認しています。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">時効の効力は、その起算日にさかのぼる。</p>
@@ -269,7 +293,7 @@
         <p class="exp"><b class="ans">○ 正しい</b>「次に掲げる事由がある場合には、その事由が終了した時から<b>六箇月</b>を経過するまでの間は、時効は、完成しない。一 <b>仮差押え</b> 二 仮処分」（民法149条）。仮差押え・仮処分は<b>完成猶予だけ</b>で、更新の効力はない（147条・148条との違い）。</p></details></li>
   </ol>
 
-  <h2>まとめ：迷ったらこの順で判断する</h2>
+  <h2 id="j37-6">まとめ：迷ったらこの順で判断する</h2>
   <ul>
     <li><b>①取得か消滅か</b>：取得時効なら占有開始時の善意無過失を見る（10年か20年か）。消滅時効なら債権かそれ以外かを見る。</li>
     <li><b>②起算点はどこか</b>：消滅時効は「知った時から5年」と「行使できる時から10年」の<b>早いほう</b>。</li>
@@ -278,7 +302,7 @@
     <li><b>⑤放棄の時期</b>：完成<b>前</b>の放棄はできない（146条）。完成後の放棄は禁止されていない。</li>
   </ul>
 
-  <h2>ほかの一問一答・問題ページ</h2>
+  <h2 id="j37-7">ほかの一問一答・問題ページ</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/teitouken"><span class="at">抵当権の問題（○×24問）</span><span class="ad">396条・397条は時効と抵当権の交差点。法定地上権・抵当権消滅請求・物上代位まで。</span></a></li>
     <li><a class="acard" href="/ichimon/kenri"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">時効を含む権利関係全体を横断演習。本試験の出題は14問（問1〜14）。</span></a></li>

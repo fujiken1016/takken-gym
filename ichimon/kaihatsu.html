@@ -111,6 +111,19 @@
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.12em}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -131,7 +144,15 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 開発許可の一問一答</p>
   <p>宅建（宅地建物取引士）試験の<b>開発許可</b>（都市計画法29条以下）だけを、○×22問の一問一答で演習できるページです。<b>面積基準</b>（市街化区域1,000㎡・三大都市圏500㎡・市街化調整区域は規模不問・非線引き3,000㎡・都市計画区域外1ha）、<b>許可不要の例外建築物</b>（農林漁業用・公益上必要）、<b>手続き</b>（変更・廃止・承継）、<b>開発許可と建築制限</b>（工事完了公告の前と後）まで、<b>全問に根拠条文</b>を付けています。○か×を選ぶとその場で正誤と解説が出て、<b>自動では進みません</b>。無料・登録不要。</p>
 
-  <h2>開発許可の一問一答をはじめる（22問）</h2>
+    <details class="j37toc"><summary>このページの内容（4項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">開発許可の一問一答をはじめる（22問）</a>
+      <a href="#j37-2">開発許可は「区域 → 規模 → 目的」の3段で決まる</a>
+      <a href="#j37-3">全22問リスト（答え・根拠条文つき）</a>
+      <a href="#j37-4">あわせて鍛える</a>
+    </nav></details>
+
+  <h2 id="j37-1">開発許可の一問一答をはじめる（22問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">22</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -152,7 +173,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>開発許可は「区域 → 規模 → 目的」の3段で決まる</h2>
+  <h2 id="j37-2">開発許可は「区域 → 規模 → 目的」の3段で決まる</h2>
   <p>開発許可は毎年1〜2問出ます。判定の順番は決まっていて、<b>①どの区域か → ②その区域の面積基準に達しているか → ③許可不要の例外建築物に当たらないか</b>の3段です。まずこの表を頭に入れてから解いてください。</p>
   <div class="twrap">
   <table class="stbl">
@@ -183,7 +204,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     ※ e-Gov法令検索の条文本文（2026年4月1日時点で施行）で確認。
   </div>
 
-  <h2>全22問リスト（答え・根拠条文つき）</h2>
+  <h2 id="j37-3">全22問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ22問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">市街化区域内において行う開発行為は、その規模が1,000㎡以上であれば、原則として都道府県知事の開発許可を受けなければならない。</p>
@@ -255,7 +276,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
   </ol>
   <p style="font-size:0.9375rem;color:var(--muted);line-height:1.85">※ 条文はe-Gov法令検索「都市計画法」（昭和43年法律第100号）および「都市計画法施行令」（昭和44年政令第158号）の、令和8年度試験の基準日である2026年4月1日時点で施行の条文で照合しています。</p>
 
-  <h2>あわせて鍛える</h2>
+  <h2 id="j37-4">あわせて鍛える</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/horei"><span class="at">法令上の制限の一問一答（○×18問）</span><span class="ad">都市計画法・建築基準法・国土法・農地法・盛土規制法など、法令上の制限8問の全体を○×で回す。</span></a></li>
     <li><a class="acard" href="/ichimon/nochiho" style="border-left-color:#2f9e6a"><span class="at">農地法の問題（○×14問）</span><span class="ad">3条・4条・5条の許可権者と市街化区域内の特例。開発許可とセットで出る「区域で結論が変わる」タイプの論点。</span></a></li>
