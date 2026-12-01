@@ -145,6 +145,7 @@
  .j18-next p{margin:0 0 8px;font-size:1.0625rem;line-height:1.85}
  .j18-next .cbtn{display:flex;justify-content:center;width:100%;box-sizing:border-box;margin-top:8px;min-height:48px}
  .j18-next .sub{display:flex;align-items:center;min-height:48px;margin-top:4px;font-weight:600;color:var(--brand2);text-decoration:none}
+ .j18-next[data-v="B"] .cbtn{background:#C2410C;box-shadow:0 4px 0 #7C2D12;margin-bottom:4px}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の BreadcrumbList / WebPage のみ。可視のFAQ本文(#faq)は読者向けに残す。 -->
 <script type="application/ld+json">
@@ -897,5 +898,6 @@
   }
 })();
 </script>
+<script>/*J1118 A/B：冒頭の結論ボタンを 50/50 で出し分け（A=ブランド色・B=行動色#C2410C＋立体＋文言変更）。端末内の localStorage に A/B だけ保存（個人情報なし）。slot は _VA/_VB で oc.js に載る*/(function(){try{var e=document.querySelector(".j18-next"),b=e&&e.querySelector(".cbtn");if(!b)return;var v;try{v=localStorage.getItem("j18v")}catch(x){}if(v!=="A"&&v!=="B"){v=Math.random()<.5?"A":"B";try{localStorage.setItem("j18v",v)}catch(x){}}e.setAttribute("data-v",v);b.setAttribute("data-aff","A8_YOTSUYA_TOP_V"+v);if(v==="B")b.textContent="四谷学院（公式）｜無料の資料請求はこちら →";}catch(x){}})();</script>
 </body>
 </html>
