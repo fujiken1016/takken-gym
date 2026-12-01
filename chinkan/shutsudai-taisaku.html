@@ -45,6 +45,19 @@
  table.t th,table.t td:first-child{white-space:nowrap}
  /* 3列以上の表は狭い画面で列が潰れる（1行2〜3字）ので最小幅を確保して横に流す。右端・左端に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:560px}.scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -68,7 +81,17 @@
 
   <p>先に結論です。<strong>賃管士の出題範囲はイ〜ヘの6分野で、宅建の学習がそのまま効くのはニ（賃貸借）だけ、下地があるのがロ（維持保全）です。</strong>宅建にない3分野（イ 管理受託契約・ハ 金銭の管理・ホ 賃貸住宅管理業法）は新規で、着手の順番は「ホ → イ・ハ → ロ → ヘ」としています。ニは宅建の記憶が残っているうちに一周すれば足ります。試験形式は宅建と同じ50問120分（令和8年度は11月15日（日）13:00〜15:00）で、併願者の強みです。分野ごとの負担度と順番は宅建GYMが出題範囲から整理した目安で、公式のものではありません。</p>
 
-  <h2>0. 前提として確認しておく試験の形式</h2>
+    <details class="j37toc"><summary>このページの内容（6項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">0. 前提として確認しておく試験の形式</a>
+      <a href="#j37-2">1. 6分野の全体像</a>
+      <a href="#j37-3">2. 着手の順番は「ホ → イ・ハ → ロ → ヘ」</a>
+      <a href="#j37-4">3. 5問免除（賃貸不動産経営管理士講習）をどう考えるか</a>
+      <a href="#j37-5">4. 教材の選び方</a>
+      <a href="#j37-6">この記事で参照した一次情報</a>
+    </nav></details>
+
+  <h2 id="j37-1">0. 前提として確認しておく試験の形式</h2>
   <div class="scroll">
   <table class="t">
     <tr><th scope="col">項目</th><th scope="col">令和8年度（2026年度）</th></tr>
@@ -81,7 +104,7 @@
   <p><b>50問120分</b>——宅建とまったく同じ形式・同じ時間です。1問あたり2分24秒という配分感覚は、宅建の直前期に体に入れたものがそのまま使えます。ここは併願者の隠れた強みです。</p>
   <p class="src">出典：賃貸不動産経営管理士協議会「令和8年度 賃貸不動産経営管理士試験実施要領」。</p>
 
-  <h2>1. 6分野の全体像</h2>
+  <h2 id="j37-2">1. 6分野の全体像</h2>
   <div class="scroll">
   <table class="t">
     <tr><th scope="col">公式の区分</th><th scope="col">中身</th><th scope="col">宅建受験者の負担</th></tr>
@@ -94,7 +117,7 @@
   </table>
   </div>
 
-  <h2>2. 着手の順番は「ホ → イ・ハ → ロ → ヘ」</h2>
+  <h2 id="j37-3">2. 着手の順番は「ホ → イ・ハ → ロ → ヘ」</h2>
   <p>宅建受験者に限って言えば、<b>ニ（賃貸借）は後回しでかまいません</b>。宅建の権利関係で仕上げた理解が残っているうちは、思い出す作業だけで済みます。時間を割くべきは、宅建で1文字も出てこなかった分野です。</p>
 
   <h3>① ホ（賃貸住宅管理業法）——最初に、いちばん厚く</h3>
@@ -134,14 +157,14 @@
   <h3>⑤ ヘ（管理の実務ほか）——最後に、割り切って</h3>
   <p>賃貸経営、募集・広告、税金、保険、住宅セーフティネットなど周辺知識です。範囲が広く、費用対効果は高くありません。<b>5問免除の対象になりやすい領域でもある</b>ので、時間が足りない場合はここから削る判断が成り立ちます。</p>
 
-  <h2>3. 5問免除（賃貸不動産経営管理士講習）をどう考えるか</h2>
+  <h2 id="j37-4">3. 5問免除（賃貸不動産経営管理士講習）をどう考えるか</h2>
   <p>賃貸不動産経営管理士講習を修了すると、<b>修了年度とその翌年度</b>の試験で50問のうち5問が免除され、45問受験になります。令和8年度の講習は<b>令和8年7月15日（水）〜9月25日（金）</b>に全国47都道府県135会場で実施され、内容は<b>おおむね2週間の事前学習＋スクーリング1日（9:00〜17:30）</b>です。受講料と申込期間は実施団体ごとに異なります。令和9年度に向けて、申込の時期と手順を確認するときの順番は、<a href="/chinkan/moushikomi/">賃管士 申込チェックリスト</a>にまとめています。</p>
   <div class="warn">
     <b>宅建との併願なら、免除を取らない判断も合理的です。</b>講習の実施期間（〜9月25日）は<b>宅建の直前期そのもの</b>で、事前学習2週間＋丸1日を持っていかれます。宅建が本命なら、その時間を宅建に使い、賃管士は50問で受けるほうが総合的な期待値は高くなり得ます。逆に、宅建を先に取り終えている人・すでに実務で働いている人には、免除は素直に有利です。
   </div>
   <p class="src">出典：賃貸不動産経営管理士協議会「令和8年度 賃貸不動産経営管理士講習（試験の一部（5問）免除）」。受講料は実施団体ごとに異なるため金額は記載していません。各会場は定員に達し次第、先着で締め切られます。</p>
 
-  <h2>4. 教材の選び方</h2>
+  <h2 id="j37-5">4. 教材の選び方</h2>
   <p>賃管士は<b>法令の基準日が令和8年4月1日</b>と定められており、統計データも同日時点のものが出ます。つまり<b>年度版のテキストを使うこと</b>が前提です。古い年度版は、賃貸住宅管理業法の運用が固まりきっていない時期の記述が残っていることがあり、そのまま使うと危険です。</p>
   <p>協議会は<a href="https://www.chintaikanrishi.jp/exam/textbook/" target="_blank" rel="noopener">書籍のご案内</a>と<a href="https://www.chintaikanrishi.jp/exam/past/" target="_blank" rel="noopener">過去の試験問題一覧</a>を公式サイトで公開しています。<b>過去問は無料で手に入る</b>ので、まずここから出題の感触を確かめるのが最短です。</p>
 
@@ -156,7 +179,7 @@
     → <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（Kindle・Kindle Unlimited対象）</a>
   </div>
 
-  <h2>この記事で参照した一次情報</h2>
+  <h2 id="j37-6">この記事で参照した一次情報</h2>
   <p class="src">
     <a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「令和8年度 賃貸不動産経営管理士試験実施要領」</a>（試験日時・出題形式・出題範囲イ〜ヘ・法令基準日・合格発表日）／
     <a href="https://www.chintaikanrishi.jp/measure/course/" target="_blank" rel="noopener">同「令和8年度 賃貸不動産経営管理士講習（試験の一部（5問）免除）」</a>（日程・会場数・学習内容・修了要件）／

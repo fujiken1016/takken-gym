@@ -43,6 +43,19 @@
  td,th{word-break:normal;text-wrap-style:balance}
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -67,7 +80,17 @@
 
   <p>先に結論です。<strong>宅建と賃管士で実質的に重なるのは2組だけです。</strong>宅建の権利関係と賃管士のニ（賃貸借）、宅建の問50（建物）と賃管士のロ（維持保全）です。「◯割重なる」という重複率を実施機関が公表している事実は確認できませんでした。重ならないのは、管理受託契約・金銭の管理・賃貸住宅管理業法の3分野で、ここは宅建の学習がほぼ効かず、賃管士対策の山になります。令和8年度の実施要領と宅建業法施行規則8条の項目を突き合わせた整理で、公式の見解ではありません。</p>
 
-  <h2>1. まず、両方の「公式の範囲」を並べる</h2>
+    <details class="j37toc"><summary>このページの内容（6項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">1. まず、両方の「公式の範囲」を並べる</a>
+      <a href="#j37-2">2. 重なる部分①：賃貸借（民法・借地借家法）</a>
+      <a href="#j37-3">3. 重なる部分②：建物・設備（維持保全）</a>
+      <a href="#j37-4">4. 重ならない部分（ここが本題）</a>
+      <a href="#j37-5">5. まとめ：重なりの正しい理解</a>
+      <a href="#j37-6">この記事で参照した一次情報</a>
+    </nav></details>
+
+  <h2 id="j37-1">1. まず、両方の「公式の範囲」を並べる</h2>
   <p>宅建の試験内容は宅地建物取引業法施行規則第8条に定められた7項目、賃管士の出題範囲は令和8年度実施要領に示されたイ〜ヘの6項目です。まず原文どおりに並べます。</p>
   <div class="scroll">
   <table class="t">
@@ -83,7 +106,7 @@
   </div>
   <p>この時点で分かることが2つあります。<b>賃管士に「宅建業法」に当たる項目はありません</b>。そして<b>宅建に「管理受託契約」「金銭の管理」に当たる項目はありません</b>。重なるのは、宅建の②と賃管士のニ、宅建の①と賃管士のロ——実質この2組です。</p>
 
-  <h2>2. 重なる部分①：賃貸借（民法・借地借家法）</h2>
+  <h2 id="j37-2">2. 重なる部分①：賃貸借（民法・借地借家法）</h2>
   <p>いちばん大きく重なるのがここです。宅建の「権利関係」で学ぶ賃貸借は、賃管士では<b>ニ（賃貸住宅の賃貸借）</b>としてそのまま中心科目になります。宅建で一度理解した条文が、そのまま使えます。</p>
 
   <h3>民法（賃貸借）</h3>
@@ -125,7 +148,7 @@
   </div>
   <p>逆に、<b>借地借家法の借地の部分（3条〜25条：借地権の存続期間、定期借地権、事業用定期借地権など）は賃管士では中心になりません</b>。宅建で苦労した借地の数字は、賃管士では出番が減ります。ここが「範囲が重なる」の実態です——<b>重なっているのは借家側であって、権利関係の全部ではありません</b>。</p>
 
-  <h2>3. 重なる部分②：建物・設備（維持保全）</h2>
+  <h2 id="j37-3">3. 重なる部分②：建物・設備（維持保全）</h2>
   <p>宅建の①「建物の形質、構造及び種別」は、本試験では<b>問50（建物）</b>として1問出ます。木造・鉄骨造・鉄筋コンクリート造の特徴、基礎、耐震といった内容です。</p>
   <p>賃管士の<b>ロ（維持保全）</b>はこの延長線上にありますが、扱う量がまったく違います。賃貸住宅管理業法2条2項1号は維持保全を「住宅の居室及びその他の部分について、点検、清掃その他の維持を行い、及び必要な修繕を行うこと」と定義しており、<b>給排水・電気・ガス・換気・消防用設備・エレベーター、そして計画修繕</b>までが射程に入ります。</p>
   <p>宅建の問50をきちんと得点している人は<b>用語の下地がある</b>ぶん有利ですが、「宅建でやったから大丈夫」と言えるほどの重なりではありません。<b>下地はあるが量は増える</b>、が正確な表現です。</p>
@@ -133,7 +156,7 @@
     宅建の問50・問46〜50をまだ固めていない人へ。 → <a href="/blog/takken-mon46-50">宅建 問46〜50（5問免除科目）の攻略｜免除なしで4点取る手順</a>
   </div>
 
-  <h2>4. 重ならない部分（ここが本題）</h2>
+  <h2 id="j37-4">4. 重ならない部分（ここが本題）</h2>
   <p>併願の可否を決めるのは、重なる部分ではなく<b>重ならない部分の量</b>です。賃管士のうち、宅建の学習がほぼ効かないのは次の3分野です。</p>
 
   <h3>イ 管理受託契約</h3>
@@ -160,7 +183,7 @@
   </div>
   <p><b>この表の内容は、宅建の学習では1文字も出てきません</b>。賃管士対策の実質は「この法律を宅建業法と同じくらい正確に覚え直す」ことだと考えてください。</p>
 
-  <h2>5. まとめ：重なりの正しい理解</h2>
+  <h2 id="j37-5">5. まとめ：重なりの正しい理解</h2>
   <div class="scroll">
   <table class="t">
     <tr><th>賃管士の分野</th><th>宅建の学習が効くか</th><th>コメント</th></tr>
@@ -183,7 +206,7 @@
     → <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（Kindle・Kindle Unlimited対象）</a>
   </div>
 
-  <h2>この記事で参照した一次情報</h2>
+  <h2 id="j37-6">この記事で参照した一次情報</h2>
   <p class="src">
     <a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「令和8年度 賃貸不動産経営管理士試験実施要領」</a>（出題範囲イ〜ヘ・出題形式）／
     <a href="https://www.retio.or.jp/exam/exam_detail.html" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>（宅建業法施行規則8条による試験の内容7項目）／

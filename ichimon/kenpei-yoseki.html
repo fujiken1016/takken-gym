@@ -113,6 +113,19 @@
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -133,7 +146,16 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 建蔽率・容積率の計算問題</p>
   <p>宅建（宅地建物取引士）試験の<b>建蔽率（建築基準法53条）と容積率（同52条）</b>を、面積を計算して選ぶ13問で演習できるページです。選択肢を選ぶとその場で正誤と計算式・条文根拠が出て、<b>自動では進みません</b>。角地の＋10分の1、防火地域内の耐火建築物の＋10分の1、両方に当たる場合の＋10分の2、建蔽率8割地域の適用除外、前面道路の幅員×法定乗数と指定容積率の小さい方、前面道路が2以上ある場合、敷地が2つの地域にまたがる場合の加重平均まで、本試験の頻出パターンをひととおり回せます。無料・登録不要。</p>
 
-  <h2>建蔽率・容積率の計算問題をはじめる（13問）</h2>
+    <details class="j37toc"><summary>このページの内容（5項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">建蔽率・容積率の計算問題をはじめる（13問）</a>
+      <a href="#j37-2">建蔽率・容積率の公式まとめ（まずこれだけ）</a>
+      <a href="#j37-3">全13問リスト（答え・計算式つき）</a>
+      <a href="#j37-4">建蔽率・容積率はどう出題されるか</a>
+      <a href="#j37-5">あわせて解く</a>
+    </nav></details>
+
+  <h2 id="j37-1">建蔽率・容積率の計算問題をはじめる（13問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">13</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -154,7 +176,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>建蔽率・容積率の公式まとめ（まずこれだけ）</h2>
+  <h2 id="j37-2">建蔽率・容積率の公式まとめ（まずこれだけ）</h2>
   <p>2つとも「敷地面積に率を掛けるだけ」です。差がつくのは<b>率をいくつにするか</b>。手順は次の3ステップで固定できます。</p>
   <ul>
     <li><b>①建蔽率＝建築面積 ÷ 敷地面積</b>（53条1項）。指定建蔽率に、角地・防火地域の<b>緩和を足す</b>。</li>
@@ -184,7 +206,7 @@
   </table></div>
   <p style="font-size:0.9375rem;color:var(--muted);line-height:1.85">覚え方：<b>住居系は4、その他は6</b>。低層住専から準住居までが「住居系＝10分の4」、近隣商業から先は「10分の6」です（特定行政庁の指定がない場合）。</p>
 
-  <h2>全13問リスト（答え・計算式つき）</h2>
+  <h2 id="j37-3">全13問リスト（答え・計算式つき）</h2>
   <p>上のトレーニングと同じ13問です。トレーニングでは選択肢の並び順をシャッフルしているので、番号ではなく数値で覚えてください。以下の問題では、特に断りのない限り特定行政庁の指定する区域ではないものとします。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">準住居地域内（都市計画で定められた建蔽率は10分の6）にある敷地面積300㎡の土地に建築物を建てる。この土地は特定行政庁が指定する角地ではなく、防火地域・準防火地域のいずれにも属さない。建築面積の最高限度はいくらか。</p>
@@ -241,11 +263,11 @@
         <p class="exp"><b class="ans">① 共同住宅の共用の廊下または階段の用に供する部分</b>共同住宅・老人ホーム等の共用の廊下・階段は延べ面積に算入しない（52条6項2号）。事務所ビルは対象外。地階については、住宅・老人ホーム等の用途に供する部分で天井が地盤面から高さ1m以下のものにつき、住宅等部分の床面積の合計の<b>3分の1を限度</b>に不算入（52条3項）で、用途を問わず全部が不算入になるわけではない。</p></details></li>
   </ol>
 
-  <h2>建蔽率・容積率はどう出題されるか</h2>
+  <h2 id="j37-4">建蔽率・容積率はどう出題されるか</h2>
   <p>本試験では法令上の制限8問のうち建築基準法から2問程度が出て、そのうち1問が建蔽率・容積率まわりになる年が多い分野です。落とし穴はほぼ固定で、<b>①建蔽率8割の地域＋防火地域＋耐火建築物を「9割」と計算してしまう（正しくは制限なし） ②防火地域なのに準耐火建築物で緩和してしまう ③前面道路の乗数を住居系4/10とその他6/10で取り違える ④指定容積率と道路計算の「小さい方」を選び忘れる ⑤敷地が2地域にまたがるときに過半の地域の率を全体に使ってしまう</b>の5つ。この13問はその5つを全部踏んでから本試験に行くための問題です。</p>
   <ul class="tags"><li>建蔽率（53条）</li><li>容積率（52条）</li><li>角地＋1/10</li><li>防火地域内の耐火＋1/10</li><li>両方で＋2/10</li><li>8割地域の適用除外</li><li>前面道路12m未満</li><li>住居系4/10・その他6/10</li><li>2以上の前面道路</li><li>指定容積率と小さい方</li><li>2地域にまたがる加重平均</li><li>延べ面積の不算入</li></ul>
 
-  <h2>あわせて解く</h2>
+  <h2 id="j37-5">あわせて解く</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/horei" style="border-left-color:#2f9e6a"><span class="at">法令上の制限の一問一答（○×18問）</span><span class="ad">都市計画法・建築基準法・農地法・盛土規制法まで、法令上の制限の全体を○×で総ざらい。</span></a></li>
     <li><a class="acard" href="/chikaradameshi/"><span class="at">宅建 力試し（12問ミニテスト＋50問の本番モード）</span><span class="ad">分野横断で今の実力を測る。無料・登録不要。</span></a></li>

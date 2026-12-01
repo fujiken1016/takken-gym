@@ -97,6 +97,25 @@
  /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
  @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
+
+ /*J1137 先に押さえる要点（ページ内の「まとめ」の文を冒頭に再掲。新しい主張は足さない）*/
+ .j37sum{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;background:var(--surface);padding:14px 16px;margin:18px 0}
+ .j37sum b.h{display:block;font-size:1rem;line-height:1.6;margin-bottom:4px}
+ .j37sum ul{margin:0;padding-left:1.2em}
+ .j37sum li{font-size:1rem;line-height:1.8;margin:2px 0}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
@@ -119,20 +138,29 @@
   <div class="ok" id="tokei-ketsuron">
     <p style="margin:0"><b>先に結論（時計）：</b>動作音がなくアラームを解除した腕時計（電波時計も可）は使えます。<b>スマートウォッチ・スマートグラスは使用厳禁</b>（電源を切って配付の封筒に封入）、置時計・タイマー・ストップウォッチは不可です。表と理由は <a href="#tokei">下の「時計」の節</a> に。</p>
   </div>
+    <div class="j37sum"><b class="h">先に押さえる要点</b>
+    <ul>
+      <li>入室は12時30分まで（5問免除は12時40分）。13時30分を過ぎたら入室できません</li>
+      <li>公式指定の持ち物は、受験票・BかHBの鉛筆かシャープペンシル・プラスチック製消しゴム・腕時計の4点。スマートウォッチと置時計は不可</li>
+      <li>机に出せないものの筆頭は筆箱と鉛筆キャップ。「記載がない物は使えません」が原則</li>
+      <li>時間配分は、免除科目→宅建業法→法令・税→権利関係の順で、最後に25分を残す</li>
+    </ul></div>
+
   <p class="lead">宅建試験は、実力があっても当日の運用ミスで落ちることがある試験です。<b>筆箱を机に出せない</b>、<b>スマホを時計代わりにできない</b>、<b>13時30分を過ぎたら入室できない</b>——このあたりは知らないと当日いきなり慌てます。</p>
   <p>このページは、令和8年度（2026年）の公式試験案内に書かれている当日ルールを整理し、そのうえで2時間をどう使うかをまとめたものです。ルールの部分はすべて公式記載に基づいています（末尾に出典）。</p>
 
-  <div class="toc">
-    <a href="#time">▸ 当日のタイムテーブル</a>
-    <a href="#mochimono">▸ 持ち物（公式指定の4点）</a>
-    <a href="#tokei">▸ 時計｜使える時計・使えない時計</a>
-    <a href="#kinshi">▸ 机に出せる物／出せない物</a>
-    <a href="#junban">▸ 解く順番と時間配分</a>
-    <a href="#mark">▸ マークシートのミスを防ぐ</a>
-    <a href="#after">▸ 試験が終わったら</a>
-    <a href="#matome">▸ まとめ</a>
-    <a href="#src">▸ 出典</a>
-  </div>
+  <details class="j37toc"><summary>この記事の内容（9項目）</summary>
+    <nav aria-label="この記事の内容">
+      <a href="#time">当日のタイムテーブル</a>
+      <a href="#mochimono">持ち物（公式指定の4点）</a>
+      <a href="#tokei">時計｜使える時計・使えない時計</a>
+      <a href="#kinshi">机に出せる物／出せない物</a>
+      <a href="#junban">解く順番と時間配分</a>
+      <a href="#mark">マークシートのミスを防ぐ</a>
+      <a href="#after">試験が終わったら</a>
+      <a href="#matome">まとめ</a>
+      <a href="#src">出典</a>
+    </nav></details>
 
   <h2 id="time">当日のタイムテーブル</h2>
   <figure class="fig">

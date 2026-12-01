@@ -113,6 +113,19 @@
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -133,7 +146,16 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 報酬計算の問題</p>
   <p>宅建（宅地建物取引士）試験の<b>報酬計算（宅建業法46条・報酬告示）</b>を、金額を計算して選ぶ13問で演習できるページです。選択肢を選ぶとその場で正誤と計算式・根拠が出て、<b>自動では進みません</b>。速算式から、消費税（課税・免税事業者）、代理の2倍、賃貸借の借賃1か月分、権利金、令和6年改正の空家等の特例（800万円以下）まで、本試験の頻出パターンをひととおり回せます。無料・登録不要。</p>
 
-  <h2>報酬計算の問題をはじめる（13問）</h2>
+    <details class="j37toc"><summary>このページの内容（5項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">報酬計算の問題をはじめる（13問）</a>
+      <a href="#j37-2">報酬計算の公式まとめ（まずこれだけ）</a>
+      <a href="#j37-3">全13問リスト（答え・計算式つき）</a>
+      <a href="#j37-4">報酬計算はどう出題されるか</a>
+      <a href="#j37-5">あわせて解く</a>
+    </nav></details>
+
+  <h2 id="j37-1">報酬計算の問題をはじめる（13問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">13</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -154,7 +176,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>報酬計算の公式まとめ（まずこれだけ）</h2>
+  <h2 id="j37-2">報酬計算の公式まとめ（まずこれだけ）</h2>
   <p>報酬の上限は宅建業法46条にもとづき告示（昭和45年建設省告示第1552号・最終改正 令和6年国土交通省告示第949号）で決まっています。計算の土台は次の3ステップです。</p>
   <ul>
     <li><b>①代金を税抜にする</b>：建物代金に消費税が含まれていたら抜く（土地は非課税）。</li>
@@ -169,7 +191,7 @@
     <tr><th>空家等の特例（令和6年7月施行）</th><td>税抜800万円以下の宅地建物の売買・交換の媒介は、費用を勘案して依頼者から30万円×1.1＝33万円まで（代理はその2倍まで）。長期の空家等の貸借の媒介は双方合計で借賃の2.2か月分まで</td></tr>
   </table></div>
 
-  <h2>全13問リスト（答え・計算式つき）</h2>
+  <h2 id="j37-3">全13問リスト（答え・計算式つき）</h2>
   <p>上のトレーニングと同じ13問です。トレーニングでは選択肢の並び順をシャッフルしているので、番号ではなく金額で覚えてください。</p>
   <ol class="qlist" id="qlist">
     <li data-a="2"><p class="q">宅建業者A（課税事業者）は、Bから土地（代金4,000万円）の売買の媒介を依頼され、契約を成立させた。AがBから受領できる報酬の上限額はいくらか。</p>
@@ -226,11 +248,11 @@
         <p class="exp"><b class="ans">④が正しい</b>報酬の額は国土交通大臣が定め（業法46条1項・3項）、業者はその額を超えて報酬を受けてはならない（同2項。合意があっても超過分は受領できない）。掲示は「事務所ごとに」必要（同4項）。</p></details></li>
   </ol>
 
-  <h2>報酬計算はどう出題されるか</h2>
+  <h2 id="j37-4">報酬計算はどう出題されるか</h2>
   <p>本試験では宅建業法20問のうち、報酬は例年1問程度。「金額を計算して選ぶ」形式か、「受領できる・できない」を判断させる形式で出ます。落とし穴は毎年ほぼ同じで、<b>①建物の消費税を抜き忘れる ②代理の2倍と3倍を混同する ③居住用建物の0.55か月を忘れる ④免税事業者に1.1を掛けてしまう</b>の4つ。このページの13問はその落とし穴を全部踏んでから本試験に行くための問題です。</p>
   <ul class="tags"><li>速算式（3%＋6万円）</li><li>消費税の抜き方</li><li>課税・免税事業者</li><li>売買の媒介・代理</li><li>複数業者の合計</li><li>貸借の媒介（居住用0.55か月）</li><li>権利金の特例</li><li>低廉な空家等（800万円以下）</li><li>長期の空家等の貸借</li><li>広告料金</li><li>報酬額の掲示</li></ul>
 
-  <h2>あわせて解く</h2>
+  <h2 id="j37-5">あわせて解く</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/gyoho"><span class="at">宅建業法の一問一答（○×24問）</span><span class="ad">報酬以外の宅建業法（免許・35条書面・8種制限など）を○×で総ざらい。</span></a></li>
     <li><a class="acard" href="/chikaradameshi/"><span class="at">宅建 力試し（12問ミニテスト＋50問の本番モード）</span><span class="ad">分野横断で今の実力を測る。無料・登録不要。</span></a></li>

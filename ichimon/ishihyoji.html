@@ -112,6 +112,19 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -132,7 +145,17 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/ichimon/">分野別 一問一答</a> ＞ 意思表示の一問一答</p>
   <p>宅建（宅地建物取引士）試験の権利関係で毎年ねらわれる<b>意思表示（民法93条〜96条）</b>だけを、○×18問の一問一答に絞ったページです。<b>心裡留保・通謀虚偽表示・錯誤・詐欺・強迫</b>と、そのすべてに共通する<b>第三者保護の要件（善意か、善意無過失か）</b>を横断で確認できます。○か×を選ぶとその場で正誤と<b>根拠条文つきの解説</b>が出て、<b>自動では進みません</b>。無料・登録不要。</p>
 
-  <h2>一問一答をはじめる（18問）</h2>
+    <details class="j37toc"><summary>このページの内容（6項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#j37-1">一問一答をはじめる（18問）</a>
+      <a href="#j37-2">まずここ：第三者保護は「善意」か「善意無過失」か</a>
+      <a href="#j37-3">意思表示はどこが問われるか</a>
+      <a href="#j37-4">全18問リスト（答え・根拠条文つき）</a>
+      <a href="#j37-5">まとめ：迷ったらこの順で判断する</a>
+      <a href="#j37-6">ほかの一問一答・問題ページ</a>
+    </nav></details>
+
+  <h2 id="j37-1">一問一答をはじめる（18問）</h2>
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / <span id="ttot">18</span> 問</span><span>正解 <b id="tok">0</b></span></div>
     <div class="tmeter"><i id="tmeter"></i></div>
@@ -153,7 +176,7 @@
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
 
-  <h2>まずここ：第三者保護は「善意」か「善意無過失」か</h2>
+  <h2 id="j37-2">まずここ：第三者保護は「善意」か「善意無過失」か</h2>
   <p>意思表示でいちばん出題される横断論点が、<b>取消し・無効を「第三者」に対抗できるか</b>です。条文ごとに要求される第三者の主観が違い、ここを入れ替えるのが本試験の定番の引っかけ。表の右列だけは丸暗記してください。</p>
   <p class="swipe">※ 表は横にスワイプできます（右端に根拠条文）</p>
   <div class="tblw">
@@ -170,10 +193,10 @@
   </div>
   <div class="note"><p>覚え方：<b>「93・94は善意だけ、95・96は善意＋無過失、強迫は誰にも勝てる」</b>。表意者に落ち度がある詐欺・錯誤では第三者を厚く守り、脅された表意者（強迫）はいちばん厚く守る、という重み付けで整理すると入れ替えに引っかかりません。</p></div>
 
-  <h2>意思表示はどこが問われるか</h2>
+  <h2 id="j37-3">意思表示はどこが問われるか</h2>
   <ul class="tags"><li>心裡留保の原則有効（93条1項）</li><li>相手方の悪意・有過失で無効</li><li>通謀虚偽表示の無効（94条1項）</li><li>錯誤は「取消し」（95条1項）</li><li>重要な錯誤であること</li><li>動機（基礎事情）の錯誤の表示（95条2項）</li><li>表意者の重過失（95条3項）</li><li>相手方の悪意・共通錯誤の例外</li><li>第三者詐欺（96条2項）</li><li>詐欺と強迫の違い</li><li>第三者保護の要件</li><li>到達主義（97条1項）</li></ul>
 
-  <h2>全18問リスト（答え・根拠条文つき）</h2>
+  <h2 id="j37-4">全18問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ18問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。解説の条文は令和8年度試験の基準日（2026年4月1日現在施行）の民法で確認しています（錯誤を「取消し」とした2020年4月施行の改正後の条文です）。</p>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">心裡留保による意思表示は、原則として有効である。</p>
@@ -232,7 +255,7 @@
         <p class="exp"><b class="ans">○ 正しい</b>「公の秩序又は善良の風俗に反する法律行為は、<b>無効</b>とする」（民法90条）。当事者の合意があっても効力は生じない。</p></details></li>
   </ol>
 
-  <h2>まとめ：迷ったらこの順で判断する</h2>
+  <h2 id="j37-5">まとめ：迷ったらこの順で判断する</h2>
   <ul>
     <li><b>①効果はどちらか</b>：虚偽表示＝<b>無効</b>／錯誤・詐欺・強迫＝<b>取消し</b>／心裡留保＝原則有効・例外無効。</li>
     <li><b>②相手方の主観を見る</b>：心裡留保は相手方が悪意・有過失なら無効（93条1項ただし書）。第三者詐欺は相手方が悪意・有過失のときだけ取消し可（96条2項）。</li>
@@ -240,7 +263,7 @@
     <li><b>④第三者は「善意」か「善意無過失」か</b>：93条・94条は<b>善意</b>のみ、95条・96条は<b>善意＋無過失</b>、強迫は保護規定なし。</li>
   </ul>
 
-  <h2>ほかの一問一答・問題ページ</h2>
+  <h2 id="j37-6">ほかの一問一答・問題ページ</h2>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/kenri"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">意思表示を含む権利関係全体を横断演習。本試験の出題は14問（問1〜14）。</span></a></li>
     <li><a class="acard" href="/ichimon/"><span class="at">分野別 一問一答トップ（○×84問）</span><span class="ad">宅建業法・権利関係・法令上の制限・税その他の4分野から選べます。</span></a></li>

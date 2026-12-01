@@ -89,6 +89,19 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+
+ /*J1137 折りたたみ目次（全項目は DOM に残す＝検索に拾われる・標的48px・375pxで1行目だけ見える）*/
+ .j37toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0 0}
+ .j37toc summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 16px;font-size:1rem;font-weight:700;line-height:1.5;cursor:pointer;list-style:none}
+ .j37toc summary::-webkit-details-marker{display:none}
+ .j37toc summary::before,.j37toc[open] summary::before{content:none}
+ .j37toc summary::after{content:"＋";font-weight:400;color:var(--muted)}
+ .j37toc[open] summary::after{content:"－"}
+ .j37toc nav{padding:0 16px 8px}
+ .j37toc nav a{display:block;padding:12px 0;font-size:1rem;line-height:1.6;color:var(--brand);text-decoration:none;word-break:auto-phrase;text-wrap-style:pretty}
+ .j37toc nav a+a{border-top:1px solid var(--line)}
+ .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+ h2[id^="j37-"]{scroll-margin-top:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -115,20 +128,21 @@
     <div role="listitem"><b>3　維持保全</b>点検・清掃などの維持と、必要な修繕を一貫して行うこと。片方だけ、部分だけ、苦情対応だけは当たらない</div>
   </div>
 
-  <div class="toc">
-    <a href="#ichi">▸ 1. ガイドラインの位置づけと民法</a>
-    <a href="#kubun">▸ 2. 損耗の4区分と借主負担</a>
-    <a href="#nensu">▸ 3. 経過年数：6年で1円</a>
-    <a href="#taisho">▸ 4. 経過年数を考慮する・しない</a>
-    <a href="#tani">▸ 5. 借主の負担単位</a>
-    <a href="#rei">▸ 6. 貸主負担と借主負担の仕分け</a>
-    <a href="#tokuyaku">▸ 7. 特約の3要件</a>
-    <a href="#tetsuzuki">▸ 8. 退去時の手続きと紛争解決</a>
-    <a href="#iji">▸ 9. 賃管法の維持保全とは</a>
-    <a href="#shomen">▸ 10. 説明・書面・広告の維持保全</a>
-    <a href="#test">▸ 11. 自己テスト12問</a>
-    <a href="#matome">▸ 12. まとめと未掲載の項目</a>
-  </div>
+  <details class="j37toc"><summary>このページの内容（12項目）</summary>
+    <nav aria-label="このページの内容">
+      <a href="#ichi">1. ガイドラインの位置づけと民法</a>
+      <a href="#kubun">2. 損耗の4区分と借主負担</a>
+      <a href="#nensu">3. 経過年数：6年で1円</a>
+      <a href="#taisho">4. 経過年数を考慮する・しない</a>
+      <a href="#tani">5. 借主の負担単位</a>
+      <a href="#rei">6. 貸主負担と借主負担の仕分け</a>
+      <a href="#tokuyaku">7. 特約の3要件</a>
+      <a href="#tetsuzuki">8. 退去時の手続きと紛争解決</a>
+      <a href="#iji">9. 賃管法の維持保全とは</a>
+      <a href="#shomen">10. 説明・書面・広告の維持保全</a>
+      <a href="#test">11. 自己テスト12問</a>
+      <a href="#matome">12. まとめと未掲載の項目</a>
+    </nav></details>
 
   <h2 id="ichi">1. ガイドラインの位置づけと民法の土台</h2>
   <p>ガイドラインは法律ではありません。国土交通省の文書は、原状回復の費用負担について<b>「現時点において妥当と考えられる一般的な基準」</b>を示したものだと書いています。使用を強制するものではなく、最終的には契約内容や物件の使用の状況で個別に判断されるとも書いています。法的な拘束力を持つものでもないとも書いています。配布ページに載っているのは<b>「再改訂版」（平成23年8月）</b>で、全173ページです。</p>
