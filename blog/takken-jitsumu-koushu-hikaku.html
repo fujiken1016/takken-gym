@@ -104,6 +104,9 @@
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 
 /*J1138 CTA型A（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませる。共有CSS不変・このページ内だけ）*/
+.j18-next .hd{flex-wrap:nowrap;align-items:flex-start}
+.j18-next .hd .pr{flex:none;margin-top:3px;white-space:nowrap}
+.j18-next .hd .tx{min-width:0;word-break:auto-phrase;text-wrap:pretty}
 .cta-box[data-aff="VC_LEC_BOX"] a[data-aff="VC_LEC"]+span{margin-top:8px}
 .j18k{display:flow-root;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
 .j18k .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
@@ -293,8 +296,8 @@
   </figure>
 
   <div class="j18-next" data-aff="MOSHIMO_TAKKENJOB_MID">
-    <div class="hd">受講したあと、不動産業界で働くつもりの人へ<span class="pr">PR</span></div>
-    <p>登録実務講習を受けるのは、実務経験が2年未満の人です。まだ業界の外にいて、これから転職を考えている人もいるはずです。宅建Jobエージェントは、不動産業界に特化した転職エージェントで、公式ページには「ご登録者様への転職支援サービスは全て無料」と書かれています（2026年12月1日に確認）。</p>
+    <div class="hd"><span class="pr">PR</span><span class="tx">受講したあと、不動産業界で働くつもりの人へ</span></div>
+    <p>登録実務講習を受けるのは、実務経験が2年未満の人です。まだ業界の外にいて、これから転職を考えている人もいるはずです。宅建Jobエージェントは、不動産業界に特化した転職エージェントで、公式ページには「ご登録者様への転職支援サービスは全て無料」と書かれています（<span style="white-space:nowrap">2026年12月1日</span>に確認）。</p>
     <a class="j18b" href="//af.moshimo.com/af/c/click?a_id=5867092&amp;p_id=2380&amp;pc_id=5164&amp;pl_id=31115" target="_blank" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade"><span><span style="white-space:nowrap">宅建Jobエージェントの</span><wbr><span style="white-space:nowrap">公式ページを見る（無料）→</span></span></a>
     <p style="margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted)">転職の予定が無い人は、この枠は読み飛ばして先へ進んでください。求人数などの数字は事業者の自己申告で、当サイトでは検証していません。</p>
   </div>
