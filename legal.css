@@ -1,18 +1,18 @@
 :root{--bg:#f2f0f7;--surface:#fff;--ink:#1b1327;--muted:#5c5470;--line:#e6e1f0;--brand:#6a1fc7;--brand2:#8b3ff0}
 @media(prefers-color-scheme:dark){:root{--bg:#0c0912;--surface:#161020;--ink:#eee9f7;--muted:#a89fbf;--line:#2a2140;--brand:#a870f7;--brand2:#c193ff}}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);line-height:1.9;
+body{background:var(--bg);color:var(--ink);line-height:1.8;
  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
  -webkit-text-size-adjust:100%}
 .top{background:linear-gradient(135deg,#4d1596,#7a2fe0);color:#fff;padding:calc(20px + env(safe-area-inset-top)) 20px 22px}
 .top .in{max-width:720px;margin:0 auto}
 .top a.home{color:#fff;text-decoration:none;font-weight:700;font-size:15px;opacity:.9;display:inline-flex;gap:6px;align-items:center;min-height:48px;line-height:1.6}
-.top h1{font-size:30px;font-weight:700;line-height:1.35;margin-top:12px;letter-spacing:.01em}
+.top h1{font-size:32px;font-weight:700;line-height:1.35;margin-top:12px;letter-spacing:.01em}
 .top .sub{font-size:14px;line-height:1.6;opacity:.85;margin-top:4px}
 main{max-width:720px;margin:0 auto;padding:26px 20px 60px}
-h2{font-size:23px;font-weight:700;line-height:1.4;margin:30px 0 10px;color:var(--brand);border-left:4px solid var(--brand);padding-left:11px}
+h2{font-size:24px;font-weight:700;line-height:1.4;margin:30px 0 10px;color:var(--ink);border-left:4px solid var(--brand);padding-left:11px}
 h2:first-of-type{margin-top:6px}
-p,li{font-size:14.5px;color:var(--ink)}
+p,li{font-size:16px;color:var(--ink)}
 p{margin:10px 0}
 ul{margin:10px 0 10px 4px;padding-left:20px}
 li{margin:6px 0}
