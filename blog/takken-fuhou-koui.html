@@ -132,9 +132,9 @@
 .top .sub,article h2,article h3{text-wrap:balance}
 /*J1136 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
 .j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
-.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
-.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
-.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .hd{display:block;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{display:inline-block;margin:0 8px 0 0;font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 0 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
 .j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
 .j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
 .j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
@@ -183,7 +183,7 @@
   </div>
 
   <aside class="j36-cta" data-aff="RAKUTEN_TK_FUHOU_TOP" data-cta="C" aria-label="次の一歩（PR）">
-    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <p class="hd"><span class="pr">PR</span>次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる</p>
     <a class="cv" data-aff="RAKUTEN_TK_FUHOU_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
     <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
     <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
