@@ -38,12 +38,12 @@
   background:var(--bg);color:var(--ink);font-family:inherit;font-size:1.0625rem;font-weight:700;line-height:1.55;
   cursor:pointer;text-align:left;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
  .opt small{display:block;font-size:0.9375rem;font-weight:600;color:var(--muted);line-height:1.65;margin-top:3px}
- .opt[aria-pressed="true"]{border-color:var(--brand);background:rgba(106,31,199,.10);color:var(--brand2)}
- .opt[aria-pressed="true"] small{color:var(--brand2);opacity:.85}
+ .opt[aria-pressed="true"]{border-color:var(--brand);background:rgba(106,31,199,.10);color:var(--brand)}
+ .opt[aria-pressed="true"] small{color:var(--brand);opacity:1}
  /* 結果 */
  .res{background:var(--surface);border:1px solid var(--line);border-left:4px solid #2f9e6a;border-radius:16px;
   padding:18px 16px;margin:22px 0}
- .res h2{font-size:1.625rem;line-height:1.35;margin:0 0 6px;color:#2f9e6a;border:none;padding:0}
+ .res h2{font-size:1.625rem;line-height:1.35;margin:0 0 6px;color:#237a52;border:none;padding:0}
  .res .lead{font-size:1.0625rem;color:var(--muted);line-height:1.85;margin:0 0 12px}
  .res .big{font-size:1.0625rem;line-height:1.9;margin:12px 0 0}
  td.tm{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand2);white-space:nowrap}
@@ -83,6 +83,30 @@
 /* J1160(K95): 表のセルの日付・数字と単位（10月18|日・14|問）の間で行が割れていた→数字＋単位を nowrap の塊にする */
 .pd,.pt,.cta-box{word-break:auto-phrase}
 .nb{white-space:nowrap}
+/* J1179(K96): 結果表は375pxで横スクロールし「持ち時間」列が半分切れていた→ 1行＝1枚のカード（順・範囲・問数／時刻・持ち時間／1問あたり）。選択中ボタンの文字は AA(4.35→) のため --brand へ */
+/* 表は≤560pxでカード化・それ以上は全列が収まる＝「横スクロール」の注記は不要 */
+.res .scrollhint{display:none}
+@media (max-width:560px){
+ .res .scroll{overflow:visible}
+ .res table,.res tbody{display:block;margin:0}
+ .res thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #resBody tr{display:grid;grid-template-columns:26px 1fr auto;column-gap:10px;row-gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+ #resBody tr:first-child{border-top:0;padding-top:4px}
+ #resBody td{display:block;border:0;padding:0;line-height:1.55;white-space:normal;text-align:left;background:none}
+ #resBody td:nth-child(1){grid-column:1;grid-row:1/4;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+ #resBody td:nth-child(2){grid-column:2;grid-row:1}
+ #resBody td:nth-child(3){grid-column:3;grid-row:1;text-align:right;color:var(--muted)}
+ #resBody td:nth-child(4){grid-column:2;grid-row:2}
+ #resBody td:nth-child(4) br{display:none}
+ #resBody td:nth-child(5){grid-column:3;grid-row:2;text-align:right;font-weight:700}
+ #resBody td:nth-child(6){grid-column:2/4;grid-row:3;font-size:.9375rem;color:var(--muted);text-align:left}
+ #resBody td:nth-child(6)::before{content:"1問あたり "}
+ #resBody tr.rv{background:rgba(47,158,106,.09);padding:12px 10px;border-radius:12px;margin-top:4px}
+ #resBody tr.rv td:nth-child(6){display:none}
+ #resBody tr.rv td:nth-child(3){display:none}
+ #resBody tr.rv td.tm{color:var(--brand)}
+ #resBody tr.rv td{background:none}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -150,11 +174,11 @@
     <p class="lead" id="resLead"></p>
     <div class="scroll">
       <table>
-        <thead><tr><th>順</th><th>解く範囲</th><th>問数</th><th>時刻</th><th>持ち時間</th><th><span class="nb">1問</span></th></tr></thead>
+        <thead><tr><th scope="col">順</th><th scope="col">解く範囲</th><th scope="col">問数</th><th scope="col">時刻</th><th scope="col">持ち時間</th><th scope="col"><span class="nb">1問</span></th></tr></thead>
         <tbody id="resBody"></tbody>
       </table>
     </div>
-    <p class="lead" style="margin:8px 0 0">※ 表は横にスクロールできます。</p>
+    <p class="lead scrollhint" style="margin:8px 0 0">※ 表は横にスクロールできます。</p>
     <p class="big"><b>本番中に見るチェックポイント</b>（この時刻に、この問題まで終わっていれば予定どおり）</p>
     <ul class="cp" id="resCp"></ul>
     <button type="button" class="reset" id="reset">選択をリセット</button>
@@ -177,7 +201,7 @@
   <p>計算には、近年の本試験でおおむね固定されている次の出題構成を使っています。年度により細部は変動します。</p>
   <div class="scroll">
     <table>
-      <thead><tr><th>問番号</th><th>分野</th><th>問数</th></tr></thead>
+      <thead><tr><th scope="col">問番号</th><th scope="col">分野</th><th scope="col">問数</th></tr></thead>
       <tbody>
         <tr><td>問1〜14</td><td>権利関係（民法・借地借家法・区分所有法・不動産登記法）</td><td><span class="nb">14問</span></td></tr>
         <tr><td>問15〜22</td><td>法令上の制限</td><td><span class="nb">8問</span></td></tr>

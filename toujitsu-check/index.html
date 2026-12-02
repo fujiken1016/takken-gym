@@ -22,6 +22,7 @@
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
 <style>
  article p,article li{font-size:16px;line-height:1.8}
+ article>p{margin-bottom:1em} /* J1179: 段落間 10px→16px（手本 note は段落下30px・NerdWallet 16px） */
  .bc{font-size:14px;color:var(--muted);margin:0 0 14px}
  .bc a{color:var(--muted);text-decoration:none}
  /* progress */
@@ -33,22 +34,22 @@
  .prog.allok .pdone{display:inline}
  /* checklist */
  .sec{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:4px 14px 14px;margin:16px 0}
- .sec h2{font-size:16px;margin:14px 2px 4px}
- .sec .note{font-size:14px;color:var(--muted);margin:2px 2px 10px;line-height:1.8}
+ .sec h2{font-size:1.25rem;line-height:1.4;margin:14px 2px 4px}
+ .sec .note{font-size:0.9375rem;color:var(--muted);margin:2px 2px 10px;line-height:1.7}
  .ck{display:flex;align-items:flex-start;gap:12px;width:100%;min-height:52px;padding:12px 10px;margin:6px 0;
   border:2px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;text-align:left;
-  font-family:inherit;font-size:15px;line-height:1.85;color:var(--ink);
+  font-family:inherit;font-size:1rem;line-height:1.6;color:var(--ink);
   touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
  .ck .box{flex:0 0 auto;width:24px;height:24px;margin-top:2px;border:2px solid var(--muted);border-radius:8px;
   display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:transparent;background:var(--surface)}
  .ck .tx b{font-weight:700}
- .ck .tx small{display:block;font-size:14px;color:var(--muted);line-height:1.85;margin-top:2px}
+ .ck .tx small{display:block;font-size:0.9375rem;color:var(--muted);line-height:1.6;margin-top:2px}
  .ck[aria-pressed="true"]{border-color:#2f9e6a;background:rgba(47,158,106,.10)}
  .ck[aria-pressed="true"] .box{border-color:#177245;background:#177245;color:#fff}
  .ck[aria-pressed="true"] .tx{opacity:.72}
  .must{display:inline-block;font-size:14px;font-weight:700;color:#c0392b;border:1px solid #c0392b;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:1px}
  .reset{width:100%;min-height:50px;margin:14px 0 4px;border:2px solid var(--line);border-radius:16px;
-  background:var(--surface);color:var(--muted);font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit;
+  background:var(--surface);color:var(--muted);font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit;
   touch-action:manipulation;-webkit-tap-highlight-color:transparent}
  .savenote{font-size:14px;color:var(--muted);margin:6px 0 0;line-height:1.85;text-align:center}
  /* timeline */
@@ -57,9 +58,9 @@
  .tl li::before{content:"";position:absolute;left:60px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--brand);border:2px solid var(--surface)}
  .tl li::after{content:"";position:absolute;left:66px;top:20px;bottom:-4px;width:2px;background:var(--line)}
  .tl li:last-child::after{display:none}
- .tl .tm{position:absolute;left:0;top:2px;width:56px;font-size:14px;font-weight:700;color:var(--brand2);font-variant-numeric:tabular-nums;line-height:1.85;text-align:right}
- .tl .ti{font-size:14.5px;font-weight:700;line-height:1.85}
- .tl .td{font-size:14px;color:var(--muted);line-height:1.8;margin-top:2px}
+ .tl .tm{position:absolute;left:0;top:0;width:56px;font-size:0.9375rem;font-weight:700;color:var(--brand);font-variant-numeric:tabular-nums;line-height:1.6;text-align:right}
+ .tl .ti{font-size:1rem;font-weight:700;line-height:1.6}
+ .tl .td{font-size:0.9375rem;color:var(--muted);line-height:1.7;margin-top:2px}
  .tl .of{display:inline-block;font-size:14px;font-weight:700;color:#2f9e6a;border:1px solid #2f9e6a;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:1px}
  .tl .pr2{display:inline-block;font-size:14px;font-weight:700;color:var(--muted);border:1px solid var(--muted);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:1px}
  .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #c0392b;border-radius:12px;padding:14px 18px;margin:18px 0}
@@ -109,6 +110,9 @@
  h1,h2,h3{text-wrap-style:balance}
  td,th{word-break:normal;text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
+/* J1179(K96): 同系ツール3面でヒーローの寸法を揃える（時間配分と同じ h1 行間1.2・サブ16px/1.6） */
+.top h1{line-height:1.2}
+.top .sub{font-size:1rem;line-height:1.6;opacity:.92}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

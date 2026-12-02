@@ -28,16 +28,16 @@
  dl.faq{margin:10px 0}
  dl.faq dt{font-size:15px;font-weight:700;line-height:1.85;margin-top:14px}
  dl.faq dd{font-size:15px;line-height:1.95;margin:2px 0 0}
- .bc{font-size:12px;color:var(--muted);margin:0 0 14px}
+ .bc{font-size:0.875rem;color:var(--muted);margin:0 0 14px}
  .bc a{color:var(--muted);text-decoration:none}
  .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:22px 0}
  .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none;display:block;padding:9px 0;min-height:44px;line-height:1.7}
  .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
  .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:14px;min-height:48px;line-height:1.7}
  .tr{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin:16px 0}
- .tbar{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted);font-weight:700}
+ .tbar{display:flex;justify-content:space-between;align-items:center;font-size:0.875rem;color:var(--muted);font-weight:700}
  .tbar b{color:var(--brand2);font-size:15px}
- .tcat{display:inline-block;font-size:12px;font-weight:700;color:var(--brand2);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-top:12px}
+ .tcat{display:inline-block;font-size:0.875rem;font-weight:700;color:var(--brand2);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-top:12px}
  .tmeter{height:6px;background:var(--line);border-radius:999px;margin:10px 0 4px;overflow:hidden}
  .tmeter i{display:block;height:100%;background:var(--brand);width:0;transition:width .25s}
  .tq{font-size:16.5px;font-weight:700;line-height:1.9;margin:14px 0 18px;min-height:4em}
@@ -68,21 +68,21 @@
  .rrank.rA{color:#1d7fd6;border-color:#1d7fd6;background:rgba(29,127,214,.10)}
  .rrank.rB{color:#c77f0a;border-color:#c77f0a;background:rgba(199,127,10,.10)}
  .rrank.rC{color:#d33b53;border-color:#d33b53;background:rgba(211,59,83,.10)}
- .rline{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.9}
+ .rline{font-size:0.875rem;color:var(--muted);margin:8px 0 0;line-height:1.7}
  .miss{background:var(--bg);border:1px solid var(--line);border-left:4px solid #d33b53;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px;line-height:1.9}
  .miss.allok{border-left-color:#2f9e6a}
  .miss b{color:var(--brand2)}
  .miss ul{margin:6px 0 0;padding-left:18px}
- .miss li{font-size:13.5px;line-height:1.9;margin:6px 0}
+ .miss li{font-size:0.9375rem;line-height:1.7;margin:6px 0}
  .share{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:14px;margin:16px 0 0}
  .share pre{margin:0 0 10px;font-family:inherit;font-size:14px;line-height:1.8;white-space:pre-wrap;word-break:break-all}
- .share .note{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.7}
+ .share .note{font-size:0.875rem;color:var(--muted);margin:8px 0 0;line-height:1.7}
  /* 次の一手（完了画面の回遊。サイクル17・2026-08-31） */
  .nx{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 15px;margin:16px 0 4px;text-align:left}
  .nx .nxh{font-size:14px;font-weight:700;color:var(--ink);line-height:1.75;margin:0}
- .nx .nxs{font-size:12.5px;color:var(--muted);line-height:1.85;margin:6px 0 2px}
+ .nx .nxs{font-size:0.875rem;color:var(--muted);line-height:1.85;margin:6px 0 2px}
  .nx a.nxa{display:block;text-decoration:none;color:var(--brand2);font-weight:700;font-size:14.5px;line-height:1.6;border-top:1px solid var(--line);padding:12px 0 11px;min-height:44px;margin-top:8px}
- .nx a.nxa span{display:block;font-size:12.5px;color:var(--muted);font-weight:700;margin-top:4px;line-height:1.8}
+ .nx a.nxa span{display:block;font-size:0.875rem;color:var(--muted);font-weight:700;margin-top:4px;line-height:1.8}
  .nx.warm{border-left-color:#d33b53}
  .nx.done{border-left-color:#2f9e6a}
 /* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
@@ -109,6 +109,9 @@
  h1,h2,h3{text-wrap-style:balance}
  p,li,dd,figcaption,.tq,.tr,.nx,.nxa,.cta-box,.warn,.card{text-wrap-style:pretty}
  td,th{word-break:normal;text-wrap-style:balance}
+/* J1179(K96): 同系ツール3面でヒーローの寸法を揃える（時間配分と同じ h1 行間1.2・サブ16px/1.6） */
+.top h1{line-height:1.2}
+.top .sub{font-size:1rem;line-height:1.6;opacity:.92}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -144,14 +147,14 @@
 
   <div class="tr" id="tres" hidden>
     <div class="rhead">
-      <div style="font-size:13px;font-weight:700;color:var(--muted)">あなたの統計 暗記チェック結果</div>
+      <div style="font-size:0.875rem;font-weight:700;color:var(--muted)">あなたの統計 暗記チェック結果</div>
       <div class="rscore"><span id="rPts">—</span><small> / 12問</small></div>
       <div class="rrank" id="rRank">—</div>
       <p class="rline">統計は「覚えていれば取れる1点」。試験2週間前から毎日1回まわすのがおすすめです。</p>
     </div>
     <div class="miss" id="rMiss" hidden></div>
     <div class="share">
-      <b style="font-size:13px">結果をコピーして貼る（ネタバレなし）</b>
+      <b style="font-size:0.875rem">結果をコピーして貼る（ネタバレなし）</b>
       <pre id="shareText"></pre>
       <button type="button" class="tsub" id="bCopy" style="margin-top:0">結果をコピーする</button>
       <p class="note">X・LINE・勉強仲間のグループにそのまま貼れます。</p>
