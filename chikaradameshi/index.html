@@ -218,6 +218,10 @@
  /* J919 K86：横に流れる表には左右に影の手がかり（スマホで続きがあると分かる） */
  .scroll,.twrap{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.12em}
+
+ /* J1182 並べ比較(K96): マイベスト/note/takken-siken の寸法に寄せる（面ごとのpage-local） */
+ b,strong{font-weight:700}
+ main>p:not([class]),article>p:not([class]){margin-bottom:18px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -263,7 +267,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
       <p class="rline">本試験の合格基準点は令和8年度33点・令和7年度33点・令和6年度37点（過去10年は33〜38点）。安全圏の目安は38点です。<br>（○×形式のため、あくまで知識の網羅度の目安です）</p>
     </div>
     <table class="rtable">
-      <thead><tr><th>分野（本試験の配点）</th><th style="text-align:right">正解</th><th>内訳</th></tr></thead>
+      <thead><tr><th scope="col">分野（本試験の配点）</th><th scope="col" style="text-align:right">正解</th><th scope="col">内訳</th></tr></thead>
       <tbody id="rRows"></tbody>
     </table>
     <div class="weak" id="rWeak" hidden></div>
@@ -288,7 +292,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
         <p class="ps" id="hPlanSum"></p>
         <div class="scroll">
           <table class="paceT" id="hPlanTbl">
-            <thead><tr><th>解く順</th><th>範囲</th><th class="num" style="text-align:right">持ち時間</th></tr></thead>
+            <thead><tr><th scope="col">解く順</th><th scope="col">範囲</th><th scope="col" class="num" style="text-align:right">持ち時間</th></tr></thead>
             <tbody id="hPlanRows"></tbody>
           </table>
         </div>
@@ -349,7 +353,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
         <p class="rline">本試験の合格基準点は令和8年度33点・令和7年度33点・令和6年度37点（過去10年は33〜38点）。安全圏の目安は38点です。<br>（○×形式のため、あくまで知識の網羅度の目安です）</p>
       </div>
       <table class="rtable">
-        <thead><tr><th>分野（本試験の配点）</th><th style="text-align:right">正解</th><th style="text-align:right">正答率</th></tr></thead>
+        <thead><tr><th scope="col">分野（本試験の配点）</th><th scope="col" style="text-align:right">正解</th><th scope="col" style="text-align:right">正答率</th></tr></thead>
         <tbody id="hRows"></tbody>
       </table>
       <!-- 予定 vs 実際（サイクル22）＝どのブロックで時間を使いすぎたか -->
@@ -358,7 +362,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
         <p class="vsLead" id="hVsLead"></p>
         <div class="scroll">
           <table class="rtable vsT">
-            <thead><tr><th>解いた順</th><th style="text-align:right">予定</th><th style="text-align:right">実際</th><th style="text-align:right">差</th></tr></thead>
+            <thead><tr><th scope="col">解いた順</th><th scope="col" style="text-align:right">予定</th><th scope="col" style="text-align:right">実際</th><th scope="col" style="text-align:right">差</th></tr></thead>
             <tbody id="hVsRows"></tbody>
           </table>
         </div>
@@ -410,7 +414,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
   <h2>宅建の時間配分の目安（120分の配り方）</h2>
   <p>本番モードのペース表示は、次の時間配分を目安にしています。合計110分で解き切り、<b>最後に10分の見直し時間</b>を残す配分です。</p>
   <table class="paceT">
-    <thead><tr><th>出題順</th><th>分野</th><th class="num" style="text-align:right">目安時間</th></tr></thead>
+    <thead><tr><th scope="col">出題順</th><th scope="col">分野</th><th scope="col" class="num" style="text-align:right">目安時間</th></tr></thead>
     <tbody>
       <tr><td>問1〜14</td><td>権利関係（14問）</td><td class="num">40分</td></tr>
       <tr><td>問15〜22</td><td>法令上の制限（8問）</td><td class="num">15分</td></tr>
@@ -435,10 +439,10 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <a href="/chinkan/chikaradameshi/">▸ 賃管士版の力試し（無料12問・併願する人向け）</a>
     <a href="/">▸ 宅建GYM トップ（4択103問アプリ）</a>
   </div>
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-30">2026年8月30日</time>　最終更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center"><span style="white-space:nowrap">公開：<time datetime="2026-08-30">2026年8月30日</time></span>　<span style="white-space:nowrap">最終更新：<time datetime="2026-11-30">2026年11月30日</time></span></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/ichimon/">一問一答</a><a href="/blog/">記事一覧</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/">フジケン（毎日ラボ）</a></div>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/">フジケン（毎日ラボ）</a></span></div>
   </div>
 </article>
 </main>

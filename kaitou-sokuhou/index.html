@@ -146,6 +146,37 @@
  .j18-next .cbtn{display:flex;justify-content:center;width:100%;box-sizing:border-box;margin-top:8px;min-height:48px}
  .j18-next .sub{display:flex;align-items:center;min-height:48px;margin-top:4px;font-weight:600;color:var(--brand2);text-decoration:none}
  .j18-next[data-v="B"] .cbtn{background:#C2410C;box-shadow:0 4px 0 #7C2D12;margin-bottom:4px}
+
+ /* J1182 並べ比較(K96): マイベスト/note/takken-siken の寸法に寄せる（面ごとのpage-local） */
+ b,strong{font-weight:700}
+ main>p:not([class]),article>p:not([class]){margin-bottom:18px}
+
+ details.toc{padding:0}
+ details.toc summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 18px;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;list-style:none}
+ details.toc summary::-webkit-details-marker{display:none}
+ details.toc summary::after{content:"+";font-size:22px;line-height:1;color:var(--brand)}
+ details.toc[open] summary::after{content:"\2212"}
+ details.toc[open] summary{border-bottom:1px solid var(--line)}
+ details.toc .tl{padding:2px 18px 8px}
+
+ @media (max-width:560px){
+  .tw:has(table.t-cards){border:0;background:none;overflow:visible;border-radius:0}
+  table.t-cards,table.t-cards tbody{display:block;min-width:0;width:100%}
+  table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.t-cards tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+  table.t-cards td{display:block;border:0;padding:8px 0 0;white-space:normal;line-height:1.6;font-size:15px;text-align:left}
+  table.t-cards td:first-child{padding-top:0;font-weight:700;font-size:16px;color:var(--ink)}
+  table.t-cards td+td::before{content:attr(data-label);display:block;font-size:14px;font-weight:700;color:var(--muted);margin-bottom:2px}
+  table.t-cards.t2 td+td::before{display:none}
+  table.t-cards.t3s td:nth-child(2)::before{display:none}
+  table.t-cards.t3s td:nth-child(3){padding-top:6px;font-size:14px;color:var(--muted)}
+  table.t-cards.t3s td:nth-child(3)::before{display:inline;margin:0 .5em 0 0}
+  .hint-cards .sh{display:none}
+  .hint-cards.only{display:none}
+ }
+
+ .tw{background:linear-gradient(90deg,var(--surface) 30%,rgba(127,127,127,0)) left center,linear-gradient(90deg,rgba(127,127,127,0),var(--surface) 70%) right center,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.2),rgba(0,0,0,0)) left center,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.2),rgba(0,0,0,0)) right center;background-repeat:no-repeat;background-color:var(--surface);background-size:40px 100%,40px 100%,12px 100%,12px 100%;background-attachment:local,local,scroll,scroll}
+ html{scroll-padding-bottom:84px}
 </style>
 <!-- 構造化データ: FAQPage は 2026-05-07 に検索での表示が廃止されたため使わない（memory/article_quality_playbook.md §2-2）。現役の BreadcrumbList / WebPage のみ。可視のFAQ本文(#faq)は読者向けに残す。 -->
 <script type="application/ld+json">
@@ -186,8 +217,7 @@
     <a class="sub" href="/courses/">▸ 6社の料金と向き不向きを比べる</a>
   </aside>
 
-  <div class="toc">
-    <a href="#itsu">▸ 解答速報と合格点は「いつ」出るか</a>
+  <details class="toc"><summary>目次（14項目）</summary><div class="tl"><a href="#itsu">▸ 解答速報と合格点は「いつ」出るか</a>
     <a href="#zennen">▸ 前年（令和7年度）の解答速報は何時に出たか</a>
     <a href="#sokuhou-links">▸ 各社の解答速報リンク（令和8年度）</a>
     <a href="#saiten">▸ 自己採点ツール（登録不要・無料）</a>
@@ -200,21 +230,20 @@
     <a href="#revenge">▸ 来年リベンジすると決めたら</a>
     <a href="#matome">▸ まとめ：10月18日にこのページですること</a>
     <a href="#faq">▸ よくある質問</a>
-    <a href="#src">▸ 出典</a>
-  </div>
+    <a href="#src">▸ 出典</a></div></details>
 
   <h2 id="itsu">解答速報と合格点は「いつ」出るか</h2>
   <p>「解答速報はいつ出るのか」「合格点はいつわかるのか」は、この時期にいちばん多い疑問です。<b>各社の速報（予想）</b>と正解番号・合否判定基準（実施機関の公式発表）は、出るタイミングも意味もまったく別のものです。</p>
   <div class="tw twrap">
-    <table>
-      <thead><tr><th>日時</th><th>何が出るか</th><th>出どころ</th></tr></thead>
+    <table class="t-cards t3s">
+      <thead><tr><th scope="col">日時</th><th scope="col">何が出るか</th><th scope="col">出どころ</th></tr></thead>
       <tbody>
-        <tr><td>10月18日（日）15:00</td><td>本試験 終了</td><td>—</td></tr>
-        <tr><td>同日 15時台〜夕方</td><td>各資格スクールの<b>解答速報（予想解答）</b>が順次</td><td>各社サイト</td></tr>
-        <tr><td>同日 夕方〜夜</td><td>各社の<b>予想合格ライン（ボーダー）</b></td><td>各社サイト</td></tr>
-        <tr><td>10月19日〜</td><td>速報の番号・予想ボーダーが<b>修正されることがある</b></td><td>各社サイト</td></tr>
-        <tr><td class="hl">11月25日（水）9:30</td><td class="hl">合格者受験番号・合否判定基準・試験問題の正解番号（公式・確定）</td><td>不動産適正取引推進機構</td></tr>
-        <tr><td>11月26日（木）〜</td><td>インターネット申込者は<b>自分の得点と解答内容</b>をマイページで閲覧可（令和8年度から始まった新サービス・機構の案内では午前10時から）</td><td>同機構 マイページ</td></tr>
+        <tr><td data-label="日時">10月18日（日）15:00</td><td data-label="何が出るか">本試験 終了</td><td data-label="出どころ">—</td></tr>
+        <tr><td data-label="日時">同日 15時台〜夕方</td><td data-label="何が出るか">各資格スクールの<b>解答速報（予想解答）</b>が順次</td><td data-label="出どころ">各社サイト</td></tr>
+        <tr><td data-label="日時">同日 夕方〜夜</td><td data-label="何が出るか">各社の<b>予想合格ライン（ボーダー）</b></td><td data-label="出どころ">各社サイト</td></tr>
+        <tr><td data-label="日時">10月19日〜</td><td data-label="何が出るか">速報の番号・予想ボーダーが<b>修正されることがある</b></td><td data-label="出どころ">各社サイト</td></tr>
+        <tr><td data-label="日時" class="hl">11月25日（水）9:30</td><td data-label="何が出るか" class="hl">合格者受験番号・合否判定基準・試験問題の正解番号（公式・確定）</td><td data-label="出どころ">不動産適正取引推進機構</td></tr>
+        <tr><td data-label="日時">11月26日（木）〜</td><td data-label="何が出るか">インターネット申込者は<b>自分の得点と解答内容</b>をマイページで閲覧可（令和8年度から始まった新サービス・機構の案内では午前10時から）</td><td data-label="出どころ">同機構 マイページ</td></tr>
       </tbody>
     </table>
   </div>
@@ -232,7 +261,6 @@
     </div>
     <figcaption>図1：試験終了から合格点の確定までの流れ。当日夜に見かける数字はすべて各社の予想で、公式な確定値が出たのは11月25日9時30分です（令和8年度は33点）。</figcaption>
   </figure>
-  <p class="scroll-hint">※ 表は横にスクロールできます。</p>
   <p>合格点が確定したのは、11月25日（水）9時30分です（令和8年度は50問中33点以上）。それより前に出回っていた数字は、各社が自社の予想解答と自社に集まった得点データから出した<b>予想</b>であり、確定値ではありません。また機構は不合格者への結果通知を行いません。合否は合格発表日のホームページ掲載で自分で確認します。</p>
   <p>なお令和8年度からは、インターネット申込者に限り、マイページで自分の得点と解答内容（各問で自分が選んだ番号の一覧）を閲覧できる新サービスが始まりました（機構の案内では令和8年11月26日午前10時から。終了日は試験案内の記載で令和9年3月31日）。郵送申込みの方と令和7年度以前の受験者は対象外です。</p>
   <p class="src">出典：一般財団法人不動産適正取引推進機構「令和8年度試験案内」（合格発表・合格証書の送付／第22 得点及び解答内容の閲覧）、同「よくある質問」Q5-1。</p>
@@ -348,44 +376,44 @@
     <figcaption>図7：同じ「合格ライン」でも出どころが違います。当日の数字は予想です。</figcaption>
   </figure>
   <div class="tw">
-    <table>
-      <thead><tr><th>予備校・スクール</th><th>予想合格ライン</th><th>発表状況・出典</th></tr></thead>
+    <table class="t-cards">
+      <thead><tr><th scope="col">予備校・スクール</th><th scope="col">予想合格ライン</th><th scope="col">発表状況・出典</th></tr></thead>
       <tbody id="borderBody">
-        <tr><td>LEC東京リーガルマインド</td><td class="num">34点±1</td><td>LECの予想（10月18日18時時点の解答一覧表に記載）。出典：<a href="https://www.lec-jp.com/takken/juken/sokuhou.html" target="_blank" rel="noopener">LEC 解答速報</a></td></tr>
-        <tr><td>TAC</td><td class="num">34点±1</td><td>TACの予想（同社の解答速報ページに記載）。出典：<a href="https://www.tac-school.co.jp/kouza_takken/sokuhou.html" target="_blank" rel="noopener">TAC 解答速報</a></td></tr>
-        <tr><td>日建学院</td><td class="num">34点±1</td><td>日建学院の予想（10月18日17時40分時点）。出典：<a href="https://www.ksknet.co.jp/nikken/guidance/housing/road/kaisoku/" target="_blank" rel="noopener">日建学院 解答速報</a></td></tr>
-        <tr><td>アガルート</td><td class="num">—</td><td>アガルートは10月18日20時から合格ライン＆合格点予想ライブを配信（動画のため、ページの文字上では数字を確認できていません。10月19日の確認）。<a href="https://www.agaroot.jp/takken/sokuhou/" target="_blank" rel="noopener">アガルート 解答速報</a></td></tr>
-        <tr><td>ユーキャン</td><td class="num">32点±1</td><td>ユーキャンの予想（同社の自動採点データによる10月18日18時現在の推定。20時5分公開）。出典：<a href="https://www.u-can.co.jp/%E5%AE%85%E5%BB%BA/sokuhou/" target="_blank" rel="noopener">ユーキャン 解答速報・合格ライン</a></td></tr>
-        <tr><td>スタディング</td><td class="num">—</td><td>未発表（解答速報ページは公開前の表示のままでした。10月19日0時台の確認）</td></tr>
+        <tr><td data-label="予備校・スクール">LEC東京リーガルマインド</td><td data-label="予想合格ライン" class="num">34点±1</td><td data-label="発表状況・出典">LECの予想（10月18日18時時点の解答一覧表に記載）。出典：<a href="https://www.lec-jp.com/takken/juken/sokuhou.html" target="_blank" rel="noopener">LEC 解答速報</a></td></tr>
+        <tr><td data-label="予備校・スクール">TAC</td><td data-label="予想合格ライン" class="num">34点±1</td><td data-label="発表状況・出典">TACの予想（同社の解答速報ページに記載）。出典：<a href="https://www.tac-school.co.jp/kouza_takken/sokuhou.html" target="_blank" rel="noopener">TAC 解答速報</a></td></tr>
+        <tr><td data-label="予備校・スクール">日建学院</td><td data-label="予想合格ライン" class="num">34点±1</td><td data-label="発表状況・出典">日建学院の予想（10月18日17時40分時点）。出典：<a href="https://www.ksknet.co.jp/nikken/guidance/housing/road/kaisoku/" target="_blank" rel="noopener">日建学院 解答速報</a></td></tr>
+        <tr><td data-label="予備校・スクール">アガルート</td><td data-label="予想合格ライン" class="num">—</td><td data-label="発表状況・出典">アガルートは10月18日20時から合格ライン＆合格点予想ライブを配信（動画のため、ページの文字上では数字を確認できていません。10月19日の確認）。<a href="https://www.agaroot.jp/takken/sokuhou/" target="_blank" rel="noopener">アガルート 解答速報</a></td></tr>
+        <tr><td data-label="予備校・スクール">ユーキャン</td><td data-label="予想合格ライン" class="num">32点±1</td><td data-label="発表状況・出典">ユーキャンの予想（同社の自動採点データによる10月18日18時現在の推定。20時5分公開）。出典：<a href="https://www.u-can.co.jp/%E5%AE%85%E5%BB%BA/sokuhou/" target="_blank" rel="noopener">ユーキャン 解答速報・合格ライン</a></td></tr>
+        <tr><td data-label="予備校・スクール">スタディング</td><td data-label="予想合格ライン" class="num">—</td><td data-label="発表状況・出典">未発表（解答速報ページは公開前の表示のままでした。10月19日0時台の確認）</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="scroll-hint">※ 表は横にスクロールできます。各社の予想は後日修正されることがあります。合否の基準は実施機関（一般財団法人不動産適正取引推進機構）の公式発表のみです。</p>
+  <p class="scroll-hint hint-cards"><span class="sh">※ 表は横にスクロールできます。</span>各社の予想は後日修正されることがあります。合否の基準は実施機関（一般財団法人不動産適正取引推進機構）の公式発表のみです。</p>
 
   <h2 id="nittei">令和8年度（2026年）の試験日程</h2>
   <div class="tw">
-    <table>
-      <thead><tr><th>項目</th><th>日程</th></tr></thead>
+    <table class="t-cards t2">
+      <thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead>
       <tbody>
-        <tr><td>官報公告</td><td>令和8年6月5日（金）</td></tr>
-        <tr><td>受験申込（インターネット）</td><td>令和8年7月1日（水）9時30分 〜 7月31日（金）23時59分<span style="color:var(--muted)">（受付終了）</span></td></tr>
-        <tr><td>受験申込（郵送）</td><td>令和8年7月1日（水）〜 7月15日（水）<span style="color:var(--muted)">（受付終了）</span></td></tr>
-        <tr><td>受験票の発送</td><td>令和8年10月2日（金）予定</td></tr>
-        <tr><td class="hl">試験日</td><td class="hl">令和8年10月18日（日）13時〜15時（2時間）</td></tr>
-        <tr><td>登録講習修了者</td><td>令和8年10月18日（日）13時10分〜15時（1時間50分）</td></tr>
-        <tr><td class="hl">合格発表</td><td class="hl">令和8年11月25日（水）9時30分〜</td></tr>
-        <tr><td>受験手数料</td><td>8,200円</td></tr>
+        <tr><td data-label="項目">官報公告</td><td data-label="日程">令和8年6月5日（金）</td></tr>
+        <tr><td data-label="項目">受験申込（インターネット）</td><td data-label="日程">令和8年7月1日（水）9時30分 〜 7月31日（金）23時59分<span style="color:var(--muted)">（受付終了）</span></td></tr>
+        <tr><td data-label="項目">受験申込（郵送）</td><td data-label="日程">令和8年7月1日（水）〜 7月15日（水）<span style="color:var(--muted)">（受付終了）</span></td></tr>
+        <tr><td data-label="項目">受験票の発送</td><td data-label="日程">令和8年10月2日（金）予定</td></tr>
+        <tr><td data-label="項目" class="hl">試験日</td><td data-label="日程" class="hl">令和8年10月18日（日）13時〜15時（2時間）</td></tr>
+        <tr><td data-label="項目">登録講習修了者</td><td data-label="日程">令和8年10月18日（日）13時10分〜15時（1時間50分）</td></tr>
+        <tr><td data-label="項目" class="hl">合格発表</td><td data-label="日程" class="hl">令和8年11月25日（水）9時30分〜</td></tr>
+        <tr><td data-label="項目">受験手数料</td><td data-label="日程">8,200円</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="scroll-hint">※ 表は横にスクロールできます。</p>
+  <p class="scroll-hint hint-cards only"><span class="sh">※ 表は横にスクロールできます。</span></p>
   <p class="src">出典：一般財団法人不動産適正取引推進機構「宅建試験のスケジュール」／受験手数料は各都道府県の公式案内による。最新・正確な情報は必ず<a href="https://www.retio.or.jp/exam/schedule/" target="_blank" rel="noopener">公式サイト</a>でご確認ください。</p>
 
   <h2 id="line">合格基準点（合格ライン）の推移・過去10年</h2>
   <p>宅建試験に「何点で合格」という事前公表の固定基準はありません。合否判定基準（合格基準点）は年度ごとに設定され、合格発表日に正解番号とあわせて公表されます。決め方そのものは実施機関が公表していませんが、実績としては過去10年とも合格率13.1〜18.7%の範囲に収まっています。公表されている過去10年の数値は次のとおりです。</p>
   <div class="tw">
     <table>
-      <thead><tr><th>実施年度</th><th class="num">受験者数</th><th class="num">合格者数</th><th class="num">合格率</th><th class="num">合格基準点<br>（一般・50問）</th><th class="num">合格基準点<br>（5問免除・45問）</th></tr></thead>
+      <thead><tr><th scope="col">実施年度</th><th scope="col" class="num">受験者数</th><th scope="col" class="num">合格者数</th><th scope="col" class="num">合格率</th><th scope="col" class="num">合格基準点<br>（一般・50問）</th><th scope="col" class="num">合格基準点<br>（5問免除・45問）</th></tr></thead>
       <tbody>
         <tr><td class="hl">令和8年度（2026）</td><td class="num">246,440人</td><td class="num">45,847人</td><td class="num">18.6%</td><td class="num hl">33点</td><td class="num">28点</td></tr>
         <tr><td>令和7年度（2025）</td><td class="num">245,462人</td><td class="num">45,821人</td><td class="num">18.7%</td><td class="num hl">33点</td><td class="num">28点</td></tr>
@@ -583,10 +611,10 @@
     <a href="/blog/takken-benkyo-jikan">▸ 宅建の勉強時間の目安（300〜400時間の内訳）</a>
   </div>
 
-  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-08-12">2026年8月12日</time>　最終更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center"><span style="white-space:nowrap">公開：<time datetime="2026-08-12">2026年8月12日</time></span>　<span style="white-space:nowrap">最終更新：<time datetime="2026-11-30">2026年11月30日</time></span></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
-    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&utm_medium=site&utm_campaign=takken_kaitou_sokuhou&utm_content=footer">フジケン（毎日ラボ）</a></div>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&utm_medium=site&utm_campaign=takken_kaitou_sokuhou&utm_content=footer">フジケン（毎日ラボ）</a></span></div>
   </div>
 </main>
 <script src="/kaitou-sokuhou/seitou.js?v=3"></script>
