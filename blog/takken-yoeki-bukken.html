@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得 | 宅建GYM</title>
+<meta name="description" content="用益物権は、他人の土地を使う物権です。民法には地上権（工作物・竹木の所有）、永小作権（耕作・牧畜）、地役権（自分の土地の便益）の3つがあります。存続期間、地代・小作料、地役権の付従性・不可分性・時効取得、賃借権との違いを、条文の番号つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-yoeki-bukken">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得">
+<meta property="og:description" content="用益物権は地上権・永小作権・地役権の3つ。永小作権は20年以上50年以下で、定めなければ30年。地役権は要役地の所有権に従い、継続的かつ外形上認識できるものだけ時効取得できる。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-yoeki-bukken">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-yoeki-bukken.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:1.2rem;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:16px;line-height:1.8}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1175 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:block;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{display:inline-block;margin:0 8px 0 0;font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 0 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得", "item": "https://takken.mainichi-lab.com/blog/takken-yoeki-bukken"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得", "description": "用益物権は、他人の土地を使う物権です。民法には地上権（工作物・竹木の所有）、永小作権（耕作・牧畜）、地役権（自分の土地の便益）の3つがあります。存続期間、地代・小作料、地役権の付従性・不可分性・時効取得、賃借権との違いを、条文の番号つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-12-02T09:00:00+09:00", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-yoeki-bukken.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-yoeki-bukken"}, "url": "https://takken.mainichi-lab.com/blog/takken-yoeki-bukken"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>用益物権</h1>
+  <div class="sub">地上権・永小作権・地役権の違いと、地役権の性質を条文で整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c4.webp" width="1200" height="675" alt="不動産と宅建の学習イメージのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>用益物権は、他人の土地を一定の目的で使う物権です。民法には、地上権（工作物・竹木の所有）、永小作権（耕作・牧畜）、地役権（自分の土地の便益）の3つがあります。存続期間と対価、地役権の付従性・不可分性・時効取得、賃借権との違いを、条文の番号つきで整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>用益物権は<b>3つ</b>。地上権・永小作権・地役権</li>
+      <li>永小作権は<b>20年以上50年以下</b>。定めなければ<b>30年</b>（278条）。小作料の減額請求はできない（274条）</li>
+      <li>地役権は要役地の所有権に従い（<b>付従性</b>）、分離して譲渡できない（281条）</li>
+      <li>地役権の時効取得は、<b>継続的</b>かつ<b>外形上認識できる</b>ものだけ（283条）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：用益物権は3つ。目的と期間が違う</a></li><li><a href="#s2">3つの権利を並べる</a></li><li><a href="#s3">地上権：工作物や竹木のために土地を使う</a></li><li><a href="#s4">永小作権：耕作や牧畜のための権利</a></li><li><a href="#s5">地役権：自分の土地のために、他人の土地を使う</a></li><li><a href="#s6">借地権（賃借権）との違い</a></li><li><a href="#s7">引っかけと、まとめ</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_YOEKI_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd"><span class="pr">PR</span>次の一歩：この論点を問題で確かめる</p>
+    <a class="cv" data-aff="RAKUTEN_TK_YOEKI_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版（2026年10月発売）</p>
+    <p class="why">用益物権は、3つの権利の期間や性質の入れ替えで出ます。論点別の問題集で、民法の同じ論点の問題をまとめて解けます。<span class="nw">向く人：</span>この記事の比較表を、問題で確かめたい人。<span class="nw">向かない人：</span>物権の全体像をまだ読んでいない人は、先に教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで詳細を見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は楽天ブックスの2026年12月1日時点の表示（税込）で、変わることがあります。</span>講座で一気に進めたい人は<a href="/courses/">講座の比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に結論：用益物権は3つ。目的と期間が違う</h2>
+  <p>用益物権は、他人の土地を一定の目的で使う権利です。民法の物権の章に、地上権、永小作権、地役権の3つが並んでいます。</p>
+<figure class="fig">
+<div class="nums"><div><b>3つ</b><span>地上権・永小作権・地役権。いずれも他人の土地を使う物権</span></div><div><b>20〜50年</b><span>永小作権の存続期間。定めなければ30年（278条）</span></div><div><b>付従性</b><span>地役権は、要役地の所有権とともに移る（281条）</span></div></div>
+<figcaption><p>図1：まず覚える3つの数字と言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第265条から第293条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>地上権：</b>工作物や竹木を所有するために土地を使う</li><li><b>永小作権：</b>小作料を払って耕作や牧畜をする</li><li><b>地役権：</b>自分の土地の便益のために、他人の土地を使う</li></ol>
+  <p>この記事は、2026年12月時点の条文で書いています。賃貸借のような債権とは違い、物権なので、登記をすれば第三者に対抗できます（177条）。</p>
+
+  <h2 id="s2">2. 3つの権利を並べる</h2>
+  <p>まず、目的・期間・対価を表で並べます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">権利</th><th scope="col">目的</th><th scope="col">存続期間</th><th scope="col">対価</th></tr>
+<tr><td data-label="権利">地上権（265条）</td><td data-label="目的">他人の土地で、工作物または竹木を所有する</td><td data-label="存続期間">設定行為で定める。定めなければ、放棄できる（268条）</td><td data-label="対価">地代は必須ではない（支払うなら266条）</td></tr>
+<tr><td data-label="権利">永小作権（270条）</td><td data-label="目的">他人の土地で、耕作または牧畜をする</td><td data-label="存続期間">20年以上50年以下。定めなければ30年（278条）</td><td data-label="対価">小作料を支払う</td></tr>
+<tr><td data-label="権利">地役権（280条）</td><td data-label="目的">自分の土地（要役地）の便益のため、他人の土地（承役地）を使う</td><td data-label="存続期間">民法に上限の定めはない</td><td data-label="対価">民法に対価の定めはない</td></tr>
+</table>
+</div>
+<figcaption><p>図2：用益物権3つの比較（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第265条・第268条・第270条・第278条・第280条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>永小作権だけが、小作料の支払いを条文の前提にしています。地上権は、地代を支払わない無償のものも作れます。</p>
+
+  <h2 id="s3">3. 地上権：工作物や竹木のために土地を使う</h2>
+  <p>地上権者は、他人の土地で、建物などの工作物や竹木を所有するために、その土地を使います（265条）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="項目">地代</td><td data-label="内容">地代を支払う場合は、永小作の規定（274条から276条）と賃貸借の規定を準用する</td><td data-label="条文"><span style='white-space:nowrap'>266条</span></td></tr>
+<tr><td data-label="項目">相隣関係</td><td data-label="内容">地上権者どうし、地上権者と土地の所有者の間にも、相隣関係の規定を準用する</td><td data-label="条文"><span style='white-space:nowrap'>267条</span></td></tr>
+<tr><td data-label="項目">存続期間</td><td data-label="内容">定めがなく、慣習もないときは、いつでも放棄できる。地代を払うなら1年前に予告するか、1年分の地代を払う</td><td data-label="条文"><span style='white-space:nowrap'>268条1項</span></td></tr>
+<tr><td data-label="項目">放棄しないとき</td><td data-label="内容">裁判所が、当事者の請求で、20年以上50年以下の範囲で期間を定める</td><td data-label="条文"><span style='white-space:nowrap'>268条2項</span></td></tr>
+<tr><td data-label="項目">収去</td><td data-label="内容">権利が消滅したら、原状に復して工作物と竹木を収去できる。所有者が時価で買い取ると言えば、正当な理由なく拒めない</td><td data-label="条文"><span style='white-space:nowrap'>269条</span></td></tr>
+<tr><td data-label="項目">区分地上権</td><td data-label="内容">地下または空間を、上下の範囲を定めて目的にできる（トンネルや高架など）</td><td data-label="条文"><span style='white-space:nowrap'>269条の2</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：地上権のポイント（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第266条から第269条の2。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>建物を所有するための地上権は、借地借家法でいう借地権に当たります（借地借家法2条1号）。借地権の期間と更新は<a href="/blog/takken-shakuchiken">借地権の期間と更新</a>で確認してください。</p>
+
+  <h2 id="s4">4. 永小作権：耕作や牧畜のための権利</h2>
+  <p>永小作人は、小作料を支払って、他人の土地で耕作や牧畜をします（270条）。小作料の支払いが前提です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="場面">土地の変更</td><td data-label="ルール">回復できない損害を生じる変更は、加えられない</td><td data-label="条文"><span style='white-space:nowrap'>271条</span></td></tr>
+<tr><td data-label="場面">譲渡・賃貸</td><td data-label="ルール">権利を譲り渡したり、期間内に土地を賃貸したりできる。設定行為で禁じたときは除く</td><td data-label="条文"><span style='white-space:nowrap'>272条</span></td></tr>
+<tr><td data-label="場面">小作料の減免</td><td data-label="ルール">不可抗力で収益が減っても、免除や減額を請求できない</td><td data-label="条文"><span style='white-space:nowrap'>274条</span></td></tr>
+<tr><td data-label="場面">放棄</td><td data-label="ルール">不可抗力で、3年以上全く収益がない、または5年以上小作料より少ない収益のとき</td><td data-label="条文"><span style='white-space:nowrap'>275条</span></td></tr>
+<tr><td data-label="場面">消滅請求</td><td data-label="ルール">永小作人が2年以上、小作料の支払いを怠ったとき、所有者が請求できる</td><td data-label="条文"><span style='white-space:nowrap'>276条</span></td></tr>
+<tr><td data-label="場面">存続期間</td><td data-label="ルール">20年以上50年以下。更新できるが、更新の時から50年まで</td><td data-label="条文"><span style='white-space:nowrap'>278条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図4：永小作権のポイント（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第271条から第279条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>農地に地上権や永小作権を設定するには、農業委員会の許可が必要です。許可を受けないでした行為は、効力を生じません（農地法3条1項・6項）。農地法は<a href="/blog/takken-nochi-hou">農地法3条・4条・5条の違い</a>にまとめています。</p>
+
+  <h2 id="s5">5. 地役権：自分の土地のために、他人の土地を使う</h2>
+  <p>地役権は、地役権者の土地（要役地）の便益のために、他人の土地（承役地）を使う権利です（280条）。通行や用水が代表例です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">性質</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="性質">付従性</td><td data-label="内容">要役地の所有権に従う。要役地の所有権とともに移り、要役地から分離して譲渡できない</td><td data-label="条文"><span style='white-space:nowrap'>281条</span></td></tr>
+<tr><td data-label="性質">不可分性</td><td data-label="内容">共有者の一人は、持分だけ地役権を消滅させられない。土地を分けても、各部に残る</td><td data-label="条文"><span style='white-space:nowrap'>282条</span></td></tr>
+<tr><td data-label="性質">時効取得</td><td data-label="内容">継続的に行使され、かつ外形上認識できるものだけ</td><td data-label="条文"><span style='white-space:nowrap'>283条</span></td></tr>
+<tr><td data-label="性質">共有者の時効取得</td><td data-label="内容">共有者の一人が時効取得すると、他の共有者も取得する</td><td data-label="条文"><span style='white-space:nowrap'>284条1項</span></td></tr>
+<tr><td data-label="性質">承役地の時効取得</td><td data-label="内容">承役地の占有者が取得時効の要件を満たすと、地役権は消滅する</td><td data-label="条文"><span style='white-space:nowrap'>289条</span></td></tr>
+<tr><td data-label="性質">消滅時効の起算点</td><td data-label="内容">継続的でないなら最後の行使の時。継続的なら行使を妨げる事実が生じた時</td><td data-label="条文"><span style='white-space:nowrap'>291条</span></td></tr>
+<tr><td data-label="性質">一部の不行使</td><td data-label="内容">行使しない部分だけが、時効で消滅する</td><td data-label="条文"><span style='white-space:nowrap'>293条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図5：地役権の性質（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第281条から第293条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>たとえば、甲土地の所有者Aが、乙土地を通行する地役権をもつとします。Aが甲土地をCに売れば、地役権も一緒にCに移ります。地役権だけをCに売ることはできません。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">登記</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="登記">どこに登記するか</td><td data-label="内容">承役地（乙土地）に、地役権の設定を登記する</td><td data-label="条文"><span style='white-space:nowrap'>不動産登記法80条1項</span></td></tr>
+<tr><td data-label="登記">要役地</td><td data-label="内容">登記官が、職権で要役地にも必要な事項を登記する</td><td data-label="条文"><span style='white-space:nowrap'>同条4項</span></td></tr>
+<tr><td data-label="登記">要役地の所有権</td><td data-label="内容">要役地に所有権の登記がないと、承役地に設定登記できない</td><td data-label="条文"><span style='white-space:nowrap'>同条3項</span></td></tr>
+<tr><td data-label="登記">地役権者の氏名</td><td data-label="内容">承役地の登記には、地役権者の氏名・住所は記録しない</td><td data-label="条文"><span style='white-space:nowrap'>同条2項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図6：地役権の登記（出典：<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>第80条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>地役権の登記は、承役地に登記して、地役権を第三者に対抗します。登記の仕組み全体は<a href="/blog/takken-fudosan-touki">不動産登記法の基本</a>で確認してください。</p>
+
+  <h2 id="s6">6. 借地権（賃借権）との違い</h2>
+  <p>土地を使う権利には、物権である地上権のほかに、債権である賃借権があります。試験では、この2つが比べられます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">地上権</th><th scope="col">賃借権</th></tr>
+<tr><td data-label="項目">性質</td><td data-label="地上権">物権</td><td data-label="賃借権">債権（賃貸借）</td></tr>
+<tr><td data-label="項目">譲渡・転貸</td><td data-label="地上権">民法に、所有者の承諾を要する定めはない</td><td data-label="賃借権">賃貸人の承諾が必要。違反すれば解除できる（612条）</td></tr>
+<tr><td data-label="項目">存続期間</td><td data-label="地上権">設定行為で定める。定めなければ放棄か、裁判所が20年以上50年以下で定める</td><td data-label="賃借権">50年を超えられない（604条）。建物所有目的は借地借家法で30年以上</td></tr>
+<tr><td data-label="項目">対抗要件</td><td data-label="地上権">地上権の登記（177条）</td><td data-label="賃借権">賃借権の登記（605条）。建物所有目的は、登記された建物の所有でも対抗できる（借地借家法10条）</td></tr>
+</table>
+</div>
+<figcaption><p>図7：地上権と賃借権の違い（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第177条・第265条・第268条・第604条・第605条・第612条、<a href="https://laws.e-gov.go.jp/law/403AC0000000090" target="_blank" rel="noopener">e-Gov法令検索「借地借家法」</a>第2条・第10条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>地上権は物権なので、土地の所有者の承諾なしに譲渡できる点が、賃借権との大きな違いです。ただし、民法に承諾を要するという定めがない、という意味です。</p>
+
+  <h2 id="s7">7. 引っかけと、まとめ</h2>
+  <p>試験での出し方を、誤りの文と正しい整理で確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">地上権は、地代を支払わなければ成立しない</td><td data-label="正しい整理">地代は必須ではない。支払うなら266条が働く</td></tr>
+<tr><td data-label="誤りの文">永小作権の存続期間は、最長で30年</td><td data-label="正しい整理">20年以上50年以下。30年は、定めなかったときの期間</td></tr>
+<tr><td data-label="誤りの文">永小作人は、不可抗力で収益が減ったら、小作料の減額を請求できる</td><td data-label="正しい整理">請求できない（274条）</td></tr>
+<tr><td data-label="誤りの文">地役権は、要役地から分離して、他人に譲り渡せる</td><td data-label="正しい整理">分離して譲渡できない（281条2項）</td></tr>
+<tr><td data-label="誤りの文">地役権は、通行の事実があれば、どんなものでも時効取得できる</td><td data-label="正しい整理">継続的に行使され、かつ外形上認識できるものだけ（283条）</td></tr>
+<tr><td data-label="誤りの文">承役地に地役権を設定登記するのに、要役地の登記は要らない</td><td data-label="正しい整理">要役地に所有権の登記がないと、設定登記できない（不動産登記法80条3項）</td></tr>
+</table>
+</div>
+<figcaption><p>図8：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第266条・第274条・第278条・第281条・第283条、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>第80条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>目的：</b>地上権は工作物・竹木、永小作権は耕作・牧畜、地役権は要役地の便益</li><li><b>期間：</b>永小作権は20〜50年。定めなければ30年</li><li><b>地役権：</b>付従性・不可分性。時効取得は継続的で外形上認識できるものだけ</li></ol>
+  <p>次にやることは、図8の右の列を隠して、左の6つの誤りを言い直すことです。借地権の期間は<a href="/blog/takken-shakuchiken">借地権の期間と更新</a>、土地の共有は<a href="/blog/takken-kyoyuu">共有と共有物の分割</a>、時効は<a href="/blog/takken-jikou">時効の完成猶予と更新</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（177条・265条から293条・604条・605条・612条）、<a href="https://laws.e-gov.go.jp/law/403AC0000000090" target="_blank" rel="noopener">e-Gov法令検索「借地借家法」</a>（2条・10条）、<a href="https://laws.e-gov.go.jp/law/327AC0000000229" target="_blank" rel="noopener">e-Gov法令検索「農地法」</a>（3条）、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>（80条）。2026年12月2日確認。上の条文は、2027年4月1日時点の施行版でも同じです。手本として、宅建の民法解説で用益物権を表にまとめた記事を2026年12月2日に開き、「権利ごとの比較表」を先に出す見せ方を参考にしました。判例の本文は確認できていないため、条文の範囲に限っています（取得失敗：最高裁判決の本文＝裁判所サイトのPDFから文字を取り出せず）。</p>
+  <p class="src">※ 試験対策の整理です。実際の権利関係は、事案によって変わります。本記事は受験者向けの情報整理で、法律相談ではありません。個別の問題は、弁護士や司法書士にご確認ください。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-shakuchiken">▸ 借地権の期間と更新</a>
+    <a href="/blog/takken-nochi-hou">▸ 農地法3条・4条・5条の違い</a>
+    <a href="/blog/takken-fudosan-touki">▸ 不動産登記法の基本</a>
+    <a href="/blog/takken-teitouken">▸ 抵当権と法定地上権</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-02">2026年12月2日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_yoeki_bukken&amp;utm_content=footer">フジケン（毎日ラボ）</a></span></div>
+  </div>
+</article>
+</main>
+<script>/*J1175 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+</body>
+</html>

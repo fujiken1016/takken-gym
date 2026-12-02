@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる | 宅建GYM</title>
+<meta name="description" content="共同抵当は、同じ債権の担保として複数の不動産に抵当権をつけることです。同時配当は各不動産の価額に応じて按分し、1つの不動産だけの配当は債権者が全額を受けられます。次順位者の代位まで、民法392条・393条を数字の設例で確かめます。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる">
+<meta property="og:description" content="共同抵当の同時配当は、各不動産の価額に応じて按分（392条1項）。異時配当は債権者が全額を受け、次順位者が同時配当なら受けるはずの額を限度に代位できる（392条2項）。代位は付記登記ができる（393条）。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-kyodo-teitouken.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:1.2rem;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:16px;line-height:1.8}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1175 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:block;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{display:inline-block;margin:0 8px 0 0;font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 0 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる", "item": "https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる", "description": "共同抵当は、同じ債権の担保として複数の不動産に抵当権をつけることです。同時配当は各不動産の価額に応じて按分し、1つの不動産だけの配当は債権者が全額を受けられます。次順位者の代位まで、民法392条・393条を数字の設例で確かめます。", "inLanguage": "ja", "datePublished": "2026-12-02T09:00:00+09:00", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-kyodo-teitouken.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken"}, "url": "https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>共同抵当の配当</h1>
+  <div class="sub">同時配当と異時配当、次順位者の代位を設例の計算で確かめる</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c1.webp" width="1200" height="675" alt="不動産と宅建の学習イメージのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>共同抵当は、同じ債権を担保するために、複数の不動産に抵当権をつけることです。同時に配当するときは各不動産の価額に応じて按分し、1つの不動産だけを配当するときは債権者は全額の弁済を受けられます。次順位の抵当権者は、同時配当なら他の不動産から受けるはずの額を限度に代位できます。数字の設例で確かめます。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li><b>同時配当</b>は各不動産の価額に応じて<b>按分</b>（392条1項）</li>
+      <li><b>異時配当</b>は、債権者が1つの不動産から<b>全額</b>を受けられる（392条2項前段）</li>
+      <li>次順位者は、同時配当なら受けるはずの額を限度に<b>代位</b>できる（392条2項後段）</li>
+      <li>代位は、抵当権の登記に<b>付記</b>できる（393条）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：同時なら按分、異時なら全額。そして次順位者が代位</a></li><li><a href="#s2">共同抵当とは、どんな場合か</a></li><li><a href="#s3">設例：甲土地と乙建物</a></li><li><a href="#s4">同時配当：価額に応じて按分する</a></li><li><a href="#s5">異時配当：甲だけを先に競売したとき</a></li><li><a href="#s6">乙を先に競売したときと、付記登記</a></li><li><a href="#s7">引っかけと、まとめ</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_KYODO_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd"><span class="pr">PR</span>次の一歩：この論点を問題で確かめる</p>
+    <a class="cv" data-aff="RAKUTEN_TK_KYODO_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版（2026年10月発売）</p>
+    <p class="why">共同抵当は、配当額の計算で出ます。論点別の問題集で、抵当権の同じ論点の問題をまとめて解けます。<span class="nw">向く人：</span>この記事の設例を、問題で試したい人。<span class="nw">向かない人：</span>抵当権の基本をまだ読んでいない人は、先に教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで詳細を見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は楽天ブックスの2026年12月1日時点の表示（税込）で、変わることがあります。</span>講座で一気に進めたい人は<a href="/courses/">講座の比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に結論：同時なら按分、異時なら全額。そして次順位者が代位</h2>
+  <p>共同抵当は、1つの債権を担保するために、数個の不動産に抵当権をつけることです。土地と建物の両方に抵当権をつける場合が、代表例です。</p>
+<figure class="fig">
+<div class="nums"><div><b>按分</b><span>同時に配当するときは、各不動産の価額に応じて債権の負担を分ける（392条1項）</span></div><div><b>全額</b><span>1つの不動産の代価だけを配当するときは、債権者は全額の弁済を受けられる（392条2項前段）</span></div><div><b>代位</b><span>次順位の抵当権者は、同時配当なら他の不動産から受けるはずの額を限度に代位できる（392条2項後段）</span></div></div>
+<figcaption><p>図1：まず覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条・第393条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>同時配当：</b>各不動産の価額で按分する</li><li><b>異時配当：</b>債権者は1つの不動産から全額を受ける</li><li><b>代位：</b>次順位者は、同時配当なら受けるはずの額を限度に、債権者に代わって他の不動産の抵当権を行使する</li></ol>
+  <p>この記事は、2026年12月時点の条文で書いています。この記事では、債務者が土地と建物をどちらも所有している場合の条文だけを扱います。所有者が別々の場合は、別の整理が必要です。抵当権の基本は<a href="/blog/takken-teitouken">抵当権と法定地上権</a>にまとめています。</p>
+
+  <h2 id="s2">2. 共同抵当とは、どんな場合か</h2>
+  <p>共同抵当は、民法392条に書かれています。条件は、同一の債権の担保として、数個の不動産に抵当権をもっていることです。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">言葉</th><th scope="col">意味</th><th scope="col">条文</th></tr>
+<tr><td data-label="言葉">共同抵当</td><td data-label="意味">同一の債権の担保として、数個の不動産について抵当権をもつこと</td><td data-label="条文"><span style='white-space:nowrap'>392条1項</span></td></tr>
+<tr><td data-label="言葉">同時配当</td><td data-label="意味">数個の不動産の代価を、同時に配当するとき</td><td data-label="条文"><span style='white-space:nowrap'>392条1項</span></td></tr>
+<tr><td data-label="言葉">異時配当</td><td data-label="意味">ある不動産の代価だけを配当するとき（他の不動産は、まだ競売されていない）</td><td data-label="条文"><span style='white-space:nowrap'>392条2項</span></td></tr>
+<tr><td data-label="言葉">次順位の抵当権者</td><td data-label="意味">共同抵当の対象の1つの不動産に、後から抵当権をもつ人</td><td data-label="条文"><span style='white-space:nowrap'>392条2項後段</span></td></tr>
+<tr><td data-label="言葉">共同担保目録</td><td data-label="意味">2つ以上の不動産に関する権利を目的とする登記で、登記官が作成できる</td><td data-label="条文">不動産登記法83条1項4号・2項</td></tr>
+</table>
+</div>
+<figcaption><p>図2：共同抵当の言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>第83条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>共同抵当の債権者は、土地と建物のどちらからでも、回収できます。次の2つの配当の仕方で、後順位の人の取り分が変わりそうに見えます。そこを条文が調整します。</p>
+
+  <h2 id="s3">3. 設例：甲土地と乙建物</h2>
+  <p>数字で確かめます。金額は、仮に置いた数字です。債務者Dが、甲土地と乙建物の両方を所有しています。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">不動産</th><th scope="col">代価</th><th scope="col">1番抵当権</th><th scope="col">2番抵当権</th></tr>
+<tr><td data-label="不動産">甲土地</td><td data-label="代価">6,000万円</td><td data-label="1番抵当権">Aの抵当権（債権5,000万円）</td><td data-label="2番抵当権">Bの抵当権（債権3,000万円）</td></tr>
+<tr><td data-label="不動産">乙建物</td><td data-label="代価">4,000万円</td><td data-label="1番抵当権">Aの抵当権（同じ債権5,000万円）</td><td data-label="2番抵当権">Cの抵当権（債権2,000万円）</td></tr>
+</table>
+</div>
+<figcaption><p>図3：設例（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>Aは、甲と乙の両方に、同じ5,000万円の債権の抵当権をもっています。Bは甲の、Cは乙の、2番抵当権者です。</p>
+
+  <h2 id="s4">4. 同時配当：価額に応じて按分する</h2>
+  <p>甲と乙を同時に配当するときは、Aの5,000万円の債権を、各不動産の価額に応じて分けます（392条1項）。価額の比は、6,000万円対4,000万円です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">配当を受ける人</th><th scope="col">甲土地（6,000万円）</th><th scope="col">乙建物（4,000万円）</th></tr>
+<tr><td data-label="配当を受ける人">A（1番）</td><td data-label="甲土地（6,000万円）">5,000万円×6/10＝3,000万円</td><td data-label="乙建物（4,000万円）">5,000万円×4/10＝2,000万円</td></tr>
+<tr><td data-label="配当を受ける人">B（甲の2番）</td><td data-label="甲土地（6,000万円）">残り3,000万円のうち、債権3,000万円を全額</td><td data-label="乙建物（4,000万円）">―</td></tr>
+<tr><td data-label="配当を受ける人">C（乙の2番）</td><td data-label="甲土地（6,000万円）">―</td><td data-label="乙建物（4,000万円）">残り2,000万円のうち、債権2,000万円を全額</td></tr>
+<tr><td data-label="配当を受ける人">結果</td><td data-label="甲土地（6,000万円）">A 3,000万円・B 3,000万円</td><td data-label="乙建物（4,000万円）">A 2,000万円・C 2,000万円</td></tr>
+</table>
+</div>
+<figcaption><p>図4：同時配当の結果（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条第1項。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>Aは合計5,000万円、Bは3,000万円、Cは2,000万円を受け取ります。全員が、債権の全額を回収できました。</p>
+
+  <h2 id="s5">5. 異時配当：甲だけを先に競売したとき</h2>
+  <p>甲だけを先に競売すると、Aは甲の代価6,000万円から、債権の全額5,000万円を受けられます（392条2項前段）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">順番</th><th scope="col">配当</th><th scope="col">金額</th></tr>
+<tr><td data-label="順番">①</td><td data-label="配当">Aが甲から、債権の全額を受ける</td><td data-label="金額">5,000万円</td></tr>
+<tr><td data-label="順番">②</td><td data-label="配当">Bが甲の残りを受ける（債権3,000万円のうち）</td><td data-label="金額">1,000万円（2,000万円が不足）</td></tr>
+<tr><td data-label="順番">③</td><td data-label="配当">Bが、Aの乙の抵当権に代位する。限度は、同時配当ならAが乙から受けるはずの額</td><td data-label="金額">2,000万円</td></tr>
+<tr><td data-label="順番">④</td><td data-label="配当">Cが乙の残りを受ける</td><td data-label="金額">2,000万円</td></tr>
+</table>
+</div>
+<figcaption><p>図5：異時配当の結果（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条第2項。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>Bは、甲から1,000万円しか受けられません。そこで、Aに代位して、Aの乙の抵当権を使います。限度は、同時配当ならAが乙から受けるはずだった2,000万円です。</p>
+  <p>Bは、Aの1番の順位で、乙から2,000万円を受けます。Cは、その残りの2,000万円を受けます。乙の4,000万円が、Bの2,000万円とCの2,000万円に分かれます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">人</th><th scope="col">同時配当</th><th scope="col">異時配当（甲を先に競売）</th></tr>
+<tr><td data-label="人">A</td><td data-label="同時配当">5,000万円</td><td data-label="異時配当（甲を先に競売）">5,000万円</td></tr>
+<tr><td data-label="人">B</td><td data-label="同時配当">3,000万円</td><td data-label="異時配当（甲を先に競売）">3,000万円（甲1,000万円＋乙2,000万円）</td></tr>
+<tr><td data-label="人">C</td><td data-label="同時配当">2,000万円</td><td data-label="異時配当（甲を先に競売）">2,000万円</td></tr>
+</table>
+</div>
+<figcaption><p>図6：同時と異時の比較（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>この設例では、どちらで配当しても、3人の取り分が同じになります。代位は、このように、後順位の人が、債権者の選んだ順番で損をしないようにする仕組みです。</p>
+
+  <h2 id="s6">6. 乙を先に競売したときと、付記登記</h2>
+  <p>乙だけを先に競売したときも、同じ考え方です。乙の代価4,000万円を、Aが受けます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">人</th><th scope="col">乙を先に競売したときの配当</th><th scope="col">結果の合計</th></tr>
+<tr><td data-label="人">A</td><td data-label="乙を先に競売したときの配当">乙から4,000万円。残りの1,000万円は甲から</td><td data-label="結果の合計">5,000万円</td></tr>
+<tr><td data-label="人">C</td><td data-label="乙を先に競売したときの配当">乙から受けられない。Aに代位して、甲から2,000万円</td><td data-label="結果の合計">2,000万円</td></tr>
+<tr><td data-label="人">B</td><td data-label="乙を先に競売したときの配当">甲の残りから</td><td data-label="結果の合計">3,000万円</td></tr>
+</table>
+</div>
+<figcaption><p>図7：乙を先に競売したときの結果（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条第2項。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>次順位者が代位によって抵当権を行使するとき、その抵当権の登記に代位を付記することができます（393条）。付記は、第三者に代位を知らせる登記です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="項目">代位の付記登記</td><td data-label="内容">代位によって抵当権を行使する人は、その抵当権の登記に代位を付記できる</td><td data-label="条文"><span style='white-space:nowrap'>393条</span></td></tr>
+<tr><td data-label="項目">代位の限度</td><td data-label="内容">同時配当なら、債権者が他の不動産から受けるはずの額</td><td data-label="条文"><span style='white-space:nowrap'>392条2項後段</span></td></tr>
+</table>
+</div>
+<figcaption><p>図8：代位の付記登記（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条・第393条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+
+  <h2 id="s7">7. 引っかけと、まとめ</h2>
+  <p>試験での出し方を、誤りの文と正しい整理で確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">同時配当では、債権者が好きな不動産から全額を受けられる</td><td data-label="正しい整理">各不動産の価額に応じて按分する（392条1項）</td></tr>
+<tr><td data-label="誤りの文">1つの不動産だけを配当するとき、債権者は価額の割合分しか受けられない</td><td data-label="正しい整理">全額の弁済を受けられる（392条2項前段）</td></tr>
+<tr><td data-label="誤りの文">次順位の抵当権者は、債権者の抵当権に代位できない</td><td data-label="正しい整理">同時配当なら受けるはずの額を限度に、代位できる（392条2項後段）</td></tr>
+<tr><td data-label="誤りの文">代位の限度は、次順位者の債権額である</td><td data-label="正しい整理">同時配当なら、債権者が他の不動産から受けるはずの額</td></tr>
+<tr><td data-label="誤りの文">代位した人は、必ず付記登記をしなければならない</td><td data-label="正しい整理">付記することが「できる」（393条）</td></tr>
+<tr><td data-label="誤りの文">同時配当と異時配当で、次順位者の取り分は大きく変わる</td><td data-label="正しい整理">代位があるので、同時配当に近い結果になる</td></tr>
+</table>
+</div>
+<figcaption><p>図9：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第392条・第393条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>同時：</b>各不動産の価額に応じて按分する</li><li><b>異時：</b>債権者は全額を受け、次順位者が代位する</li><li><b>登記：</b>代位は付記登記ができる（393条）</li></ol>
+  <p>次にやることは、図9の右の列を隠して、左の6つの誤りを言い直すことです。根抵当権は<a href="/blog/takken-neteitouken">根抵当権（極度額と元本確定）</a>、担保物権の全体像は<a href="/blog/takken-tanpo-bukken">担保物権の全体像</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（392条・393条）、<a href="https://laws.e-gov.go.jp/law/416AC0000000123" target="_blank" rel="noopener">e-Gov法令検索「不動産登記法」</a>（83条）。2026年12月2日確認。上の条文は、2027年4月1日時点の施行版でも同じです。手本として、宅建の民法解説で共同抵当を設例と配当表で説明した記事を2026年12月2日に開き、「同時と異時の結果を同じ表に並べる」見せ方を参考にしました。債務者と物上保証人が別々の不動産を提供する場合など、判例が分かれる論点は、判例の本文を確認できていないため扱っていません（取得失敗：最高裁判決の本文＝裁判所サイトのPDFから文字を取り出せず）。</p>
+  <p class="src">※ 試験対策の整理です。実際の配当は、事案や手続きによって変わります。本記事は受験者向けの情報整理で、法律相談ではありません。個別の問題は、弁護士や司法書士にご確認ください。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-teitouken">▸ 抵当権と法定地上権</a>
+    <a href="/blog/takken-neteitouken">▸ 根抵当権（極度額と元本確定）</a>
+    <a href="/blog/takken-tanpo-bukken">▸ 担保物権の全体像</a>
+    <a href="/blog/takken-fudosan-touki">▸ 不動産登記法の基本</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-02">2026年12月2日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_kyodo_teitouken&amp;utm_content=footer">フジケン（毎日ラボ）</a></span></div>
+  </div>
+</article>
+</main>
+<script>/*J1175 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+</body>
+</html>

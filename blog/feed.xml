@@ -5,8 +5,50 @@
 <link>https://takken.mainichi-lab.com/blog/</link>
 <description>宅建試験の独学者向けに、無料の問題演習ツールと勉強法をまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0900</lastBuildDate>
 <atom:link href="https://takken.mainichi-lab.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>建築協定｜認可の手続き・全員合意・新しい所有者への効力・廃止の過半数</title>
+<link>https://takken.mainichi-lab.com/blog/takken-kenchiku-kyotei</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-kenchiku-kyotei</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>建築協定は条例で定め、土地の所有者等の全員の合意で協定書を作り、特定行政庁が認可する。認可の公告後に所有者になった人にも効力が及ぶ（75条）。廃止は過半数の合意（76条）。</description>
+</item>
+<item>
+<title>共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる</title>
+<link>https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-kyodo-teitouken</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>共同抵当の同時配当は、各不動産の価額に応じて按分（392条1項）。異時配当は債権者が全額を受け、次順位者が同時配当なら受けるはずの額を限度に代位できる（392条2項）。代位は付記登記ができる（393条）。</description>
+</item>
+<item>
+<title>品確法の10年保証｜新築住宅の瑕疵担保（94条・95条）と業法40条・履行法の違い</title>
+<link>https://takken.mainichi-lab.com/blog/takken-hinkaku-hou</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-hinkaku-hou</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>品確法は新築住宅の構造耐力上主要な部分と雨水の浸入を防止する部分の責任を、引渡しから10年間負わせる。買主・注文者に不利な特約は無効。20年までの伸長は可能（97条）。</description>
+</item>
+<item>
+<title>仮登記｜順位保全の仕組み・単独申請・本登記に必要な第三者の承諾</title>
+<link>https://takken.mainichi-lab.com/blog/takken-karitouki</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-karitouki</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>仮登記は順位を確保する登記。本登記の順位は仮登記の順位による（106条）。承諾か裁判所の処分があれば、権利者が単独で申請できる（107条）。所有権の本登記には、利害関係人の承諾が要る（109条）。</description>
+</item>
+<item>
+<title>用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得</title>
+<link>https://takken.mainichi-lab.com/blog/takken-yoeki-bukken</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-yoeki-bukken</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>用益物権は地上権・永小作権・地役権の3つ。永小作権は20年以上50年以下で、定めなければ30年。地役権は要役地の所有権に従い、継続的かつ外形上認識できるものだけ時効取得できる。</description>
+</item>
+<item>
+<title>建築確認が必要な建築物｜新2号・新3号の違いと、確認済証・検査済証・使用制限</title>
+<link>https://takken.mainichi-lab.com/blog/takken-kenchiku-kakunin</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-kenchiku-kakunin</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>建築確認は着工前に必要。1号は特殊建築物（用途部分200㎡超）、2号は2階建て以上または延べ200㎡超、3号は都市計画区域内の平屋。審査は1号・2号が35日、3号が7日。完了検査の申請は工事完了から4日以内。</description>
+</item>
 <item>
 <title>都市計画区域・区域区分・地域地区｜市街化区域と市街化調整区域、準都市計画区域の違い</title>
 <link>https://takken.mainichi-lab.com/blog/takken-toshi-keikaku-kuiki</link>
