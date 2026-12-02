@@ -8,6 +8,48 @@
 <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
 <atom:link href="https://takken.mainichi-lab.com/blog/feed.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>都市計画区域・区域区分・地域地区｜市街化区域と市街化調整区域、準都市計画区域の違い</title>
+<link>https://takken.mainichi-lab.com/blog/takken-toshi-keikaku-kuiki</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-toshi-keikaku-kuiki</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>都市計画区域は都道府県が指定。区域区分は市街化区域と市街化調整区域。市街化区域は少なくとも用途地域、調整区域は原則なし。準都市計画区域には区域区分も防火地域もない。</description>
+</item>
+<item>
+<title>防火地域・準防火地域｜建築物の構造制限と建蔽率の緩和（建築基準法61条・65条・53条）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-bouka-chiiki</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-bouka-chiiki</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>防火地域は階数3以上か100㎡超で耐火建築物等。準防火地域は地階を除く階数4以上か1,500㎡超。2地域にまたがるときは厳しい方。耐火建築物等なら建蔽率に10%加算、80%地域の防火地域は制限なし。</description>
+</item>
+<item>
+<title>用途制限｜用途地域ごとに建てられる建築物（建築基準法48条・別表第二）を一覧で整理</title>
+<link>https://takken.mainichi-lab.com/blog/takken-youto-seigen</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-youto-seigen</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>用途制限を一覧で整理。住宅は工業専用地域のみ不可、診療所はどの地域でも可、病院は低層・田園・工業系で不可。店舗の面積は150㎡・500㎡・1,500㎡・3,000㎡・1万㎡。敷地が2地域にまたがるときは過半。</description>
+</item>
+<item>
+<title>高さ制限｜道路・隣地・北側斜線と日影規制の違い（建築基準法55条・56条・56条の2）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-takasa-seigen</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-takasa-seigen</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>道路斜線は全地域、隣地斜線は低層住居専用地域などを除く、北側斜線は低層・中高層の地域。日影規制は商業・工業・工業専用地域には適用なし。勾配1.25と1.5・2.5、立ち上がり20mと31mを表で整理。</description>
+</item>
+<item>
+<title>手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-tetsuke</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-tetsuke</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>手付の解除は、買主は放棄・売主は倍額を現実に提供。相手方が履行に着手した後はできない（民法557条）。業者が売主なら、手付は代金の2割まで。解約手付として扱われる（宅建業法39条）。</description>
+</item>
+<item>
+<title>譲渡所得の特例｜3,000万円特別控除・10年超の軽減税率（10%）・空き家特例の違い</title>
+<link>https://takken.mainichi-lab.com/blog/takken-joto-shotoku</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-joto-shotoku</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+<description>譲渡所得の税率は長期15%・短期30%。マイホームは3,000万円の特別控除（所有期間は不問）と、10年超の軽減税率（6,000万円以下10%）。両方を重ねて使える。空き家特例は令和9年12月31日まで。</description>
+</item>
+<item>
 <title>宅建業者の監督処分｜指示・業務停止（1年以内）・免許取消しの違いと公告（宅建業法65条〜70条）</title>
 <link>https://takken.mainichi-lab.com/blog/takken-gyousha-shobun</link>
 <guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-gyousha-shobun</guid>

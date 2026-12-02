@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置） | 宅建GYM</title>
+<meta name="description" content="手付は、買主が放棄するか、売主が倍額を現実に提供すれば、契約を解除できる金銭です。ただし、相手方が履行に着手した後は解除できません。民法557条と宅建業法39条の違い、手付の上限（代金の2割）、倍返しの意味、手付金等の保全措置（5%・10%・1,000万円）まで、条文の番号つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-tetsuke">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置）">
+<meta property="og:description" content="手付の解除は、買主は放棄・売主は倍額を現実に提供。相手方が履行に着手した後はできない（民法557条）。業者が売主なら、手付は代金の2割まで。解約手付として扱われる（宅建業法39条）。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-tetsuke">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-tetsuke.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:1.2rem;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:16px;line-height:1.8}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1175 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置）", "item": "https://takken.mainichi-lab.com/blog/takken-tetsuke"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置）", "description": "手付は、買主が放棄するか、売主が倍額を現実に提供すれば、契約を解除できる金銭です。ただし、相手方が履行に着手した後は解除できません。民法557条と宅建業法39条の違い、手付の上限（代金の2割）、倍返しの意味、手付金等の保全措置（5%・10%・1,000万円）まで、条文の番号つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-12-02T09:00:00+09:00", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-tetsuke.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-tetsuke"}, "url": "https://takken.mainichi-lab.com/blog/takken-tetsuke"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>手付と履行の着手</h1>
+  <div class="sub">民法557条と宅建業法39条の違い、手付の上限、手付金等の保全措置を条文で整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="不動産と宅建の学習イメージのイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>手付は、買主が放棄するか、売主が倍額を現実に提供すれば、契約を解除できる金銭です。ただし、相手方が履行に着手した後は解除できません。宅建業者が自ら売主のときは、手付は代金の2割までで、解約手付として扱われます。条文の番号つきで、民法と宅建業法の違いを整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>買主は<b>放棄</b>、売主は<b>倍額を現実に提供</b>して解除（民法557条）</li>
+      <li>解除できないのは<b>相手方が履行に着手した後</b>。自分が着手していても解除できる</li>
+      <li>業者が売主なら手付は<b>代金の2割</b>まで。どんな性質でも解約手付（業法39条）</li>
+      <li>保全措置は未完成<b>5%</b>・完成<b>10%</b>・いずれも<b>1,000万円</b>の目安</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：手付で解除できるのは「相手が履行に着手する前」まで</a></li><li><a href="#s2">手付の3つの性質：証約・解約・違約</a></li><li><a href="#s3">民法557条：買主は放棄、売主は倍額を現実に提供</a></li><li><a href="#s4">履行の着手：相手方が着手していなければ、自分が着手していても解除できる</a></li><li><a href="#s5">宅建業法39条：業者が売主なら、買主に有利なルールになる</a></li><li><a href="#s6">計算例：5,000万円の売買で数字を確かめる</a></li><li><a href="#s7">手付金等の保全措置：5%・10%・1,000万円</a></li><li><a href="#s8">引っかけと、まとめ</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_TETSUKE_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の一歩：この論点を問題で確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_TETSUKE_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3959/9784300123959_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが欲しかった！ 宅建士の一問一答式過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版（2026年10月発売）</p>
+    <p class="why">手付は、倍額・着手・2割といった言葉と数字の入れ替えで出ます。選択肢ごとの○×で、民法と業法の違いを反復しやすい形です。<span class="nw">向く人：</span>この記事の引っかけ表を、問題で確かめたい人。<span class="nw">向かない人：</span>業法の全体像がまだない人は、先にテキストを。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793225%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで詳細を見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,310円（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は楽天ブックスの2026年12月1日時点の表示（税込）で、変わることがあります。</span>講座で一気に進めたい人は<a href="/courses/">講座の比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に結論：手付で解除できるのは「相手が履行に着手する前」まで</h2>
+  <p>手付は、売買の契約をするときに、買主が売主に渡す金銭です。民法では、手付を使った解除のルールが557条にあります。</p>
+<figure class="fig">
+<div class="nums"><div><b>放棄</b><span>買主の解除は、渡した手付を放棄する</span></div><div><b>倍額</b><span>売主の解除は、手付の倍額を現実に提供する</span></div><div><b>2割</b><span>業者が売主のとき、手付は代金の2割まで</span></div></div>
+<figcaption><p>図1：まず覚える3つの言葉（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条、<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>第39条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>契約をする：</b>買主が売主に手付を渡す</li><li><b>解除したいとき：</b>買主は放棄、売主は倍額を現実に提供</li><li><b>期限を確かめる：</b>相手方が履行に着手した後は、手付では解除できない</li></ol>
+  <p>この記事は、2026年12月時点の条文で書いています。民法557条も宅建業法39条も、2027年4月1日時点の施行版で同じです。</p>
+
+  <h2 id="s2">2. 手付の3つの性質：証約・解約・違約</h2>
+  <p>手付には、働きの違う3つの性質があります。契約ごとに、どれにするかを当事者が決めます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">種類</th><th scope="col">働き</th><th scope="col">試験での見方</th></tr>
+<tr><td data-label="種類">証約手付</td><td data-label="働き">契約が成立した証拠になる</td><td data-label="試験での見方">すべての手付が、この性質を持つ</td></tr>
+<tr><td data-label="種類">解約手付</td><td data-label="働き">手付を使って、契約を解除できる</td><td data-label="試験での見方">民法557条が定めるのは、この手付</td></tr>
+<tr><td data-label="種類">違約手付</td><td data-label="働き">債務不履行のときに、没収されるなど罰になる</td><td data-label="試験での見方">違約金の定めと、合わせて問われる</td></tr>
+</table>
+</div>
+<figcaption><p>図2：手付の3つの性質（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条の考え方による整理。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>宅建業者が自ら売主になる売買では、手付の性質をどう決めても、解約手付として扱われます（宅建業法39条2項）。</p>
+
+  <h2 id="s3">3. 民法557条：買主は放棄、売主は倍額を現実に提供</h2>
+  <p>解約手付を渡したときの解除は、買主と売主で方法が違います。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">解除する人</th><th scope="col">方法</th><th scope="col">条文</th></tr>
+<tr><td data-label="解除する人">買主</td><td data-label="方法">渡した手付を放棄する</td><td data-label="条文"><span style='white-space:nowrap'>557条1項</span></td></tr>
+<tr><td data-label="解除する人">売主</td><td data-label="方法">手付の倍額を現実に提供する</td><td data-label="条文"><span style='white-space:nowrap'>557条1項</span></td></tr>
+<tr><td data-label="解除する人">どちらも</td><td data-label="方法">相手方が契約の履行に着手した後は、できない</td><td data-label="条文"><span style='white-space:nowrap'>557条1項ただし書</span></td></tr>
+<tr><td data-label="解除する人">損害賠償</td><td data-label="方法">解除しても、損害賠償は請求できない（545条4項を適用しない）</td><td data-label="条文"><span style='white-space:nowrap'>557条2項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：手付による解除（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>「倍額」は、受け取った手付に、同じ額を足した金額です。手付が100万円なら、売主は200万円を現実に提供します。</p>
+  <p>「現実に提供」は、口で伝えるだけでは足りず、お金を実際に差し出すことです。買主が受け取らなくても、提供すれば解除できます。</p>
+  <p>手付で解除したときは、損害賠償の請求はできません。解除する側も、相手からも、損害は請求されません。</p>
+
+  <h2 id="s4">4. 履行の着手：相手方が着手していなければ、自分が着手していても解除できる</h2>
+  <p>「履行に着手した後は解除できない」は、試験で最もよく問われます。誰が着手したかで、答えが変わります。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">手付での解除</th></tr>
+<tr><td data-label="場面">相手方が、まだ履行に着手していない</td><td data-label="手付での解除">できる（自分が着手していても、できる）</td></tr>
+<tr><td data-label="場面">相手方が、履行に着手した</td><td data-label="手付での解除">できない</td></tr>
+<tr><td data-label="場面">双方が履行に着手した</td><td data-label="手付での解除">できない</td></tr>
+</table>
+</div>
+<figcaption><p>図4：履行の着手と解除（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条、<span>判例の要旨（最高裁大法廷判決 昭和40年11月24日、最高裁判決 昭和41年1月21日）</span>。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>判例は、履行の着手を、客観的に外部から認識できる形で履行行為の一部をすること、または、履行の提供のために欠かせない前提行為をすることだと説明しています。</p>
+  <p>また、履行期の前の行為でも、特別な事情がなければ、履行の着手になりえます。</p>
+  <p>条文のただし書は「その相手方が」と書いています。解除を止められるのは、解除される側が着手したときです。</p>
+
+  <h2 id="s5">5. 宅建業法39条：業者が売主なら、買主に有利なルールになる</h2>
+  <p>宅建業者が自ら売主になり、買主が業者でない売買では、手付に追加のルールがあります。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">民法557条</th><th scope="col">宅建業法39条</th></tr>
+<tr><td data-label="項目">適用される売買</td><td data-label="民法557条">売主・買主の誰でも</td><td data-label="宅建業法39条">業者が自ら売主。買主が業者でない売買</td></tr>
+<tr><td data-label="項目">手付の上限</td><td data-label="民法557条">定めなし</td><td data-label="宅建業法39条">代金の2割まで（1項）</td></tr>
+<tr><td data-label="項目">手付の性質</td><td data-label="民法557条">当事者の合意で決まる</td><td data-label="宅建業法39条">どんな性質でも、解約手付として扱う（2項）</td></tr>
+<tr><td data-label="項目">解除の方法</td><td data-label="民法557条">買主は放棄、売主は倍額を現実に提供</td><td data-label="宅建業法39条">同じ。着手前までしか解除できない</td></tr>
+<tr><td data-label="項目">買主に不利な特約</td><td data-label="民法557条">特約の内容による</td><td data-label="宅建業法39条">無効（3項）</td></tr>
+</table>
+</div>
+<figcaption><p>図5：民法と宅建業法の違い（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条、<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>第39条。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>宅建業法39条は、業者どうしの取引には適用されません（78条2項）。業者が買主で、売主が一般の人のときも、39条の上限はありません。</p>
+  <p>たとえば「手付は放棄でき、売主が解除するときは違約金を払う」のような、買主に不利な特約は、無効です。</p>
+
+  <h2 id="s6">6. 計算例：5,000万円の売買で数字を確かめる</h2>
+  <p>数字で確かめます。金額は、仮に置いた数字です。業者が自ら売主で、買主は業者でない場合を考えます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">計算</th><th scope="col">結果</th></tr>
+<tr><td data-label="場面">手付の上限（代金5,000万円）</td><td data-label="計算">5,000万円×2割</td><td data-label="結果">1,000万円まで</td></tr>
+<tr><td data-label="場面">手付500万円。買主が解除する</td><td data-label="計算">手付を放棄</td><td data-label="結果">500万円を放棄して解除</td></tr>
+<tr><td data-label="場面">手付500万円。売主が解除する</td><td data-label="計算">手付500万円の倍額</td><td data-label="結果">1,000万円を現実に提供して解除</td></tr>
+<tr><td data-label="場面">完成物件。手付金等500万円を受領</td><td data-label="計算">代金5,000万円の1割＝500万円。500万円以下</td><td data-label="結果">保全措置は不要</td></tr>
+<tr><td data-label="場面">未完成物件。手付金等500万円を受領</td><td data-label="計算">代金5,000万円の5%＝250万円。250万円を超える</td><td data-label="結果">保全措置が必要</td></tr>
+</table>
+</div>
+<figcaption><p>図6：計算例（仮の数字。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条、<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>第39条・第41条・第41条の2、<a href="https://laws.e-gov.go.jp/law/339CO0000000383" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行令」</a>第3条の5。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>「倍額を現実に提供」は、手付500万円を返したうえで、500万円を足す、という意味です。売主は合計で1,000万円を差し出します。</p>
+
+  <h2 id="s7">7. 手付金等の保全措置：5%・10%・1,000万円</h2>
+  <p>業者が自ら売主になる売買で、手付金等を受領する前に、保全措置が必要なことがあります。手付の上限とは別の決まりです。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">物件</th><th scope="col">保全措置が不要な範囲</th><th scope="col">条文</th></tr>
+<tr><td data-label="物件">工事完了前の物件（未完成）</td><td data-label="保全措置が不要な範囲">受領する手付金等が、代金の5%以下で、かつ1,000万円以下</td><td data-label="条文"><span style='white-space:nowrap'>41条1項</span></td></tr>
+<tr><td data-label="物件">完成した物件</td><td data-label="保全措置が不要な範囲">受領する手付金等が、代金の10%以下で、かつ1,000万円以下</td><td data-label="条文"><span style='white-space:nowrap'>41条の2第1項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図7：保全措置が不要な範囲（出典：<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>第41条・第41条の2、<a href="https://laws.e-gov.go.jp/law/339CO0000000383" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行令」</a>第3条の5。表は要旨。2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>手付金等とは、契約の日以後、引渡しの前に払われる、代金に充てる金銭です。中間金や、内金も含みます。すでに受領した額も足して数えます。</p>
+  <p>保全措置は、銀行などの保証や保険事業者の保証保険です。完成した物件では、指定保管機関に預ける方法もあります。</p>
+
+  <h2 id="s8">8. 引っかけと、まとめ</h2>
+  <p>試験での出し方を、誤りの文と正しい整理で確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">売主は、手付の倍額を口頭で伝えれば、解除できる</td><td data-label="正しい整理">現実に提供する必要がある（557条1項）</td></tr>
+<tr><td data-label="誤りの文">自分が履行に着手したら、手付では解除できない</td><td data-label="正しい整理">解除できないのは、相手方が着手した後</td></tr>
+<tr><td data-label="誤りの文">手付で解除したら、損害賠償も請求できる</td><td data-label="正しい整理">できない（557条2項）</td></tr>
+<tr><td data-label="誤りの文">業者が売主の売買で、手付を代金の3割にした</td><td data-label="正しい整理">2割を超える手付は受領できない（業法39条1項）</td></tr>
+<tr><td data-label="誤りの文">業者が売主のとき、買主は手付を放棄しても解除できない特約が有効</td><td data-label="正しい整理">買主に不利な特約は無効（業法39条3項）</td></tr>
+</table>
+</div>
+<figcaption><p>図8：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第557条、<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>第39条。2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>解除の方法：</b>買主は放棄、売主は倍額を現実に提供</li><li><b>期限：</b>相手方が履行に着手するまで</li><li><b>業者が売主：</b>手付は2割まで。解約手付で、買主に不利な特約は無効</li></ol>
+  <p>次にやることは、図8の右の列を隠して、左の5つの誤りを言い直すことです。8種制限の全体像は<a href="/blog/takken-8shu-seigen">宅建の8種制限</a>、債務不履行の解除は<a href="/blog/takken-saimu-furikou">債務不履行と契約の解除</a>で確認してください。</p>
+
+  <p class="src">この記事で参照した一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（557条）、<a href="https://laws.e-gov.go.jp/law/327AC1000000176" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法」</a>（39条・41条・41条の2・78条）、<a href="https://laws.e-gov.go.jp/law/339CO0000000383" target="_blank" rel="noopener">e-Gov法令検索「宅地建物取引業法施行令」</a>（3条の5）。2026年12月2日確認。民法と宅建業法の上の条文は、2027年4月1日時点の施行版でも同じです。履行の着手に関する判例（最高裁大法廷判決 昭和40年11月24日、最高裁判決 昭和41年1月21日）の内容は、百科事典の「手付」の項の記述による二次情報で、判決の原文は未確認です。手本として、<a href="https://takken-success.info/news/takken-tetsukekin-hozen-sochi/" target="_blank" rel="noopener">宅建通信講座LETOSの手付金と保全措置の解説</a>を2026年12月2日に開き、民法と業法の違いを表で並べる流れを参考にしました。違約手付や損害賠償額の予定は、詳しく扱っていません。</p>
+  <p class="src">※ 法令の整理です。実際の売買の手付は、契約書の内容や取引の事情で変わります。本記事は受験者向けの情報整理で、法律相談ではありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-8shu-seigen">▸ 宅建の8種制限</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と契約の解除</a>
+    <a href="/blog/takken-keiyaku-futekigou">▸ 契約不適合責任（民法562条〜）</a>
+    <a href="/blog/takken-kiken-futan">▸ 危険負担と同時履行</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-02">2026年12月2日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_tetsuke&amp;utm_content=footer">フジケン（毎日ラボ）</a></span></div>
+  </div>
+</article>
+</main>
+<script>/*J1175 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+</body>
+</html>
