@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>債権者代位権と詐害行為取消権｜権利を代わりに行使する／行為を取り消す（民法423条〜426条） | 宅建GYM</title>
+<meta name="description" content="債権者代位権は、債務者の権利を債権者が代わりに行使する制度で、詐害行為取消請求は、債務者が債権者を害することを知ってした行為を裁判所に取り消してもらう制度です。要件、範囲、自己への支払、受益者・転得者との関係、2年・10年の期間制限を、民法423条から426条の番号つきで整理しました。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-saiken-daii-sagai">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="債権者代位権と詐害行為取消権｜権利を代わりに行使する／行為を取り消す（民法423条〜426条）">
+<meta property="og:description" content="債権者代位権（423条）は債務者の権利を代わりに行使、詐害行為取消請求（424条）は債務者の害する行為を裁判所に取り消す。範囲は債権額まで。取消しの訴えは知って2年・行為から10年（426条）。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-saiken-daii-sagai">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-saiken-daii-sagai.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:1.2rem;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:16px;line-height:1.8}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+/*J1152 日本語の改行を文節で（このページ内だけ）*/
+.top,article,.top *,article *,.toc a{word-break:keep-all!important;overflow-wrap:break-word;line-break:strict}
+.top .sub,article h2,article h3{text-wrap:balance}
+/*J1152 アフィCTA 型C（K95：表紙は幅96px・縦横比固定・float で文字を回り込ませ、表紙の下に空白を作らない。この記事の中だけ・共有CSS不変。形・色・文言は memory/affiliate_cta_playbook.md の仕様）*/
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 6px 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "債権者代位権と詐害行為取消権｜権利を代わりに行使する／行為を取り消す（民法423条〜426条）", "item": "https://takken.mainichi-lab.com/blog/takken-saiken-daii-sagai"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "債権者代位権と詐害行為取消権｜権利を代わりに行使する／行為を取り消す（民法423条〜426条）", "description": "債権者代位権は、債務者の権利を債権者が代わりに行使する制度で、詐害行為取消請求は、債務者が債権者を害することを知ってした行為を裁判所に取り消してもらう制度です。要件、範囲、自己への支払、受益者・転得者との関係、2年・10年の期間制限を、民法423条から426条の番号つきで整理しました。", "inLanguage": "ja", "datePublished": "2026-12-02T09:00:00+09:00", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-saiken-daii-sagai.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-saiken-daii-sagai"}, "url": "https://takken.mainichi-lab.com/blog/takken-saiken-daii-sagai"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>債権者代位権と<wbr>詐害行為取消権<wbr>（民法423条〜426条）</h1>
+  <div class="sub">権利を<wbr>代わりに<wbr>行使する／行為を<wbr>取り消す。<wbr>範囲・特則・<wbr>2年と<wbr>10年を<wbr>条文で<wbr>整理</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/c1.webp" width="1200" height="675" alt="勉強机に開いたノートとカレンダー、コーヒーが並ぶイラスト" decoding="async" fetchpriority="high"></figure>
+
+  <p>債権者代位権は、<wbr>債務者の<wbr>権利を<wbr>債権者が<wbr>代わりに<wbr>行使する<wbr>制度で、<wbr>詐害行為取消請求は、<wbr>債務者が<wbr>債権者を<wbr>害する<wbr>ことを<wbr>知って<wbr>した<wbr>行為を<wbr>裁判所に<wbr>取り消して<wbr>もらう<wbr>制度です。<wbr>要件、<wbr>範囲、<wbr>受益者・転得者との<wbr>関係、<wbr>2年・10年の<wbr>期間制限を、<wbr>民法423条から<wbr>426条の<wbr>番号つきで<wbr>整理しました。</p>
+
+  <div class="keybox">
+    <p>この<wbr>記事の<wbr>ポイント</p>
+    <ul>
+      <li>代位は<b>債務者の<wbr>権利を<wbr>使う</b>（423条）。<wbr>範囲は<b>自己の<wbr>債権の<wbr>額</b>まで<wbr>（423条の<wbr>2）</li>
+      <li>取消しは<b>行為を<wbr>裁判所で<wbr>取り消す</b>（424条）。<wbr>受益者が<wbr>善意なら<b>取り消せない</b></li>
+      <li>相当な<wbr>対価の<wbr>処分は<b>3つの<wbr>要件が<wbr>全部</b>揃う<wbr>ときだけ取り消せる<wbr>（424条の<wbr>2）</li>
+      <li>取消しの<wbr>訴えは、<wbr>知った<wbr>時から<b>2年</b>、<wbr>行為の<wbr>時から<b>10年</b>（426条）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に<wbr>結論：代位は<wbr>「権利を<wbr>使う」、<wbr>取消しは<wbr>「行為を<wbr>消す」</a></li><li><a href="#s2">2つの<wbr>制度を<wbr>並べる</a></li><li><a href="#s3">債権者代位権：要件と、<wbr>できない<wbr>こと</a></li><li><a href="#s4">登記の<wbr>請求権を<wbr>代位する<wbr>（423条の<wbr>7）</a></li><li><a href="#s5">詐害行為取消請求：要件と、<wbr>3つの<wbr>特則</a></li><li><a href="#s6">取消しの<wbr>効果</a></li><li><a href="#s7">引っかけの<wbr>見分け方と、<wbr>まとめ</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_DAII_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd">次の<wbr>一歩：この<wbr>論点を<wbr>問題で<wbr>確かめる<span class="pr">PR</span></p>
+    <a class="cv" data-aff="RAKUTEN_TK_DAII_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">債権者代位権と<wbr>詐害行為取消請求は、<wbr>事例で<wbr>どちらに<wbr>当たるかを<wbr>問われます。<wbr>論点別の<wbr>問題集で、<wbr>同じ<wbr>論点の<wbr>事例を<wbr>まとめて<wbr>解けます。<span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>引っかけ表を、<wbr>事例で<wbr>試したい人。<span class="nw">向かない<wbr>人：</span>民法の<wbr>債権を<wbr>まだ<wbr>通読していない<wbr>人は、<wbr>先に<wbr>教科書を。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-01" data-j18-days="60">2,860円<wbr>（12/1時点）</span></a>
+    <p class="nt">広告（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-01" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月1日時点の<wbr>表示（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に<wbr>結論：代位は<wbr>「権利を<wbr>使う」、<wbr>取消しは<wbr>「行為を<wbr>消す」</h2>
+  <p>どちらも、<wbr>債務者の<wbr>財産を<wbr>守って、<wbr>債権者が<wbr>回収できるように<wbr>する<wbr>制度です。<wbr>違いは、<wbr>やる<wbr>ことです。</p>
+<figure class="fig">
+<div class="nums"><div><b>423条</b><span>債務者に<wbr>属する<wbr>権利を、<wbr>債権者が<wbr>代わりに<wbr>行使する<wbr>（債権者代位権）</span></div><div><b>424条</b><span>債務者が<wbr>債権者を<wbr>害する<wbr>ことを<wbr>知って<wbr>した<wbr>行為を、<wbr>裁判所に<wbr>取り消して<wbr>もらう</span></div><div><b>2年・10年</b><span>取消しの<wbr>訴えは、<wbr>知った<wbr>時から<wbr>2年、<wbr>行為の<wbr>時から<wbr>10年で<wbr>提起できなくなる<wbr>（426条）</span></div></div>
+<figcaption><p>図1：覚える<wbr>3つの<wbr>数字（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条・第424条・第426条。<wbr>令和8年6月24日施行の<wbr>条文。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>債務者が<wbr>権利を<wbr>放置：</b>債権者が<wbr>代わりに<wbr>使う<wbr>（代位）</li><li><b>債務者が<wbr>財産を<wbr>減らす行為を<wbr>した：</b>その<wbr>行為を<wbr>取り消す<wbr>（詐害行為取消請求）</li><li><b>回収の<wbr>見込み：</b>どちらも、<wbr>債権者の<wbr>債権の<wbr>額の<wbr>限度が<wbr>上限</li></ol>
+  <p>この<wbr>記事は、<wbr>2017年の<wbr>民法改正で<wbr>整理された、<wbr>現在の<wbr>条文で<wbr>書いています。<wbr>古い<wbr>問題集の<wbr>解説は、<wbr>条番号や<wbr>用語が<wbr>違うことがあります。</p>
+
+  <h2 id="s2">2. 2つの<wbr>制度を<wbr>並べる</h2>
+  <p>試験では、<wbr>事例が<wbr>どちらに<wbr>当たるかを<wbr>問われます。<wbr>やる<wbr>ことと、<wbr>相手と、<wbr>請求先を<wbr>並べます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">債権者代位権</th><th scope="col">詐害行為取消請求</th></tr>
+<tr><td data-label="項目">やる<wbr>こと</td><td data-label="債権者代位権">債務者に<wbr>属する<wbr>権利（被代位権利）を<wbr>行使する</td><td data-label="詐害行為取消請求">債務者が<wbr>した<wbr>行為の<wbr>取消しを、<wbr>裁判所に<wbr>請求する</td></tr>
+<tr><td data-label="項目">条文</td><td data-label="債権者代位権">423条〜423条の<wbr>7</td><td data-label="詐害行為取消請求">424条〜426条</td></tr>
+<tr><td data-label="項目">相手方</td><td data-label="債権者代位権">被代位権利の<wbr>相手方<wbr>（第三債務者）</td><td data-label="詐害行為取消請求">受益者。<wbr>受益者に<wbr>移った<wbr>財産を<wbr>得た<wbr>転得者にも、<wbr>条件つきで</td></tr>
+<tr><td data-label="項目">範囲</td><td data-label="債権者代位権">目的が<wbr>可分なら、<wbr>自己の<wbr>債権の<wbr>額の<wbr>限度（423条の<wbr>2）</td><td data-label="詐害行為取消請求">行為の<wbr>目的が<wbr>可分なら、<wbr>自己の<wbr>債権の<wbr>額の<wbr>限度（424条の<wbr>8）</td></tr>
+<tr><td data-label="項目">金銭・動産の<wbr>とき</td><td data-label="債権者代位権">債権者は、<wbr>自己への<wbr>支払・<wbr>引渡しを<wbr>求められる<wbr>（423条の<wbr>3）</td><td data-label="詐害行為取消請求">債権者は、<wbr>自己への<wbr>支払・<wbr>引渡しを<wbr>求められる<wbr>（424条の<wbr>9）</td></tr>
+<tr><td data-label="項目">期間の<wbr>制限</td><td data-label="債権者代位権">条文上の<wbr>定めなし</td><td data-label="詐害行為取消請求">知った<wbr>時から<wbr>2年、<wbr>行為の<wbr>時から<wbr>10年<wbr>（426条）</td></tr>
+</table>
+</div>
+<figcaption><p>図2：代位と<wbr>取消しの<wbr>違い<wbr>（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条から<wbr>第426条。<wbr>表は<wbr>要旨。<wbr>法務省の<wbr>資料も、<wbr>請負業者の<wbr>請負代金の<wbr>回収を<wbr>怠る<wbr>例（代位）と、<wbr>不動産の<wbr>贈与（取消し）の<wbr>例で、<wbr>2つを<wbr>対比しています<wbr>（<a href="https://www.moj.go.jp/content/001255628.pdf" target="_blank" rel="noopener">法務省<wbr>「民法<wbr>（債権関係）の<wbr>改正に<wbr>関する<wbr>説明資料」<wbr>（債務者の<wbr>責任財産の<wbr>保全の<wbr>ための<wbr>制度）</a>）。<wbr>構成は<a href="https://ja.wikibooks.org/wiki/%E6%B0%91%E6%B3%95%E7%AC%AC424%E6%9D%A1" target="_blank" rel="noopener">ウィキブックス<wbr>「民法第424条」</a>の、<wbr>要件と<wbr>効果で<wbr>分ける<wbr>流れも<wbr>手本に<wbr>しました。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>代位は、<wbr>債務者の<wbr>権利を<wbr>そのまま<wbr>使います。<wbr>取消しは、<wbr>債務者の<wbr>財産を<wbr>減らした<wbr>行為その<wbr>ものを、<wbr>裁判所で<wbr>取り消します。</p>
+  <p>代位は、<wbr>債務者の<wbr>権利を<wbr>使うので、<wbr>相手方は<wbr>債務者に<wbr>主張できる<wbr>抗弁で、<wbr>債権者に<wbr>対抗できます<wbr>（423条の<wbr>4）。</p>
+
+  <h2 id="s3">3. 債権者代位権：要件と、<wbr>できない<wbr>こと</h2>
+  <p>代位できるのは、<wbr>債権を<wbr>保全する<wbr>必要が<wbr>ある<wbr>ときです。<wbr>次の<wbr>場合は、<wbr>行使できません。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">できない<wbr>場合</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="できない場合">債務者の<wbr>一身に<wbr>専属する<wbr>権利、<wbr>差押えを<wbr>禁じられた<wbr>権利</td><td data-label="内容">代位の<wbr>対象に<wbr>ならない</td><td data-label="条文"><span style='white-space:nowrap'>423条1項ただし書</span></td></tr>
+<tr><td data-label="できない場合">自分の<wbr>債権の<wbr>期限が<wbr>来ていない</td><td data-label="内容">行使できない。<wbr>ただし、<wbr>保存行為は<wbr>できる</td><td data-label="条文"><span style='white-space:nowrap'>423条2項</span></td></tr>
+<tr><td data-label="できない場合">自分の<wbr>債権が、<wbr>強制執行で<wbr>実現できない<wbr>もの</td><td data-label="内容">行使できない</td><td data-label="条文"><span style='white-space:nowrap'>423条3項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図3：代位できない<wbr>場合（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条。<wbr>表は<wbr>要旨。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>代位を<wbr>使った<wbr>後も、<wbr>債務者は<wbr>自分で<wbr>取り立てられます。<wbr>その<wbr>場合、<wbr>相手方も<wbr>債務者に<wbr>支払って<wbr>よい<wbr>ことになります<wbr>（423条の<wbr>5）。</p>
+  <p>訴えを<wbr>提起した<wbr>ときは、<wbr>債権者は<wbr>遅滞なく、<wbr>債務者に<wbr>訴訟告知を<wbr>しなければなりません<wbr>（423条の<wbr>6）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">計算</th><th scope="col">結果</th></tr>
+<tr><td data-label="場面">債権者の<wbr>債権500万円。<wbr>債務者が<wbr>第三債務者に<wbr>800万円の<wbr>債権を<wbr>持つ<wbr>（可分）</td><td data-label="計算">自己の<wbr>債権の<wbr>額の<wbr>限度</td><td data-label="結果">500万円まで<wbr>行使できる<wbr>（423条の<wbr>2）</td></tr>
+<tr><td data-label="場面">上の<wbr>場面で、<wbr>第三債務者が<wbr>債権者に<wbr>500万円を<wbr>支払った</td><td data-label="計算">金銭の<wbr>支払は<wbr>自己への<wbr>請求が<wbr>可能</td><td data-label="結果">被代位権利は、<wbr>その<wbr>分だけ消滅する<wbr>（423条の<wbr>3）</td></tr>
+</table>
+</div>
+<figcaption><p>図4：代位の<wbr>範囲の<wbr>計算（仮の<wbr>数字。<wbr>出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条の<wbr>2・第423条の<wbr>3。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+
+  <h2 id="s4">4. 登記の<wbr>請求権を<wbr>代位する<wbr>（423条の<wbr>7）</h2>
+  <p>不動産では、<wbr>登記の<wbr>請求権を、<wbr>代位して行使する<wbr>場面が<wbr>出ます。<wbr>これは、<wbr>登記が<wbr>対抗要件の<wbr>財産が<wbr>対象です。</p>
+<figure class="fig">
+<ol class="flow"><li><b>Aが<wbr>Bに<wbr>売り、<wbr>Bが<wbr>Cに<wbr>転売する</b></li><li><b>Bが<wbr>Aに<wbr>対する<wbr>登記手続の<wbr>請求を、しない</b></li><li><b>Cが<wbr>Bの<wbr>権利を<wbr>代位して、<wbr>Aに<wbr>登記手続を<wbr>求める</b></li></ol>
+<figcaption><p>図5：登記請求権の<wbr>代位の<wbr>例（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条の<wbr>7。<wbr>条文は、<wbr>登記を<wbr>しなければ<wbr>権利の<wbr>得喪・変更を<wbr>第三者に<wbr>対抗できない<wbr>財産の<wbr>譲受人が、<wbr>譲渡人の<wbr>登記手続の<wbr>請求権を<wbr>使えると<wbr>定める。<wbr>事例は<wbr>分かりやすい<wbr>例と<wbr>して<wbr>作りました。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>登記が<wbr>対抗要件に<wbr>なる点は、<a href="/blog/takken-taikou-youken">登記と<wbr>対抗要件<wbr>（177条）</a>で<wbr>整理しています。<wbr>代位する<wbr>Cは、<wbr>前三条<wbr>（423条の<wbr>4から<wbr>423条の<wbr>6）の<wbr>規定の<wbr>準用を<wbr>受けます。</p>
+
+  <h2 id="s5">5. 詐害行為取消請求：要件と、<wbr>3つの<wbr>特則</h2>
+  <p>取り消せるのは、<wbr>債務者が<wbr>債権者を<wbr>害すると<wbr>知って<wbr>した<wbr>行為です。<wbr>受益者が、<wbr>行為の<wbr>時に<wbr>害すると<wbr>知らなかった<wbr>ときは、<wbr>取り消せません<wbr>（424条1項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">受益者が<wbr>善意</td><td data-label="ルール">取り消せない</td><td data-label="条文"><span style='white-space:nowrap'>424条1項ただし書</span></td></tr>
+<tr><td data-label="論点">財産権を<wbr>目的としない<wbr>行為</td><td data-label="ルール">対象外<wbr>（た<wbr>とえば、<wbr>身分行為）</td><td data-label="条文"><span style='white-space:nowrap'>424条2項</span></td></tr>
+<tr><td data-label="論点">債権者の<wbr>債権の<wbr>発生時期</td><td data-label="ルール">取り消す行為の<wbr>前の<wbr>原因に<wbr>基づいて<wbr>生じた<wbr>債権に<wbr>限る</td><td data-label="条文"><span style='white-space:nowrap'>424条3項</span></td></tr>
+<tr><td data-label="論点">強制執行で<wbr>実現できない<wbr>債権</td><td data-label="ルール">取り消せない</td><td data-label="条文"><span style='white-space:nowrap'>424条4項</span></td></tr>
+</table>
+</div>
+<figcaption><p>図6：取消請求の<wbr>要件（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第424条。<wbr>表は<wbr>要旨。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>特則が<wbr>3つあります。<wbr>正当な<wbr>行為に<wbr>見える<wbr>ものを、<wbr>取り消せる<wbr>範囲を<wbr>絞って<wbr>定めています。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">特則</th><th scope="col">取り消せる<wbr>条件</th><th scope="col">条文</th></tr>
+<tr><td data-label="特則">相当の<wbr>対価を<wbr>得た<wbr>財産の<wbr>処分</td><td data-label="取り消せる条件">3つ全部。<wbr>①不動産を<wbr>金銭に<wbr>換えるなど、<wbr>隠匿・無償の<wbr>供与の<wbr>おそれを<wbr>現に<wbr>生じさせる<wbr> ②債務者に<wbr>隠匿等の<wbr>意思 ③受益者が、<wbr>その意思を<wbr>知っていた</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>2</span></td></tr>
+<tr><td data-label="特則">特定の<wbr>債権者への<wbr>担保の<wbr>供与・弁済</td><td data-label="取り消せる条件">2つ全部。<wbr>①債務者の<wbr>支払不能の<wbr>時 ②債務者と<wbr>受益者が<wbr>通謀して、<wbr>他の<wbr>債権者を<wbr>害する<wbr>意図</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>3第1項</span></td></tr>
+<tr><td data-label="特則">義務でない<wbr>担保の<wbr>供与など</td><td data-label="取り消せる条件">支払不能に<wbr>なる<wbr>前30日以内で、<wbr>通謀して<wbr>他の<wbr>債権者を<wbr>害する<wbr>意図が<wbr>あれば<wbr>取り消せる</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>3第2項</span></td></tr>
+<tr><td data-label="特則">過大な<wbr>代物弁済</td><td data-label="取り消せる条件">消滅した<wbr>債務の<wbr>額を<wbr>超える<wbr>部分に<wbr>ついて、<wbr>424条の<wbr>要件に<wbr>当たるとき取り消せる</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>4</span></td></tr>
+</table>
+</div>
+<figcaption><p>図7：3つの<wbr>特則（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第424条の<wbr>2から<wbr>第424条の<wbr>4。<wbr>表は<wbr>要旨。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <p>適正な<wbr>価格で<wbr>不動産を<wbr>売っても、<wbr>それだけでは<wbr>取り消せません。<wbr>金銭に<wbr>換えて<wbr>隠す<wbr>おそれが<wbr>あり、<wbr>双方が<wbr>それを<wbr>知っている<wbr>ときに<wbr>限られます。</p>
+
+  <h2 id="s6">6. 取消しの<wbr>効果</h2>
+  <p>取消請求は、<wbr>受益者か<wbr>転得者を<wbr>相手に、<wbr>裁判所に<wbr>訴えます<wbr>（424条の<wbr>7）。<wbr>転得者には、<wbr>条件が<wbr>あります。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">論点</th><th scope="col">ルール</th><th scope="col">条文</th></tr>
+<tr><td data-label="論点">転得者に<wbr>請求できる<wbr>場合</td><td data-label="ルール">受益者から<wbr>転得した者は、<wbr>転得の<wbr>当時、<wbr>債務者の<wbr>行為が<wbr>債権者を<wbr>害すると<wbr>知っていた<wbr>とき。<wbr>さらに<wbr>後の<wbr>転得者は、<wbr>それ以前の<wbr>全ての<wbr>転得者も<wbr>知っていた<wbr>とき</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>5</span></td></tr>
+<tr><td data-label="論点">求められる<wbr>もの</td><td data-label="ルール">行為の<wbr>取消しと、<wbr>財産の<wbr>返還。<wbr>返還が<wbr>困難なら<wbr>価額の<wbr>償還</td><td data-label="条文"><span style='white-space:nowrap'>424条の<wbr>6</span></td></tr>
+<tr><td data-label="論点">判決の<wbr>効力</td><td data-label="ルール">債務者と、<wbr>その<wbr>全ての<wbr>債権者にも<wbr>及ぶ</td><td data-label="条文"><span style='white-space:nowrap'>425条</span></td></tr>
+<tr><td data-label="論点">受益者が<wbr>払った<wbr>対価</td><td data-label="ルール">債務者に、<wbr>反対給付の<wbr>返還か<wbr>価額の<wbr>償還を<wbr>請求できる</td><td data-label="条文"><span style='white-space:nowrap'>425条の<wbr>2</span></td></tr>
+<tr><td data-label="論点">提起できる<wbr>期間</td><td data-label="ルール">債務者が<wbr>債権者を<wbr>害する<wbr>ことを<wbr>知って<wbr>行為を<wbr>したと、<wbr>債権者が<wbr>知った<wbr>時から<wbr>2年。<wbr>行為の<wbr>時から<wbr>10年</td><td data-label="条文"><span style='white-space:nowrap'>426条</span></td></tr>
+</table>
+</div>
+<figcaption><p>図8：取消しの<wbr>効果（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第424条の<wbr>5から<wbr>第426条。<wbr>表は<wbr>要旨。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+  <h2 id="s7">7. 引っかけの<wbr>見分け方と、<wbr>まとめ</h2>
+  <p>試験での<wbr>出し方を、<wbr>誤りの<wbr>文と<wbr>正しい<wbr>整理で<wbr>確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの<wbr>文</th><th scope="col">正しい<wbr>整理</th></tr>
+<tr><td data-label="誤りの文">債権者代位権を<wbr>使うには、<wbr>必ず裁判所に<wbr>請求しなければならない</td><td data-label="正しい整理">条文は、<wbr>裁判所への<wbr>請求を<wbr>要件に<wbr>していない<wbr>（423条）。<wbr>取消請求は、<wbr>裁判所に<wbr>請求する<wbr>（424条1項）</td></tr>
+<tr><td data-label="誤りの文">代位できる<wbr>範囲は、<wbr>債務者の<wbr>権利の<wbr>全額</td><td data-label="正しい整理">目的が<wbr>可分なら、<wbr>自己の<wbr>債権の<wbr>額の<wbr>限度（423条の<wbr>2）</td></tr>
+<tr><td data-label="誤りの文">受益者が<wbr>善意でも、<wbr>債務者が<wbr>害すると<wbr>知っていれば<wbr>取り消せる</td><td data-label="正しい整理">受益者が<wbr>害すると<wbr>知らなかった<wbr>ときは<wbr>取り消せない<wbr>（424条1項）</td></tr>
+<tr><td data-label="誤りの文">相当な<wbr>対価で<wbr>売った<wbr>不動産は、<wbr>債権者を<wbr>害するので<wbr>必ず<wbr>取り消せる</td><td data-label="正しい整理">隠匿等の<wbr>おそれ・債務者の<wbr>意思・受益者の<wbr>悪意の<wbr>3つが<wbr>揃う<wbr>ときだけ<wbr>（424条の<wbr>2）</td></tr>
+<tr><td data-label="誤りの文">取消しの<wbr>訴えは、<wbr>行為の<wbr>時から<wbr>20年たつまで<wbr>提起できる</td><td data-label="正しい整理">行為の<wbr>時から<wbr>10年<wbr>（426条）。<wbr>知った<wbr>時から<wbr>2年も</td></tr>
+</table>
+</div>
+<figcaption><p>図9：引っかけと<wbr>正しい<wbr>整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>第423条・第423条の<wbr>2・第424条・第424条の<wbr>2・第426条。<wbr>2026年12月2日確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>代位＝債務者の<wbr>権利を<wbr>使う。</b>範囲は<wbr>債権額まで。</li><li><b>取消し＝行為を<wbr>裁判所で<wbr>消す。</b>受益者の<wbr>善意なら<wbr>不可。</li><li><b>期間は<wbr>2年・10年。</b>特則は<wbr>3つ。</li></ol>
+  <p>次に<wbr>やる<wbr>ことは、<wbr>図9の<wbr>右の<wbr>列を<wbr>隠して、<wbr>左の<wbr>5つの<wbr>誤りを<wbr>言い直す<wbr>ことです。<wbr>債権譲渡との<wbr>関係は<a href="/blog/takken-saiken-joto">債権譲渡</a>、<wbr>債務不履行の<wbr>効果は<a href="/blog/takken-saimu-furikou">債務不履行と<wbr>契約の<wbr>解除</a>で<wbr>確認してください。</p>
+
+  <p class="src">この<wbr>記事で<wbr>参照した<wbr>一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索<wbr>「民法」</a>（423条から<wbr>426条）。<wbr>2026年12月2日確認。<wbr>令和8年6月24日施行の<wbr>条文で、<wbr>2027年4月1日時点の<wbr>施行版も<wbr>本文が<wbr>同じである<wbr>ことを<wbr>確認しました。<wbr>手本と<wbr>して、<a href="https://www.moj.go.jp/content/001255628.pdf" target="_blank" rel="noopener">法務省<wbr>「民法<wbr>（債権関係）の<wbr>改正に<wbr>関する<wbr>説明資料」<wbr>（債務者の<wbr>責任財産の<wbr>保全の<wbr>ための<wbr>制度）</a>、<a href="https://ja.wikibooks.org/wiki/%E6%B0%91%E6%B3%95%E7%AC%AC424%E6%9D%A1" target="_blank" rel="noopener">ウィキブックス<wbr>「民法第424条」</a>、<wbr>行政書士試験の<wbr>過去問解説<wbr>（studying.jp）<wbr>（2026年12月2日に<wbr>開いた）の、<wbr>代位と<wbr>取消しを<wbr>事例で<wbr>対比する<wbr>流れを<wbr>参考に<wbr>しました。<wbr>判例の<wbr>整理（二重譲渡と<wbr>取消しの<wbr>関係など）と、<wbr>破産法の<wbr>否認権との<wbr>違いは、<wbr>この<wbr>記事では<wbr>扱っていません。</p>
+  <p class="src">※ 法令の<wbr>整理です。<wbr>実際の<wbr>事案では、<wbr>個別の<wbr>事情と<wbr>証拠の<wbr>確認が<wbr>必要です。<wbr>本記事は<wbr>受験者向けの<wbr>情報整理で、<wbr>法律相談では<wbr>ありません。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-saiken-joto">▸ 債権譲渡</a>
+    <a href="/blog/takken-taikou-youken">▸ 登記と<wbr>対抗要件<wbr>（177条）</a>
+    <a href="/blog/takken-saimu-furikou">▸ 債務不履行と<wbr>契約の<wbr>解除</a>
+    <a href="/blog/takken-hoshou-renzai">▸ 保証・連帯保証と<wbr>極度額</a>
+    <a href="/blog/">▸ 記事一覧<wbr>（宅建の<wbr>勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-02">2026年12月2日</time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い<wbr>合わせ</a>
+    <div style="margin-top:10px">© 2026 宅建GYM ・ 運営：<a href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_saiken_daii_sagai&amp;utm_content=footer">フジケン<wbr>（毎日<wbr>ラボ）</a></div>
+  </div>
+</article>
+</main>
+<script>/*J1152 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script>
+</body>
+</html>
