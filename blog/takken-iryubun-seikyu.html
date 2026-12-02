@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>遺留分侵害額請求｜遺留分の割合・侵害額の計算式と、1年・10年の期間を民法で整理 | 宅建GYM</title>
+<meta name="description" content="遺留分侵害額請求を、民法1042条から1049条の条文で整理しました。遺留分の割合（2分の1・3分の1）と相続人ごとの割合、算定の基礎に入れる贈与の期間（1年・10年）、侵害額の計算式と計算例、誰がどの順で負担するか、請求権の期間までを表で確認できます。遺留分減殺請求から金銭請求に変わった点も扱います。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://takken.mainichi-lab.com/blog/takken-iryubun-seikyu">
+<link rel="stylesheet" href="/legal.css">
+<meta name="theme-color" content="#6a1fc7">
+<meta property="og:type" content="article">
+<meta property="og:title" content="遺留分侵害額請求｜遺留分の割合・侵害額の計算式と、1年・10年の期間を民法で整理">
+<meta property="og:description" content="遺留分は、兄弟姉妹以外の相続人に保障される最低限の取り分。請求できるのは金銭で、相続の開始と侵害を知った時から1年、相続開始から10年で消滅します（民法1046条・1048条）。">
+<meta property="og:url" content="https://takken.mainichi-lab.com/blog/takken-iryubun-seikyu">
+<meta property="og:image" content="https://takken.mainichi-lab.com/blog/img/og-takken-iryubun-seikyu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-9G7K99MCR7');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9G7K99MCR7';document.head.appendChild(s);})();</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style>
+ article h2{margin-top:34px}
+ article h3{font-size:1.2rem;font-weight:700;margin:22px 0 8px}
+ article p,article li{font-size:16px;line-height:1.8}
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px 18px;margin:20px 0}
+ .cta-box a{font-weight:700;color:var(--brand2);text-decoration:none}
+ .rel{border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+ .rel a{display:block;font-weight:700;color:var(--brand2);text-decoration:none;padding:12px 0;font-size:1.0625rem;min-height:48px;line-height:1.85}
+ .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ table.t{min-width:520px}
+ article h1,.top h1,.top .sub,table.t th,table.t td{text-wrap:balance}
+ article p{margin-bottom:1em}
+ article p,article li,table.t td,table.t th{text-wrap:pretty;word-break:auto-phrase}
+ .scroll::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:640px){.scroll::before{display:none}}
+ @media(max-width:639px){
+  .scroll::before{display:none}
+  table.t{min-width:0}
+  table.t,table.t tbody,table.t tr,table.t td,table.t th{display:block;width:auto}
+  table.t tr:first-child{display:none}
+  table.t tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:6px 0}
+  table.t td{border:0;padding:5px 12px;white-space:normal}
+  table.t td:first-child{font-weight:700;white-space:normal}
+  table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ }
+ .src{font-size:14px;color:var(--muted);line-height:1.8}
+ .src a{color:var(--brand2)}
+ .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
+ .toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .toc>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .toc ol{margin:0;padding-left:20px}
+ .toc li{font-size:14.5px;line-height:1.9;margin:2px 0}
+ .toc a{display:flex;align-items:center;min-height:48px;font-size:1rem;font-weight:600;line-height:1.85;color:var(--brand2);text-decoration:none;padding:7px 0}
+ figure.fig{margin:20px 0}
+ figure.fig figcaption p{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 0}
+ .keybox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:18px 0}
+ .keybox>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .keybox ul{margin:0;padding-left:20px}
+ .keybox li{font-size:14.5px;line-height:1.9}
+ .flow{margin:0;padding:0;list-style:none;counter-reset:st}
+ .flow li{position:relative;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px 12px 46px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+ .flow li:last-child{margin-bottom:0}
+ .flow li::before{counter-increment:st;content:counter(st);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:9999px;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .note{font-size:14px;line-height:1.9;color:var(--muted);margin:8px 0 14px}
+ table.t td:first-child{white-space:nowrap}
+ table.t th,table.t td{text-wrap:balance}
+ article h2,article h3,.toc a{word-break:auto-phrase;text-wrap:pretty}
+ .way{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 18px;margin:12px 0}
+ .way>p{font-size:15px;font-weight:700;margin:0 0 6px;line-height:1.9}
+ .way ul{margin:0;padding-left:20px}
+ .way li{font-size:14.5px;line-height:1.9}
+
+ table.t2{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;min-width:0}
+ table.t2 th,table.t2 td{border:1px solid var(--line);padding:8px 8px;text-align:right;vertical-align:middle;white-space:nowrap}
+ table.t2 th{background:var(--surface);font-weight:700;color:var(--muted);text-align:center}
+ table.t2 td.l{text-align:left}
+ table.t2 tr.hl td{background:var(--surface);font-weight:700}
+ .bars{list-style:none;margin:12px 0;padding:0}
+ .bars li{display:grid;grid-template-columns:4.2em 1fr 3.8em;align-items:center;gap:8px;margin:0 0 6px;font-size:14.5px;line-height:1.8}
+ .bars .bar{display:block;height:16px;border-radius:4px;background:var(--brand)}
+ .bars .lo .bar{background:#8a8aa3}
+ .bars .v{text-align:right;font-weight:700}
+ .bars .h{font-size:14px;color:var(--muted);margin:10px 0 4px;display:block;grid-column:1/-1}
+ .scroll2{overflow-x:auto}
+ @media(max-width:639px){table.t td:first-child{white-space:normal}}
+ .scroll2::before{content:"表は横にスクロールできます →";display:block;font-size:14px;line-height:1.8;color:var(--muted)}
+ @media(min-width:340px){.scroll2::before{display:none}}
+
+ .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+ .nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+ .nums b{display:block;font-size:28px;line-height:1.35;color:var(--brand2);font-variant-numeric:tabular-nums}
+ .nums span{display:block;font-size:14px;line-height:1.7;color:var(--muted)}
+ .bars.w li{grid-template-columns:6.4em 1fr 6.2em}
+ .bars.x li{grid-template-columns:9.5em 1fr 4.8em}
+ .bars .bar.o{background:#e0692f}
+ .bars .bar.g{background:#8a8aa3}
+ .gb{list-style:none;margin:12px 0;padding:0}
+ .gb>li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 8px;margin:0 0 12px;font-size:14.5px;line-height:1.7}
+ .gb .gl{grid-row:1/span 3;font-weight:700;align-self:center}
+ .gb .gr{display:flex;align-items:center;min-width:0}
+ .gb .gr i{display:block;height:12px;border-radius:3px;flex:none}
+ .gb .gr em{font-style:normal;margin-left:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+ .gb .s1 i{background:var(--brand)}.gb .s2 i{background:#8a8aa3}.gb .s3 i{background:#e0692f}
+ .gb.two>li .gl{grid-row:1/span 2}
+ .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;line-height:1.8;color:var(--muted);margin:6px 0}
+ .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--brand)}
+ .lg .k2::before{background:#8a8aa3}.lg .k3::before{background:#e0692f}
+ table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.t2 th{white-space:normal;line-height:1.5}
+ table.t2 td{font-variant-numeric:tabular-nums}
+  p.page-updated{word-break:keep-all}
+ /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
+ h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
+ p,li,figcaption,.toc a,.rel a,.cmp>div,.stats span,.top .sub,.lawh,.lawr,.cta-box a,.cta-box p,.warn{word-break:auto-phrase;text-wrap-style:pretty}
+ td,th{text-wrap-style:balance}
+ @media(min-width:601px){td,th{word-break:auto-phrase}}
+ table.t th:first-child{white-space:nowrap}
+ table.t td:first-child{min-width:7.5em}
+ /* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す。左右に影の手がかり（K86） */
+ @media(max-width:600px){table.t:has(th:nth-child(3)){min-width:520px}table.t:has(th:nth-child(4)){min-width:600px}table.t:has(th:nth-child(5)){min-width:680px}}
+ .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+
+.j36-cta{display:flow-root;word-break:auto-phrase;text-wrap-style:pretty;background:var(--surface,#f6f3fc);border:1px solid var(--brand,#6a1fc7);border-radius:12px;padding:16px;margin:18px 0}
+.j36-cta .hd{display:block;font-weight:700;font-size:1.125rem;line-height:1.5;margin:0 0 12px;color:var(--ink,#1c1b29)}
+.j36-cta .pr{display:inline-block;margin:0 8px 0 0;font-size:.9375rem;font-weight:600;color:var(--muted,#53536b);border:1px solid var(--line,#d9d6e6);border-radius:4px;padding:0 8px;background:#fff}
+.j36-cta .cv{float:left;width:96px;height:134px;margin:0 14px 0 0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#d9d6e6);border-radius:6px;background:#fff;overflow:hidden}
+.j36-cta .cv img{display:block;width:100%;height:100%;object-fit:contain}
+.j36-cta .tt{font-size:1.0625rem;line-height:1.6;font-weight:700;color:var(--ink,#1c1b29)}
+.j36-cta .by{font-size:.9375rem;line-height:1.6;color:var(--muted,#53536b);margin:2px 0 0}
+.j36-cta .nw{white-space:nowrap}
+.j36-cta .why{margin:8px 0 0;font-size:1rem;line-height:1.85;color:var(--ink,#1c1b29)}
+.j36-cta a.j36b{clear:both;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:52px;margin:14px 0 6px;padding:10px 14px;border-radius:8px;background:#C2410C;color:#fff;font-size:1.0625rem;line-height:1.5;font-weight:700;text-align:center;text-decoration:none;box-shadow:0 4px 0 #7C2D12}
+.j36-cta a.j36b .l1{white-space:nowrap}
+.j36-cta a.j36b .l2{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.j36-cta a.j36b:active{transform:translateY(2px);box-shadow:0 2px 0 #7C2D12}
+.j36-cta a.j36b:focus-visible{outline:3px solid #1c1b29;outline-offset:2px}
+.j36-cta .nt{margin:8px 0 0;font-size:.9375rem;line-height:1.7;color:var(--muted,#53536b)}
+@media(prefers-reduced-motion:reduce){.j36-cta a.j36b:active{transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "宅建GYM", "item": "https://takken.mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "ブログ記事一覧", "item": "https://takken.mainichi-lab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "遺留分侵害額請求｜遺留分の割合・侵害額の計算式と、1年・10年の期間を民法で整理", "item": "https://takken.mainichi-lab.com/blog/takken-iryubun-seikyu"}]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "遺留分侵害額請求｜遺留分の割合・侵害額の計算式と、1年・10年の期間を民法で整理", "description": "遺留分侵害額請求を、民法1042条から1049条の条文で整理しました。遺留分の割合（2分の1・3分の1）と相続人ごとの割合、算定の基礎に入れる贈与の期間（1年・10年）、侵害額の計算式と計算例、誰がどの順で負担するか、請求権の期間までを表で確認できます。遺留分減殺請求から金銭請求に変わった点も扱います。", "inLanguage": "ja", "datePublished": "2026-12-03T09:00:00+09:00", "dateModified": "2026-12-03", "author": {"@type": "Person", "name": "フジケン", "url": "https://takken.mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "宅建GYM", "url": "https://takken.mainichi-lab.com/", "logo": {"@type": "ImageObject", "url": "https://takken.mainichi-lab.com/icon-512.png"}}, "image": "https://takken.mainichi-lab.com/blog/img/og-takken-iryubun-seikyu.jpg", "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://takken.mainichi-lab.com/blog/takken-iryubun-seikyu"}, "url": "https://takken.mainichi-lab.com/blog/takken-iryubun-seikyu"}</script>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="home" href="/">← 宅建GYM トップへ</a>
+  <h1>遺留分侵害額請求</h1>
+  <div class="sub">割合・計算式・期間を民法の条文で。請求できるのは金銭</div>
+</div></div>
+<main>
+<article>
+<figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="遺留分侵害額請求の解説記事のイメージ画像" decoding="async" fetchpriority="high"></figure>
+
+  <p>遺言や贈与で財産が偏ったとき、遺留分を持つ相続人は、受け取った人に金銭の支払を請求できます。全体の割合は2分の1（直系尊属のみは3分の1）で、期間は知った時から1年、相続開始から10年です。民<bdi style='white-space:nowrap'>法1042条</bdi>から<bdi style='white-space:nowrap'>1049条</bdi>で整理しました。</p>
+
+  <div class="keybox">
+    <p>この記事のポイント</p>
+    <ul>
+      <li>遺留分は、<b>兄弟姉妹以外</b>の相続人にある。全体は<b>2分の1</b>（直系尊属のみは3分の1）</li>
+      <li>算定の基礎に足す贈与は、第三者なら<b>1年</b>、相続人なら<b>10年</b></li>
+      <li>請求できるのは<b>金銭</b>。<bdi style='white-space:nowrap'>2019年7月1日</bdi>の改正で、不動産が共有になる仕組みは変わった</li>
+      <li>期間は、知った時から<b>1年</b>、相続開始から<b>10年</b>（<bdi style='white-space:nowrap'>1048条</bdi>）</li>
+      <li>※ 数字は<bdi style='white-space:nowrap'>2026年12月3日</bdi>時点の民法・法務省の資料によります（出典は各図の下と末尾）</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <p>目次</p>
+    <ol>
+      <li><a href="#s1">先に結論：請求できるのは金銭。期間は1年と10年</a></li><li><a href="#s2">誰に、どれだけの遺留分があるか</a></li><li><a href="#s3">算定の基礎：いつまでの贈与を足すか</a></li><li><a href="#s4">遺留分侵害額の式と、計算例</a></li><li><a href="#s5">誰が、どの順で負担するか</a></li><li><a href="#s6">請求できる期間と、遺留分の放棄</a></li><li><a href="#s7">不動産のときの改正：共有から金銭請求へ</a></li><li><a href="#s8">引っかけと、まとめ</a></li>
+    </ol>
+  </div>
+
+  <aside class="j36-cta" data-aff="RAKUTEN_TK_IRYUBUN_TOP" data-cta="C" aria-label="次の一歩（PR）">
+    <p class="hd"><span class="pr">PR</span>次の<wbr>一歩<wbr>：この<wbr>論点を<wbr>問題で<wbr>確かめる</p>
+    <a class="cv" data-aff="RAKUTEN_TK_IRYUBUN_TOP_IMG" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" aria-label="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の書影（楽天ブックスで見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <div class="tt">みんなが<wbr>欲しかった！<wbr> 宅建士の<wbr>論点別過去問題集 2027年度版</div>
+    <p class="by">滝澤ななみ／TAC出版<wbr>（2026年10月発売）</p>
+    <p class="why">遺留分は、<wbr>割合と<wbr>期間の<wbr>数字を、<wbr>入れ替えて<wbr>問われる<wbr>可能性が<wbr>あります。<wbr>論点別の<wbr>問題集なら、<wbr>権利関係の<wbr>問題を<wbr>同じ<wbr>論点で<wbr>まとめて<wbr>解けます。<br><span class="nw">向く<wbr>人：</span>この<wbr>記事の<wbr>割合と<wbr>期間の<wbr>表を、<wbr>問題で<wbr>定着させたい人。<br><span class="nw">向かない<wbr>人：</span>民法の<wbr>相続の<wbr>全体<wbr>像が<wbr>まだない<wbr>人は、<wbr>先に<wbr>テキストを。</p>
+    <a class="j36b" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで<wbr>詳細を<wbr>見る</span><span class="l2" data-j18-checked="2026-12-03" data-j18-days="60">2,860円<wbr>（12/3時点）</span></a>
+    <p class="nt">広告<wbr>（アフィリエイト）を<wbr>含みます。<span data-j18-checked="2026-12-03" data-j18-days="60">価格は<wbr>楽天ブックスの<wbr>2026年12月3日時点の<wbr>表示<wbr>（税込）で、<wbr>変わる<wbr>ことがあります。</span>講座で<wbr>一気に<wbr>進めたい<wbr>人は<a href="/courses/">講座の<wbr>比較ページ</a>へ。</p>
+  </aside>
+
+  <h2 id="s1">1. 先に結論：請求できるのは金銭。期間は1年と10年</h2>
+  <p>遺言や贈与で財産が偏ったとき、遺留分を持つ相続人は、受け取った人に金銭を請求できます。遺留分侵害額請求と呼びます。</p>
+<figure class="fig">
+<div class="nums"><div><b>1/2・1/3</b><span>遺留分全体の割合。直系尊属のみが相続人なら3分の1、それ以外は2分の1（民<bdi style='white-space:nowrap'>法1042条</bdi>1項）</span></div><div><b>金銭</b><span>請求できるのは、遺留分侵害額に相当する金銭の支払（民<bdi style='white-space:nowrap'>法1046条</bdi>1項）</span></div><div><b>1年・10年</b><span>相続の開始と侵害を知った時から1年。相続開始から10年でも消滅（民<bdi style='white-space:nowrap'>法1048条</bdi>）</span></div></div>
+<figcaption><p>図1：この記事の3つの数字（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1042条</bdi>・第<bdi style='white-space:nowrap'>1046条</bdi>・第<bdi style='white-space:nowrap'>1048条</bdi>。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>※ この記事は、<bdi style='white-space:nowrap'>2026年12月3日</bdi>時点の民法で書いています。<bdi style='white-space:nowrap'>2027年4月1日</bdi>時点の施行版でも、<bdi style='white-space:nowrap'>1042条</bdi>から<bdi style='white-space:nowrap'>1049条</bdi>の文言は同じです。</p>
+  <p>相続人の順位と法定相続分は<a href="/blog/takken-souzoku">相続（法定相続分・遺留分・放棄）</a>、遺言の方式は<a href="/blog/takken-yuigon">遺言の方式と遺言執行者</a>で確認してください。この記事は、遺留分だけを深く扱います。</p>
+
+  <h2 id="s2">2. 誰に、どれだけの遺留分があるか</h2>
+  <p>遺留分があるのは、兄弟姉妹以外の相続人です（民<bdi style='white-space:nowrap'>法1042条</bdi>1項）。割合は、全体の割合に、各自の法定相続分をかけて出します（同2項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">相続人</th><th scope="col">全体の割合</th><th scope="col">各自の遺留分</th></tr>
+<tr><td data-label="相続人">配偶者のみ</td><td data-label="全体の割合">2分の1</td><td data-label="各自の遺留分">配偶者 2分の1</td></tr>
+<tr><td data-label="相続人">配偶者と子1人</td><td data-label="全体の割合">2分の1</td><td data-label="各自の遺留分">配偶者 4分の1、子 4分の1</td></tr>
+<tr><td data-label="相続人">配偶者と子2人</td><td data-label="全体の割合">2分の1</td><td data-label="各自の遺留分">配偶者 4分の1、子 各8分の1</td></tr>
+<tr><td data-label="相続人">子2人のみ</td><td data-label="全体の割合">2分の1</td><td data-label="各自の遺留分">子 各4分の1</td></tr>
+<tr><td data-label="相続人">配偶者と直系尊属</td><td data-label="全体の割合">2分の1</td><td data-label="各自の遺留分">配偶者 3分の1、直系尊属 全体で6分の1（父母2人なら各12分の1）</td></tr>
+<tr><td data-label="相続人">直系尊属のみ</td><td data-label="全体の割合">3分の1</td><td data-label="各自の遺留分">父母2人なら各6分の1</td></tr>
+<tr><td data-label="相続人">兄弟姉妹</td><td data-label="全体の割合">なし</td><td data-label="各自の遺留分">遺留分はない（<bdi style='white-space:nowrap'>1042条</bdi>1項）</td></tr>
+</table>
+</div>
+<figcaption><p>図2：遺留分の割合（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1042条</bdi>・第<bdi style='white-space:nowrap'>900条</bdi>。当サイトが計算。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>配偶者と直系尊属の行は、全体の2分の1に、法定相続分の3分の2と3分の1をかけた値です。兄弟姉妹と配偶者が相続人のとき、遺留分があるのは配偶者だけです。この組み合わせの割合は、表に入れていません。</p>
+
+  <h2 id="s3">3. 算定の基礎：いつまでの贈与を足すか</h2>
+  <p>遺留分は、相続開始時の財産に、贈与した財産を足し、債務を引いた額に割合をかけて求めます（民<bdi style='white-space:nowrap'>法1043条</bdi>1項）。足す贈与には、期間の限りがあります。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">贈与の相手</th><th scope="col">足す期間</th><th scope="col">条文</th></tr>
+<tr><td data-label="贈与の相手">相続人以外（第三者）</td><td data-label="足す期間">相続開始前の1年間。双方が遺留分権利者に損害を加えることを知っていたときは、1年より前も</td><td data-label="条文"><bdi style='white-space:nowrap'>1044条1項</bdi></td></tr>
+<tr><td data-label="贈与の相手">相続人</td><td data-label="足す期間">相続開始前の10年間。婚姻・養子縁組のため、または生計の資本として受けた贈与に限る</td><td data-label="条文"><bdi style='white-space:nowrap'>1044条3項</bdi></td></tr>
+<tr><td data-label="贈与の相手">負担付贈与</td><td data-label="足す期間">目的の価額から、負担の価額を引いた額</td><td data-label="条文"><bdi style='white-space:nowrap'>1045条1項</bdi></td></tr>
+</table>
+</div>
+<figcaption><p>図3：算定の基礎に入れる贈与（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1043条</bdi>から第<bdi style='white-space:nowrap'>1045条</bdi>。要旨。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>相続人への贈与は、期間が10年と長い代わりに、対象が、婚姻・養子縁組・生計の資本の贈与に限られます。それ以外の贈与は入りません。</p>
+
+  <h2 id="s4">4. 遺留分侵害額の式と、計算例</h2>
+  <p>侵害額は、遺留分から、すでに受け取ったものを引き、承継する債務を足して出します（民<bdi style='white-space:nowrap'>法1046条</bdi>2項）。</p>
+<ol class="flow"><li><b>遺留分：</b>算定の基礎の価額に、各自の遺留分の割合をかける</li><li><b>引くもの：</b>遺留分権利者が受けた遺贈と特別受益の贈与。相続で取得すべき遺産の価額</li><li><b>足すもの：</b>遺留分権利者が承継する債務の額（民<bdi style='white-space:nowrap'>法899条</bdi>）</li></ol>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">計算</th><th scope="col">金額</th></tr>
+<tr><td data-label="項目">相続開始時の財産</td><td data-label="計算">不動産<bdi style='white-space:nowrap'>4,000万円</bdi>・預貯金<bdi style='white-space:nowrap'>2,000万円</bdi>。遺言で、全部を子Bに</td><td data-label="金額"><bdi style='white-space:nowrap'>6,000万円</bdi></td></tr>
+<tr><td data-label="項目">相続開始前1年以内の、第三者への贈与</td><td data-label="計算">足す</td><td data-label="金額"><bdi style='white-space:nowrap'>600万円</bdi></td></tr>
+<tr><td data-label="項目">債務</td><td data-label="計算">この例ではなし</td><td data-label="金額">0円</td></tr>
+<tr><td data-label="項目">算定の基礎</td><td data-label="計算"><bdi style='white-space:nowrap'>6,000万円</bdi>＋<bdi style='white-space:nowrap'>600万円</bdi>－0円</td><td data-label="金額"><bdi style='white-space:nowrap'>6,600万円</bdi></td></tr>
+<tr><td data-label="項目">子Cの遺留分</td><td data-label="計算"><bdi style='white-space:nowrap'>6,600万円</bdi>×2分の1×4分の1</td><td data-label="金額"><bdi style='white-space:nowrap'>825万円</bdi></td></tr>
+<tr><td data-label="項目">Cが受けたもの</td><td data-label="計算">遺贈・贈与・取得した遺産はなし</td><td data-label="金額">0円</td></tr>
+<tr><td data-label="項目">Cの遺留分侵害額</td><td data-label="計算"><bdi style='white-space:nowrap'>825万円</bdi>－0円＋0円</td><td data-label="金額"><bdi style='white-space:nowrap'>825万円</bdi></td></tr>
+</table>
+</div>
+<figcaption><p>図4：計算例（相続人は配偶者A・子B・子C。出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1042条</bdi>・第<bdi style='white-space:nowrap'>1043条</bdi>・第<bdi style='white-space:nowrap'>1044条</bdi>・第<bdi style='white-space:nowrap'>1046条</bdi>から当サイトが作った例。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>Cは、Bに<bdi style='white-space:nowrap'>825万円</bdi>の金銭を請求できます。Aにも、<bdi style='white-space:nowrap'>6,600万円</bdi>×4分の1＝<bdi style='white-space:nowrap'>1,650万円</bdi>の遺留分があり、別に請求できます。不動産がBのものになったままで、請求は金銭で行います。</p>
+
+  <h2 id="s5">5. 誰が、どの順で負担するか</h2>
+  <p>侵害額を負担するのは、受遺者と受贈者です。順番が決まっています（民<bdi style='white-space:nowrap'>法1047条</bdi>1項）。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">場面</th><th scope="col">負担の順</th><th scope="col">条文</th></tr>
+<tr><td data-label="場面">受遺者と受贈者がいる</td><td data-label="負担の順">受遺者が先に負担する</td><td data-label="条文"><bdi style='white-space:nowrap'>1047条1項1号</bdi></td></tr>
+<tr><td data-label="場面">受遺者が複数、または同時の贈与の受贈者が複数</td><td data-label="負担の順">目的の価額の割合に応じて負担する。遺言者が別の意思を表示したときは、それに従う</td><td data-label="条文"><bdi style='white-space:nowrap'>1047条1項2号</bdi></td></tr>
+<tr><td data-label="場面">受贈者が複数で、贈与の時期が違う</td><td data-label="負担の順">後の贈与の受贈者から、順に前の贈与の受贈者が負担する</td><td data-label="条文"><bdi style='white-space:nowrap'>1047条1項3号</bdi></td></tr>
+<tr><td data-label="場面">受遺者・受贈者が相続人</td><td data-label="負担の順">目的の価額から、自分の遺留分として受けるべき額を引いた額が限度</td><td data-label="条文"><bdi style='white-space:nowrap'>1047条1項</bdi></td></tr>
+<tr><td data-label="場面">受遺者・受贈者が無資力</td><td data-label="負担の順">損失は、遺留分権利者の負担になる</td><td data-label="条文"><bdi style='white-space:nowrap'>1047条4項</bdi></td></tr>
+</table>
+</div>
+<figcaption><p>図5：負担の順（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1047条</bdi>。要旨。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>図4の例では、先に負担するのは、遺言で財産を受けたB（受遺者）です。第三者への贈与（<bdi style='white-space:nowrap'>600万円</bdi>）の受贈者は、Bが負担しきれないときに負担します。</p>
+  <p>金銭をすぐには準備できないときは、受遺者や受贈者は、裁判所に、支払の期限の猶予を求められます（民<bdi style='white-space:nowrap'>法1047条</bdi>5項）。</p>
+
+  <h2 id="s6">6. 請求できる期間と、遺留分の放棄</h2>
+  <p>期間は2つあります。どちらかが過ぎると、請求権は消えます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">項目</th><th scope="col">内容</th><th scope="col">条文</th></tr>
+<tr><td data-label="項目">短い期間</td><td data-label="内容">遺留分権利者が、相続の開始と、遺留分を侵害する贈与・遺贈があったことを知った時から1年。時効によって消滅する</td><td data-label="条文"><bdi style='white-space:nowrap'>1048条前段</bdi></td></tr>
+<tr><td data-label="項目">長い期間</td><td data-label="内容">相続の開始の時から10年</td><td data-label="条文"><bdi style='white-space:nowrap'>1048条後段</bdi></td></tr>
+<tr><td data-label="項目">相続開始前の放棄</td><td data-label="内容">家庭裁判所の許可を受けたときだけ有効</td><td data-label="条文"><bdi style='white-space:nowrap'>1049条1項</bdi></td></tr>
+<tr><td data-label="項目">共同相続人の放棄</td><td data-label="内容">一人が放棄しても、ほかの相続人の遺留分には影響しない</td><td data-label="条文"><bdi style='white-space:nowrap'>1049条2項</bdi></td></tr>
+</table>
+</div>
+<figcaption><p>図6：期間と放棄（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1048条</bdi>・第<bdi style='white-space:nowrap'>1049条</bdi>。要旨。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p>相続の放棄（自己のために相続の開始があったことを知った時から3か月以内）とは別のものです。相続開始前の遺留分の放棄は、家庭裁判所の許可を受けたときに限り効力が生じます（<bdi style='white-space:nowrap'>1049条</bdi>1項）。相続開始後の放棄については、条文に許可の定めはありません。相続の放棄は、<a href="/blog/takken-souzoku">相続（法定相続分・遺留分・放棄）</a>で確認してください。</p>
+
+  <h2 id="s7">7. 不動産のときの改正：共有から金銭請求へ</h2>
+  <p>遺留分の制度は、改正法が<bdi style='white-space:nowrap'>2019年7月1日</bdi>に施行されました。請求の中身が変わったので、不動産では影響が大きい改正です。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">比べる点</th><th scope="col">改正前</th><th scope="col">改正後</th></tr>
+<tr><td data-label="比べる点">名称</td><td data-label="改正前">遺留分減殺請求</td><td data-label="改正後">遺留分侵害額請求</td></tr>
+<tr><td data-label="比べる点">請求の中身</td><td data-label="改正前">遺贈や贈与の目的の財産に、権利が及ぶ</td><td data-label="改正後">遺留分侵害額に相当する金銭の支払を請求する</td></tr>
+<tr><td data-label="比べる点">不動産の扱い</td><td data-label="改正前">請求により、共有の状態が生じる</td><td data-label="改正後">共有は生じない（金銭債権になる）</td></tr>
+<tr><td data-label="比べる点">支払の猶予</td><td data-label="改正前">ー</td><td data-label="改正後">裁判所に、期限の許与を求められる</td></tr>
+</table>
+</div>
+<figcaption><p>図7：改正の前後（出典：<a href="https://www.moj.go.jp/content/001285382.pdf" target="_blank" rel="noopener">法務省「民法（相続法）改正 相続に関するルールが大きく変わります」</a>。<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1046条</bdi>・第<bdi style='white-space:nowrap'>1047条</bdi>5項。要旨。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+  <p><bdi style='white-space:nowrap'>2019年7月1日</bdi>より前に始まった相続の扱いは、この記事では扱いません。相続のあとの不動産の名義は、<a href="/blog/takken-touki-gimuka">相続登記・住所変更登記の義務化</a>で確認してください。</p>
+
+  <h2 id="s8">8. 引っかけと、まとめ</h2>
+  <p>試験で混ぜられやすい点を、誤りの文と正しい整理で確かめます。</p>
+<figure class="fig">
+<div class="scroll">
+<table class="t" style="min-width:0">
+<tr><th scope="col">誤りの文</th><th scope="col">正しい整理</th></tr>
+<tr><td data-label="誤りの文">兄弟姉妹にも遺留分がある</td><td data-label="正しい整理">兄弟姉妹以外の相続人にある。兄弟姉妹にはない（<bdi style='white-space:nowrap'>1042条</bdi>1項）</td></tr>
+<tr><td data-label="誤りの文">遺留分の全体の割合は、常に2分の1である</td><td data-label="正しい整理">直系尊属のみが相続人のときは3分の1（<bdi style='white-space:nowrap'>1042条</bdi>1項1号）</td></tr>
+<tr><td data-label="誤りの文">遺留分侵害額請求は、不動産そのものの返還を求める請求である</td><td data-label="正しい整理">遺留分侵害額に相当する金銭の支払を請求する（<bdi style='white-space:nowrap'>1046条</bdi>1項）</td></tr>
+<tr><td data-label="誤りの文">相続人への贈与は、相続開始前の1年間のものだけが対象である</td><td data-label="正しい整理">相続人への贈与は10年間。婚姻・養子縁組・生計の資本の贈与に限る（<bdi style='white-space:nowrap'>1044条</bdi>3項）</td></tr>
+<tr><td data-label="誤りの文">相続開始から10年を過ぎても、知った時から1年以内なら請求できる</td><td data-label="正しい整理">相続開始から10年を過ぎると、同じく消滅する（<bdi style='white-space:nowrap'>1048条</bdi>後段）</td></tr>
+<tr><td data-label="誤りの文">相続開始前でも、遺留分は自由に放棄できる</td><td data-label="正しい整理">家庭裁判所の許可を受けたときだけ有効（<bdi style='white-space:nowrap'>1049条</bdi>1項）</td></tr>
+</table>
+</div>
+<figcaption><p>図8：引っかけと正しい整理（出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>第<bdi style='white-space:nowrap'>1042条</bdi>から第<bdi style='white-space:nowrap'>1049条</bdi>。<bdi style='white-space:nowrap'>2026年12月3日</bdi>確認）。</p></figcaption>
+</figure>
+<ol class="flow"><li><b>誰に：</b>兄弟姉妹以外の相続人。全体は2分の1（直系尊属のみは3分の1）</li><li><b>いくら：</b>基礎の価額×遺留分の割合－受けたもの＋承継する債務</li><li><b>いつまで：</b>知った時から1年、相続開始から10年。請求は金銭</li></ol>
+  <p>次にやることは、図4の計算を、子が3人のときで解き直すことです。遺留分の割合は図2、期間は図6で確認してください。</p>
+
+  <p class="src">一次情報：<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">e-Gov法令検索「民法」</a>（<bdi style='white-space:nowrap'>899条</bdi>・<bdi style='white-space:nowrap'>900条</bdi>・<bdi style='white-space:nowrap'>903条</bdi>・<bdi style='white-space:nowrap'>1042条</bdi>から<bdi style='white-space:nowrap'>1049条</bdi>）、<a href="https://www.moj.go.jp/content/001285382.pdf" target="_blank" rel="noopener">法務省「民法（相続法）改正 相続に関するルールが大きく変わります」</a>（<bdi style='white-space:nowrap'>2026年12月3日</bdi>に取得）。</p>
+  <p class="src">※ 試験対策と一般的な情報の整理です。個別の相続は、弁護士や家庭裁判所にご確認ください。</p>
+
+  <div class="rel">
+    <a href="/blog/takken-souzoku">▸ 相続（法定相続分・遺留分・放棄）</a>
+    <a href="/blog/takken-yuigon">▸ 遺言の方式と遺言執行者</a>
+    <a href="/blog/takken-touki-gimuka">▸ 相続登記・住所変更登記の義務化</a>
+    <a href="/blog/takken-kokko-kizoku">▸ 相続土地国庫帰属制度（申請・負担金・不承認事由）</a>
+    <a href="/blog/">▸ 記事一覧（宅建の勉強法・法改正・試験当日・賃管士まで）</a>
+  </div>
+
+  <p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center">公開：<time datetime="2026-12-03"><bdi style='white-space:nowrap'>2026年12月3日</bdi></time></p>
+  <div class="foot">
+    <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
+    <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=takken_blog_takken_iryubun_seikyu&amp;utm_content=footer">フジケン（毎日ラボ）</a></span></div>
+  </div>
+</article>
+</main>
+<script>/*J1136 確認日つきの価格は、確認日から60日で自動で隠す*/(function(){try{var n=Date.now();document.querySelectorAll("[data-j18-checked]").forEach(function(e){var c=e.getAttribute("data-j18-checked"),d=e.getAttribute("data-j18-days");var t=c&&d?Date.parse(c+"T00:00:00+09:00")+d*864e5:NaN;if(t&&n>t)e.hidden=true;});}catch(x){}})();</script></body>
+</html>
