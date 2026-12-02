@@ -5,8 +5,50 @@
 <link>https://takken.mainichi-lab.com/blog/</link>
 <description>宅建試験の独学者向けに、無料の問題演習ツールと勉強法をまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0900</lastBuildDate>
 <atom:link href="https://takken.mainichi-lab.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>買戻しの特約｜期間は10年が上限、登記で第三者に対抗、実行は代金と契約費用の提供（民法579条〜585条）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-kaimodoshi</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-kaimodoshi</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>買戻しの特約は、売買契約と同時に結ぶ（民法579条）。期間は10年が上限で、定めて後から伸ばせない（580条）。売買契約と同時に登記すれば第三者に対抗できる（581条）。</description>
+</item>
+<item>
+<title>贈与契約｜書面によらない贈与の解除、負担付贈与、死因贈与を民法549条〜554条で整理（不動産の履行終了も）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-zouyo-keiyaku</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-zouyo-keiyaku</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>贈与は、無償で与える意思表示と受諾で効力が生じる（民法549条）。書面によらない贈与は、履行の終わった部分を除き、各当事者が解除できる（550条）。負担付贈与は、双務契約の規定を準用（553条）。</description>
+</item>
+<item>
+<title>賃貸人たる地位の移転（オーナーチェンジ）｜民法605条の2・605条の3と、登記・敷金の承継を整理</title>
+<link>https://takken.mainichi-lab.com/blog/takken-chinkashi-chii</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-chinkashi-chii</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>賃借人が対抗要件を備えた不動産が譲渡されると、賃貸人の地位は譲受人に移る（民法605条の2第1項）。賃借人の承諾は不要。賃借人に主張するには、譲受人の所有権移転登記が要る（同条3項）。敷金返還債務は譲受人が承継する（同条4項）。</description>
+</item>
+<item>
+<title>占有権・即時取得・占有の訴え｜占有改定、192条の要件、3つの訴えの違い（民法180条〜）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-senyuuken</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-senyuuken</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>占有権は、自己のためにする意思をもって物を所持することで取得する（民法180条）。即時取得は、取引行為・平穏公然・動産・善意無過失（192条）。占有回収の訴えは、占有を奪われた時から1年以内（201条3項）。</description>
+</item>
+<item>
+<title>定型約款｜みなし合意・不当条項・内容の表示・変更（民法548条の2〜548条の4）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-teikei-yakkan</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-teikei-yakkan</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>定型約款は、定型取引で、契約の内容とするために準備された条項の総体。定型約款を契約の内容とする旨の合意か表示があれば、個々の条項にも合意したものとみなす（548条の2）。住宅ローンの契約書は該当し、不動産の売買契約書は該当しない。</description>
+</item>
+<item>
+<title>居室の採光・換気とシックハウス｜住宅は7分の1・換気は20分の1（建築基準法28条・28条の2）</title>
+<link>https://takken.mainichi-lab.com/blog/takken-saikou-kanki</link>
+<guid isPermaLink="true">https://takken.mainichi-lab.com/blog/takken-saikou-kanki</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+<description>住宅の居室の採光に有効な開口部は床面積の7分の1以上（令19条3項）。換気の窓は20分の1以上（28条2項）。天井の高さは2.1m以上（令21条）。シックハウス対策の対象は、クロルピリホスとホルムアルデヒド。</description>
+</item>
 <item>
 <title>配偶者居住権と配偶者短期居住権｜民法1028条〜1041条の要件・存続期間・登記・譲渡できない点を整理</title>
 <link>https://takken.mainichi-lab.com/blog/takken-haigusha-kyojuuken</link>
