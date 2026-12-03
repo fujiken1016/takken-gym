@@ -56,6 +56,16 @@
  .scroll{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
 /* J1160(K95): 一覧カードの説明文で数字と単位の間（400|時間）で行が割れていた→文節単位で折り返す（anywhere と min-width:0 でカードが横に伸びないようにする）*/
 .pd,.pt{word-break:auto-phrase;overflow-wrap:anywhere;min-width:0}
+/* J1194(K96) 2026-12-04：スマホで一覧が1枚362pxの大カード×192枚＝約84,000pxだった（手本 マイベスト/note の一覧は小サムネ＋題名の横並び）。
+   ≤559px だけ「サムネ112×63＋題名・日付／説明は全幅2行」の行カードにして約1/2.3に。PC幅（≥560px）は従来どおり */
+@media(max-width:559px){
+ .plist li{margin:0 0 10px}
+ .pcard.has-th{grid-template-columns:112px 1fr;grid-template-areas:"th pt" "th pm" "pd pd";column-gap:12px;row-gap:0;padding:12px;border-radius:12px;align-content:start}
+ .pcard.has-th .pth{grid-area:th;width:112px;height:63px;border-radius:8px;align-self:start}
+ .pcard.has-th .pt{grid-area:pt;padding:0;font-size:15px;line-height:1.6;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+ .pcard.has-th .pm{grid-area:pm;padding:0;margin-top:6px;font-size:14px;line-height:1.4}
+ .pcard.has-th .pd{grid-area:pd;padding:0;margin-top:10px;font-size:14px;line-height:1.7;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
