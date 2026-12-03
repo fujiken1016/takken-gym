@@ -40,6 +40,12 @@
  table.t th{background:var(--surface);font-weight:600;color:var(--muted)}
  .cta-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:16px;margin:24px 0;font-size:1.0625rem;line-height:1.85}
  .cta-box a{font-weight:600;color:var(--brand2);text-decoration:none}
+ /* CTA部品の角丸をこのページの12pxに揃える（角丸の種類を増やさない・cta.css は後読みなので詳細度で勝つ） */
+ main .cta-lead,main .cta-card,html body a.cta-btn{border-radius:12px}
+ .cta-box p{margin:0 0 4px}
+ .cta-lead .cta-pr-note{margin:16px 0 0}
+ @media(min-width:700px){html body .cta-lead a.cta-btn{min-width:340px}} /* 結論枠の2本のボタン幅を揃える */
+ @media(max-width:699px){.cta-card .cta-card__why{clear:both}} /* 狭い幅：向く人の1行目だけ書影の横に残って字下げに見えるのを防ぐ */
  .ichimon-cta a{display:flex;align-items:center;min-height:48px}
  .rel{border-top:1px solid var(--line);margin-top:48px;padding-top:16px}
  .rel a{display:flex;align-items:center;min-height:48px;font-weight:600;color:var(--brand2);text-decoration:none;font-size:1.0625rem;line-height:1.85}
@@ -111,7 +117,7 @@ table.t td:first-child{min-width:7.5em}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建の独学・勉強法","item":"https://takken.mainichi-lab.com/blog/takken-dokugaku-benkyohou"}]}
 </script>
-</head>
+<!-- cta:v1 --><link rel="stylesheet" href="/cta.css?v=20261204"><link rel="stylesheet" href="/cta-tokens.css?v=20261204"></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
@@ -133,6 +139,23 @@ table.t td:first-child{min-width:7.5em}
     </ul>
     <p class="ev">根拠：不動産適正取引推進機構「令和8年度宅地建物取引士資格試験結果の概要」（2026年11月25日公表・同年11月26日確認）の職業別構成比。独学の目安時間は予備校・学習サイトの見積もりで、公的な統計ではありません（<a href="/blog/takken-benkyo-jikan">勉強時間の記事</a>で5社を比較）。順番は私の推奨で、民法から入る順番を勧める解説もあります（本文で触れています）。</p>
   </div>
+
+  <section class="cta-lead" data-cta-checked="2026-12-01" data-cta-days="60" aria-label="先に結論（PR）">
+    <p class="cta-lead__hd"><span class="cta-pr">PR</span>先に結論：独学の道具は「教科書1冊＋過去問集1冊」</p>
+    <ul class="cta-lead__list">
+      <li>
+        <p class="cta-lead__nm">独学で始める人は、まず教科書1冊</p>
+        <p class="cta-lead__why">テキストは1周して全体像をつかみ、残りの時間を過去問に回します。</p>
+        <a class="cta-btn" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793220%2F" target="_blank" rel="nofollow sponsored noopener" data-aff="RAKUTEN_TK_DOKUGAKU_QP"><span class="l1">楽天ブックスで詳細を見る</span><span class="l2">教科書 2027年度版 3,410円（12/1時点）</span></a>
+      </li>
+      <li>
+        <p class="cta-lead__nm">一人だと続かない人は、講座も比べる</p>
+        <p class="cta-lead__why">通信・オンライン講座を、料金帯と学習スタイルで並べています。</p>
+        <a class="cta-btn cta-btn--sub" href="/courses/"><span class="l1">講座6社の比較を見る</span></a>
+      </li>
+    </ul>
+    <div class="cta-pr-note">広告（アフィリエイト）を含みます。価格は楽天ブックスの2026年12月1日時点の表示（税込）で、変わることがあります。</div>
+  </section>
 
   <div class="toc">
     <p>目次</p>
@@ -248,6 +271,15 @@ table.t td:first-child{min-width:7.5em}
     <li><b>テキスト1冊＋過去問集1冊で足りる。</b>解説サイトのおすすめ記事では、TAC『みんなが欲しかった！宅建士の教科書』とLEC『宅建士 合格のトリセツ』がくり返し名前が挙がります（当サイトは各書を比べていません）。順位は媒体ごとに違うので、書店で1章ぶん読んで「自分が最後まで読める文体か」で決めるのが確実です。</li>
     <li><b>公式の過去問は無料で手に入る。</b>機構の「過去の試験問題」のページでは、令和5・6・7年度の問題PDFが公開されています（令和4年度以前はPDFが画像のみでした。2026年11月11日に確認）。解説は付かないので、解説つきの過去問集と併用し、本試験と同じ紙面で時間を測る練習に使えます。<a href="https://www.retio.or.jp/exam/past_ques_ans/other/" target="_blank" rel="noopener">不動産適正取引推進機構「過去の試験問題」</a></li>
   </ul>
+  <aside class="cta-card" data-aff="RAKUTEN_TK_DOKUGAKU_A" data-cta-checked="2026-12-03" data-cta-days="60" aria-label="次の一歩（PR）">
+    <p class="cta-card__hd"><span class="cta-pr">PR</span>テキストの次は、過去問集1冊</p>
+    <a class="cta-cover" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" data-aff="RAKUTEN_TK_DOKUGAKU_A_IMG"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784300123942_1_28.jpg?_ex=200x200" width="96" height="134" alt="みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版の表紙" loading="lazy" decoding="async"></a>
+    <p class="cta-card__tt">みんなが欲しかった！ 宅建士の論点別過去問題集 2027年度版</p>
+    <p class="cta-card__by">滝澤ななみ／<span class="nb">TAC出版</span>（2026年10月発売）</p>
+    <p class="cta-card__why"><b>向く人：</b>テキストを1周したあと、同じ論点の問題をまとめて解きたい人。<br><b>向かない人：</b>まだテキストを読んでいない人は、先に教科書を。</p>
+    <a class="cta-btn" href="https://hb.afl.rakuten.co.jp/hgc/56850cef.fb24df26.56850cf0.369d6934/_RTLink143602?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18793221%2F" target="_blank" rel="nofollow sponsored noopener"><span class="l1">楽天ブックスで詳細を見る</span><span class="l2">2,860円（12/3時点）</span></a>
+    <p class="cta-card__nt">広告（アフィリエイト）を含みます。価格は楽天ブックスの2026年12月3日時点の表示（税込）で、変わることがあります。</p>
+  </aside>
   <p>参考までに、令和8年度の合格者45,847人の平均年齢は35.1歳で、職業別の構成比は不動産業33.1%、他業種27.3%、学生12.6%、金融業8.2%、建設業8.1%、その他10.7%でした（機構「令和8年度試験結果の概要」・2026年11月26日確認）。合格者の約3分の2（66.9%）は不動産業以外の人で、業界の知識なしでも合格している試験です。</p>
   <h2 id="pace">独学のペース配分（目安）</h2>
   <p>必要な総学習時間はおおむね300〜400時間が目安です（詳しくは <a href="/blog/takken-benkyo-jikan" style="color:var(--brand2);font-weight:700">宅建の勉強時間の目安</a> を参照）。半年で合格するなら1日2時間前後が一つの基準になります。</p>
@@ -288,7 +320,8 @@ table.t td:first-child{min-width:7.5em}
   <h2 id="kouza">独学が不安なら講座も選択肢</h2>
   <p>独学は費用を抑えられる一方、モチベーション維持や疑問点の解消が課題になりがちです。「一人だと続かない」「効率よく進めたい」という人は、通信・オンライン講座を併用するのも手。無料の資料請求で情報だけ集めて比較するところから始めても構いません。</p>
   <div class="cta-box">
-    通信・オンライン講座を料金帯・学習スタイルで比較しました。 → <a href="/courses/">宅建講座の選び方（6社比較）</a>
+    <p>通信・オンライン講座を料金帯・学習スタイルで比較しました。</p>
+    <a class="cta-btn cta-btn--sub" href="/courses/"><span class="l1">宅建講座の選び方（6社比較）を見る</span></a>
   </div>
 
   <h2 id="matome">まとめ</h2>
@@ -349,5 +382,5 @@ table.t td:first-child{min-width:7.5em}
   </div>
 </article>
 </main>
-</body>
+<script src="/cta.js?v=20261204" defer></script><!-- /cta:v1 --></body>
 </html>
