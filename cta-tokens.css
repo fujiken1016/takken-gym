@@ -1,0 +1,4 @@
+/* cta-tokens A — 明るい面（基調が紫/緑/青緑）：宅建GYM・ポータル(明)・わりかん系。仕様 §3-1 */
+:root{--cta-act:#C2410C;--cta-act-on:#ffffff;--cta-edge:#7C2D12;--cta-act-text:#7C2D12;--cta-r:8px;--cta-h:52px;
+  --cta-deal-bg:#FFF3E6;--cta-deal-fg:#7C2D12;--cta-deal-line:#C2410C;
+  --cta-g:#F2B50D;--cta-s:#D5D8DE;--cta-b:#E0A878;--cta-rank-fg:#1c1b29;--cta-star:#B07A00}
