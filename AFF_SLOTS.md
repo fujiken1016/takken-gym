@@ -27,6 +27,7 @@
 | A8_SMART | `/courses/` | SMART合格講座（全日本情報学習振興協会） | 4B9XTF+CTF05E+4LOQ+60OXE |
 | A8_AGAROOT | `/courses/`（資格スクエアの次のカード。公開まで `<template data-aff-pending>` で非表示） | アガルート 宅建講座（アガルートアカデミー・A8 18-0912・**2026-11-27 承認**・2026-08-30 の「未提携」記録は更新済み） | 4BGOWR+2P1PXE+44M0+5YJRM（site003 宅建GYM・テキスト素材001・2026-11-29 J823 取得） |
 | A8_ONSUKU | `/courses/`・`index.html` ホーム画面 | オンスク.JP（ウケホーダイ） | 4B9XTF+CR19QA+408S+5YRHE |
+| A8_FORESIGHT | `/blog/takken-dokugaku-benkyohou`（「独学が不安なら講座も選択肢」末尾・文脈リンク1本・2026-12-11 設置 J1360。`/courses/` は J1118 A/B 凍結面のため触らない） | フォーサイト 宅建講座（通信教育フォーサイト・提携2026-11-19） | 4BGOWR+2Q8L4Y+2OUO+7GZN6 |
 | A8_TAISAKU | `/courses/`（補足セクション。料金・申込受付期間が公式ページで確認できないため比較表には入れない） | 資格対策ドットコム 宅建士eラーニング講座（素材ID 065・着地 shikakutaisaku.com/personal/takken.html） | 4B9XTF+CQFU4I+3L4C+6C9LE |
 
 - `index.html` 内は JS の `A8` オブジェクト（`const A8={...}`、約1079行）が正本。`adCard()` が `data-aff="A8_<KEY大文字>"` を自動付与するため、grepでは `data-aff="A8_'+k.toUpperCase()+'"` としか出ない点に注意。
@@ -78,7 +79,6 @@
 | 予定スロット名 | リンク種別 |
 |---|---|
 | A8_STUDYING | スタディング 宅建講座（A8審査中・申込 2026/08/04〜。2026-08-30時点も申込中） |
-| A8_FORESIGHT | フォーサイト 宅建講座（A8審査中・申込 2026/08/04〜。2026-08-30時点も申込中） |
 
 - バリューコマースの宅建GYMサイト審査は**通過済み**（VC_LEC として掲載中）。
 
