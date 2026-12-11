@@ -158,6 +158,10 @@
   .hero-h1{position:relative;font-size:var(--fs-h1);line-height:var(--lh-display);font-weight:700;margin-bottom:24px}
   .hero-h1 small{display:block;font-size:var(--fs-base);line-height:var(--lh-tight);font-weight:400;letter-spacing:0;margin-top:8px;opacity:.95}
   .hero-top{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  /* J1397 次の試験までの日数（手本：宅建試験ドットコムは最初の画面に「開催まであと◯日」を置く）。試験終了後だけ表示 */
+  .hero .nextexam{display:inline-block;position:relative;margin:12px 0 12px;padding:6px 12px;border-radius:var(--r-pill);background:rgba(255,255,255,.18);color:#fff;font-size:var(--fs-sm);line-height:var(--lh-ui);font-weight:600}
+  .hero .nextexam[hidden]{display:none}
+  .hero .nextexam b{font-weight:700;font-size:var(--fs-base)}
   .hero .tag{font-size:var(--fs-sm);font-weight:600;letter-spacing:.04em;opacity:.9;line-height:var(--lh-ui)}
   .streak{display:flex;align-items:flex-end;gap:9px;margin-top:5px}
   .streak .flame{font-size:var(--fs-h2);line-height:1;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3))}
@@ -478,7 +482,7 @@
   .ichi a .ichi-t small{display:block;font-size:var(--fs-sm);font-weight:400;color:var(--muted);line-height:var(--lh-body);margin-top:2px}  /* J1141: 4行に潰れていた長い行を、題名＋補足の2段に */
   .ichi a .n{font-size:var(--fs-sm);color:var(--muted);font-weight:600;flex-shrink:0}
 
-  .disclaimer{font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);text-align:center;padding:2px 10px}
+  .disclaimer{font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);text-align:left;padding:2px 2px}
   .dlink{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:8px;
     font-size:var(--fs-sm);font-weight:600;color:var(--brand);text-decoration:none}
   .sitefoot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 4px;padding:6px 4px 2px;font-size:var(--fs-sm);line-height:var(--lh-ui)}
@@ -536,6 +540,7 @@
       <div class="hero">
         <div class="stripes"></div><div class="glow"></div>
         <h1 class="hero-h1">宅建GYM<small>宅建士試験の一問一答・過去問トレーニング（無料・登録不要）</small></h1>
+        <div class="nextexam" id="nextExam" hidden></div>
         <div class="hero-top">
           <div>
             <div class="tag">Daily Training</div>
@@ -1811,6 +1816,9 @@ renderHome();
 </script>
 <script>
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+</script>
+<script>/* J1397 令和9年度試験までの日数（予定日＝10月第3日曜）。令和8年度の試験日（2026-10-18）を過ぎた後だけ出す */
+(function(){var el=document.getElementById("nextExam");if(!el)return;var t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),b=new Date(2027,9,17),d=Math.round((b-a)/86400000);if(a>new Date(2026,9,18)&&d>0&&d<=400){el.innerHTML="令和9年度試験まで<b> あと"+d+"日</b>";el.title="予定日：2027年10月17日（10月第3日曜）";el.hidden=false}})();
 </script>
 </body>
 </html>

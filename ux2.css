@@ -1,0 +1,35 @@
+/* ux2.css（J1397・2026-12-12）宅建GYM 非凍結面だけに配る追加CSS。既存の legal*.css・各ページ inline は書き換えない（戻し方＝各ページの <link href="/ux2.css…"> 行を消す）。
+ * 手本（2026-12-11/12 にビルトインブラウザで開いた）：スタディング studying.jp/takken／宅建試験ドットコム takken-siken.com／マイベスト my-best.com
+ * 1) 枠の左帯：border-left 4px だと角丸の所で三日月に細る → 枠の内側に4pxの長方形を背景で描く（手本はアクセントの面積を最小に・角で崩れない）
+ * 2) ヘッダー帯：スマホで先頭の縦を詰める（手本 takken-siken は最初の画面に本文＝問題がある）。h1 のサイズは design_sweep の『h1が小さい（基準2.0倍）』のため変えない（26pxに試して +100 件 NG→戻した）
+ * 3) 本文リンクの下線（色だけで区別しない）
+ * （一問一答14面の「問題を最初の画面に」は CSS ではなく HTML の順序で行った＝読み上げ・Tab順と見た目を一致させるため）
+ * 値は既存トークン（--surface/--line/--brand/--muted）だけを使う */
+:root{--ux2-bar:4px}
+/* 1) 三日月を作らない左帯（左罫線は透明1pxにして、帯4pxを border-box の左端に描く＝角丸の内側で長方形のまま） */
+.cta-box,.keybox,.ans{border-left:1px solid transparent;background:linear-gradient(var(--brand),var(--brand)) left top/var(--ux2-bar) 100% no-repeat border-box,var(--surface);padding-left:21px}
+/* 2) ヘッダー帯（スマホ）：上の余白12px・下16px・題名の上の余白を詰める。戻るリンクの標的48pxは維持 */
+@media(max-width:600px){
+ .top{padding:calc(12px + env(safe-area-inset-top)) 20px 16px}
+ .top h1{margin-top:4px}
+}
+/* 3) 本文中のリンクは下線で見分ける（色だけの区別にしない＝WCAG 1.4.1・手本マイベストは本文リンクに下線） */
+article p a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+
+/* 4) 13px未満の文字を14px（.875rem）へ（K86・手本 note は補助文 12〜14px・マイベスト本文14px。うちは注記の下限を14pxに揃える）。対象＝各面の inline が 13px 未満で指定していたクラス全部（2026-12-12 全面を走査して列挙） */
+.bc,.cd .cd-lb,.cd .cd-date,.keytag,.nx .nxs,.nx a.nxa span,.pr-inline,.qlist .law,.rank,.rtable th,.saved,.share .note,.shrnote,.src,.tag,.tags li,.tbar,.tcat,.tlaw,.weak .nxs,.weak a.nxa span,.barlb,.calc label.fl,.cd .cd-num small,.qlist summary,.rline,.rst,.rtable th,.rtable td,.shr h3,.spec,ul.ck .tx span,.acard .ad{font-size:.875rem}
+/* 5) 太さ：b/strong は 700 に固定（既定の bolder は 700 の親の中で 900 になる＝design_sweep「800以上」） */
+b,strong{font-weight:700}
+/* 6) 段落間は 16px（本文16pxの1em以上）・日付は途中で折らない・パンくずの直後の見出し（問題の見出し）は上を広く */
+main p+p,article p+p{margin-top:16px}
+time{white-space:nowrap}
+.bc+h2{margin-top:20px}
+/* 7) 孤立文字（最終行が1〜2字）を減らす：表のセルは均等に、一覧・補助文は最後の行を短くしない */
+td,th{text-wrap-style:balance}
+li,.sub,small,button.opt{text-wrap-style:pretty}
+/* 8) 横スクロールする表：左右の端に影（中身と一緒に動く層＝scroll 可能の手がかり。手本 マイベストの比較表も右端を見せる） */
+.tblw{background:linear-gradient(to right,var(--bg) 30%,transparent) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right center/10px 100% no-repeat scroll}
+.tblw:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* 9) 枠内に単独で置いた導線リンクの標的を48pxに（45px→48px） */
+.cta-box>div>a:only-child{display:inline-flex;align-items:center;min-height:48px}
+
