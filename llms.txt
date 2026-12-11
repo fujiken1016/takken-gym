@@ -24,6 +24,15 @@ A. 無料で、登録も不要です。○×84問の内訳は宅建業法24問�
 Q. 本試験と同じ形式の模試は無料でできますか。
 A. 本試験と同じ50問・120分の本番モードが無料で使え、作った模試は印刷やPDF保存もできます。根拠ページ: https://takken.mainichi-lab.com/chikaradameshi/
 
+Q. 令和9年度（2027年）の宅建試験はいつですか。
+A. 2026年12月11日時点で未発表です。機構の試験案内では原則として毎年10月の第3日曜日（2027年なら10月17日）に実施し、実施公告は6月の第1金曜日です。12月12日から数えて310日の計画を5期に分けています。根拠ページ: https://takken.mainichi-lab.com/blog/takken-2027-calendar
+
+Q. 宅建の過去問は何年分、何周すればいいですか。
+A. 機構は昭和63年度から令和8年度までを公開しています。何周が正解という公式資料は見つからず、直近4年（200問）は解くだけで約8時間（1問2.4分で計算）です。令和4年度以前のPDFは画像のみ、法改正で現行法とずれる場合があると機構が注意しています。根拠ページ: https://takken.mainichi-lab.com/blog/takken-kakomon-nannen-nanshuu
+
+Q. 権利関係と法令上の制限は、毎年どんな問題が出ますか。
+A. 令和5〜8年度の4年とも、問11・12が借地借家法、問13が区分所有法、問14が登記、問15・16が都市計画法、問17・18が建築基準法、問19〜22が盛土規制法・区画整理法・農地法・国土利用計画法でした（運営者の分類）。根拠ページ: https://takken.mainichi-lab.com/blog/takken-kenri-shutsudai-4nen と https://takken.mainichi-lab.com/blog/takken-seigen-zei-shutsudai-4nen
+
 Q. 宅建合格に必要な勉強時間の目安は。
 A. 約300〜400時間です。分野別の配分や期間別のスケジュール例は記事にまとめています。根拠ページ: https://takken.mainichi-lab.com/blog/takken-benkyo-jikan
 

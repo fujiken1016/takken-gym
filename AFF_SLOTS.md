@@ -176,3 +176,5 @@ https://hb.afl.rakuten.co.jp/ichiba/{アフィリID}/_RTLink143602?pc={URLエン
 - 2026-10-28｜実数 17grep=18枠／表 18｜差分なし（前週と同一）
 - 2026-11-04｜実数 19grep=19枠（10/31 MOSHIMO_TAKKENJOB 新設1枠＝link+imp 2行・index動的2枠=1行）／表 18＋もしも節1＝19｜差分なし（新設分は本番にも4ヒットで実在）
 - 2026-11-11｜実数 19grep=19枠／表 18＋もしも節1＝19｜差分なし（前週と同一）
+
+- 2026-12-12｜新設2枠（J1391）｜`blog/takken-kakomon-nannen-nanshuu.html` に楽天ブックス `RAKUTEN_TK_KAKOMON_ICHIMON_A`（一問一答式過去問題集 2027年度版・価格は12/1時点表記）と Amazon `AMAZON_TK_KAKOMON_ICHIMON_A`（tag=mainichilab01-22）。既存 gyouhou-shutsudai-3nen と同型・PR表記は箱内1行のみ。計測URLのGETはしていない
