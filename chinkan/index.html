@@ -60,6 +60,19 @@
 /* J1160(K95): 表のセルの日付・数字と単位（10月18|日・14|問）の間で行が割れていた→数字＋単位を nowrap の塊にする */
 .pd,.pt,.cta-box{word-break:auto-phrase}
 .nb{white-space:nowrap}
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+ @media(min-width:560px){.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+ @media(max-width:559px){.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}}
+ .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+ .stat b{display:block;font-size:clamp(1.25rem,6vw,1.5rem);line-height:1.3;font-weight:700;color:var(--brand2);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ .stat b.s{font-size:clamp(1rem,4.8vw,1.125rem)}
+ .stat b,.stat span{text-wrap:balance;word-break:auto-phrase}
+ .stbl.s2 th,.stbl.s2 td{text-wrap:balance}
+ .stat span{display:block;font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:2px}
+ .stbl.s2{min-width:0}
+ .stbl.s2 th{white-space:normal}
+ .stbl.s2 th[scope=row]{min-width:12em}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -107,6 +120,13 @@
   <h2 id="nittei">1. 2026年度（令和8年度）の日程と申込</h2>
   <p>賃貸不動産経営管理士試験は<b>年1回</b>の実施です。令和8年度の実施要領は次のとおり公表されています。</p>
   <div class="scroll">
+  <div class="stats">
+    <div class="stat"><b>11月15日</b><span>試験日（13:00〜15:00）</span></div>
+    <div class="stat"><b>120分</b><span>50問・四肢択一</span></div>
+    <div class="stat"><b>9月30日</b><span>WEB申込の締切</span></div>
+    <div class="stat"><b>12,000円</b><span>受験手数料</span></div>
+    <div class="stat"><b>41地域</b><span>試験会場</span></div>
+  </div>
   <table class="t">
     <tr><th scope="col">項目</th><th scope="col">令和8年度（2026年度）</th></tr>
     <tr><td><b>試験日時</b></td><td><b>令和8年<span class="nb">11月15日</span>（日）13:00〜15:00（<span class="nb">120分</span>間）</b></td></tr>
@@ -130,6 +150,11 @@
   <h2 id="kamiawase">2. 宅建カレンダーとの噛み合わせ</h2>
   <p>宅建受験者の視点で、2026年秋の予定を1本の線に並べるとこうなります。</p>
   <div class="scroll">
+  <div class="stats">
+    <div class="stat"><b>4週間</b><span>宅建本試験（10月18日）から賃管士本試験（11月15日）まで</span></div>
+    <div class="stat"><b>18日前</b><span>賃管士の申込締切（9月30日）は宅建本試験の18日前</span></div>
+    <div class="stat"><b>約5週間</b><span>10月19日から11月25日まで、勉強の理由が消えかける期間</span></div>
+  </div>
   <table class="t">
     <tr><th scope="col">日付</th><th scope="col">できごと</th><th scope="col">宅建受験者にとっての意味</th></tr>
     <tr><td>〜<span class="nb">9月25日</span>（金）</td><td>賃管士の<span class="nb">5問</span>免除講習の実施期限</td><td>免除を取るならこの期間内に受講（会場ごとに先着締切）</td></tr>
@@ -147,6 +172,12 @@
   <h2 id="nanido">3. 難易度｜合格率・合格基準点の推移</h2>
   <p>賃管士は「宅建より易しい」と言われることが多い資格ですが、<b>合格基準点は50問中35〜38問</b>と高く、7割台では届かない年があります。合格率だけを見て油断すると危険です。協議会が公表している直近3年の試験結果は次のとおりです。</p>
   <div class="scroll">
+  <div class="stats">
+    <div class="stat"><b>32,826名</b><span>令和8年度の受験者（速報・過去最多）</span></div>
+    <div class="stat"><b>86.7%</b><span>受験率（申込37,855名）</span></div>
+    <div class="stat"><b>29.5%</b><span>令和7年度の合格率（合格者9,370名）</span></div>
+    <div class="stat"><b>38/50</b><span>令和7年度の合格基準点（76%）</span></div>
+  </div>
   <table class="t ux3-stk">
     <tr><th scope="col">年度</th><th scope="col">受験者数</th><th scope="col">合格者数</th><th scope="col">合格率</th><th scope="col">基準点</th></tr>
     <tr><td>令和8<br>（2026）</td><td>32,826（速報）</td><td colspan="3"><span class="nb">12月24日</span>発表予定</td></tr>
@@ -158,6 +189,10 @@
   <p class="src">※ 基準点は50問受験者の数字。<b>5問免除（45問）受験者</b>の基準点は令和7年度33問・令和6年度30問・令和5年度31問です。</p>
   <p>令和8年度（試験日：令和8年11月15日）は、協議会が11月16日に速報値として<b>受験者32,826名・過去最多</b>と発表しました（申込37,855名・受験率86.7%）。合格者数・合格率・基準点は、12月24日（木）午前10時の合格発表まで出ていません（2026年11月23日確認）。次の段落は、結果が出ている直近の令和7年度の数字です。</p>
   <p>直近の<b>令和7年度（試験日：令和7年11月16日）</b>は、申込者36,360名・受験者31,792名・合格者9,370名で、<b>合格率29.5%</b>。合格基準点は<b>50問中38問（76%）</b>でした。受験者の内訳は一般18,395名・5問免除13,397名で、<b>免除者の合格率36.6%に対し一般は24.3%</b>と、10ポイント以上の差がついています。合格者の平均年齢は43.0歳です。</p>
+  <div class="stats">
+    <div class="stat"><b>24.3%</b><span>令和7年度・一般の合格率（受験者18,395名）</span></div>
+    <div class="stat"><b>36.6%</b><span>令和7年度・5問免除の合格率（受験者13,397名）</span></div>
+  </div>
   <div class="warn">
     <b>読み違えやすいポイント。</b>合格率だけ見ると宅建（15〜18%前後）よりかなり高く見えますが、<b>合格に必要な得点率は宅建より高い</b>のが賃管士です。宅建は35点前後／50問（約70%）で受かる年が多いのに対し、賃管士の令和7年度は38問／50問（76%）。<b>「取りこぼしが許されない試験」</b>だと考えて、範囲を絞って確実に固めるのが正解です。なお合格基準点は毎年変動するため、上の数字は目標設定の目安であって保証ではありません。
   </div>
@@ -194,9 +229,27 @@
     → <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（Kindle・運営者作成）</a>
   </div>
 
+  <div class="twrap">
+  <table class="t">
+    <caption class="sr">出題範囲6項目と宅建の学習とのつながり</caption>
+    <tr><th scope="col">項目</th><th scope="col">宅建とのつながり</th></tr>
+    <tr><td>イ 管理受託契約に関する事項</td><td>宅建の範囲外（ゼロから覚え直す）</td></tr>
+    <tr><td>ロ 維持保全に関する事項</td><td>つながる（建物・設備の知識）</td></tr>
+    <tr><td>ハ 金銭の管理に関する事項</td><td>宅建の範囲外（ゼロから覚え直す）</td></tr>
+    <tr><td>ニ 賃貸住宅の賃貸借に関する事項</td><td>直接つながる（民法の賃貸借・借地借家法）</td></tr>
+    <tr><td>ホ 法に関する事項</td><td>宅建の範囲外（賃貸住宅管理業法そのもの）</td></tr>
+    <tr><td>ヘ その他の実務に関する事項</td><td>宅建の学習が効きにくい（5問免除の5問はこの寄り）</td></tr>
+  </table>
+  </div>
   <h2 id="menjo">6. 5問免除の講習（令和8年度は9月25日まで）</h2>
   <p>賃管士にも、宅建の登録講習（5問免除）に相当する制度があります。<b>賃貸不動産経営管理士講習</b>を修了すると、<b>修了年度とその翌年度</b>の試験で50問のうち5問が免除され、<b>45問</b>で受験することになります。令和8年度の試験で45問になるのは、令和7年度または令和8年度の講習修了者です。</p>
   <div class="scroll">
+  <div class="stats">
+    <div class="stat"><b>45問</b><span>講習を修了すると5問免除で受験</span></div>
+    <div class="stat"><b>135会場</b><span>全国47都道府県</span></div>
+    <div class="stat"><b>9:00〜17:30</b><span>1日の講習（8:50受付開始）</span></div>
+    <div class="stat"><b>9月25日</b><span>令和8年度の講習の最終日</span></div>
+  </div>
   <table class="t">
     <tr><th scope="col">項目</th><th scope="col">令和8年度 賃貸不動産経営管理士講習</th></tr>
     <tr><td>内容</td><td>おおむね2週間の事前学習（自宅学習）＋スクーリングによる1日の講習（確認テストを含む）</td></tr>

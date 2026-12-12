@@ -124,6 +124,19 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
  .j37toc nav a+a{border-top:1px solid var(--line)}
  .j37toc summary:focus-visible,.j37toc nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
  h2[id^="j37-"]{scroll-margin-top:16px}
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+ @media(min-width:560px){.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+ @media(max-width:559px){.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}}
+ .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+ .stat b{display:block;font-size:clamp(1.25rem,6vw,1.5rem);line-height:1.3;font-weight:700;color:var(--brand2);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ .stat b.s{font-size:clamp(1rem,4.8vw,1.125rem)}
+ .stat b,.stat span{text-wrap:balance;word-break:auto-phrase}
+ .stbl.s2 th,.stbl.s2 td{text-wrap:balance}
+ .stat span{display:block;font-size:.9375rem;line-height:1.6;color:var(--muted);margin-top:2px}
+ .stbl.s2{min-width:0}
+ .stbl.s2 th{white-space:normal}
+ .stbl.s2 th[scope=row]{min-width:12em}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -165,6 +178,11 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <button type="button" class="tsub" id="bWrong" hidden>間違えた問題だけもう一度</button>
   </div>
   <p>宅建（宅地建物取引士）試験の<b>開発許可</b>（都市計画法29条以下）だけを、○×22問の一問一答で演習できるページです。<b>面積基準</b>（市街化区域1,000㎡・三大都市圏500㎡・市街化調整区域は規模不問・非線引き3,000㎡・都市計画区域外1ha）、<b>許可不要の例外建築物</b>（農林漁業用・公益上必要）、<b>手続き</b>（変更・廃止・承継）、<b>開発許可と建築制限</b>（工事完了公告の前と後）まで、<b>全問に根拠条文</b>を付けています。○か×を選ぶとその場で正誤と解説が出て、<b>自動では進みません</b>。無料・登録不要。</p>
+  <div class="stats">
+    <div class="stat"><b>22問</b><span>○×の一問一答</span></div>
+    <div class="stat"><b>1〜2問</b><span>開発許可の出題（毎年）</span></div>
+    <div class="stat"><b>全問</b><span>に根拠条文つき</span></div>
+  </div>
 
     <details class="j37toc"><summary>このページの内容（4項目）</summary>
     <nav aria-label="このページの内容">
@@ -177,6 +195,11 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
 
   <h2 id="j37-2">開発許可は「区域 → 規模 → 目的」の3段で決まる</h2>
   <p>開発許可は毎年1〜2問出ます。判定の順番は決まっていて、<b>①どの区域か → ②その区域の面積基準に達しているか → ③許可不要の例外建築物に当たらないか</b>の3段です。まずこの表を頭に入れてから解いてください。</p>
+  <div class="stats">
+    <div class="stat"><b>① 区域</b><span>どの区域か</span></div>
+    <div class="stat"><b>② 規模</b><span>その区域の面積基準に達しているか</span></div>
+    <div class="stat"><b>③ 例外</b><span>許可不要の例外建築物に当たらないか</span></div>
+  </div>
   <div class="twrap">
   <table class="stbl ux3-stk">
     <tr><th scope="col">区域</th><th scope="col">許可が要る規模</th><th scope="col">根拠</th></tr>
@@ -187,7 +210,18 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <tr><th scope="row">都市計画区域・準都市計画区域<b>外</b></th><td><b>1ha（10,000㎡）</b>以上</td><td>法29条2項・令22条の2</td></tr>
   </table>
   </div>
+  <div class="stats">
+    <div class="stat"><b>1,000㎡</b><span>市街化区域（以上で許可）</span></div>
+    <div class="stat"><b>500㎡</b><span>三大都市圏の一定区域がある市町村の市街化区域</span></div>
+    <div class="stat"><b>規模不問</b><span>市街化調整区域</span></div>
+    <div class="stat"><b>3,000㎡</b><span>非線引き区域・準都市計画区域</span></div>
+    <div class="stat"><b>1ha</b><span>都市計画区域・準都市計画区域外（10,000㎡）</span></div>
+  </div>
   <p>許可権者は<b>都道府県知事</b>です。ただし指定都市・中核市（＝「指定都市等」）の区域内では、その<b>指定都市等の長</b>が行います（法29条1項かっこ書き）。「市町村長」と書いてあったら原則✕です。</p>
+  <div class="stats">
+    <div class="stat"><b class="s">都道府県知事</b><span>許可を行う者（原則）</span></div>
+    <div class="stat"><b class="s">指定都市等の長</b><span>指定都市・中核市の区域内では、この長が行う</span></div>
+  </div>
 
   <h3>許可が要らない例外建築物（区域に注意）</h3>
   <div class="twrap">
@@ -208,6 +242,30 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
 
   <h2 id="j37-3">全22問リスト（答え・根拠条文つき）</h2>
   <p>上のトレーニングと同じ22問です。答えを隠したまま読み下したいときや、通勤中に眺めて復習したいときはこちらから。</p>
+  <p>リストを読む前に、頻出の手続きの違いを確認しておきます。</p>
+  <div class="stats">
+    <div class="stat"><b class="s">協議＋同意</b><span>既存の公共施設の管理者（法32条1項）</span></div>
+    <div class="stat"><b class="s">協議のみ</b><span>新設される公共施設の管理者。同意までは不要（法32条2項）</span></div>
+  </div>
+  <div class="twrap">
+  <table class="stbl s2">
+    <caption class="sr">手続きの違い（頻出）</caption>
+    <tr><th scope="col">場面</th><th scope="col">ルール（根拠）</th></tr>
+    <tr><th scope="row">軽微な変更</th><td>事前の許可ではなく、変更したとき遅滞なく<b>届出</b>（法35条の2第3項）</td></tr>
+    <tr><th scope="row">工事の廃止</th><td>廃止したとき遅滞なく<b>届出</b>（許可は不要）（法38条）</td></tr>
+    <tr><th scope="row">相続人（一般承継人）</th><td>知事の承認なく、当然に承継（法44条）</td></tr>
+    <tr><th scope="row">土地の所有権の取得者（特定承継人）</th><td>知事の<b>承認を受けて</b>承継できる（法45条）</td></tr>
+  </table>
+  </div>
+  <div class="twrap">
+  <table class="stbl s2">
+    <caption class="sr">工事完了の公告の前と後の建築制限</caption>
+    <tr><th scope="col">時点・区域</th><th scope="col">制限（根拠）</th></tr>
+    <tr><th scope="row">工事完了の公告の前</th><td>建築物の建築・特定工作物の建設は原則できない（予定建築物でも同じ）（法37条）</td></tr>
+    <tr><th scope="row">工事完了の公告の後</th><td>何人も、予定建築物等以外の新築・新設は原則できない（法42条1項）</td></tr>
+    <tr><th scope="row">用途地域が定められていない区域</th><td>知事は建蔽率・高さ・壁面の位置などの制限を定めることができる（法41条1項）</td></tr>
+  </table>
+  </div>
   <ol class="qlist" id="qlist">
     <li data-a="1"><p class="q">市街化区域内において行う開発行為は、その規模が1,000㎡以上であれば、原則として都道府県知事の開発許可を受けなければならない。</p>
       <details><summary>答えと根拠を見る</summary>
