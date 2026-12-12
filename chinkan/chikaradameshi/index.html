@@ -103,7 +103,18 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"賃管士 力試し｜無料12問ミニテスト・50点換算の判定つき | 宅建GYM","url":"https://takken.mainichi-lab.com/chinkan/chikaradameshi/","inLanguage":"ja","datePublished":"2026-08-30","dateModified":"2026-11-29"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"何点取れれば合格できますか？","acceptedAnswer":{"@type":"Answer","text":"このテストの点数で合否は判断できません。○×と4択では正答率が変わりますし、12問では出題範囲の一部しか触れていません。使いどころは「どの分野が弱いか」を2分で切り分けることで、合否の予測ではありません。"}},{"@type":"Question","name":"毎回同じ問題が出ます。","acceptedAnswer":{"@type":"Answer","text":"プールが30問なので、続けて回せば重なります。ただし分野ごとに引き直すため、同じ12問がそろうことはまずありません。すべての問題を順番に確認したいときは、一問一答のページで30問を通して解いてください。"}},{"@type":"Question","name":"宅建に受かっています。どこから手をつけるべきですか？","acceptedAnswer":{"@type":"Answer","text":"賃貸住宅管理業法とサブリース規制です。この2分野は宅建では扱わないので、宅建の貯金が効きません。逆に賃貸借は借地借家法と民法の重なりが大きいので、後回しにしても崩れにくい分野です。"}},{"@type":"Question","name":"法改正には対応していますか？","acceptedAnswer":{"@type":"Answer","text":"令和8年（2026年）4月1日を法令基準日として作っています。それ以降に施行された改正は反映していません。"}},{"@type":"Question","name":"結果はどこかに残りますか？","acceptedAnswer":{"@type":"Answer","text":"残りません。ページを閉じると消えます。記録したいときは「結果をコピーする」を使ってください。点数と分野ごとの当たり外れの形だけが入り、問題文や正解は入らないので、勉強仲間にそのまま送れます。"}}]}</script>
 <style>.hero{margin:0 0 18px}.hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}</style>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --><style>/* J1474(K83) 結果の祝福の一拍（手本 Duolingo のレッスン完了＝スコアが数え上がり、評価が弾んで出る）。動きの名前＝カウントアップ0.8秒(ease-out)→ポップイン0.45秒(0.8秒後)／下の要素はスタガーで上がる0.3秒×80ms間隔／S・Aは光の輪を1回0.9秒。prefers-reduced-motion では一切動かさず最終値を最初から表示 */
+@media(prefers-reduced-motion:no-preference){
+ .cel .rscore{position:relative;animation:celpop .45s cubic-bezier(.34,1.56,.64,1) both}
+ .cel .rrank{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) .8s both}
+ .cel .celk{animation:celup .3s ease-out both;animation-delay:calc(.3s + var(--celi,0)*.08s)}
+ .cel.cel-good .rscore::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:3px solid var(--brand2,#6a1fc7);opacity:0;animation:celring .9s ease-out .75s both;pointer-events:none}
+}
+@keyframes celpop{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:none}}
+@keyframes celup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes celring{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+</style>
+</head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/chinkan/">← 賃貸不動産経営管理士トップへ</a>
@@ -356,17 +367,6 @@ window.renderWeakNext=function(box,tool,weakest,second,allDone){
  start();
 })();
 </script>
-<style>/* J1474(K83) 結果の祝福の一拍（手本 Duolingo のレッスン完了＝スコアが数え上がり、評価が弾んで出る）。動きの名前＝カウントアップ0.8秒(ease-out)→ポップイン0.45秒(0.8秒後)／下の要素はスタガーで上がる0.3秒×80ms間隔／S・Aは光の輪を1回0.9秒。prefers-reduced-motion では一切動かさず最終値を最初から表示 */
-@media(prefers-reduced-motion:no-preference){
- .cel .rscore{position:relative;animation:celpop .45s cubic-bezier(.34,1.56,.64,1) both}
- .cel .rrank{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) .8s both}
- .cel .celk{animation:celup .3s ease-out both;animation-delay:calc(.3s + var(--celi,0)*.08s)}
- .cel.cel-good .rscore::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:3px solid var(--brand2,#6a1fc7);opacity:0;animation:celring .9s ease-out .75s both;pointer-events:none}
-}
-@keyframes celpop{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:none}}
-@keyframes celup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes celring{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
-</style>
 <script>/* J1474 結果の祝福：result 箱の hidden が外れた瞬間に、スコアを0から数え上げる。最終値は変えない（最後に必ず元の値へ戻す）。reduced-motion では何もしない */
 (function(){
   if(!window.matchMedia||matchMedia('(prefers-reduced-motion:reduce)').matches)return;

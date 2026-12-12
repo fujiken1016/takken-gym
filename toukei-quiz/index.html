@@ -119,7 +119,18 @@
 {"@type":"ListItem","position":2,"name":"宅建 統計クイズ 2026（問48）","item":"https://takken.mainichi-lab.com/toukei-quiz/"}]}
 </script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"数字は最新のものですか？","acceptedAnswer":{"@type":"Answer","text":"令和8年度（2026年）試験で出題対象になる公表値に合わせています。もとにしているのは国土交通省「建築着工統計調査報告（令和7年計）」「令和8年地価公示」「令和8年版土地白書」「令和6年度宅建業法の施行状況調査」と、財務省「法人企業統計（令和6年度）」です。出典は統計まとめ記事の末尾に一覧で置いています。"}},{"@type":"Question","name":"実数まで覚えないと不安です。","acceptedAnswer":{"@type":"Answer","text":"概数で足ります。たとえば新設住宅着工戸数は740,667戸ですが、覚えるのは「約74万戸」で十分です。実数の桁までを問う出題は想定していません。そのぶん「3年連続の減少」「ただし持家は4年連続」のような、例外がある論点に時間を使ってください。"}},{"@type":"Question","name":"5問免除を受けます。やる意味はありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。登録講習の修了者は問46〜50が免除され、問48も解きません。免除対象の方は他の分野に時間を回してください。"}},{"@type":"Question","name":"結果は保存されますか？","acceptedAnswer":{"@type":"Answer","text":"保存していません。ページを離れると消えます。記録を残したい場合は、結果画面の「結果をコピーする」を使ってください。正解数だけが入り、どの問題を間違えたかは入らないので、そのまま人に送ってもネタバレになりません。"}},{"@type":"Question","name":"統計以外も測りたいです。","acceptedAnswer":{"@type":"Answer","text":"下の関連リンクにある「宅建 力試し」が、4分野からの12問ミニテストで50点換算の判定を出します。統計だけを固めたあとに、全体の位置を測る順番がおすすめです。"}}]}</script>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --><style>/* J1474(K83) 結果の祝福の一拍（手本 Duolingo のレッスン完了＝スコアが数え上がり、評価が弾んで出る）。動きの名前＝カウントアップ0.8秒(ease-out)→ポップイン0.45秒(0.8秒後)／下の要素はスタガーで上がる0.3秒×80ms間隔／S・Aは光の輪を1回0.9秒。prefers-reduced-motion では一切動かさず最終値を最初から表示 */
+@media(prefers-reduced-motion:no-preference){
+ .cel .rscore{position:relative;animation:celpop .45s cubic-bezier(.34,1.56,.64,1) both}
+ .cel .rrank{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) .8s both}
+ .cel .celk{animation:celup .3s ease-out both;animation-delay:calc(.3s + var(--celi,0)*.08s)}
+ .cel.cel-good .rscore::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:3px solid var(--brand2,#6a1fc7);opacity:0;animation:celring .9s ease-out .75s both;pointer-events:none}
+}
+@keyframes celpop{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:none}}
+@keyframes celup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes celring{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+</style>
+</head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップ</a>
@@ -408,17 +419,6 @@ window.renderNextStep=function(ok,total){
   window.fx = { toast: toast, shake: shake };
 })();
 </script>
-<style>/* J1474(K83) 結果の祝福の一拍（手本 Duolingo のレッスン完了＝スコアが数え上がり、評価が弾んで出る）。動きの名前＝カウントアップ0.8秒(ease-out)→ポップイン0.45秒(0.8秒後)／下の要素はスタガーで上がる0.3秒×80ms間隔／S・Aは光の輪を1回0.9秒。prefers-reduced-motion では一切動かさず最終値を最初から表示 */
-@media(prefers-reduced-motion:no-preference){
- .cel .rscore{position:relative;animation:celpop .45s cubic-bezier(.34,1.56,.64,1) both}
- .cel .rrank{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) .8s both}
- .cel .celk{animation:celup .3s ease-out both;animation-delay:calc(.3s + var(--celi,0)*.08s)}
- .cel.cel-good .rscore::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:3px solid var(--brand2,#6a1fc7);opacity:0;animation:celring .9s ease-out .75s both;pointer-events:none}
-}
-@keyframes celpop{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:none}}
-@keyframes celup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes celring{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
-</style>
 <script>/* J1474 結果の祝福：result 箱の hidden が外れた瞬間に、スコアを0から数え上げる。最終値は変えない（最後に必ず元の値へ戻す）。reduced-motion では何もしない */
 (function(){
   if(!window.matchMedia||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
