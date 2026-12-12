@@ -1,0 +1,21 @@
+/* ux3.css（J1456・2026-12-12）宅建GYM 非凍結面だけに配る追加CSS（ux2.css の次）。戻し方＝各面の <!-- ux3:v1 -->…<!-- /ux3:v1 --> を消す。
+ * 手本（2026-12-12 ビルトインブラウザ375pxで開いて採寸）：マイベスト https://my-best.com/5956（比較表＝商品名の列を左に固定・横に流す／ヘッダーは14px・行57px）／価格.com https://s.kakaku.com/kaden/headphones/itemlist.aspx（スペックを小さなタイルに分けて並べる）／Duolingo https://www.duolingo.com/（初めての人には0の数字を見せず、主ボタン1つ）
+ * 1) 横に流す表（表クラス ux3-stk を静的に付けた面だけ）：左の1列を固定（マイベストの「商品」列と同じ）＝流しても何の行か見失わない。1列目が数字だけの表は列を詰める（ux3-n1）＝本文の列が太る
+ * 2) 200%拡大でリンク行の強調語が横にはみ出す（keep-all で語が割れない）→ 折り返しを許す
+ * 3) 12px級の注記を14pxへ・出典リンクの標的を48pxへ・本文段落間は本文サイズ以上 */
+@media(max-width:600px){
+ table.ux3-stk th:first-child,table.ux3-stk td:first-child{position:sticky;left:0;z-index:2;background:var(--surface,#fff);box-shadow:inset -1px 0 0 var(--line,#ddd)}
+ table.ux3-stk th:first-child{background:linear-gradient(rgba(139,63,240,.08),rgba(139,63,240,.08)),var(--surface,#fff)}
+ table.ux3-stk.ux3-n1 th:first-child,table.ux3-stk.ux3-n1 td:first-child{min-width:0;width:2.75em;text-align:center;padding-left:6px;padding-right:6px}
+}
+.rel a b{overflow-wrap:anywhere}
+.pr-line,.pr-line b,[role=tab] small{font-size:.875rem}
+main p+p,article p+p{margin-top:max(16px,1em)}
+ul.src li>a:only-child{display:flex;align-items:center;min-height:48px}
+/* 4) ツール面：主操作（○×・選択肢）を最初の画面へ。装飾の見出し画像はスマホで細く（手本 Duolingo／Lichess は道具が最初の画面）。導入の短い一文 .tl */
+.tl{margin:0 0 16px;line-height:1.7}
+@media(max-width:600px){figure.hero img{aspect-ratio:12/5;object-fit:cover;width:100%;height:auto}}
+/* 5) 200%拡大の横はみ出し：目次リンク（display:flex＋keep-all）・数字カード（.stats の 1fr）が語を割れず右へ出る→折り返しを許す。.toc／.stats は切り取りのない部品なので anywhere で安全 */
+.toc a{overflow-wrap:anywhere}
+.stats>div{min-width:0}
+.stats b,.stats span{overflow-wrap:anywhere}

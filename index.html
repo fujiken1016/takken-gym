@@ -161,6 +161,12 @@
   /* J1397 次の試験までの日数（手本：宅建試験ドットコムは最初の画面に「開催まであと◯日」を置く）。試験終了後だけ表示 */
   .hero .nextexam{display:inline-block;position:relative;margin:12px 0 12px;padding:6px 12px;border-radius:var(--r-pill);background:rgba(255,255,255,.18);color:#fff;font-size:var(--fs-sm);line-height:var(--lh-ui);font-weight:600}
   .hero .nextexam[hidden]{display:none}
+  /* J1456: 初めての人（0問・0日連続）には0の数字を見せない（手本 Duolingo の新規画面＝主ボタン1つ。マイベスト/価格.com も未評価の指標は出さない） */
+  .hero .first{display:none;position:relative;margin:4px 0 0;font-size:var(--fs-base);line-height:var(--lh-body);opacity:.95}
+  #v-home.is-empty .hero-top{display:none}
+  #v-home.is-empty .hero .first{display:block}
+  .m-empty{margin:0;padding:4px 2px;font-size:var(--fs-base);line-height:var(--lh-body);color:var(--muted)}
+  .sec h2{overflow-wrap:anywhere;min-width:0}
   .hero .nextexam b{font-weight:700;font-size:var(--fs-base)}
   .hero .tag{font-size:var(--fs-sm);font-weight:600;letter-spacing:.04em;opacity:.9;line-height:var(--lh-ui)}
   .streak{display:flex;align-items:flex-end;gap:9px;margin-top:5px}
@@ -448,7 +454,7 @@
   .nav{position:fixed;bottom:0;left:0;right:0;z-index:25;padding-bottom:env(safe-area-inset-bottom);
     background:var(--bg);border-top:1px solid var(--line)}
   .nav-inner{max-width:480px;margin:0 auto;display:flex;justify-content:space-around}
-  .nav button{flex:1;padding:8px 0 10px;min-height:48px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:var(--fs-sm);font-weight:600;position:relative;line-height:var(--lh-ui)}
+  .nav button{flex:1;min-width:0;overflow-wrap:anywhere;padding:8px 0 10px;min-height:48px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:var(--fs-sm);font-weight:600;position:relative;line-height:var(--lh-ui)}
   .nav button.active{color:var(--brand)}
   .nav button .ni{font-size:var(--fs-lead);line-height:1}
   .nav button .ndot{position:absolute;top:5px;right:calc(50% - 26px);width:8px;height:8px;border-radius:50%;background:var(--bad);display:none}
@@ -480,7 +486,7 @@
   .ichi a:last-child{border-bottom:0;color:var(--brand)}
   .ichi a .ichi-t{display:block;min-width:0}
   .ichi a .ichi-t small{display:block;font-size:var(--fs-sm);font-weight:400;color:var(--muted);line-height:var(--lh-body);margin-top:2px}  /* J1141: 4行に潰れていた長い行を、題名＋補足の2段に */
-  .ichi a .n{font-size:var(--fs-sm);color:var(--muted);font-weight:600;flex-shrink:0}
+  .ichi a .n{font-size:var(--fs-sm);color:var(--muted);font-weight:600;flex-shrink:1;max-width:45%;text-align:right}  /* J1456: 200%拡大で『note ¥980 ›』が右へはみ出す→縮めて折り返す */
 
   .disclaimer{font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);text-align:left;padding:2px 2px}
   .dlink{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:8px;
@@ -558,6 +564,7 @@
             <div class="lbl"><b id="ringNum">0/10</b><span>今日</span></div>
           </div>
         </div>
+        <p class="first">はじめは10問から。○×か4択を1問ずつ答えると、その場で解説が出ます（約2分）。</p>
         <button class="cta" id="startToday"><span id="ctaLabel">今日のワークアウト開始</span><span class="hint" id="ctaHint"></span></button>
         <button class="cta resume" id="resumeBtn" style="display:none">▶ 前回の続きから（<span id="resumeN">0</span>問）</button>
       </div>
@@ -1327,12 +1334,13 @@ function renderHome(){
   }else rb.style.display="none";
   // weak
   const w=document.getElementById("weakCard");const st=computeStats();
+  const emp=st.answered===0&&!S.streak&&!S.todayCount;document.getElementById("v-home").classList.toggle("is-empty",emp);
   if(st.answered>=5){const wa=weakestArea();if(wa){w.style.display="";document.getElementById("weakName").textContent=AREAS[wa].name+"（到達度 "+areaStats(wa).mastery+"%）";w.dataset.area=wa;}}
   else w.style.display="none";
   // badges strip
   document.getElementById("badgeStrip").innerHTML=BADGES.map(b=>{const on=S.badges.includes(b.id);
     return `<div class="bchip ${on?"on":""}"><div class="bi">${b.ic}</div><div class="bn">${b.n}</div></div>`;}).join("");
-  document.getElementById("mastery").innerHTML=masteryHTML();
+  document.getElementById("mastery").innerHTML=emp?'<p class="m-empty">まだ解いていません。最初の10問を解くと、4分野の到達度がここに出ます。</p>':masteryHTML();
   // 広告②：学習メニュー下。低ハードルなオンスクを1枠だけ
   document.getElementById("promoHome").innerHTML=adCard("onsuku",
     "スキマ学習をもっと",

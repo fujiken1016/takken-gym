@@ -194,9 +194,10 @@
       "会員登録もメールアドレスも不要で、どこにも送信していません。</p>";
 
     if (!done.length) {
-      html +=
-        '<p class="sn-note">まだ記録がありません。下の分野をひとつ解くと、' +
-        "ここに正答率が残って、次に来たとき続きから復習できます。</p>";
+      /* J1456: 初めての人には見出しと「記録なし」の大きな枠を出さない（手本 Duolingo＝新規画面は0の数字を見せない）。端末内保存の説明だけ1枠で残す */
+      html =
+        '<p class="sn-lead" style="margin:0">解いた結果はこの端末の中だけに残り、どこにも送信しません。' +
+        "分野をひとつ解くと、ここに正答率が出ます。</p>";
       box.innerHTML = html;
       anchor.parentNode.insertBefore(box, anchor);
       return;

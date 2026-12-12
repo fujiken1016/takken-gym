@@ -228,7 +228,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
 {"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},
 {"@type":"ListItem","position":2,"name":"宅建 力試し","item":"https://takken.mainichi-lab.com/chikaradameshi/"}]}
 </script>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212a"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップ</a>
@@ -238,7 +238,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
 <main>
 <article>
   <p class="bc"><a href="/">宅建GYM</a> ＞ 宅建 力試し</p>
-  <p>いまの実力を無料で力試しできるWebツールです。本試験と同じ<b>50問・120分の本番モード（無料Web模試）</b>は、そのまま<b>印刷・PDF保存</b>でき紙でも解けます。約2分の12問クイック診断もあり、どちらも50点満点でS〜C判定・分野別の弱点表示つき。登録不要・無料。</p>
+  <p class="tl">約2分の12問診断か、本番50問・120分の無料模試。S〜C判定つき・登録不要。</p>
 
   <div class="mtabs" role="tablist">
     <button type="button" id="mQuick" class="on">クイック12問<small>約2分・1問ごとに解説</small></button>
@@ -405,6 +405,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <a href="/courses/">▸ 通信講座の比較を見る（直前対策の選び方）</a>
   </div>
 
+  <p>いまの実力を無料で力試しできるWebツールです。本試験と同じ<b>50問・120分の本番モード（無料Web模試）</b>は、そのまま<b>印刷・PDF保存</b>でき紙でも解けます。約2分の12問クイック診断もあり、どちらも50点満点でS〜C判定・分野別の弱点表示つき。登録不要・無料。</p>
   <h2>このテストの仕組み</h2>
   <p>問題は宅建GYMの<a href="/ichimon/">分野別 一問一答（○×84問・解説つき）</a>と、本番モードの問46〜50用に一次情報（法令原文・公表統計）で作成した免除科目の専用問題から出題しています。<b>クイック12問</b>は本試験50問の配点比（宅建業法20問・権利関係14問・法令上の制限8問・税その他8問）に合わせて毎回12問を抽選し、分野ごとの正答率に本試験の配点を掛けて50点満点に換算します。<b>本番モード</b>は本試験と同じ50問を出題順どおり（問1〜14権利関係／問15〜22法令上の制限／問23〜25税・その他／問26〜45宅建業法）に並べ、1問1点の50点満点で採点します。問46〜50は本試験と同じ<b>免除科目の専用問題</b>（問46住宅金融支援機構・問47景品表示法〔表示規約〕・問48統計・問49土地・問50建物）を出題します。統計（問48）の数値は<a href="/blog/takken-toukei-2026">統計まとめ記事</a>と同じ公表資料に基づきます。○×形式のため実際の4択より正答しやすい点に注意してください。法令基準日は令和8年（2026年）4月1日です。</p>
 
@@ -982,7 +983,7 @@ window.__NXT={"gyoho": {"name": "宅建業法", "field": {"u": "/ichimon/gyoho",
    h+='<div class="pbreak"></div><div class="ph1">解答・解説</div>';
    h+='<p class="pmeta">全'+n+'問、令和8年（2026年）4月1日施行の法令を基準に検算済みです（正解・設問・解説の三者整合と法令内容を全問チェック）。'+
       '免除科目（問46〜50）は、住宅金融支援機構法・不動産の表示に関する公正競争規約施行規則の条文原文と、国土交通省の公表統計で裏を取っています。</p>';
-   h+='<table class="pa"><thead><tr><th>問</th><th>正解</th>'+(mine?'<th>あなた</th>':'')+'<th>解説</th></tr></thead><tbody>';
+   h+='<table class="pa"><thead><tr><th scope="col">問</th><th scope="col">正解</th>'+(mine?'<th scope="col">あなた</th>':'')+'<th scope="col">解説</th></tr></thead><tbody>';
    list.forEach(function(it){
      var my='';
      if(mine){var v=mine[it.no];my='<td class="k">'+(v===undefined||v===null?'—':(v?'○':'×'))+(v===undefined||v===null||v===it.a?'':' ✗')+'</td>';}

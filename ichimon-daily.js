@@ -219,8 +219,8 @@
       var html =
         '<h2 class="sn-t" style="border-left:0;padding-left:0">今日の10問</h2>' +
         '<p class="d10-no">' + jpDate(today) + "・第" + setNo(today) + "回（全" + FIELDS.length + "分野の○×から日替わり）</p>" +
-        '<ul class="d10-chips"><li>連続<b>' + n + "</b>日</li><li>最高<b>" + (st.best || 0) + "</b>日</li></ul>";
-      var label;
+        (n || st.best ? '<ul class="d10-chips"><li>連続<b>' + n + "</b>日</li><li>最高<b>" + (st.best || 0) + "</b>日</li></ul>" : "");
+      var label; /* J1456: 初めての人（連続0・最高0）には0の数字チップを出さない（手本 Duolingo） */
       if (doneToday) {
         html += '<p class="d10-msg">今日の10問は解き終わりました（' + (st.lastOk != null ? st.lastOk + "問正解" : "記録済み") + "）。次は明日0時に切り替わります。</p>";
         label = "今日の10問をもう一度解く";

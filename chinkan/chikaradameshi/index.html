@@ -103,7 +103,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"賃管士 力試し｜無料12問ミニテスト・50点換算の判定つき | 宅建GYM","url":"https://takken.mainichi-lab.com/chinkan/chikaradameshi/","inLanguage":"ja","datePublished":"2026-08-30","dateModified":"2026-11-29"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"何点取れれば合格できますか？","acceptedAnswer":{"@type":"Answer","text":"このテストの点数で合否は判断できません。○×と4択では正答率が変わりますし、12問では出題範囲の一部しか触れていません。使いどころは「どの分野が弱いか」を2分で切り分けることで、合否の予測ではありません。"}},{"@type":"Question","name":"毎回同じ問題が出ます。","acceptedAnswer":{"@type":"Answer","text":"プールが30問なので、続けて回せば重なります。ただし分野ごとに引き直すため、同じ12問がそろうことはまずありません。すべての問題を順番に確認したいときは、一問一答のページで30問を通して解いてください。"}},{"@type":"Question","name":"宅建に受かっています。どこから手をつけるべきですか？","acceptedAnswer":{"@type":"Answer","text":"賃貸住宅管理業法とサブリース規制です。この2分野は宅建では扱わないので、宅建の貯金が効きません。逆に賃貸借は借地借家法と民法の重なりが大きいので、後回しにしても崩れにくい分野です。"}},{"@type":"Question","name":"法改正には対応していますか？","acceptedAnswer":{"@type":"Answer","text":"令和8年（2026年）4月1日を法令基準日として作っています。それ以降に施行された改正は反映していません。"}},{"@type":"Question","name":"結果はどこかに残りますか？","acceptedAnswer":{"@type":"Answer","text":"残りません。ページを閉じると消えます。記録したいときは「結果をコピーする」を使ってください。点数と分野ごとの当たり外れの形だけが入り、問題文や正解は入らないので、勉強仲間にそのまま送れます。"}}]}</script>
 <style>.hero{margin:0 0 18px}.hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}</style>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212a"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/chinkan/">← 賃貸不動産経営管理士トップへ</a>
@@ -114,7 +114,7 @@
 <article>
 <figure class="hero"><img src="/chinkan/img/chikaradameshi.webp" srcset="/chinkan/img/chikaradameshi-s.webp 480w,/chinkan/img/chikaradameshi.webp 960w" sizes="(max-width:640px) 100vw,720px" width="960" height="540" alt="チェックリストと鉛筆を描いたイラスト" fetchpriority="high" decoding="async"></figure>
   <p class="bc"><a href="/">宅建GYM</a> ＞ <a href="/chinkan/">賃貸不動産経営管理士</a> ＞ 賃管士 力試し</p>
-  <p><b>賃貸不動産経営管理士（賃管士）</b>のいまの実力を<b>約2分</b>で力試しできる無料ミニテストです。<b>賃貸住宅管理業法5問・サブリース規制3問・賃貸借（民法・借地借家法）4問</b>の計12問を毎回ランダムに出題し、結果を<b>50点満点に換算してS〜Cで判定</b>。正誤と一緒に<b>根拠条文</b>も表示します。登録不要・無料。</p>
+
 
   <div class="tr" id="tr">
     <div class="tbar"><span>第 <b id="tno">1</b> / 12 問</span><span>正解 <b id="tok">0</b></span></div>
@@ -130,6 +130,8 @@
     </div>
   </div>
 
+  <p><b>賃貸不動産経営管理士（賃管士）</b>のいまの実力を<b>約2分</b>で力試しできる無料ミニテストです。<b>賃貸住宅管理業法5問・サブリース規制3問・賃貸借（民法・借地借家法）4問</b>の計12問を毎回ランダムに出題し、結果を<b>50点満点に換算してS〜Cで判定</b>。正誤と一緒に<b>根拠条文</b>も表示します。登録不要・無料。</p>
+
   <div class="tr" id="tres" hidden>
     <div class="rhead">
       <div style="font-size:13px;font-weight:700;color:var(--muted)">あなたの力試し結果（50点換算）</div>
@@ -138,7 +140,7 @@
       <p class="rline">直近3年の合格基準点は50問中35〜38点（令和7年度は38点）。<br>（○×形式のため、あくまで知識の網羅度の目安です）</p>
     </div>
     <table class="rtable">
-      <thead><tr><th>分野</th><th style="text-align:right">正解</th><th>内訳</th></tr></thead>
+      <thead><tr><th scope="col">分野</th><th style="text-align:right" scope="col">正解</th><th scope="col">内訳</th></tr></thead>
       <tbody id="rRows"></tbody>
     </table>
     <div class="weak" id="rWeak" hidden></div>

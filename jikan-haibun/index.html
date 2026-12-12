@@ -114,7 +114,7 @@
 {"@type":"ListItem","position":2,"name":"宅建 時間配分・解く順番シミュレータ","item":"https://takken.mainichi-lab.com/jikan-haibun/"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"宅建 時間配分・解く順番シミュレータ【2026】","url":"https://takken.mainichi-lab.com/jikan-haibun/","applicationCategory":"UtilityApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"宅建試験の時間配分と解く順番を、受験区分・解く順番・権利関係の方針・見直し時間から計算し、13時開始の実際の時刻に変換して表示する無料ツール。","publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/"},"datePublished":"2026-09-02","dateModified":"2026-10-31"}</script>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212a"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップ</a>
@@ -126,15 +126,14 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ 時間配分・解く順番シミュレータ</p>
   <p class="exam-ended" style="background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:1rem;line-height:1.85"><b>令和8年度の宅建試験（2026年10月18日実施）は終了しました。</b>令和9年度（2027年）の試験時間・出題数は、機構の試験案内で確認してください。13時開始・2時間・50問の構成が変わらなければ、このツールはそのまま使えます。</p>
 
-  <p>宅建試験の時間配分は、「権利関係35分・業法35分」のように<b>持ち時間（分）</b>で語られることがほとんどです。ところが本番で腕時計に表示されているのは分数ではなく<b>時刻</b>です。「業法に35分」と決めていても、当日「今14時08分。これは間に合っているのか？」を暗算する余裕はまずありません。</p>
-  <p>このページは、あなたが選んだ条件から各分野の持ち時間を計算し、それを<b>13時00分開始の実際の時刻に変換して</b>表示します。当日やることは、腕時計と表を見比べるだけになります。</p>
+  <p class="tl">条件を4つ選ぶだけ。分ではなく、13時00分開始の実際の時刻に直した時間割が出ます。</p>
 
   <div class="q">
     <h2>① 受験区分</h2>
     <p class="note">登録講習（5問免除）の修了者は、開始が10分遅く、問46〜50が出題されません。</p>
     <div class="opts" data-g="kubun">
-      <button type="button" class="opt" data-v="ippan" aria-pressed="true">一般の受験者<small>13:00〜15:00／120分・50問</small></button>
-      <button type="button" class="opt" data-v="menjo" aria-pressed="false">5問免除（登録講習修了）<small>13:10〜15:00／110分・45問</small></button>
+      <button type="button" class="opt" data-v="ippan" aria-pressed="true">一般の受験者<small>13:00〜15:00<br>120分・50問</small></button>
+      <button type="button" class="opt" data-v="menjo" aria-pressed="false">5問免除（登録講習修了）<small>13:10〜15:00<br>110分・45問</small></button>
     </div>
   </div>
 
@@ -190,6 +189,8 @@
   </div>
 
   <h2>なぜ「分」ではなく「時刻」で持つのか</h2>
+  <p>宅建試験の時間配分は、「権利関係35分・業法35分」のように<b>持ち時間（分）</b>で語られることがほとんどです。ところが本番で腕時計に表示されているのは分数ではなく<b>時刻</b>です。「業法に35分」と決めていても、当日「今14時08分。これは間に合っているのか？」を暗算する余裕はまずありません。</p>
+  <p>このページは、あなたが選んだ条件から各分野の持ち時間を計算し、それを<b>13時00分開始の実際の時刻に変換して</b>表示します。当日やることは、腕時計と表を見比べるだけになります。</p>
   <p>時間配分が崩れる原因は、配分そのものより<b>途中で現在地を見失うこと</b>にあります。「業法に35分」という決め方だと、業法を始めた時刻を覚えていなければ残りが分かりません。1つの分野を解き終えるたびに「開始が13時5分だったから、35分後は13時40分で……」と引き算する必要があり、その暗算は焦っているときほど失敗します。</p>
   <p>一方、上の表のように<b>終了時刻</b>を持っておけば、腕時計を見た瞬間に判断が終わります。14時00分の時点で予定より遅れていると分かれば、その場で「権利関係の長文は飛ばす」と切り替えられます。試験終了間際に気づくのでは、もう取り返せません。</p>
 
