@@ -281,6 +281,7 @@
         var p = box.parentNode;
         if (p) p.removeChild(box);
         renderHub();
+        toast("達成度の記録を消しました"); /* J888(K83) トースト通知：消した結果を4.5秒（既存の toast を再利用） */
       });
     }
   }
