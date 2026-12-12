@@ -199,7 +199,7 @@
   .dday{font-size:var(--fs-sm);font-weight:600;color:var(--brand);text-align:left;line-height:var(--lh-ui);flex:1 0 100%;margin:2px 0 0}  /* J1141: 補足文は見出しの下に左寄せ（右寄せ2行で見出し行を押し下げていた） */
   .routes{display:flex;flex-direction:column;gap:10px}
   .rt{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);
-    border-left:1px solid var(--line);position:relative;border-radius:var(--r-sm);padding:14px 14px 14px 17px;min-height:60px;
+    border-left:1px solid var(--line);position:relative;border-radius:var(--r-sm);padding:12px 14px 12px 17px;min-height:60px;
     text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .12s,border-color .2s}
   .rt::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:var(--line-strong)}  /* J1141: 左バーは角丸に沿って三日月にならないよう内側の棒に */
   .rt.top::before{background:var(--brand)}
@@ -209,7 +209,7 @@
   .rt .txt{display:block;flex:1;min-width:0}
   .rt .q{display:block;font-size:var(--fs-sm);color:var(--muted);font-weight:600;letter-spacing:.02em;line-height:var(--lh-ui)}
   .rt .t{display:block;font-size:var(--fs-base);font-weight:700;line-height:var(--lh-tight);margin-top:4px}
-  .rt .d{display:block;font-size:var(--fs-sm);color:var(--muted);line-height:var(--lh-body);margin-top:4px}
+  .rt .d{display:block;font-size:var(--fs-sm);color:var(--muted);line-height:1.6;margin-top:3px}  /* J1513(K96): 入口カード136→約122px。補足文の行間1.85→1.6（手本 スタディサプリ1.5・Yahoo!ニュース1.4・本文は1.85のまま） */
   .rt .chev{color:var(--muted);font-size:var(--fs-lead);font-weight:700;flex-shrink:0}
   .rt.top{background:var(--brand-soft)}
   .rt.top .t{font-size:var(--fs-lead)}
@@ -768,15 +768,16 @@
         <div class="rstat"><b id="rTime">–</b><span>タイム</span></div>
         <div class="rstat"><b id="rStreak">–</b><span>連続日数</span></div>
       </div>
+      <!-- J1513(K86): 結果の主操作（もう一度・ホームへ）を、長い復習リストの下ではなく成績の直下＝最初の画面に -->
+      <button class="btn btn-primary" id="rFixWrong" style="display:none;width:100%;margin:4px 0 0">まちがえた問題だけ復習する</button>
+      <div style="display:flex;gap:10px;margin-top:10px">
+        <button class="btn btn-ghost" id="rHome">ホームへ</button>
+        <button class="btn btn-ghost" id="rAgain">もう一度</button>
+      </div>
       <div id="promoResult"></div>
       <div id="rReviewWrap">
         <div class="sec"><h2>まちがえた問題の復習</h2></div>
         <div class="rev-list" id="rReview"></div>
-      </div>
-      <button class="btn btn-primary" id="rFixWrong" style="display:none;width:100%;margin-top:4px">まちがえた問題だけ復習する</button>
-      <div style="display:flex;gap:10px;margin-top:4px">
-        <button class="btn btn-ghost" id="rHome">ホームへ</button>
-        <button class="btn btn-ghost" id="rAgain">もう一度</button>
       </div>
     </section>
 
@@ -1339,7 +1340,7 @@ function renderHome(){
   document.getElementById("ringNum").textContent=tc+"/"+goal;
   const C=214,off=C-(goal?tc/goal:0)*C;document.getElementById("ringFg").style.strokeDashoffset=Math.max(0,off);
   const cta=document.getElementById("ctaLabel"),hint=document.getElementById("ctaHint");
-  if(S.todayCount>=goal){cta.textContent="目標達成！もう1セット";hint.textContent="目標達成、おつかれさま";}
+  if(S.todayCount>=goal){cta.textContent="目標達成！もう1セット";hint.textContent="";/* J1513: ラベルと同じ『目標達成』の繰り返しで2行（77px）になっていた→ラベル1本・53px */}
   else{cta.textContent="今日のワークアウト開始";const due=dueCount();hint.textContent=due>0?"復習"+due:"";}
   // resume
   const rb=document.getElementById("resumeBtn");
