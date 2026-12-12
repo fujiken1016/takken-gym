@@ -42,7 +42,6 @@
  .pcard.has-th .pt,.pcard.has-th .pd,.pcard.has-th .pm{padding:0 16px}
  .pcard.has-th .pt{padding-top:12px}
  .pcard.has-th .pm{padding-bottom:14px}
- @media(min-width:560px){.pcard.has-th{grid-template-columns:160px 1fr;column-gap:16px}.pcard.has-th .pth{grid-column:1;grid-row:1/span 3;width:160px;height:100%;min-height:90px}.pcard.has-th .pt,.pcard.has-th .pd,.pcard.has-th .pm{grid-column:2;padding-left:0}.pcard.has-th{height:172px}.pcard.has-th .pt,.pcard.has-th .pd{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
   p.page-updated{word-break:keep-all}
  /* J919 組版（K11）：文節で折る・最終行を短くしない（表の中は幅が狭いので文節指定なしで均等に） */
  h1,h2,h3{word-break:auto-phrase;text-wrap-style:balance}
@@ -58,14 +57,14 @@
 .pd,.pt{word-break:auto-phrase;overflow-wrap:anywhere;min-width:0}
 /* J1194(K96) 2026-12-04：スマホで一覧が1枚362pxの大カード×192枚＝約84,000pxだった（手本 マイベスト/note の一覧は小サムネ＋題名の横並び）。
    ≤559px だけ「サムネ112×63＋題名・日付／説明は全幅2行」の行カードにして約1/2.3に。PC幅（≥560px）は従来どおり */
-@media(max-width:559px){
- .plist li{margin:0 0 10px}
- .pcard.has-th{grid-template-columns:112px 1fr;grid-template-areas:"th pt" "th pm" "pd pd";column-gap:12px;row-gap:0;padding:12px;border-radius:12px;align-content:start}
- .pcard.has-th .pth{grid-area:th;width:112px;height:63px;border-radius:8px;align-self:start}
- .pcard.has-th .pt{grid-area:pt;padding:0;font-size:15px;line-height:1.6;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
- .pcard.has-th .pm{grid-area:pm;padding:0;margin-top:6px;font-size:14px;line-height:1.4}
- .pcard.has-th .pd{grid-area:pd;padding:0;margin-top:10px;font-size:14px;line-height:1.7;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-}
+.plist li{margin:0 0 10px}
+ /* J1474(K96/K95) 2026-12-12：題名・説明の『…』切れをやめて全文を出す（手本 マイベスト/5956 の商品カードは全文）。題名を全幅で先に置き、小サムネは説明の左に回り込ませる＝サムネの下に意味のない空きが出ない（float） */
+ .pcard.has-th{display:flow-root;padding:12px 14px;border-radius:12px}
+ .pcard.has-th .pt{display:block;padding:0;font-size:16px;line-height:1.55;overflow:visible;-webkit-line-clamp:unset}
+ .pcard.has-th .pth{float:left;width:96px;height:54px;margin:10px 12px 4px 0;border-radius:8px}
+ .pcard.has-th .pd{display:block;padding:0;margin-top:8px;font-size:14px;line-height:1.7;overflow:visible;-webkit-line-clamp:unset}
+ .pcard.has-th .pm{display:block;padding:0;margin-top:6px;font-size:14px;line-height:1.4}
+ @media(min-width:560px){.pcard.has-th{padding:16px 18px}.pcard.has-th .pth{width:160px;height:90px;margin:12px 16px 4px 0}.pcard.has-th .pd{font-size:15px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -255,7 +254,7 @@
 {"@type":"ListItem","position":195,"name":"宅建 法令上の制限・税 問15〜25は何が出たか｜令和5〜8年度の44問を分類","url":"https://takken.mainichi-lab.com/blog/takken-seigen-zei-shutsudai-4nen"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"宅建GYM ブログ記事一覧｜勉強法・法改正・統計・試験当日・合格後まで | 宅建GYM","url":"https://takken.mainichi-lab.com/blog/","inLanguage":"ja","datePublished":"2026-08-14","dateModified":"2026-12-01"}</script>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212a"><!-- /ux3:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
@@ -281,848 +280,848 @@
   <p class="catlead">これから始める人、勉強量と期間の見積もりを立てたい人向け。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-2027-hajimeru-matome">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 2027年に向けて今から始める人へ｜記事まとめ・読む順番</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和9年度（2027年）に向けて、日程・計画・分野・過去問・費用・直前期・結果発表後の記事を、読む順番の6ステップで整理しました。</span>
       <span class="pm">公開 2026-12-12</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-2027-calendar">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 令和9年度の日付つき学習計画｜12月12日から本試験まで310日を5期に分ける</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">12月12日から本試験（原則どおりなら10月17日）まで310日を5期に分け、360時間なら週8.1時間の計画を日付つきで一覧にしました。</span>
       <span class="pm">公開 2026-12-12</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kakomon-nannen-nanshuu">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の過去問は何年分・何周？公開範囲と回し方（2027年向け）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">機構が公開する昭和63年度〜令和8年度の過去問の範囲、4年分200問・10年分500問の所要時間、法改正のずれ、令和9年度向けの3周の回し方。</span>
       <span class="pm">公開 2026-12-12</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-dokugaku-benkyohou">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の独学・勉強法｜合格するための進め方と順番【初心者向け】</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">独学で合格するための学習の順番、分野ごとの対策、過去問の使い方、スキマ時間の活用まで。まず1本目に読む記事です。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-benkyo-jikan">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の勉強時間の目安｜300〜400時間の内訳とスケジュール</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">合格に必要な勉強時間の目安は約300〜400時間。分野別の時間配分と、半年・3か月など期間別のスケジュール例をまとめました。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chokuzenki-2kagetsu">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 直前期2か月の勉強法｜10月の試験に向けた週別プラン（令和8年度の実例・来年の計画づくりにも）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">試験2か月前から間に合わせる週別スケジュール、直前期の優先順位、やってはいけない5つのこと、目標得点の作り方。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-reiwa9-nyuumon">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 令和9年度（2027年）を受ける人へ｜試験日は未発表、勉強はいつから始める？</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">来年の試験日・申込期間は未発表。決まっている受験資格・手数料・法令基準日を一次情報で整理し、1日の勉強時間から開始月を逆算。11〜12月にやる最初の2週間つき。</span>
       <span class="pm">更新 2026-10-31</span></a></li>
       <li><a class="pcard has-th" href="/blog/takken-ato-chintai-kanrigyomu">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建のあとに受けるなら｜賃管士と管理業務主任者を公式の数字で並べた</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和7年度の合格率は賃管士29.5％・管業19.6％・宅建18.7％。基準点・受験手数料・令和8年度の日程（申込は終了）を比較。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
       <li><a class="pcard has-th" href="/blog/takken-touroku-saitama">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">県のページは12月〜翌5月の審査を8週間程度と案内。窓口3か所の払い方の違い、申請日別の完了目安、宅建士証までを確認。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-chiba">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">郵送は簡易書留かレターパック（赤）。電子納付も使えます。修了証は10年有効、宅建士証の窓口は県庁ではなく協会。千葉県の公式ページで確認。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-iten">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">引っ越し・転職で登録の移転は要るのか。移転は任意、住所だけでは不可、手数料8,000円、取引士証は移転で失効するので同時に交付申請。条文と埼玉・千葉・大阪・神奈川の案内で整理。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-henkou-touroku">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったときの手続き</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">氏名・住所・本籍・勤め先が変わったときの変更登録と取引士証の書換え交付。住所だけなら裏面記載で足りること、書換え交付4,500円、旧姓併記、県ごとの順番の違い。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jitsumu-keiken">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の登録の実務経験2年とは｜数えられる仕事と、証明書がとれないとき</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">登録に要る実務経験2年の数え方。数えられる仕事と数えられない仕事、従業者名簿、証明書のつくり方、廃業で証明がとれないときの扱いを4都道府県の公表で整理。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shisho-saikofu">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">取引士証をなくした・汚した・壊したときの再交付。手数料は県が条例で定め、神奈川県と埼玉県は4,500円。紛失届、警察の届出、専任取引士の注意点まで。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shi-ninzu">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士は全国に何人？登録124万人・就業36.5万人【令和7年度末】</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の人数は数え方で3通り。資格登録者124万人・士証交付者59万人・就業者36.5万人を、機構と国土交通省の統計で10年の推移・都道府県別まで整理。</span>
       <span class="pm">更新 2026-11-28</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shi-nenrei">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の平均年齢は？登録者61.2歳・就業者50.0歳【令和7年度末】</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">資格登録者の平均61.2歳、就業者の平均50.0歳。年齢階層別の構成比、前年度からの増減、県別の平均年齢を機構の統計概要から整理。</span>
       <span class="pm">更新 2026-11-28</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shi-josei">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の女性比率は27.3%｜合格者は40.5%【令和7年度末】</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">就業者の女性は99,729人（27.3%）。令和8年度の合格者は40.5%。年代別・都道府県別の女性比率と32年間の変化を整理。</span>
       <span class="pm">更新 2026-11-28</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyousha-suu">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者は全国に何社？133,727業者・廃業等4,762【令和7年度末】</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者は133,727業者で12年連続増。新規と廃業、法人と個人、従事者の規模、専任取引士のルール、免許取消の件数を統計で整理。</span>
       <span class="pm">更新 2026-11-28</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-juken-ritsu">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の受験率は80.2%｜令和8年度と11年度の推移</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度の申込者307,254人のうち受験したのは246,440人（80.2%）。10年の受験率、一般と登録講習修了者、男女、47都道府県別の違いを機構の資料で整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-moushikomi-suii">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の申込者数・受験者数・合格者数の推移｜平成28年度〜令和8年度</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">平成28年度から令和8年度の申込者・受験者・合格者・合格率・基準点を一覧に。申込者は25.0%増、合格者は49.9%増。令和2・3年度は2回に分けて掲載。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-moushikomi-todofuken">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の申込者数 都道府県別｜令和8年度は14都府県で増加</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度の申込者は全国で+1,155人。14都府県で増え31道府県で減少。47都道府県の申込者数・前年度比・シェアを機構の総括表から一覧に。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tensu-kaiji">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の点数開示｜マイページで得点と解答内容を見る方法【令和8年度】</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建の得点と解答内容は、マイページで11月26日から見られます。対象はインターネット申込者のみ。手順と対象外の人、マークシートの写しの扱いを整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-goukakushousho-todoku">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の合格証書はいつ届く？合格発表日に簡易書留で発送・不合格通知なし</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建の合格証書は合格発表日に簡易書留で発送。当日必着ではなく、不合格者への通知はありません。届かないときの順番と、送り先の注意点を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-5mon-menjo">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の5問免除は有利か｜基準点は常に5点下がり、修了者の合格率は24.2%</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建の5問免除（登録講習修了者）は45問で受験。基準点は一般より常に5点低く、令和8年度の合格率は24.2%（一般17.1%）。条件と注意点も整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kijunten-goukakuritsu">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の合格点が高い年は合格率も高い？11回の基準点と合格率を並べた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建の合格基準点は33〜38点と動く一方、合格率は15〜19%台。11回の10月試験を並べて、点数と合格率の関係を確認しました。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-moushikomi-henkou">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の申込後にできる変更・できない変更｜取消・会場・50問→45問・返金</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建は申込み後に取消も会場変更もできず、受験手数料は原則返還されません。住所・改姓の変更方法と、受験票が届かないときの対応を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-mon27-fukusuukai">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 令和8年度 問27は2と3が両方正解｜複数解になった理由と自己採点</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度の宅建 問27は、選択肢2と3の両方が正解です。複数解になった理由、宅建業法78条2項、自己採点の直し方を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kekkaku-youken">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士に登録できない人｜欠格要件12号と「5年」の数え方</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の登録ができない人（業法18条1項の欠格事由12号）を6つの型に整理。5年の数え方、罰金で欠格になる罪、成年被後見人が外れた経緯、30日届出まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-senniin-kazoekata">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">専任の宅建士は何人必要？5人に1人の数え方と案内所・兼任の線引き</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">専任の宅建士の人数は、事務所は従事者5人に1人以上、案内所は1人以上。従事者の数え方、兼任の線引き、不足したときの2週間の措置を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-dokusen-gyomu">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士にしかできない仕事は3つ｜重説の説明と、35条・37条書面の記名</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士にしかできない仕事は3つ（重説の説明・35条書面の記名・37条書面の記名）。宅建士証の提示、IT重説の4条件、押印廃止と電子化まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-menkyo-hiyou">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業の免許｜有効期間5年・更新は90〜30日前・営業保証金と保証協会</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業の免許は有効期間5年、更新は90〜30日前。営業保証金は本店1,000万円、保証協会なら分担金60万円。大臣免許の費用と免許後の流れを整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shi-shobun">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の処分｜指示・事務禁止（最長1年）・登録消除の違い</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の処分は指示・事務禁止（1年以内）・登録消除の3段階。業法68条の3事由、消除になる場合、5年の再登録制限、士証の提出と返納を条文で整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shisho-kojinjouhou">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士証の住所・旧姓｜提示のときの個人情報の守り方</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士証の記載事項（住所を含む）と、提示が必要な場面。住所欄に剥がせるシールを貼って提示してよい、旧姓を併記できる、という国土交通省の運用を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-menkyo-koushin">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業の免許の更新｜満了日の数え方・期限切れ・免許換え・廃業届</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業免許の更新を満了日の数え方から整理。申請期間の日付例、期限切れのとき、免許換えの3パターン、変更届・廃業届の30日、免許証番号の（）の意味まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jimusho-bihin">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者が事務所に備えるもの｜標識・名簿・帳簿・報酬額の保存期間</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者の事務所に必要な5点セットを条文で整理。標識・報酬額の掲示・従業者証明書・従業者名簿・帳簿の置き場所、保存期間（名簿10年・帳簿5年）、罰則の違い。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-koukoku-kisei">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業の広告規制｜誇大広告・おとり広告・広告開始時期・取引態様</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業法32・33・34条の広告ルールを整理。誇大広告の8項目、おとり広告、建築確認前は広告できない、取引態様は広告と注文の2回、罰則と処分の違いまで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-baikai-keiyaku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">媒介契約の3種類｜一般・専任・専属専任の違いを条文と約款で比較</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">媒介契約の一般・専任・専属専任を比較表で整理。重ねて依頼できるか、自己発見取引、3か月、レインズ登録7日・5日、報告2週間・1週間、書面の記載事項まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-baikai-houshu">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">仲介手数料の上限｜400万円超は3%+6万円＋税・800万円以下は上限33万円・賃貸は1か月分</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">仲介手数料の上限を告示で整理。売買は200万円・400万円で区切る3段階、800万円以下は33万円、賃貸は1.1か月分と居住用の0.55か月分。代金・家賃別の早見表つき。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kashi-rikou">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">新築住宅の瑕疵担保と保証金｜売主の宅建業者は10年・1戸2,000万円〜の備え</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅瑕疵担保履行法を整理。売主の宅建業者は引渡しから10年の責任に備えて供託か保険。供託額は1戸2,000万円・戸数で計算、基準日3月31日、届出と50日の制限、買主の還付。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-juyo-jiko-kisai">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">重要事項説明の記載事項｜35条1項の15項目を、売買と賃貸で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">重要事項説明の記載事項を条文で整理。35条1項の15項目、売買と賃貸の違い、14号の省令事項、説明の相手が宅建業者のとき、違反したときの処分と罰則まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-37jo-shomen">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">37条書面の記載事項｜必ず書く事項と、35条書面との違い</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">37条書面を条文で整理。契約成立後に遅滞なく交付、必ず書く事項と定めがあるとき書く事項、賃貸のとき、35条書面との違い、説明と提示が不要な理由、違反したときの罰金まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-benzai-hoshokin">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">弁済業務保証金とは｜保証協会の分担金60万円・還付と期限の整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">弁済業務保証金を条文で整理。営業保証金との違い、分担金60万円・30万円、保証協会の供託1週間、還付の認証、還付充当金2週間、地位を失ったとき、35条の2の説明まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kinshi-koui">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者の禁止行為｜47条・47条の2の6つと、罰則の重さの違い</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者の禁止行為を条文で整理。47条の3つ（不告知・不当報酬・手付の貸付け）、47条の2の3つ（断定的判断・威迫・省令の行為）、故意の要否、罰則の重さ、預り金の返還拒否まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chintai-kanri-hou">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸住宅管理業法とは｜200戸の登録・業務管理者・サブリース規制</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃貸住宅管理業法を条文で整理。管理業と特定賃貸借（サブリース）の違い、登録は200戸以上・5年更新、業務管理者の要件と職務、契約前後の書面、誇大広告の禁止、罰則まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-himitsu-gimu">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者・宅建士の守秘義務｜45条・75条の3と、信用失墜行為の禁止</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">守秘義務を条文で整理。業者の45条と従業者の75条の3、廃業・退職後も続く点、正当な理由の4つの例、宅建士の15条・15条の2・15条の3、50万円以下の罰金と告訴の要否まで。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-nochi-hou">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">農地法3条・4条・5条の違い｜許可権者と市街化区域の届出</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">農地法3条・4条・5条の違いを条文で整理。許可権者、市街化区域の届出、国・都道府県の協議、許可がないときの効力、罰則、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kokudo-jigo-todokede">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">国土利用計画法の事後届出｜2週間・面積・届出者・勧告</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">国土利用計画法の事後届出を条文で整理。契約から2週間以内、届出者は買主、面積は2,000・5,000・10,000㎡、勧告は3週間以内、注視区域・規制区域との違いまで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kaihatsu-kyoka">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">開発許可の面積と例外｜都市計画法29条を区域別に整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">開発許可を条文で整理。許可が要る面積（1,000㎡・3,000㎡・1ha）、市街化調整区域は面積不問、例外の11号、特定工作物、検査済証の公告と建築制限まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-eigyo-hoshokin-kanpu">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">営業保証金の還付と取戻し｜不足額2週間・公告6か月・例外</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">営業保証金の還付と取戻しを条文で整理。還付を受けられる人、不足額の追加供託は2週間、取戻しの公告は6か月以上、公告が要らない場合、保管替えまで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-annaijo-todoke">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">案内所の届出｜10日前・専任の宅建士・標識を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">案内所の届出を条文で整理。業務開始の10日前までに届出、対象は4つの場所、専任の宅建士は1人以上、標識は契約しない案内所にも必要、罰則まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kenpei-yoseki">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">建蔽率・容積率の計算｜角地の緩和・前面道路・加重平均</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建蔽率・容積率の計算を条文で整理。用途地域別の数字、角地・耐火建築物の+10%、前面道路12m未満の4/10と6/10、加重平均、延べ面積に入らない部分まで、計算例つき。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kukaku-seiri">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">土地区画整理法の流れ｜仮換地・換地処分・保留地・清算金を条文で整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">土地区画整理法の流れを条文で整理。施行者、組合の設立、建築行為の制限、仮換地、換地処分の効果、保留地、清算金、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-moridori-kisei">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">盛土規制法の区域と許可｜宅地造成等工事規制区域・特定盛土等規制区域の違い</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">盛土規制法の2つの規制区域を条文で整理。許可と届出の使い分け、崖1m・2m・500平方メートルの数字、届出の期限、罰則、宅建業法の重要事項説明との関係まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-setsudou-gimu">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">接道義務と道路の種類｜2項道路・位置指定道路・43条2項許可を条文で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">接道義務を条文で整理。道路の定義（幅員4メートル）、2項道路と中心線から2メートル、位置指定道路の基準、43条2項の例外、道路内の建築制限、引っかけまで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shakuchiken">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">借地権の期間と更新｜普通借地権と定期借地権の違いを条文で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">借地権を条文で整理。存続期間30年、更新後の20年と10年、正当事由、建物の登記による対抗力、建物買取請求権、定期借地権3種の違いまで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shakuya">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">借家の更新と定期借家｜借地借家法の期間・解約・正当事由を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">借家を条文で整理。期間1年未満の扱い、更新拒絶の通知期間、賃貸人6か月・賃借人3か月の解約、正当事由、造作買取請求権、定期借家の要件まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-hoshou-renzai">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">保証と連帯保証の違い｜催告の抗弁・極度額・元本確定を条文で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">保証と連帯保証を条文で整理。書面の要件、催告・検索の抗弁、連帯保証の効力、個人根保証の極度額、元本確定事由、情報提供義務、公正証書まで。</span>
       <span class="pm">更新 2026-11-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyousha-meibo">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者名簿の閲覧と変更の届出｜8条・9条・10条・11条と廃業届を条文で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者名簿を条文で整理。名簿の登載事項、変更の届出（30日以内）の対象の号、閲覧できる書類、廃業等の届出の義務者と免許失効の時期、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kyotakusho-setsumei">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">供託所等の説明（35条の2）｜営業保証金と保証協会の説明を重要事項説明と比べて整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">35条の2の供託所等の説明を条文で整理。説明する相手と時期、保証協会の社員かどうかによる3パターン、重要事項説明（35条）との違い、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-shoujo">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の登録の消除｜死亡等の届出（21条）・22条の消除・68条の2の処分を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の登録の消除を条文で整理。死亡等の届出（30日以内）と届出義務者、22条の消除事由、68条の2の処分、5年の欠格、宅建士証の返納、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chiku-keikaku">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">地区計画の届出と勧告｜都市計画法58条の2・12条の5を条文で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">地区計画を条文で整理。地区計画等の5種類、定める区域、地区整備計画の内容、届出（着手の30日前・市町村長）と勧告、届出不要の行為、建築基準法68条の2の条例、重要事項説明との関係まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-teitouken">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">抵当権と法定地上権｜効力の範囲・順位・第三取得者・388条の4要件を条文で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">抵当権を条文で整理。効力の及ぶ範囲、順位と利息2年分、代価弁済と抵当権消滅請求、賃貸借との関係、法定地上権の4要件と一括競売、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jikou">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">時効の完成猶予と更新｜取得時効20年・10年、債権5年・10年を条文で整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">民法の時効を条文で整理。取得時効の20年と10年、債権の消滅時効の5年と10年、完成猶予と更新の違い、援用と放棄、不法行為や生命・身体の特例、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kubun-ketsugi">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">区分所有法の決議要件一覧｜普通決議・3分の2・4分の3・5分の4を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">区分所有法の決議要件を現行条文で整理。普通決議・3分の2・4分の3・5分の4の違い、定足数のある決議、招集通知1週間前と建替えの2か月前、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kyoyuu">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">共有と共有物の分割｜変更は全員・管理は持分の過半数・保存は単独を民法で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">民法の共有を条文で整理。変更は全員の同意、管理は持分の価格の過半数、保存は単独。分割請求と5年の禁止特約、裁判による分割、所在等不明共有者の特例、引っかけまで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-souzoku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相続の基本｜法定相続分・代襲相続・遺留分・相続放棄を民法の条文で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">民法の相続を条文で整理。相続人の順位と法定相続分、代襲相続（兄弟姉妹は一代限り）、遺留分の割合、承認・放棄の3か月、計算例と引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-fudosan-touki">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">不動産登記法の基本｜表題部と権利部・共同申請・相続登記の義務化を条文で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">不動産登記法を条文で整理。表題部と権利部（甲区・乙区）、共同申請の原則と単独申請の例外、表示に関する登記の1か月、相続登記の3年と住所変更の2年、仮登記と本登記の順位まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chika-kantei">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">地価公示と鑑定評価｜公示価格・基準地価・路線価・固定資産税評価額と3つの手法</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">地価公示法を条文で整理。公示価格は1月1日・2人以上の鑑定士、基準地は7月1日・1人以上。路線価と固定資産税評価額の違い、鑑定評価の3つの手法、正常価格など4つの価格の種類まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kiko-gyomu">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">住宅金融支援機構の業務｜証券化支援・直接融資・団体信用生命保険を13条で整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅金融支援機構の業務を13条で整理。貸付債権の譲受け、特定債務保証、住宅融資保険、災害・マンション共用部分・高齢者向けなどの直接融資、団体信用生命保険、令和8年4月施行の追加分まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-hanzai-shueki">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">犯罪収益移転防止法と宅建業者｜取引時確認・7年保存・疑わしい取引の届出を条文で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者が犯罪収益移転防止法で負う義務を条文で整理。対象になる取引、取引時確認の4項目、7年保存、疑わしい取引の届出と秘匿義務、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-fudosan-shutokuzei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">不動産取得税の計算と軽減｜免税点・税率3%・課税標準の特例を令和8年4月の改正後で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">不動産取得税を条文で整理。課税標準は台帳の価格、新築住宅は1200万円控除、宅地は2分の1、税率は3%。令和8年4月の免税点の引上げと、特例の期限まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-zoyo-juutaku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">住宅取得等資金の贈与税の非課税｜1000万円・500万円・40㎡・翌年3月15日を条文で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅取得等資金の贈与税の非課税を条文で整理。限度額は1000万円と500万円、床面積は40㎡以上240㎡以下、所得は2000万円以下、居住は翌年3月15日まで。適用期間の確認も。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saimu-furikou">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">債務不履行と契約の解除｜催告解除・無催告解除・損害賠償を民法の条文で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">債務不履行と解除を民法の条文で整理。履行遅滞の始まり、損害賠償の範囲、催告解除と無催告解除、解除の効果、手付解除との違いを、表と引っかけ6つで確認。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shikikin">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸借の敷金と原状回復｜返還の時期・充当・通常損耗・賃貸人の地位の移転を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃貸借の敷金と原状回復を民法で整理。返還は明渡しのあと、充当は賃貸人だけ、通常損耗と経年変化は除く、建物を譲渡すれば敷金返還債務は譲受人へ。引っかけ6つも。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-yuigon">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">遺言の方式と遺言執行者｜自筆・公正証書・秘密証書の違い、検認、撤回を民法の条文で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">遺言を民法の条文で整理。3つの方式の違い、遺言能力は15歳、検認が不要なのは公正証書と法務局保管、撤回は自由、遺言執行者の権限と登記の対抗要件まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-keiyaku-futekigou">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">契約不適合責任｜追完請求・代金減額・損害賠償・解除と、1年の通知を民法の条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">契約不適合責任を民法562条から566条で整理。買主の4つの手段、減額の前に催告が要る理由、1年の通知は種類と品質だけ、宅建業法40条の2年以上の特約まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kiken-futan">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">危険負担と同時履行｜履行不能の責任は誰か、代金は払うのかを民法533条・536条・567条で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">危険負担と同時履行を民法で整理。533条の同時履行、536条の拒める代金と拒めない代金、引渡しで危険が移る567条、解除との組み合わせまで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-ishi-hyoji">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">意思表示の5つの型｜心裡留保・虚偽表示・錯誤・詐欺・強迫を、第三者の保護まで民法で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">意思表示の5つの型を民法93条から96条で整理。無効と取消しの分かれ目、第三者が善意だけでよい型と善意無過失が要る型、強迫だけ第三者に勝てる理由まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-seigen-koui">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">制限行為能力者の4類型｜未成年・成年被後見人・被保佐人・被補助人の同意と取消しを民法で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">制限行為能力者の4類型を民法で整理。未成年は18歳未満、成年被後見人は日用品以外を取消し、保佐人の同意が要る10の行為、補助は審判で決める点、催告権まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-dairi">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">代理の基本と無権代理・表見代理｜顕名、追認、催告、3つの表見代理を民法99条から118条で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">代理を民法で整理。顕名と効果、自己契約・双方代理は無権代理とみなす、無権代理で本人と相手方が取れる手段、表見代理の3類型の違いまで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-taikou-youken">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">登記と対抗要件（民法177条）｜二重譲渡・第三者の範囲・取消し解除時効の前後を整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">民法177条の対抗要件を整理。二重譲渡は先に登記、善意悪意は問わない、背信的悪意者には登記なしで勝てる、取消し・解除・時効の前後で結論が分かれる点まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-ukeoi-inin">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">請負と委任の違い｜報酬・解除・担保責任・終了事由を民法632条から656条で比べる</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">請負と委任を民法で比較。仕事の完成か事務の処理か、報酬の条件、注文者はいつでも解除できるが損害賠償、委任の終了事由、1年の通知は請負だけ。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-sousai">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相殺とは｜要件・意思表示・禁止される場合・差押えとの関係を民法505条から512条で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">相殺を民法で整理。双方の債務が弁済期にあること、条件・期限は付けられない、悪意の不法行為と人身損害の債務は相殺不可、差押え前に取得した債権なら可。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saiken-joto">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">債権譲渡｜譲渡制限特約・対抗要件（通知と承諾・確定日付）・債務者の抗弁を民法466条から469条で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">債権譲渡を民法で整理。譲渡制限特約があっても譲渡は有効、悪意・重過失の譲受人には履行を拒める、債務者には通知か承諾、第三者には確定日付、抗弁と相殺。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-danchi-kubunsho">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">団地の区分所有｜団地の団体・規約・建替え承認決議（69条）・一括建替え決議（70条）を整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">団地の区分所有を整理。65条の団体、68条の規約の特例、69条の建替え承認決議は出席議決権の4分の3、70条の一括建替えは5分の4と各棟の反対3分の1以下。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-fuhou-koui">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">不法行為｜709条の要件・使用者責任・工作物責任・共同不法行為・時効を民法709条から724条の2で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">不法行為を民法で整理。709条の要件、使用者責任は選任・監督の注意で免責、工作物責任は占有者が先で所有者は無過失、共同不法行為は連帯、時効は3年と20年。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-inshizei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">印紙税｜不動産売買契約書の軽減税額と請負契約書・領収書・過怠税を、印紙税法と措置法91条で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">印紙税を整理。納めるのは文書の作成者で共同作成は連帯、不動産売買契約書は令和9年3月31日まで軽減、契約金額10万円以下は対象外、貼り忘れは3倍の過怠税。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-rentai-saimu">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">連帯債務｜絶対効は更改・相殺・混同だけ。履行の請求や免除は相対効（民法436条〜445条）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">連帯債務を整理。債権者は誰にでも全額を請求できる（436条）。他の債務者に及ぶのは更改・相殺・混同だけで、履行の請求・免除・時効は相対効（441条）。求償は負担部分に応じる。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shiyo-taishaku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">使用貸借と賃貸借の違い｜借主の死亡・費用・解除と、賃借権の譲渡・転貸（民法593条〜613条）</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">使用貸借と賃貸借を民法で比較。使用貸借は借主の死亡で終了（597条）、通常の必要費は借主負担（595条）。賃貸借の無断転貸は解除できる（612条）。転借人の直接義務は613条。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jimukanri-futou-ritoku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">事務管理と不当利得｜義務なく始めた世話と、法律上の原因のない利益の返還（民法697条〜708条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">事務管理と不当利得を整理。事務管理は義務なく他人の事務を始めること（697条）。不当利得は利益の存する限度で返還（703条）、悪意なら利息つき（704条）。不法原因給付は返還請求できない（708条）。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-sourin-kankei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相隣関係｜隣地の使用・通行権・ライフライン・越境した枝と根・境界線付近の距離（民法209条〜238条）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">相隣関係を整理。隣地の使用は事前通知（209条）、公道に通じない土地の通行権（210条）、越境した枝は催告後などに自分で切れる（233条）、建物は境界線から50センチ以上（234条）。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tanpo-bukken">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">留置権・質権・先取特権の違い｜占有・優先弁済・物上代位・登記を民法295条〜366条で比べる</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">留置権・質権・先取特権を比較。留置権は占有を続ける限り留置でき優先弁済はない（295条）。質権は占有が成立要件（344条）で流質禁止（349条）。先取特権は物上代位に差押えが要る（304条）。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-koteishisanzei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">固定資産税と都市計画税｜賦課期日1月1日・住宅用地の6分の1と3分の1・2027年4月に変わる免税点</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">固定資産税と都市計画税を整理。賦課期日は1月1日、標準税率1.4%、都市計画税は0.3%まで。小規模住宅用地は固定資産税6分の1・都市計画税3分の1。免税点は2027年4月1日から変わる。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-menkyozei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">登録免許税｜売買2%・保存0.4%・抵当権0.4%。住宅用家屋の軽減は0.15%・0.3%・0.1%</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">登録免許税を整理。保存0.4%・売買の移転2%・抵当権設定0.4%が本則。土地の売買は1.5%、住宅用家屋は保存0.15%・移転0.3%・抵当権0.1%。要件は床面積50㎡以上・取得後1年以内・市町村長の証明。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-neteitouken">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">根抵当権｜極度額の枠で将来の債権も担保。元本確定の事由と3年・2週間（民法398条の2〜22）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">根抵当権を整理。極度額の限度で不特定の債権を担保（398条の2）。元本確定前は随伴性なし。設定者は3年経過後に確定請求でき2週間で確定（398条の19）。確定後は減額請求・消滅請求。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touki-masshou-henkou">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">変更登記・更正登記・抹消登記の違い｜後から変わった／最初から違う／消す（不動産登記法64条〜72条）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">変更登記は後から変わった（2条15号）、更正登記は最初から錯誤・遺漏（2条16号）、抹消は登記を消す。変更・更正・抹消は利害関係の第三者の承諾が要る（66条・68条）。登録免許税は不動産1個1,000円。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kosei-kyousou-kiyaku">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">不動産の表示に関する公正競争規約｜徒歩80m=1分・新築は1年未満で未入居・違反は警告か50万円以下の違約金</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">不動産の表示に関する公正競争規約を整理。景表法36条に基づく業界ルール。徒歩は道路距離80mで1分（端数は1分）、新築は完成後1年未満で未入居、畳は1.62㎡以上。違反は警告か50万円以下の違約金。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saiken-daii-sagai">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">債権者代位権と詐害行為取消権｜権利を代わりに行使する／行為を取り消す（民法423条〜426条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">債権者代位権（423条）は債務者の権利を代わりに行使、詐害行為取消請求（424条）は債務者の害する行為を裁判所に取り消す。範囲は債権額まで。取消しの訴えは知って2年・行為から10年（426条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyousha-shobun">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者の監督処分｜指示・業務停止（1年以内）・免許取消しの違いと公告（宅建業法65条〜70条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業者の監督処分を整理。指示（65条1項）・1年以内の業務停止（65条2項）・免許取消し（66条）。免許取消しは免許権者だけ。聴聞は65条・68条の処分の前（69条）。公告は停止・取消しのとき（70条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-joto-shotoku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">譲渡所得の特例｜3,000万円特別控除・10年超の軽減税率（10%）・空き家特例の違い</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">譲渡所得の税率は長期15%・短期30%。マイホームは3,000万円の特別控除（所有期間は不問）と、10年超の軽減税率（6,000万円以下10%）。両方を重ねて使える。空き家特例は令和9年12月31日まで。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tetsuke">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">手付と履行の着手｜民法557条と宅建業法39条の違い（代金の2割・倍返し・保全措置）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">手付の解除は、買主は放棄・売主は倍額を現実に提供。相手方が履行に着手した後はできない（民法557条）。業者が売主なら、手付は代金の2割まで。解約手付として扱われる（宅建業法39条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-takasa-seigen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">高さ制限｜道路・隣地・北側斜線と日影規制の違い（建築基準法55条・56条・56条の2）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">道路斜線は全地域、隣地斜線は低層住居専用地域などを除く、北側斜線は低層・中高層の地域。日影規制は商業・工業・工業専用地域には適用なし。勾配1.25と1.5・2.5、立ち上がり20mと31mを表で整理。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-youto-seigen">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">用途制限｜用途地域ごとに建てられる建築物（建築基準法48条・別表第二）を一覧で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">用途制限を一覧で整理。住宅は工業専用地域のみ不可、診療所はどの地域でも可、病院は低層・田園・工業系で不可。店舗の面積は150㎡・500㎡・1,500㎡・3,000㎡・1万㎡。敷地が2地域にまたがるときは過半。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-bouka-chiiki">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">防火地域・準防火地域｜建築物の構造制限と建蔽率の緩和（建築基準法61条・65条・53条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">防火地域は階数3以上か100㎡超で耐火建築物等。準防火地域は地階を除く階数4以上か1,500㎡超。2地域にまたがるときは厳しい方。耐火建築物等なら建蔽率に10%加算、80%地域の防火地域は制限なし。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-toshi-keikaku-kuiki">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">都市計画区域・区域区分・地域地区｜市街化区域と市街化調整区域、準都市計画区域の違い</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">都市計画区域は都道府県が指定。区域区分は市街化区域と市街化調整区域。市街化区域は少なくとも用途地域、調整区域は原則なし。準都市計画区域には区域区分も防火地域もない。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kenchiku-kakunin">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">建築確認が必要な建築物｜新2号・新3号の違いと、確認済証・検査済証・使用制限</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建築確認は着工前に必要。1号は特殊建築物（用途部分200㎡超）、2号は2階建て以上または延べ200㎡超、3号は都市計画区域内の平屋。審査は1号・2号が35日、3号が7日。完了検査の申請は工事完了から4日以内。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-yoeki-bukken">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">用益物権｜地上権・永小作権・地役権の違いと、地役権の付従性・時効取得</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">用益物権は地上権・永小作権・地役権の3つ。永小作権は20年以上50年以下で、定めなければ30年。地役権は要役地の所有権に従い、継続的かつ外形上認識できるものだけ時効取得できる。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-karitouki">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">仮登記｜順位保全の仕組み・単独申請・本登記に必要な第三者の承諾</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">仮登記は順位を確保する登記。本登記の順位は仮登記の順位による（106条）。承諾か裁判所の処分があれば、権利者が単独で申請できる（107条）。所有権の本登記には、利害関係人の承諾が要る（109条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-hinkaku-hou">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">品確法の10年保証｜新築住宅の瑕疵担保（94条・95条）と業法40条・履行法の違い</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">品確法は新築住宅の構造耐力上主要な部分と雨水の浸入を防止する部分の責任を、引渡しから10年間負わせる。買主・注文者に不利な特約は無効。20年までの伸長は可能（97条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kyodo-teitouken">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">共同抵当の配当｜同時配当と異時配当・次順位者の代位を計算で確かめる</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">共同抵当の同時配当は、各不動産の価額に応じて按分（392条1項）。異時配当は債権者が全額を受け、次順位者が同時配当なら受けるはずの額を限度に代位できる（392条2項）。代位は付記登記ができる（393条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kenchiku-kyotei">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">建築協定｜認可の手続き・全員合意・新しい所有者への効力・廃止の過半数</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建築協定は条例で定め、土地の所有者等の全員の合意で協定書を作り、特定行政庁が認可する。認可の公告後に所有者になった人にも効力が及ぶ（75条）。廃止は過半数の合意（76条）。</span>
       <span class="pm">更新 2026-12-02</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jutaku-loan-koujo">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">住宅ローン控除（新築）｜令和8年入居の借入限度額・控除期間・要件と、令和10年からの変わり目</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅ローン控除は、年末残高×0.7%。上限は住宅の省エネ性能で決まり、認定住宅は4,500万円、ZEH水準は3,500万円、省エネ基準適合は2,000万円（令和8年・令和9年入居の新築・一般）。令和12年入居まで5年延長。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-bensai-kyoutaku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">弁済の提供・受領遅滞・供託｜第三者弁済から弁済による代位まで、民法474条〜501条で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">弁済の提供をすると責任を免れる（492条）。提供は現実の提供と口頭の提供の2種類。債権者が受け取らないとき、供託すると債権は消滅する（494条）。第三者弁済は正当な利益の有無で分かれる（474条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-joken-kigen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">条件と期限｜停止条件・解除条件の違いと、期限の利益の喪失を民法127条〜137条で整理</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">停止条件は、成就した時から効力が生じる。解除条件は、成就した時から効力を失う（民法127条）。債務者の意思だけにかかる停止条件は無効（134条）。期限の利益を失うのは3つの場合（137条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chinryo-zogen">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">地代・家賃の増減額請求｜借地借家法11条・32条の要件、年1割の利息、調停前置を条文と判例で整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">地代・家賃の増減額請求は、将来に向かって効力が生じる（借地借家法11条・32条）。協議が調わないとき、増額は相当と認める額を払えば足り、確定後は不足額に年1割の利息。訴えの前に調停が必要。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kizon-futekikaku">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">既存不適格建築物｜建築基準法3条2項・3項と、増築の範囲（令137条の2〜）を整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">既存不適格は、法令の施行・適用の時点で現に存する建築物が、新しい規定に適合しないもの。3条2項で規定は適用されない。ただし、増築・改築などをすると3条3項で適用が戻る。違反建築物とは別。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-haigusha-kyojuuken">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">配偶者居住権と配偶者短期居住権｜民法1028条〜1041条の要件・存続期間・登記・譲渡できない点を整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">配偶者居住権は、遺産分割か遺贈で取得し、存続期間は原則として配偶者の終身。登記を備えさせる義務があり、譲渡はできない（民法1028条〜1036条）。短期居住権は、最低6か月（1037条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saikou-kanki">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">居室の採光・換気とシックハウス｜住宅は7分の1・換気は20分の1（建築基準法28条・28条の2）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅の居室の採光に有効な開口部は床面積の7分の1以上（令19条3項）。換気の窓は20分の1以上（28条2項）。天井の高さは2.1m以上（令21条）。シックハウス対策の対象は、クロルピリホスとホルムアルデヒド。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-teikei-yakkan">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">定型約款｜みなし合意・不当条項・内容の表示・変更（民法548条の2〜548条の4）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">定型約款は、定型取引で、契約の内容とするために準備された条項の総体。定型約款を契約の内容とする旨の合意か表示があれば、個々の条項にも合意したものとみなす（548条の2）。住宅ローンの契約書は該当し、不動産の売買契約書は該当しない。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-senyuuken">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">占有権・即時取得・占有の訴え｜占有改定、192条の要件、3つの訴えの違い（民法180条〜）</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">占有権は、自己のためにする意思をもって物を所持することで取得する（民法180条）。即時取得は、取引行為・平穏公然・動産・善意無過失（192条）。占有回収の訴えは、占有を奪われた時から1年以内（201条3項）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chinkashi-chii">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸人たる地位の移転（オーナーチェンジ）｜民法605条の2・605条の3と、登記・敷金の承継を整理</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃借人が対抗要件を備えた不動産が譲渡されると、賃貸人の地位は譲受人に移る（民法605条の2第1項）。賃借人の承諾は不要。賃借人に主張するには、譲受人の所有権移転登記が要る（同条3項）。敷金返還債務は譲受人が承継する（同条4項）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-zouyo-keiyaku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">贈与契約｜書面によらない贈与の解除、負担付贈与、死因贈与を民法549条〜554条で整理（不動産の履行終了も）</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">贈与は、無償で与える意思表示と受諾で効力が生じる（民法549条）。書面によらない贈与は、履行の終わった部分を除き、各当事者が解除できる（550条）。負担付贈与は、双務契約の規定を準用（553条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kaimodoshi">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">買戻しの特約｜期間は10年が上限、登記で第三者に対抗、実行は代金と契約費用の提供（民法579条〜585条）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">買戻しの特約は、売買契約と同時に結ぶ（民法579条）。期間は10年が上限で、定めて後から伸ばせない（580条）。売買契約と同時に登記すれば第三者に対抗できる（581条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saimu-hikiuke">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">債務引受と契約上の地位の移転｜併存的・免責的の違いと必要な承諾（民法470条〜472条の4）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">債務引受は2種類。併存的は引受人が債務者と連帯して同じ債務を負う（民法470条）。免責的は債務者が債務を免れる（472条）。契約上の地位の移転は、相手方の承諾が要る（539条の2）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tatemono-touki">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">建物の登記｜表題登記は1か月以内、保存登記は任意、滅失も1か月以内（不動産登記法47条・74条・57条）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">新築した建物は、取得の日から1か月以内に表題登記を申請する（不動産登記法47条）。所有権の保存の登記は74条で、申請できる人が決まっている。建物の滅失も1か月以内（57条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-toshi-keikaku-seigen">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">都市計画の事業前後の制限｜53条の建築許可と買取り・先買い（都市計画法52条の2〜68条）</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">都市計画施設の区域内で建築するには、都道府県知事等の許可が要る（都市計画法53条）。階数2以下・地階なし・木造などで、容易に移転できるなら許可しなければならない（54条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kubun-kanri-kiyaku">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">区分所有法の管理者・規約・集会｜招集通知は1週間前、議事録は二人署名（区分所有法25条〜47条）</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">区分所有法の集会は、会日より少なくとも1週間前に通知する（35条）。規約は管理者が保管し、利害関係人の閲覧を、正当な理由なく拒めない（33条）。書面の議事録には議長と区分所有者二人が署名する（42条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kubun-senyuu-kyouyou">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">専有部分・共用部分・敷地利用権｜分離処分は禁止、持分は専有部分に従う（区分所有法2条〜23条）</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">共用部分の持分は、専有部分の処分に従い、分離して処分できない（区分所有法15条）。敷地利用権が数人で有する権利のとき、規約に別段の定めがなければ、専有部分と分離して処分できない（22条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-hitenkei-tanpo">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">譲渡担保・仮登記担保・所有権留保｜清算金と受戻権の違い（最高裁判例・仮登記担保法）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">譲渡担保・仮登記担保・所有権留保は、民法の典型担保（留置権・先取特権・質権・抵当権）とは別の担保。譲渡担保は債務者が主張すれば、清算金の支払と引換えにのみ引渡しが認められる（最判昭和46年3月25日）。仮登記担保は通知から2か月（仮登記担保法2条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-teitouken-shobun">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">抵当権の順位の変更と処分｜転抵当・順位の譲渡と放棄を配当の計算で整理（民法373条〜377条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">抵当権の順位の変更は、各抵当権者の合意で行い、登記をしないと効力が生じません（民法374条）。抵当権の処分は5つ（376条）。順位の譲渡・放棄と、抵当権の譲渡・放棄を、配当の計算で比べます。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tetsukekin-hozen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">手付金等の保全措置｜5%・10%・1,000万円の判定と3つの方法（宅建業法41条・41条の2）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">手付金等の保全措置は、未完成物件は代金の5%超または1,000万円超、完成物件は10%超または1,000万円超で必要（宅建業法41条・41条の2、施行令3条の5）。方法は、銀行等の保証、保証保険、指定保管機関の3つ。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyou-teigi">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業の定義｜宅地・建物、取引、業の3要素と、免許が不要な場合（宅建業法2条・77条・78条）</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業は、宅地・建物の売買や交換、売買・交換・貸借の代理や媒介を、業として行うこと（宅建業法2条2号）。自ら貸主になるだけなら取引ではありません。業かどうかは、国土交通省の5つの基準で総合判断します。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-daisansha-keiyaku">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">第三者のためにする契約｜受益の意思表示と解除・抗弁（民法537〜539条）</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">第三者のためにする契約では、第三者は債務者に直接給付を請求でき、その権利は第三者が受益の意思表示をした時に発生します（民法537条）。権利が発生した後は、当事者は変更も消滅もできません（538条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tanin-bukken">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">他人物売買｜民法561条の売主の義務と、宅建業者に課される33条の2の制限と例外</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">他人物売買は、民法561条で、売主が権利を取得して買主に移転する義務を負う契約。宅建業者が自ら売主になるときは、宅建業法33条の2が原則禁止。取得契約の締結（停止条件付きは除く）などが例外です。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-bukkenteki-seikyuken">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">物権的請求権｜返還・妨害排除・妨害予防と、抵当権に基づく妨害排除請求（最高裁判例2件）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">物権的請求権は、返還請求、妨害排除請求、妨害予防請求の3つ。民法に明文はなく、占有の訴え（198条〜200条）とは別の制度です。抵当権者も、状態によっては妨害排除を求められます（最大判平成11年11月24日）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touki-gimuka">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相続登記と住所変更登記の義務化｜3年・2年の期限と過料、相続人申告登記を条文で整理</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">相続登記は3年（不動産登記法76条の2）、住所・氏名の変更登記は2年（76条の5）。過料はそれぞれ10万円以下・5万円以下（164条）。相続人申告登記とスマート変更登記も、法務省のQ&Aで整理します。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kenbutsu-jokyo-chosa">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">建物状況調査（インスペクション）｜媒介契約・重要事項説明・37条書面の3場面を宅建業法で整理</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建物状況調査は、宅建業者に3つの場面で関わります。媒介契約書面（34条の2）、重要事項説明（35条1項6号の2）、37条書面（37条1項2号の2）です。調査の期限は1年。RC造などの共同住宅等は2年です。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tochi-chishiki">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の土地の知識｜扇状地・後背湿地・旧河道・埋立地を、国土地理院の分類で災害別に整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">土地の知識は、地形を見れば災害が推定できる、という考え方です。国土地理院は、洪水・液状化・土砂災害ごとに、被害を受けやすい地形を挙げています。後背湿地や旧河道は浸水、盛土地や埋立地は液状化です。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tatemono-chishiki">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の建物の知識｜耐震・制振・免震と、木造・鉄筋コンクリート造の数字を施行令で整理</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建物の知識は、構造ごとの特徴と数字です。耐震は構造で耐える、制振は装置が揺れを吸収する、免震は免震層で揺れを伝えにくくする。鉄筋のかぶり厚さは、2cm・3cm・4cm・6cm（施行令79条）です。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyouhou-bassoku">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業法の罰則｜拘禁刑・罰金・過料を重い順に整理。両罰規定の1億円と、免許の欠格まで</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業法の罰則は、79条（3年以下の拘禁刑・300万円以下の罰金）、79条の2（2年以下）、80条（1年以下）、81条（6月以下）、82条（100万円以下の罰金）、83条（50万円以下）、85条・86条（過料）。法人には1億円以下の罰金（84条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-seisan-ryokuchi">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">生産緑地法｜買取りの申出（30年・1月・3月）と特定生産緑地（10年）を条文で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">生産緑地は、市街化区域内の農地等で500平方メートル以上のもの（生産緑地法3条）。買取りの申出は、告示から30年後、または主たる従事者の死亡・故障のとき（10条）。申出から1月以内に通知、3月以内に所有権移転がなければ制限解除。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kokko-kizoku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相続土地国庫帰属制度｜申請できる人・引き取れない土地・手数料14,000円と負担金の式</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">相続した土地を国に引き取ってもらう制度。審査手数料は1筆14,000円、負担金は20万円が基本で、宅地・農地・森林は、面積で増えます。却下事由5つ・不承認事由5つ・相続放棄との違いを整理します。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-akiya-hou">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">空家法の特定空家と管理不全空家｜勧告で固定資産税の特例が外れる流れと売却の控除</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">空き家は900万戸（2023年10月1日現在・速報）。管理不全空家等は指導・勧告まで、特定空家等は命令・代執行まで進みます。勧告を受けると、固定資産税の住宅用地特例（6分の1・3分の1）が外れます。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-hazard-map-jusetsu">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">重要事項説明の水害ハザードマップ｜洪水・内水・高潮の3種を、売買も賃貸も説明する</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">水害ハザードマップは、洪水・内水・高潮の3種をそれぞれ示して物件の位置を説明します。売買・交換・貸借のすべてが対象で、令和2年8月28日から。説明するのは位置で、マップの内容までは義務ではありません。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-fudosan-shouhizei">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">不動産取引と消費税｜土地は非課税・建物は課税、住宅の貸付けと一括売買の按分</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">土地の譲渡・貸付けは非課税、建物の譲渡は課税（税率は国税7.8%＋地方消費税2.2%）。住宅の貸付けは、居住用なら非課税です。個人の自宅売却は、事業ではないので対象外です。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-menkyo-kekkaku">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業の免許の欠格事由｜5条1項の15の号を型で分けて「5年」の数え方まで</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">免許の基準は宅建業法5条1項の15の号。法人は役員と政令で定める使用人も判定の対象です。免許後に当たったときの取消しは66条1項。宅建士の登録（18条）とは、号の数も中身も違います。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-iryubun-seikyu">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">遺留分侵害額請求｜遺留分の割合・侵害額の計算式と、1年・10年の期間を民法で整理</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">遺留分は、兄弟姉妹以外の相続人に保障される最低限の取り分。請求できるのは金銭で、相続の開始と侵害を知った時から1年、相続開始から10年で消滅します（民法1046条・1048条）。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-cooling-off">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業法のクーリング・オフ｜できる場所・告知書面・8日・書面を発した時に効力（37条の2）</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">クーリング・オフは、業者が自ら売主で、買主が事務所等以外で申し込んだときの制度です。場所の判定、告知書面の6項目、8日、発信主義、できなくなる2つの場合、特約の効力を条文で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-souzoku-shounin-houki">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">相続の承認と放棄｜単純承認・限定承認・放棄の違いと3か月（民法915条〜940条）</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">相続の承認と放棄は、3か月以内に、単純承認・限定承認・放棄から選びます。撤回はできず、財産の処分で単純承認になることもあります。3つの違い、限定承認の手続き、放棄の効力を条文で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shoyusha-fumei-kanri">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">所有者不明土地・建物管理制度と管理不全土地・建物管理制度｜民法264条の2〜264条の14</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">所有者不明の土地・建物と、管理不全の土地・建物に、裁判所が管理人を付ける制度です。4つの管理命令の要件、管理人の権限と裁判所の許可、公告1か月以上、空家法14条との関係を条文で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chintai-houshu">
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸の仲介手数料の上限｜借賃1か月分の1.1倍・居住用は0.55倍・権利金の特例（宅建業法46条）</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃貸の媒介報酬は、借賃（税抜）1か月分の1.1倍（報酬は税込）が合計の上限で、居住用は依頼者の一方から0.55倍までです。承諾の時期、代理、権利金の特例、長期の空家等の特例を、報酬告示で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-koujo-ryouzoku">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">公序良俗と不法原因給付｜無効と返還請求できない場合（民法90条・708条）</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">公序良俗に反する契約は無効で、不法な原因で渡したものは返還を請求できません。無効の効果、他の無効原因との違い、708条の但書、未登記建物の引渡しの判決を条文と判決で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-kyoto">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【京都府】提出先は京都府宅建協会・原則郵送｜収入証紙は廃止済み・手数料37,000円</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">京都府の資格登録は、提出先が京都府宅建協会で原則郵送。収入証紙は廃止済みで、納付済証を添付します。手数料37,000円、書類、審査の目安、宅建士証までを府の公表で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-shizuoka">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【静岡県】窓口は8つの土木事務所・手数料37,000円は静岡県収入証紙｜県外は県庁へ郵送</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">静岡県の資格登録は、8つの土木事務所が窓口。手数料37,000円は静岡県収入証紙で、県外在住は県庁へ郵送できます。書類、証紙の買い方、合格1年以内の期限、宅建士証までを県の公表で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-hiroshima">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【広島県】申請先は住所地の建設事務所｜手数料37,000円は窓口・郵送・電子申請で払い方が違う</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">広島県の資格登録は、住所地の建設事務所（支所）が窓口。手数料37,000円は、窓口は現金かキャッシュレス、郵送は納付書、電子申請はオンライン決済と違います。書類・日数・宅建士証までを県の公表で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-miyagi">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【宮城県】窓口は県庁9階の建築宅地課｜手数料37,000円はセルフレジかオンライン決済</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宮城県の資格登録は、県庁9階の建築宅地課が窓口。手数料37,000円はセルフレジのレシートかオンライン決済です。窓口の時間、郵送、電子申請、書類、3〜4週間の審査、宅建士証までを県の公表で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-aichi">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【愛知県】窓口は愛知県自治センター3階｜手数料37,000円は愛知県収入証紙</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">愛知県の資格登録は、愛知県自治センター3階の不動産業グループが窓口。手数料37,000円は愛知県収入証紙です。書類、県外在住者の郵送、30〜40開庁日の処理期間、宅建士証までを協会の公式ページで整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-menkyo-bangou">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業者の免許番号の見方｜かっこの数字の意味と国交省の検索方法</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">免許番号のかっこの数字は、更新の回数に1を足した数です。大臣と知事の違い、5年ごとの更新と年数の目安、免許換えで(1)に戻る場合、国交省の検索システムの使い方を、条文と国の通知で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-fukugyou">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の副業｜資格だけでは仲介も転売もできない・名義貸しは処分</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の資格だけでは、売買や仲介を業にできません。免許が要る線、名義貸しの処分、専任の宅建士の注意点、勤め先の副業ルールの確認を、条文と国の資料で整理しました。確認できなかったことも書いています。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-meishi-rirekisho">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士の名刺と履歴書｜「宅地建物取引士」と書けるのはいつから？</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業法は、宅地建物取引士を宅建士証の交付を受けた者と定義しています。合格・登録・宅建士証の3段階での名刺と履歴書の書き方、登録番号の扱い、名刺の肩書が意味を持つ場面を、条文と国の資料で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-todofuken-gokakuritsu">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 合格率 都道府県別【令和8年度】東京20.5%・沖縄14.0%｜47都道府県を並べた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度の47都道府県の受験者・合格者・合格率を機構の総括表から並べ、小さい県の差が偶然のぶれかを計算。受験地は原則として居住地で決まる点も確認。</span>
       <span class="pm">更新 2026-11-26</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gokakusha-zokusei">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の合格者はどんな人？令和8年度は平均35.1歳・不動産業33.1%｜修了者24.2%・一般17.1%</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度の合格者の平均年齢・職業別構成比・男女別の合格率と、登録講習修了者を除いた一般の合格率を機構の結果概要から計算。</span>
       <span class="pm">更新 2026-11-26</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-goukakushousho-funshitsu">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の合格証書をなくしたら｜再発行はなく「合格証明書」を申請・機構は無料で郵送のみ・460円分の切手</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">合格証書は再発行されず合格証明書を申請。機構は無料・書面の郵送のみ、昭和62年度以前は都道府県へ。届いていないときの確認先も。</span>
       <span class="pm">更新 2026-11-26</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-juken-shomei">
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の受験料の領収書は出ない｜代わりの「受験手数料に関する証明書」は無料・令和8年度はマイページからPDFで</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">受験手数料8,200円の領収書は出ず、代わりの証明書を発行。令和8年度のネット申込者はマイページ、過去10年以内は機構へ郵送で申請。</span>
       <span class="pm">更新 2026-11-26</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-hikaku">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録は県でここまで違う｜郵送・払い方・審査日数を12都道府県の公表で並べた（2026年12月）</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">手数料は同じ37,000円でも、郵送の可否・払い方・審査日数・宅建士証の窓口は県で違う。東京・神奈川・大阪・埼玉・千葉・兵庫・福岡・北海道を表で並べました。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-hyogo">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【兵庫県】窓口は9つの土木事務所・電子申請は証紙が使えない｜手数料37,000円</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">兵庫県の申請先は9つの土木事務所。紙は収入証紙、電子申請は電子納付サービスで払い、証紙は使えません。郵送の条件、書類、宅建士証の窓口まで。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-fukuoka">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【福岡県】郵送は県外在住の人のみ・領収証紙は収入印紙と別物｜窓口は4つの県土整備事務所</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">福岡県の登録申請は4つの県土整備事務所。郵送は県外在住の人のみ。領収証紙と窓口キャッシュレス、電子申請のオンライン決済、審査は概ね40日。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-hokkaido">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【北海道】申請先は14の振興局・電子申請でも収入証紙を郵送｜手数料37,000円</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">北海道の申請先は14の総合振興局・振興局で、石狩は原則郵送。電子申請でも北海道収入証紙を納付書に貼って郵送します。宅建士証の手数料も。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
       <li><a class="pcard has-th" href="/blog/takken-hiyou-sougaku">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の費用はいくら？独学で合格まで約1.7万円、登録まで取ると約5.8万〜8.6万円</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">受験手数料8,200円・教材・登録37,000円・宅建士証4,500円を足し算。法令で決まる49,700円と、動かせる教材・講座・登録実務講習を分けました。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
   </ul>
@@ -1131,53 +1130,53 @@
   <p class="catlead">過去問は回しているのに点が伸びない、という段階の人向け。条文の根拠つきで整理しています。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-kenri-shutsudai-4nen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 権利関係 問1〜14は何が出たか｜令和5〜8年度の56問を分類</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">権利関係の56問を数えると、借地借家法・区分所有法・登記・賃貸借・担保物権の6問は4年とも毎年同じ位置に出ました。問番号つきで分類。</span>
       <span class="pm">公開 2026-12-12</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-seigen-zei-shutsudai-4nen">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 法令上の制限・税 問15〜25は何が出たか｜令和5〜8年度の44問を分類</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">法令上の制限の問15〜22は4年とも同じ並び。税・価格の問23〜25は税目が動きました。令和5〜8年度の44問を分類。</span>
       <span class="pm">公開 2026-12-12</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyouhou-hikkake">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターンを条文で潰す</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業法のひっかけは条文の1か所を入れ替えて作られます。6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-8shu-seigen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">33条の2・37条の2〜43条を、e-Gov法令検索の条文本文つきで一覧に。適用場面（自ら売主・買主が業者でない）、クーリング・オフの8日、2割が2つ、保全の5％と1割と1000万円まで。</span>
       <span class="pm">更新 2026-09-04</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-houreiseigen-suuji">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 法令上の制限「数字」総まとめ｜開発許可・建蔽率・農地法・国土法を条文根拠つきで一覧</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">開発許可の面積、道路4m・接道2m、建蔽率の緩和、容積率の道路幅員制限、農地法の許可権者、国土法の事後届出まで。覚える数字は有限です。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kosu-mondai">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方と境目チェック</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">消去法が使えない個数問題であいまいな知識を潰す5ステップと、宅建業法の「◯と✕の境目」チェックリスト。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kumiawase-mondai">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の組合せ問題とは｜4肢すべてを判定しないで正解に着く手順</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">選択肢の中で各肢が何回登場するかを数えるだけで、確定させる肢が2つに減ります。個数問題との違いと本番の5ステップ。</span>
       <span class="pm">更新 2026-09-07</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-mon46-50">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建 問46〜50（5問免除科目）の攻略｜免除なしの独学者が4点取る手順</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">住宅金融支援機構・景表法・統計・土地・建物の5問を、条文と公式資料ベースで効率よく4点に変える手順。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kosu-mondai-nanmon">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の個数問題は年に何問？本試験150問を数えると、宅建業法に集中していた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和5〜7年度の本試験150問で、個数問題は23問（8問・4問・11問）。うち20問が宅建業法。年度別・分野別の問番号を機構の過去問PDFで数えました。</span>
       <span class="pm">更新 2026-11-11</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-gyouhou-shutsudai-3nen">
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">業法60問の内訳は、35条8問・37条書面6問・8種制限6問・営業保証金と保証協会5問ほか。毎年同数のテーマと年で変わるテーマを、問番号つきで分類。</span>
       <span class="pm">更新 2026-11-11</span></a></li>
   </ul>
@@ -1186,13 +1185,13 @@
   <p class="catlead">その年しか使えない、直前に詰め込む種類の情報。年度が変わったら読み直してください。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-hokaisei-2026">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の法改正2026【令和8年度】区分所有法・拘禁刑・相続登記の出題ポイント</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">2026年4月1日施行の改正区分所有法、拘禁刑、相続登記の義務化、書面の電子交付まで。法務省・国土交通省・e-Gov法令検索の一次情報から出典つきで整理。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-toukei-2026">
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の統計問題2026【令和8年度】問48で1点取る数字まとめ</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">建築着工統計・地価公示・土地白書・法人企業統計・宅建業者数の最新数値を、国土交通省・財務省の一次情報から出典つきで。直前2週間の暗記用。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
   </ul>
@@ -1201,48 +1200,48 @@
   <p class="catlead">本試験の直前から、合格発表・不合格後の立て直し・合格後の手続きまで。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-shiken-toujitsu">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建試験当日の持ち物・腕時計・時間配分・解く順番【2026年10月18日】</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">入室は12時30分まで、13時30分以降は入室不可。公式に指定された持ち物・持ち込み禁止物と、2時間の時間配分・解く順番。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-ochita-revenge">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建に落ちた人へ｜再受講割引・学習経験者向けコースを6社で比較</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">2回目以降の人だけが使える再受講割引（実測でLEC40％OFF・アガルート20％OFFなど）と学習経験者向けコース。各社公式の実測値だけで比較。</span>
       <span class="pm">更新 2026-08-30</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-saichousen">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建に落ちた後の再挑戦戦略｜あと何点足りなかったかで来年の勉強法を決める</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">あと1〜3点／5〜10点／それ以上で打ち手はまったく違います。失点の分解、独学か講座かの判断基準、11月から始める年間スケジュール。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-goukakugo">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建に合格した後の手続き｜合格発表→登録実務講習→資格登録→宅建士証の流れと費用</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">登録実務講習（実務経験2年未満の人だけ）、資格登録（37,000円）、宅建士証の交付（4,500円・5年）までを条文で確認して時系列に。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-tokyo">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【東京都】窓口・郵送・電子申請の違いと手数料37,000円の払い方</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">登録手数料は収入証紙ではなく現金。窓口の受付時間と混む時期、郵送は電話のあとで納付、電子申請の決済手段、期限つき書類を東京都の公式ページで確認。</span>
       <span class="pm">更新 2026-11-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-shisho-koushin">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建士証の更新と法定講習｜5年ごとの手続き・期限切れ・カード化の違い</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">有効期間5年・更新は交付申請前6か月以内の講習。東京都の費用16,500円、期限が切れたときの返納と紛失届、カード化の東京都と神奈川県の違いを条文と公式ページで整理。</span>
       <span class="pm">更新 2026-11-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-kanagawa">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【神奈川県】窓口は民間団体・2026年10月から電子申請で郵送は取りやめ</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">神奈川県の資格登録は窓口が民間団体に変更、10月から電子申請で郵送は取りやめ。手数料37,000円の払い方、受付時間、代理申請不可、書類の違いを県の公式ページで確認。</span>
       <span class="pm">更新 2026-11-04</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-osaka">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建の資格登録【大阪府】手数料は納付窓口で先に払う・宅建士証は宅建士センター</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">手数料37,000円は府庁の納付窓口（POS）かコンビニで先に払い、連絡票を添えて咲洲庁舎へ。宅建士証は別団体。窓口・書類・期限の注意点を府の公式ページで確認。</span>
       <span class="pm">更新 2026-11-04</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-jitsumu-koushu-hikaku">
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">登録実務講習の実施機関を比べる｜国土交通省の一覧19機関と受講料12,100円〜27,500円の差</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">国土交通省の一覧19機関の公式ページを確認。受講料を確認できた15機関の表示額は12,100円〜27,500円。方式・修了試験・修了証の渡し方と、確認できなかった6機関の理由。</span>
       <span class="pm">更新 2026-11-04</span></a></li>
   </ul>
@@ -1251,38 +1250,38 @@
   <div class="chinkan-sec">ここから下は<b>別の国家資格「賃貸不動産経営管理士」</b>の記事です。宅建（10月18日）の4週間後、<b>11月15日</b>に実施されるため併願先として定番ですが、試験も出題範囲も宅建とは別物です。宅建の対策だけを探している人は、上の1〜4だけ読めば足ります。</div>
   <ul class="plist">
     <li><a class="pcard has-th" href="/chinkan/">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸不動産経営管理士【2026年度】試験日・申込期間・宅建との併願ガイド</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和8年度は11月15日（日）実施。WEB申込は9月30日で終了しました。受験手数料12,000円・出題範囲・合格発表日を公式発表で確認。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/chinkan/ichimon/">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸不動産経営管理士の一問一答｜○×30問を無料で演習（根拠条文つき）</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃貸住宅管理業法・同施行規則・借地借家法・民法の条文をe-Govで確認して作った30問。1問ずつ解いて、その場で正誤と根拠条文が出ます。</span>
       <span class="pm">更新 2026-08-15</span></a></li>
     <li><a class="pcard has-th" href="/chinkan/takken-chofuku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建と賃貸不動産経営管理士はどこまで範囲が重なるか｜条文単位で分解する</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">重なるのは民法の賃貸借と借地借家法26条〜40条、建物・設備の維持保全。「◯割重複」という数字は使わず、どこが重なるかを分野ごとに示します。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/chinkan/shutsudai-taisaku">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃貸不動産経営管理士の出題範囲と対策｜6分野の全体像と宅建にない3分野の潰し方</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">出題範囲イ〜ヘの6分野を実施要領と賃貸住宅管理業法の条文で分解。ゼロから覚え直す管理受託契約・金銭管理・業法の潰し方まで。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/chinkan/takken-go-4shukan">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">宅建試験後の4週間で賃管士は間に合うか｜10月19日から11月15日までの設計</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">4週間で何ができて何ができないか。申込締切が9月30日と宅建より前に来る点、週ごとの配分、やらないと決める範囲。</span>
       <span class="pm">更新 2026-08-13</span></a></li>
     <li><a class="pcard has-th" href="/blog/chinkan-fugoukaku-rainen">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃管士に落ちたら来年どうする｜5問免除は持ち越せる？ 令和9年度への逆算</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">免除は修了年度とその翌年度だけ有効。令和7年度修了なら来年は切れ、令和8年度修了なら使える。免除あり・なし別の合格率と基準点、未発表の日程を仮置きで逆算。</span>
       <span class="pm">更新 2026-11-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/chinkan-takken-kasanari-mondaisu">
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pt">賃管士は宅建と何問重なる？過去問150問を分けて数えた（令和5〜7年度）</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">賃管士の過去問150問のうち、宅建と条文レベルで重なるのは45問（30%）。宅建にない賃管法関係は54問（36%）。問番号つきで分類しました。</span>
       <span class="pm">更新 2026-11-11</span></a></li>
   </ul>

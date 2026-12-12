@@ -368,6 +368,20 @@
   .rgrade.pass{background:#fff;color:#0f6e3c}
   .rgrade.near{background:#f8eecf;color:#8a5a00}
   .result-hero .sub{font-size:var(--fs-sm);opacity:.95;position:relative;line-height:var(--lh-tight)}
+  /* J1474(K83) 結果の祝福の一拍（手本 Duolingo のレッスン完了）。カウントアップ0.8秒(ease-out)→評価バッジのポップイン0.45秒(0.8秒後)→3つの数字がスタガーで上がる0.3秒×80ms。合格圏・絶好調だけ光の輪を1回0.9秒。reduced-motion では動かさない */
+  @media(prefers-reduced-motion:no-preference){
+    #v-result.active .result-hero .big,#v-oxresult.active .result-hero .big{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) both}
+    #v-result.active .rgrade,#v-oxresult.active .msg{animation:celpop .45s cubic-bezier(.34,1.56,.64,1) .8s both}
+    #v-result.active .rstat,#v-oxresult.active .rstat{animation:celup .3s ease-out both}
+    #v-result.active .rstat:nth-child(1),#v-oxresult.active .rstat:nth-child(1){animation-delay:.3s}
+    #v-result.active .rstat:nth-child(2),#v-oxresult.active .rstat:nth-child(2){animation-delay:.38s}
+    #v-result.active .rstat:nth-child(3),#v-oxresult.active .rstat:nth-child(3){animation-delay:.46s}
+    #v-result.active .rgrade.pass::after,#v-oxresult.active .result-hero.cel-good .big::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:3px solid #fff;opacity:0;animation:celring .9s ease-out .75s both;pointer-events:none}
+    #v-result.active .rgrade.pass{overflow:visible}
+  }
+  @keyframes celpop{0%{opacity:0;transform:scale(.8)}100%{opacity:1;transform:none}}
+  @keyframes celup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes celring{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
   .rstats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
   .rstat{background:var(--surface);padding:16px 8px;text-align:center}
   .rstat b{font-size:var(--fs-h2);font-weight:700;font-family:var(--font-num);font-style:italic}
@@ -1612,6 +1626,14 @@ window.addEventListener("popstate",()=>{
 });
 
 // ============ Result ============
+// J1474(K83) 結果の数字を0から数え上げる（0.8秒 ease-out・最後は必ず元の文字列に戻す）。reduced-motion では何もしない
+function countUp(id){
+  const el=document.getElementById(id);if(!el||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+  const fin=el.textContent,to=parseInt(fin,10);if(!isFinite(to)||to<=0)return;
+  let t0=null;el.textContent="0";
+  const step=t=>{if(t0===null)t0=t;const p=Math.min(1,(t-t0)/800),e=1-Math.pow(1-p,3);el.textContent=p<1?String(Math.round(to*e)):fin;if(p<1)requestAnimationFrame(step);};
+  requestAnimationFrame(step);
+}
 function showResult(){
   const n=SES.items.length,sc=SES.correct,pct=Math.round(sc/n*100);
   document.getElementById("rScore").textContent=sc;document.getElementById("rTotal").textContent="/"+n;
@@ -1651,7 +1673,7 @@ function showResult(){
     "苦手分野は、講座で一気に得点源へ。",
     "初心者でも「55段階」で合格を目指せる四谷学院の通信講座（宅建対応）。まずは無料の資料請求から。",
     "四谷学院の資料を見る");
-  show("result");
+  show("result");countUp("rScore");
 }
 document.getElementById("rHome").onclick=()=>show("home");
 document.getElementById("rAgain").onclick=()=>{
@@ -1782,7 +1804,8 @@ function finishOx(){
   const secs=Math.round((Date.now()-OXS.start)/1000);
   document.getElementById("oxrTime").textContent=secs<60?secs+'"':Math.floor(secs/60)+"'"+String(secs%60).padStart(2,"0");
   document.getElementById("oxrMsg").textContent=pct>=90?"キレのある反応！":pct>=70?"いい調子！":"反復で体に染み込ませよう";
-  show("oxresult");
+  document.querySelector("#v-oxresult .result-hero").classList.toggle("cel-good",pct>=70);
+  show("oxresult");countUp("oxrScore");
 }
 document.getElementById("oxMaru").onclick=()=>answerOx(true);
 document.getElementById("oxBatsu").onclick=()=>answerOx(false);

@@ -114,7 +114,7 @@
 {"@type":"ListItem","position":2,"name":"宅建 時間配分・解く順番シミュレータ","item":"https://takken.mainichi-lab.com/jikan-haibun/"}]}
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"宅建 時間配分・解く順番シミュレータ【2026】","url":"https://takken.mainichi-lab.com/jikan-haibun/","applicationCategory":"UtilityApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"宅建試験の時間配分と解く順番を、受験区分・解く順番・権利関係の方針・見直し時間から計算し、13時開始の実際の時刻に変換して表示する無料ツール。","publisher":{"@type":"Organization","name":"宅建GYM","url":"https://takken.mainichi-lab.com/"},"datePublished":"2026-09-02","dateModified":"2026-10-31"}</script>
-<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212a"><!-- /ux3:v1 --></head>
+<!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップ</a>
@@ -126,7 +126,26 @@
   <p class="bc"><a href="/">宅建GYM</a> ＞ 時間配分・解く順番シミュレータ</p>
   <p class="exam-ended" style="background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:1rem;line-height:1.85"><b>令和8年度の宅建試験（2026年10月18日実施）は終了しました。</b>令和9年度（2027年）の試験時間・出題数は、機構の試験案内で確認してください。13時開始・2時間・50問の構成が変わらなければ、このツールはそのまま使えます。</p>
 
-  <p class="tl">条件を4つ選ぶだけ。分ではなく、13時00分開始の実際の時刻に直した時間割が出ます。</p>
+  <p class="tl">分ではなく、13時00分開始の実際の時刻に直した時間割です。条件を変えると、この表が書き換わります。</p>
+
+  <!-- J1474(K96) 結果を条件の上へ（手本 Wise の換算＝結果が最初の画面にある）。初期条件のまま使う人が多いので、まず時間割→下の4条件で調整 -->
+  <div class="res" id="res" aria-live="polite">
+    <h2 id="resTitle">あなたの時間割</h2>
+    <p class="lead" id="resLead"></p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th scope="col">順</th><th scope="col">解く範囲</th><th scope="col">問数</th><th scope="col">時刻</th><th scope="col">持ち時間</th><th scope="col"><span class="nb">1問</span></th></tr></thead>
+        <tbody id="resBody"></tbody>
+      </table>
+    </div>
+    <p class="lead scrollhint" style="margin:8px 0 0">※ 表は横にスクロールできます。</p>
+    <p class="big"><b>本番中に見るチェックポイント</b>（この時刻に、この問題まで終わっていれば予定どおり）</p>
+    <ul class="cp" id="resCp"></ul>
+    <button type="button" class="reset" id="reset">選択をリセット</button>
+    <p class="savenote">選択内容はお使いの端末に保存されます。印刷・スクリーンショットにも対応しています。</p>
+  </div>
+
+  <p class="tl" id="condHead" style="margin-top:20px"><b>条件を変える</b>（選ぶと上の時間割が更新されます）</p>
 
   <div class="q">
     <h2>① 受験区分</h2>
@@ -166,22 +185,6 @@
       <button type="button" class="opt" data-v="25" aria-pressed="true">25分<small>おすすめ</small></button>
       <button type="button" class="opt" data-v="30" aria-pressed="false">30分<small>マークミスが不安な人</small></button>
     </div>
-  </div>
-
-  <div class="res" id="res" aria-live="polite">
-    <h2 id="resTitle">あなたの時間割</h2>
-    <p class="lead" id="resLead"></p>
-    <div class="scroll">
-      <table>
-        <thead><tr><th scope="col">順</th><th scope="col">解く範囲</th><th scope="col">問数</th><th scope="col">時刻</th><th scope="col">持ち時間</th><th scope="col"><span class="nb">1問</span></th></tr></thead>
-        <tbody id="resBody"></tbody>
-      </table>
-    </div>
-    <p class="lead scrollhint" style="margin:8px 0 0">※ 表は横にスクロールできます。</p>
-    <p class="big"><b>本番中に見るチェックポイント</b>（この時刻に、この問題まで終わっていれば予定どおり）</p>
-    <ul class="cp" id="resCp"></ul>
-    <button type="button" class="reset" id="reset">選択をリセット</button>
-    <p class="savenote">選択内容はお使いの端末に保存されます。印刷・スクリーンショットにも対応しています。</p>
   </div>
 
   <div class="warn">
@@ -321,6 +324,17 @@
  });
 
  syncButtons();render();
+})();
+</script>
+  <button type="button" id="jumpRes" hidden style="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--brand2,#6a1fc7);color:#fff;font-size:16px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25)">時間割を見る ↑</button>
+<script>/* J1474(K83) 条件を押したあとに結果（上）が画面外なら、画面下に『時間割を見る ↑』を1本だけ出す（アニメーションなし・出入りは即時）。結果が見えたら消える。reduced-motion ではスクロールも即時 */
+(function(){
+  var b=document.getElementById('jumpRes'),r=document.getElementById('res');if(!b||!r||!window.IntersectionObserver)return;
+  var seen=true,touched=false,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function upd(){b.hidden=!(touched&&!seen);}
+  new IntersectionObserver(function(e){seen=e[0].isIntersecting;upd();}).observe(r);
+  document.querySelectorAll('.opt').forEach(function(o){o.addEventListener('click',function(){touched=true;upd();});});
+  b.addEventListener('click',function(){r.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});touched=false;upd();});
 })();
 </script>
 </body>

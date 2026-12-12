@@ -19,3 +19,13 @@ ul.src li>a:only-child{display:flex;align-items:center;min-height:48px}
 .toc a{overflow-wrap:anywhere}
 .stats>div{min-width:0}
 .stats b,.stats span{overflow-wrap:anywhere}
+/* 6) J1474(K96) 2026-12-12：2列だけの表のカード化で、同じラベル（『正しい整理』など）が毎行ブロックで繰り返され行数が倍になる→ラベルを値の先頭に並べて1行ぶん減らす（手本 マイベストの『ラベル＋値』は同じ行）。3列以上の表は従来どおり（ラベルで列を見分ける必要があるため） */
+@media(max-width:600px){
+ table:not(:has(th:nth-child(3))) td:not(:first-child)[data-label]::before{display:inline;margin:0 .6em 0 0;font-weight:700}
+}
+/* 7) J1474(K95) 見出しの余白＝上を広く・下を狭く（見出しは下の本文に属して見える）。sweep『見出しの余白が上下逆』9件（目次直後のh2＋図・表ラッパー直前後のh3）。手本 マイベスト：見出し上32px／下12px */
+h2+figure,h3+figure,h2+.twrap,h3+.twrap,h2+.scroll,h3+.scroll{margin-top:8px}
+.twrap+h2,.twrap+h3,.scroll+h2,.scroll+h3,figure+h3{margin-top:28px}
+.toc+h2,main *+h2:first-of-type,article *+h2:first-of-type{margin-top:28px}
+/* 8) J1474 チェックリスト（申込・当日）の補足文 13.5px → 14px（13px級の注記は14pxへ・K86） */
+ul.ck .tx span{font-size:14px}
