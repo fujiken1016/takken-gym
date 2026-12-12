@@ -68,12 +68,6 @@
  @media(min-width:560px){.pcard.has-th{padding:16px 18px}.pcard.has-th .pth{width:160px;height:90px;margin:12px 16px 4px 0}.pcard.has-th .pd{font-size:15px}}
 
  /* J1513(K96/K86) 2026-12-13：197件を縦に全部並べると約57,000px（手本 Yahoo!ニュースは1カテゴリ数件＋『もっと見る』・note は絞り込み）。先頭10件＋『残りN件を見る』で畳み、題名・説明で絞り込める。畳んだ分もDOMに残る（details） */
- .bsearch{margin:14px 0 4px}
- .bsearch label{display:block;font-size:14px;font-weight:700;color:var(--muted);margin:0 0 4px;line-height:1.5}
- .bsearch input{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:10px 14px;font-size:16px;line-height:1.5;border:1px solid var(--line-strong,#c9c3d9);border-radius:12px;background:var(--surface);color:var(--ink);-webkit-appearance:none;appearance:none}
- .bsearch input:focus-visible{outline:3px solid var(--brand);outline-offset:1px}
- .bsearch .bs{font-size:14px;color:var(--muted);margin:6px 2px 0;min-height:21px;line-height:1.5}
- .plist li[hidden]{display:none}
  details.more{margin:10px 0 0}
  details.more>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--brand2);font-weight:700;font-size:16px;line-height:1.5;padding:10px 14px}
  details.more>summary::-webkit-details-marker{display:none}
@@ -293,11 +287,6 @@
     <a href="#tool">7. 記事以外のページ（アプリ・分野別一問一答・解答速報・講座比較）</a>
   </div>
 
-  <div class="bsearch" role="search">
-    <label for="bq">記事を絞り込む（題名・説明の言葉で）</label>
-    <input id="bq" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="例：登録　媒介　解除　消費税">
-    <p class="bs" id="bqs" role="status" aria-live="polite"></p>
-  </div>
 
   <h2 id="c1">1. 学習の始め方・スケジュール</h2>
   <p class="catlead">これから始める人、勉強量と期間の見積もりを立てたい人向け。</p>
@@ -1363,18 +1352,6 @@
     <a href="/">トップ</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/?utm_source=takken&amp;utm_medium=article&amp;utm_campaign=blog_index&amp;utm_content=footer_operator">フジケン（個人事業主）</a></span></div>
   </div>
-<script>
-(function(){var q=document.getElementById('bq');if(!q)return;var s=document.getElementById('bqs');
-var lis=[].slice.call(document.querySelectorAll('.plist li'));var det=[].slice.call(document.querySelectorAll('details.more'));
-function n(t){return t.replace(/[\s\u3000]+/g,'').toLowerCase()}
-var tx=lis.map(function(l){return n(l.textContent)});var was=null;
-q.addEventListener('input',function(){var v=n(q.value),c=0;
-lis.forEach(function(l,i){var ok=!v||tx[i].indexOf(v)>-1;l.hidden=!ok;if(ok)c++});
-if(v){if(was===null){was=det.map(function(d){return d.open})}det.forEach(function(d){d.open=true});s.textContent=c?c+'件が見つかりました':'該当する記事がありません。別の言葉で試してください。'}
-else{if(was){det.forEach(function(d,i){d.open=was[i]});was=null}s.textContent=''}});
-q.form&&q.form.addEventListener('submit',function(e){e.preventDefault()});
-})();
-</script>
 </article>
 </main>
 </body>
