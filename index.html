@@ -1156,6 +1156,7 @@ applyTheme();applyFont();
 const views={home:"v-home",train:"v-train",notes:"v-notes",stats:"v-stats",quiz:"v-quiz",result:"v-result",ox:"v-ox",oxresult:"v-oxresult"};
 let CURVIEW="home";
 function show(v){
+  if((v==="home"||v==="train"||v==="notes"||v==="stats")&&CURVIEW&&CURVIEW!==v)trk("nav_tab_view",{view_from:CURVIEW,view_to:v});
   CURVIEW=v;
   Object.values(views).forEach(id=>document.getElementById(id).classList.remove("active"));
   document.getElementById(views[v]).classList.add("active");
@@ -1261,7 +1262,7 @@ const ROUTES={
   jikan:{ic:"⏱️",q:"時間配分と解く順番を決めたい",t:"時間配分・解く順番シミュレータ",d:"13:00開始の実時刻に変換。作った時間割は模試にそのまま持ち込めます",href:"/jikan-haibun/"},
   sokuhou:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-doc\"/></svg>",q:"試験が終わった・自己採点したい",t:"解答速報・自己採点（10月18日）",d:"自己採点ツール＋合格ラインの推移",href:"/kaitou-sokuhou/"},
   revenge:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-repeat\"/></svg>",q:"今年がだめでも、次がある",t:"落ちた人の再挑戦プラン",d:"再受講割引・学習経験者コースを6社で比較",href:"/blog/takken-ochita-revenge"},
-  chinkan:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-home\"/></svg>",q:"賃管士も受ける・併願したい",t:"賃貸不動産経営管理士（11月15日）",d:"重複範囲の解説＋一問一答30問",href:"/chinkan/"},
+  chinkan:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-home\"/></svg>",q:"賃管士を受けた・来年併願したい",t:"賃管士（賃貸不動産経営管理士）合格発表 12月24日",d:"重複範囲の解説＋一問一答30問",href:"/chinkan/"},
   happyou:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-bell\"/></svg>",q:"合否を確かめたい",t:"合格発表（11月25日 9:30）",d:"確認手順・点数の見方・合格証書の届き方",href:"/goukaku-happyou/"},
   goukakugo:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-idcard\"/></svg>",q:"合格した・宅建士になりたい",t:"合格後の手続き",d:"登録実務講習→資格登録→宅建士証。費用と期限",href:"/blog/takken-goukakugo"},
   r9:{ic:"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-cal\"/></svg>",q:"来年（令和9年度）受ける",t:"令和9年度を受ける人へ",d:"試験日の見通しと、11〜12月の最初の2週間",href:"/blog/takken-reiwa9-nyuumon"}
@@ -1273,6 +1274,7 @@ const ROUTE_ORDER={
   chokuzen: ["mogi","toukei","jikan","toujitsu","chikaradameshi","ichimon","chinkan","sokuhou","revenge","happyou","goukakugo","r9"],
   exam:     ["toujitsu","jikan","sokuhou","toukei","mogi","ichimon","chikaradameshi","chinkan","revenge","happyou","goukakugo","r9"],
   after:    ["happyou","sokuhou","revenge","r9","goukakugo","ichimon","mogi","chikaradameshi","chinkan","toukei","toujitsu","jikan"],
+  after_chinkan: ["goukakugo","r9","chinkan","revenge","happyou","ichimon","mogi","chikaradameshi","sokuhou","toukei","toujitsu","jikan"],
   after_happyou: ["goukakugo","r9","revenge","happyou","ichimon","mogi","chikaradameshi","sokuhou","chinkan","toukei","toujitsu","jikan"]
 };
 // 合格発表（令和8年11月25日 9:30 JST＝00:30Z）。手本＝宅建試験ドットコムのトップ「発表まであと◯日」（2026-11-15 実見）
@@ -1292,7 +1294,8 @@ function routeState(){
   const d=examDaysLeft(),ph=routePhase(d);
   const experienced=(S.answered||0)>=40;
   const announced=Date.now()>=HAPPYOU_UTC;
-  const key=(ph==="pre"&&experienced)?"pre_exp":(ph==="after"&&announced)?"after_happyou":ph;
+  const chinkanWait=Date.now()<Date.parse("2026-12-24T15:00:00Z"); // 賃管士の合格発表（12/24）の前日までは第3面に出す
+  const key=(ph==="pre"&&experienced)?"pre_exp":(ph==="after"&&announced)?(chinkanWait?"after_chinkan":"after_happyou"):ph;
   const ids=ROUTE_ORDER[key].slice();
   return{days:d,phase:ph,orderKey:key,experienced,announced,ids:ids,
     shown:ids.slice(0,ROUTE_VISIBLE),rest:ids.slice(ROUTE_VISIBLE)};
@@ -1331,6 +1334,9 @@ document.getElementById("routeWrap").addEventListener("click",function(e){
   try{gtag("event","home_entry_click",{entry_id:a.dataset.route,entry_slot:Number(a.dataset.slot),entry_phase:routePhase(examDaysLeft())});}catch(_){}
 });
 
+// 演習の計測（J1760）：開始・完走・タブ遷移。送るのは種別・問題数・正答率帯のみ（個人を特定する値なし）
+function trk(n,p){try{gtag("event",n,p);}catch(_){}}
+function pctBand(c,n){const p=n?c/n*100:0;return p>=90?"90-100":p>=70?"70-89":p>=50?"50-69":"0-49";}
 // ============ Home ============
 function renderHome(){
   if(S.todayDay!==today()){S.todayCount=0;S.todayDay=today();save();}
@@ -1467,6 +1473,7 @@ function startSession(list,opts){
   S.pending=null;save();
   const origin=originTab();
   SES={items:list.map(q=>({q,order:shuffle([0,1,2,3])})),i:0,correct:0,exam:!!opts.exam,label:opts.label,answers:[],start:Date.now(),origin};
+  trk("practice_start",{mode:SES.exam?"mock":"quiz",label:String(opts.label||"").slice(0,20),n:list.length});
   stopTimer();show("quiz");renderQ();
   if(SES.exam)startTimer();
 }
@@ -1608,7 +1615,9 @@ function finishSession(){
   const pct=Math.round(SES.correct/n*100);
   if(pct===100&&n>=5)S.everPerfect=true;
   if(SES.exam&&SES.correct>=Math.round(n*0.7))S.everExamPass=true;
-  save();checkBadges();showResult();
+  save();checkBadges();
+  trk("practice_complete",{mode:SES.exam?"mock":"quiz",label:String(SES.label||"").slice(0,20),n:n,score_band:pctBand(SES.correct,n)});
+  showResult();
 }
 document.getElementById("quitQuiz").onclick=()=>backAction();
 document.getElementById("quizPrev").onclick=()=>prevQ();
@@ -1766,6 +1775,7 @@ function startOx(custom){
   const pool=shuffle([...src]);
   OXS={items:pool.slice(0,Math.min(OX_SET,pool.length)),i:0,correct:0,combo:0,best:0,start:Date.now(),locked:false,
     weak:Array.isArray(custom)&&custom.length>0,origin:originTab()};
+  trk("practice_start",{mode:"ox",label:OXS.weak?"苦手":"一問一答",n:OXS.items.length});
   show("ox");renderOx();
 }
 function renderOx(){
@@ -1811,6 +1821,7 @@ function finishOx(){
   if(OXS.best>(S.ox.best||0))S.ox.best=OXS.best;
   finalizeStudyDay(OXS.i+1);save();checkBadges();
   const n=OXS.items.length,sc=OXS.correct,pct=Math.round(sc/n*100);
+  trk("practice_complete",{mode:"ox",label:OXS.weak?"苦手":"一問一答",n:n,score_band:pctBand(sc,n)});
   document.getElementById("oxrScore").textContent=sc;document.getElementById("oxrTotal").textContent="/"+n;
   document.getElementById("oxrAcc").textContent=pct+"%";
   document.getElementById("oxrCombo").textContent=OXS.best;
