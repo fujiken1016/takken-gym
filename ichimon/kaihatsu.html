@@ -33,6 +33,8 @@
  .stbl{border-collapse:collapse;min-width:560px;width:100%;font-size:0.9375rem;line-height:1.85}
  .stbl th,.stbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
  .stbl th{background:var(--surface);font-weight:700;white-space:nowrap}
+ .swipe{font-size:0.9375rem;color:var(--muted);font-weight:700;margin:12px 0 0;line-height:1.85}
+ @media(max-width:600px){.stbl th:first-child,.stbl td:first-child{white-space:normal;min-width:6.5em;max-width:7.5em}.stbl.ux3-stk th:first-child br{display:none}}
  /* trainer */
  .tr{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin:16px 0}
  .tbar{display:flex;justify-content:space-between;align-items:center;font-size:0.9375rem;color:var(--muted);font-weight:700;line-height:1.3}
@@ -144,7 +146,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
 {"@type":"ListItem","position":2,"name":"分野別 一問一答","item":"https://takken.mainichi-lab.com/ichimon/"},
 {"@type":"ListItem","position":3,"name":"開発許可の一問一答","item":"https://takken.mainichi-lab.com/ichimon/kaihatsu"}]}
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"開発許可の問題（一問一答）｜○×22問を無料で演習【根拠条文つき】 | 宅建GYM","url":"https://takken.mainichi-lab.com/ichimon/kaihatsu","inLanguage":"ja","datePublished":"2026-08-30","dateModified":"2026-09-02"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"開発許可の問題（一問一答）｜○×22問を無料で演習【根拠条文つき】 | 宅建GYM","url":"https://takken.mainichi-lab.com/ichimon/kaihatsu","inLanguage":"ja","datePublished":"2026-08-30","dateModified":"2026-12-13"}</script>
 <!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
@@ -200,11 +202,12 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <div class="stat"><b>② 規模</b><span>その区域の面積基準に達しているか</span></div>
     <div class="stat"><b>③ 例外</b><span>許可不要の例外建築物に当たらないか</span></div>
   </div>
+  <p class="swipe">※ 表は横にスワイプできます（右へ：許可が要る規模・根拠条文）</p>
   <div class="twrap">
   <table class="stbl ux3-stk">
     <tr><th scope="col">区域</th><th scope="col">許可が要る規模</th><th scope="col">根拠</th></tr>
     <tr><th scope="row">市街化区域</th><td><b>1,000㎡</b>以上（1,000㎡未満は不要）</td><td>法29条1項1号・令19条1項</td></tr>
-    <tr><th scope="row">三大都市圏の一定区域（首都圏の既成市街地・<br>近郊整備地帯など）に区域の全部または一部が<br>ある市町村（＋特別区）の市街化区域</th><td><b>500㎡</b>以上</td><td>令19条2項</td></tr>
+    <tr><th scope="row">三大都市圏の一定区域がある市町村（＋特別区）の市街化区域</th><td><b>500㎡</b>以上（首都圏の既成市街地・近郊整備地帯など、区域の全部または一部がある市町村）</td><td>令19条2項</td></tr>
     <tr><th scope="row">市街化調整区域</th><td><b>規模不問</b>（面積による例外がない）</td><td>法29条1項1号に調整区域の記載なし</td></tr>
     <tr><th scope="row">区域区分が定められていない都市計画区域<br>（非線引き区域）・準都市計画区域</th><td><b>3,000㎡</b>以上</td><td>法29条1項1号・令19条1項</td></tr>
     <tr><th scope="row">都市計画区域・準都市計画区域<b>外</b></th><td><b>1ha（10,000㎡）</b>以上</td><td>法29条2項・令22条の2</td></tr>
@@ -224,6 +227,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
   </div>
 
   <h3>許可が要らない例外建築物（区域に注意）</h3>
+  <p class="swipe">※ 表は横にスワイプできます（右へ：使える区域・中身）</p>
   <div class="twrap">
   <table class="stbl ux3-stk">
     <tr><th scope="col">例外</th><th scope="col">使える区域</th><th scope="col">中身</th></tr>
@@ -237,7 +241,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
   <div class="note-box">
     <b><svg class="i" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> 「学校・病院・社会福祉施設は公益上必要だから開発許可不要」は誤りです。</b><br>
     現行の都市計画法施行令<b>21条26号</b>は、国・都道府県等・市町村が設置する事務・事業用の建築物を許可不要としつつ、<b>イ＝学校教育法1条の学校・専修学校・各種学校、ロ＝社会福祉事業等の施設、ハ＝病院・診療所・助産所</b>を明文で<b>除いて</b>います。したがってこれらを建てる目的の開発行為には開発許可が必要です。一方で<b>図書館（令21条17号）・公民館（同18号）・鉄道施設（同4号）・変電所などの電気工作物（同14号）</b>は許可不要のままです。<br>
-    ※ e-Gov法令検索の条文本文（2026年4月1日時点で施行）で確認。
+    ※ e-Gov法令検索の条文本文（2026年4月1日時点で施行）で確認。2026年12月13日にも、法29条・32条・35条の2・37条・41条・42条と施行令19〜22条の2を開き直して、本文が同じであることを確かめました。
   </div>
 
   <h2 id="j37-3">全22問リスト（答え・根拠条文つき）</h2>
@@ -355,7 +359,7 @@ svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:
     <a href="/">▸ 宅建GYM トップ（アプリで問題を解く）</a>
   </div>
   <!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>数字や主張には、前提と計算の手順（または参照元）を本文に書き、読む人が自分で確かめられるようにしています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center"><span style="white-space:nowrap">公開：<time datetime="2026-08-30">2026年8月30日</time></span>　<span style="white-space:nowrap">最終更新：<time datetime="2026-09-02">2026年9月2日</time></span></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--muted,#53536b);text-align:center"><span style="white-space:nowrap">公開：<time datetime="2026-08-30">2026年8月30日</time></span>　<span style="white-space:nowrap">最終更新：<time datetime="2026-12-13">2026年12月13日</time></span></p>
   <div class="foot">
     <a href="/">トップ</a><a href="/ichimon/">一問一答</a><a href="/blog/">記事一覧</a><a href="/about">運営者情報</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="/contact">お問い合わせ</a>
     <div style="margin-top:10px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em"><span>© 2026 宅建GYM</span><span style="display:inline-flex;align-items:center">運営：<a style="margin:0;padding:0" href="https://mainichi-lab.com/">フジケン（個人事業主）</a></span></div>
