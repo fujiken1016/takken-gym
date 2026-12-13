@@ -632,7 +632,7 @@
       <div class="sec"><h2>運営者作の教材（令和8年度試験向け）</h2></div>
       <p class="disclaimer" style="margin-top:0">法令基準日は令和8年4月1日です。令和9年度（2027年）の試験向けに改訂した版ではありません。</p>
       <div class="card ichi">
-        <a href="https://note.com/fujiken818/n/ne2376058ec7b" target="_blank" rel="noopener">宅建 直前 総点検ノート【令和8年度】<span class="n">note ¥980 ›</span></a>
+        <a href="https://note.com/fujiken818/n/ne2376058ec7b" target="_blank" rel="noopener">宅建 直前 総点検ノート【令和8年度版・本試験は終了】<span class="n">note ¥980 ›</span></a>
         <a href="https://note.com/fujiken818/n/ne087a09b24d4" target="_blank" rel="noopener">問25（地価公示法・不動産鑑定評価基準）だけの入口版<span class="n">note ¥300 ›</span></a>
         <a href="https://note.com/fujiken818/n/n50a7bb4bf933" target="_blank" rel="noopener">改正区分所有法の条文確認（試し読み）<span class="n">無料 ›</span></a>
       </div>
@@ -1542,8 +1542,20 @@ function choose(displayIdx,origIdx,btn){
   applyResult(q,correct);
   vibe(correct?[12]:[30,40,30]);
   renderQ();
+  revealFeedback();
   if(correct)toast("正解！");
 }
+/* J1560: 回答直後、選んだ選択肢と解説の先頭が下端バーの上に収まるよう瞬間スクロール（見えているなら何もしない）。
+   4択は選択肢が長く、回答しても正解の選択肢と解説が画面外のままだった（力試し・一問一答と同じ方針に揃える） */
+function revealFeedback(){try{
+  const ex=document.getElementById("qExplain");if(!ex||!ex.classList.contains("show"))return;
+  const bar=document.getElementById("qbar"),bh=bar?bar.offsetHeight:0,H=window.innerHeight;
+  const pick=document.querySelector("#qChoices .choice.wrong")||document.querySelector("#qChoices .choice.correct");
+  const exTop=ex.getBoundingClientRect().top+window.scrollY;
+  let y=exTop+96-(H-bh);
+  if(pick){y=Math.min(y,pick.getBoundingClientRect().top+window.scrollY-12);}
+  if(y>window.scrollY+8)window.scrollTo(0,Math.round(y));
+}catch(e){}}
 function applyResult(q,correct){const st=qst(q.id);st.seen++;
   if(correct){st.ok++;st.box=Math.min(5,(st.box||0)+1);}else{st.wrong++;st.box=1;}
   st.due=addDays(today(),SRS_INTERVAL[st.box]||0);S.answered++;if(correct)S.correct++;save();}
@@ -1790,7 +1802,8 @@ function answerOx(val){
   document.getElementById("oxFbT").textContent=(it.a?"○ ":"× ")+it.exp;
   document.getElementById("oxCombo").textContent=OXS.combo>0?(OXS.combo+"連続"):"";
   vibe(correct?[10]:[28,36,28]);
-  oxTimeout=setTimeout(nextOx,correct?900:1500);
+  /* J1560: 不正解は解説を読み終えてから自分で進める（1.5秒では読めない）。正解は従来どおり短い間で次へ */
+  if(correct)oxTimeout=setTimeout(nextOx,900);
 }
 function nextOx(){if(OXS.i===OXS.items.length-1){finishOx();return;}OXS.i++;renderOx();}
 function finishOx(){

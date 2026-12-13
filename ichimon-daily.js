@@ -218,7 +218,7 @@
       var doneToday = st.last === today;
       var html =
         '<h2 class="sn-t" style="border-left:0;padding-left:0">今日の10問</h2>' +
-        '<p class="d10-no">' + jpDate(today) + "・第" + setNo(today) + "回（全" + FIELDS.length + "分野の○×から日替わり）</p>" +
+        '<p class="d10-no">' + jpDate(today) + "・第" + setNo(today) + "回（4分野＋論点別" + (FIELDS.length - 4) + "本の○×から日替わり）</p>" +
         (n || st.best ? '<ul class="d10-chips"><li>連続<b>' + n + "</b>日</li><li>最高<b>" + (st.best || 0) + "</b>日</li></ul>" : "");
       var label; /* J1456: 初めての人（連続0・最高0）には0の数字チップを出さない（手本 Duolingo） */
       if (doneToday) {
@@ -286,6 +286,22 @@
       save(st);
     }
 
+    /* J1560: 答えた後の判定・解説・「次の問題へ」が画面外に落ちないよう、見えていないときだけ瞬間スクロール（力試しと同じ方針） */
+    function vh() { return window.innerHeight || document.documentElement.clientHeight; }
+    function ensureTop(el) {
+      if (!el) return;
+      var r = el.getBoundingClientRect();
+      if (r.top >= 0 && r.top <= vh() * 0.55) return;
+      window.scrollTo(0, Math.max(0, Math.round(window.scrollY + r.top - 12)));
+    }
+    function ensureBottom(el) {
+      if (!el || el.hidden) return;
+      var r = el.getBoundingClientRect(), H = vh();
+      if (r.bottom <= H && r.top >= 0) return;
+      if (r.height >= H) { ensureTop(el); return; }
+      window.scrollTo(0, Math.max(0, Math.round(window.scrollY + r.bottom - H + 16)));
+    }
+
     function question() {
       locked = false;
       var c = S.items[S.i],
@@ -306,6 +322,7 @@
         });
       }
       box.querySelector(".tfb .tnext").addEventListener("click", next);
+      ensureTop(box.querySelector(".tr"));
     }
 
     function answer(v) {
@@ -329,6 +346,7 @@
       box.querySelector(".tbar span:last-child b").textContent = S.ok;
       box.querySelector(".tmeter i").style.width = Math.round(((S.i + 1) / S.items.length) * 100) + "%";
       box.querySelector(".tfb").hidden = false;
+      ensureBottom(box.querySelector(".tfb"));
       /* 答えた時点で「次の問題から」を保存＝解説を読む前に閉じても、戻ると続きから */
       S.i++;
       persist();
