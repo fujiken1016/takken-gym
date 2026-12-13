@@ -60,12 +60,16 @@
    ≤559px だけ「サムネ112×63＋題名・日付／説明は全幅2行」の行カードにして約1/2.3に。PC幅（≥560px）は従来どおり */
 .plist li{margin:0 0 10px}
  /* J1474(K96/K95) 2026-12-12：題名・説明の『…』切れをやめて全文を出す（手本 マイベスト/5956 の商品カードは全文）。題名を全幅で先に置き、小サムネは説明の左に回り込ませる＝サムネの下に意味のない空きが出ない（float） */
- .pcard.has-th{display:flow-root;padding:12px 14px;border-radius:12px}
- .pcard.has-th .pt{display:block;padding:0;font-size:16px;line-height:1.55;overflow:visible;-webkit-line-clamp:unset}
- .pcard.has-th .pth{float:left;width:96px;height:54px;margin:10px 12px 4px 0;border-radius:8px}
- .pcard.has-th .pd{display:block;padding:0;margin-top:8px;font-size:14px;line-height:1.7;overflow:visible;-webkit-line-clamp:unset}
- .pcard.has-th .pm{display:block;padding:0;margin-top:6px;font-size:14px;line-height:1.4}
- @media(min-width:560px){.pcard.has-th{padding:16px 18px}.pcard.has-th .pth{width:160px;height:90px;margin:12px 16px 4px 0}.pcard.has-th .pd{font-size:15px}}
+ /* J1556(K96/K95/K103) 2026-12-13：J1474 の『題名を全幅→サムネが説明の左に回り込む（float）』は、説明の2行目以降がサムネの下へ回って行頭が揃わず、1枚が約253pxと長かった。
+    手本4件（東洋経済 toyokeizai.net／日経 nikkei.com／ITmedia ITmedia NEWS／Yahoo!ニュース）はどれも『サムネを題名・日付の列の横に置く（右3・左1）＝文字がサムネの下へ回り込まない』。同じ並べ方にして、説明文はスマホでは出さない（4件とも説明なし。2行で切ると WCAG 1.4.12 の文字間隔上書きで切れるため clamp もやめた）。PC幅は全文。DOMには残る。スクショ＝副業/design_compare/J1556/ */
+ .pcard.has-th{display:grid;grid-template-columns:minmax(0,1fr) 96px;grid-template-areas:"t i" "m i" "z i" "d d";grid-template-rows:auto auto 1fr auto;column-gap:12px;align-content:start;padding:12px 14px;border-radius:12px}
+ .pcard.has-th .pt{grid-area:t;display:block;padding:0;font-size:16px;line-height:1.55;overflow:visible;-webkit-line-clamp:unset}
+ .pcard.has-th .pth{grid-area:i;float:none;width:96px;height:54px;margin:2px 0 0;border-radius:8px;align-self:start}
+ .pcard.has-th .pm{grid-area:m;display:block;padding:0;margin-top:6px;font-size:14px;line-height:1.4;align-self:start}
+ .pcard.has-th .pd{grid-area:d;display:none;padding:0;margin-top:8px;font-size:15px;line-height:1.7}
+ /* 200%拡大（実効187px）・極狭幅：題名の列が11pxになり1文字ずつ縦に潰れる＝サムネを題名の上に回す */
+ @media(max-width:300px){.pcard.has-th{grid-template-columns:minmax(0,1fr);grid-template-areas:"i" "t" "m";grid-template-rows:none}.pcard.has-th .pth{width:100%;height:auto;aspect-ratio:16/9;margin:0 0 8px}}
+ @media(min-width:560px){.pcard.has-th{grid-template-columns:minmax(0,1fr) 160px;column-gap:16px;padding:16px 18px}.pcard.has-th .pth{width:160px;height:90px;margin:2px 0 0}.pcard.has-th .pd{display:block}}
 
  /* J1513(K96/K86) 2026-12-13：197件を縦に全部並べると約57,000px（手本 Yahoo!ニュースは1カテゴリ数件＋『もっと見る』・note は絞り込み）。先頭10件＋『残りN件を見る』で畳み、題名・説明で絞り込める。畳んだ分もDOMに残る（details） */
  details.more{margin:10px 0 0}
@@ -275,21 +279,24 @@
 <main>
 <article>
 <figure class="eye"><img src="/blog/img/hero.webp" width="1200" height="675" alt="住宅街と開いた参考書のイラスト" decoding="async" fetchpriority="high"></figure>
-  <p>宅建GYMで公開している記事の一覧です。<b>宅建（宅地建物取引士）</b>の記事を目的別の4カテゴリに、<b>賃貸不動産経営管理士（賃管士）</b>の記事を別セクションにまとめました。上から順に読む必要はないので、いま自分がいる段階に近いところから読んでください。</p>
+  <p>宅建GYMで公開している記事の一覧です。<b>宅建（宅地建物取引士）</b>の記事を目的別の7カテゴリに、<b>賃貸不動産経営管理士（賃管士）</b>の記事を別セクションにまとめました。上から順に読む必要はないので、いま自分がいる段階に近いところから読んでください。</p>
 
   <div class="toc">
-    <a href="#c1">1. 学習の始め方・スケジュール（169記事）</a>
+    <a href="#c1">1. 学習の始め方・スケジュール・費用（9記事）</a>
     <a href="#c2">2. 分野別・得点を伸ばす（10記事）</a>
-    <a href="#c3">3. 最新情報：法改正・統計（2記事）</a>
-    <a href="#c4">4. 試験当日・その後（9記事）</a>
-    <a href="#c5">5. 賃貸不動産経営管理士（賃管士）レーン（7ページ）</a>
-    <a href="#kyozai">6. 運営者が作った教材（宅建¥980・賃管士¥700）</a>
-    <a href="#tool">7. 記事以外のページ（アプリ・分野別一問一答・解答速報・講座比較）</a>
+    <a href="#jobun">3. 条文・制度の解説（127記事）</a>
+    <a href="#toroku">4. 資格登録・宅建士証・申込の手続き（21記事）</a>
+    <a href="#data">5. 合格率・受験者数などのデータ（12記事）</a>
+    <a href="#c3">6. 最新情報：法改正・統計（2記事）</a>
+    <a href="#c4">7. 試験当日・その後（9記事）</a>
+    <a href="#c5">8. 賃貸不動産経営管理士（賃管士）レーン（7ページ）</a>
+    <a href="#kyozai">9. 運営者が作った教材（宅建¥980・賃管士¥700）</a>
+    <a href="#tool">10. 記事以外のページ（アプリ・分野別一問一答・解答速報・講座比較）</a>
   </div>
 
 
-  <h2 id="c1">1. 学習の始め方・スケジュール</h2>
-  <p class="catlead">これから始める人、勉強量と期間の見積もりを立てたい人向け。</p>
+  <h2 id="c1">1. 学習の始め方・スケジュール・費用</h2>
+  <p class="catlead">これから始める人、勉強量と期間・費用の見積もりを立てたい人向け。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-2027-hajimeru-matome">
       <span class="pt">宅建 2027年に向けて今から始める人へ｜記事まとめ・読む順番</span>
@@ -331,104 +338,81 @@
       <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">令和7年度の合格率は賃管士29.5％・管業19.6％・宅建18.7％。基準点・受験手数料・令和8年度の日程（申込は終了）を比較。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
-      <li><a class="pcard has-th" href="/blog/takken-touroku-saitama">
-      <span class="pt">宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">県のページは12月〜翌5月の審査を8週間程度と案内。窓口3か所の払い方の違い、申請日別の完了目安、宅建士証までを確認。</span>
-      <span class="pm">更新 2026-11-23</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-touroku-chiba">
-      <span class="pt">宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">郵送は簡易書留かレターパック（赤）。電子納付も使えます。修了証は10年有効、宅建士証の窓口は県庁ではなく協会。千葉県の公式ページで確認。</span>
+      <li><a class="pcard has-th" href="/blog/takken-hiyou-sougaku">
+      <span class="pt">宅建の費用はいくら？独学で合格まで約1.7万円、登録まで取ると約5.8万〜8.6万円</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">受験手数料8,200円・教材・登録37,000円・宅建士証4,500円を足し算。法令で決まる49,700円と、動かせる教材・講座・登録実務講習を分けました。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
   </ul>
-  <details class="more">
-    <summary><span class="mt">残り159件を見る</span></summary>
+
+
+  <h2 id="c2">2. 分野別・得点を伸ばす</h2>
+  <p class="catlead">過去問は回しているのに点が伸びない、という段階の人向け。条文の根拠つきで整理しています。</p>
   <ul class="plist">
-    <li><a class="pcard has-th" href="/blog/takken-touroku-iten">
-      <span class="pt">宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する</span>
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">引っ越し・転職で登録の移転は要るのか。移転は任意、住所だけでは不可、手数料8,000円、取引士証は移転で失効するので同時に交付申請。条文と埼玉・千葉・大阪・神奈川の案内で整理。</span>
-      <span class="pm">更新 2026-11-23</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-henkou-touroku">
-      <span class="pt">宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったときの手続き</span>
+    <li><a class="pcard has-th" href="/blog/takken-kenri-shutsudai-4nen">
+      <span class="pt">宅建 権利関係 問1〜14は何が出たか｜令和5〜8年度の56問を分類</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">氏名・住所・本籍・勤め先が変わったときの変更登録と取引士証の書換え交付。住所だけなら裏面記載で足りること、書換え交付4,500円、旧姓併記、県ごとの順番の違い。</span>
-      <span class="pm">更新 2026-11-23</span></a></li>
+      <span class="pd">権利関係の56問を数えると、借地借家法・区分所有法・登記・賃貸借・担保物権の6問は4年とも毎年同じ位置に出ました。問番号つきで分類。</span>
+      <span class="pm">公開 2026-12-12</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-seigen-zei-shutsudai-4nen">
+      <span class="pt">宅建 法令上の制限・税 問15〜25は何が出たか｜令和5〜8年度の44問を分類</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">法令上の制限の問15〜22は4年とも同じ並び。税・価格の問23〜25は税目が動きました。令和5〜8年度の44問を分類。</span>
+      <span class="pm">公開 2026-12-12</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-gyouhou-hikkake">
+      <span class="pt">宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターンを条文で潰す</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建業法のひっかけは条文の1か所を入れ替えて作られます。6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。</span>
+      <span class="pm">更新 2026-08-13</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-8shu-seigen">
+      <span class="pt">宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">33条の2・37条の2〜43条を、e-Gov法令検索の条文本文つきで一覧に。適用場面（自ら売主・買主が業者でない）、クーリング・オフの8日、2割が2つ、保全の5％と1割と1000万円まで。</span>
+      <span class="pm">更新 2026-09-04</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-houreiseigen-suuji">
+      <span class="pt">宅建 法令上の制限「数字」総まとめ｜開発許可・建蔽率・農地法・国土法を条文根拠つきで一覧</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">開発許可の面積、道路4m・接道2m、建蔽率の緩和、容積率の道路幅員制限、農地法の許可権者、国土法の事後届出まで。覚える数字は有限です。</span>
+      <span class="pm">更新 2026-08-13</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-kosu-mondai">
+      <span class="pt">宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方と境目チェック</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">消去法が使えない個数問題であいまいな知識を潰す5ステップと、宅建業法の「◯と✕の境目」チェックリスト。</span>
+      <span class="pm">更新 2026-08-13</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-kumiawase-mondai">
+      <span class="pt">宅建の組合せ問題とは｜4肢すべてを判定しないで正解に着く手順</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">選択肢の中で各肢が何回登場するかを数えるだけで、確定させる肢が2つに減ります。個数問題との違いと本番の5ステップ。</span>
+      <span class="pm">更新 2026-09-07</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-mon46-50">
+      <span class="pt">宅建 問46〜50（5問免除科目）の攻略｜免除なしの独学者が4点取る手順</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">住宅金融支援機構・景表法・統計・土地・建物の5問を、条文と公式資料ベースで効率よく4点に変える手順。</span>
+      <span class="pm">更新 2026-08-13</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-kosu-mondai-nanmon">
+      <span class="pt">宅建の個数問題は年に何問？本試験150問を数えると、宅建業法に集中していた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">令和5〜7年度の本試験150問で、個数問題は23問（8問・4問・11問）。うち20問が宅建業法。年度別・分野別の問番号を機構の過去問PDFで数えました。</span>
+      <span class="pm">更新 2026-11-11</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-gyouhou-shutsudai-3nen">
+      <span class="pt">宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">業法60問の内訳は、35条8問・37条書面6問・8種制限6問・営業保証金と保証協会5問ほか。毎年同数のテーマと年で変わるテーマを、問番号つきで分類。</span>
+      <span class="pm">更新 2026-11-11</span></a></li>
+  </ul>
+
+  <h2 id="jobun">3. 条文・制度の解説</h2>
+  <p class="catlead">宅建業法・民法・法令上の制限・税の条文・数字・制度を、1テーマ1記事で根拠つきに整理しています。</p>
+  <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-jitsumu-keiken">
       <span class="pt">宅建の登録の実務経験2年とは｜数えられる仕事と、証明書がとれないとき</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">登録に要る実務経験2年の数え方。数えられる仕事と数えられない仕事、従業者名簿、証明書のつくり方、廃業で証明がとれないときの扱いを4都道府県の公表で整理。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-shisho-saikofu">
-      <span class="pt">宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先</span>
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">取引士証をなくした・汚した・壊したときの再交付。手数料は県が条例で定め、神奈川県と埼玉県は4,500円。紛失届、警察の届出、専任取引士の注意点まで。</span>
-      <span class="pm">更新 2026-11-23</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-shi-ninzu">
-      <span class="pt">宅建士は全国に何人？登録124万人・就業36.5万人【令和7年度末】</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建士の人数は数え方で3通り。資格登録者124万人・士証交付者59万人・就業者36.5万人を、機構と国土交通省の統計で10年の推移・都道府県別まで整理。</span>
-      <span class="pm">更新 2026-11-28</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-shi-nenrei">
-      <span class="pt">宅建士の平均年齢は？登録者61.2歳・就業者50.0歳【令和7年度末】</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">資格登録者の平均61.2歳、就業者の平均50.0歳。年齢階層別の構成比、前年度からの増減、県別の平均年齢を機構の統計概要から整理。</span>
-      <span class="pm">更新 2026-11-28</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-shi-josei">
-      <span class="pt">宅建士の女性比率は27.3%｜合格者は40.5%【令和7年度末】</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">就業者の女性は99,729人（27.3%）。令和8年度の合格者は40.5%。年代別・都道府県別の女性比率と32年間の変化を整理。</span>
-      <span class="pm">更新 2026-11-28</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-gyousha-suu">
-      <span class="pt">宅建業者は全国に何社？133,727業者・廃業等4,762【令和7年度末】</span>
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建業者は133,727業者で12年連続増。新規と廃業、法人と個人、従事者の規模、専任取引士のルール、免許取消の件数を統計で整理。</span>
-      <span class="pm">更新 2026-11-28</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-juken-ritsu">
-      <span class="pt">宅建の受験率は80.2%｜令和8年度と11年度の推移</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和8年度の申込者307,254人のうち受験したのは246,440人（80.2%）。10年の受験率、一般と登録講習修了者、男女、47都道府県別の違いを機構の資料で整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-moushikomi-suii">
-      <span class="pt">宅建の申込者数・受験者数・合格者数の推移｜平成28年度〜令和8年度</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">平成28年度から令和8年度の申込者・受験者・合格者・合格率・基準点を一覧に。申込者は25.0%増、合格者は49.9%増。令和2・3年度は2回に分けて掲載。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-moushikomi-todofuken">
-      <span class="pt">宅建の申込者数 都道府県別｜令和8年度は14都府県で増加</span>
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和8年度の申込者は全国で+1,155人。14都府県で増え31道府県で減少。47都道府県の申込者数・前年度比・シェアを機構の総括表から一覧に。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-tensu-kaiji">
       <span class="pt">宅建の点数開示｜マイページで得点と解答内容を見る方法【令和8年度】</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建の得点と解答内容は、マイページで11月26日から見られます。対象はインターネット申込者のみ。手順と対象外の人、マークシートの写しの扱いを整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-goukakushousho-todoku">
-      <span class="pt">宅建の合格証書はいつ届く？合格発表日に簡易書留で発送・不合格通知なし</span>
-      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建の合格証書は合格発表日に簡易書留で発送。当日必着ではなく、不合格者への通知はありません。届かないときの順番と、送り先の注意点を整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-5mon-menjo">
-      <span class="pt">宅建の5問免除は有利か｜基準点は常に5点下がり、修了者の合格率は24.2%</span>
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建の5問免除（登録講習修了者）は45問で受験。基準点は一般より常に5点低く、令和8年度の合格率は24.2%（一般17.1%）。条件と注意点も整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-kijunten-goukakuritsu">
-      <span class="pt">宅建の合格点が高い年は合格率も高い？11回の基準点と合格率を並べた</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建の合格基準点は33〜38点と動く一方、合格率は15〜19%台。11回の10月試験を並べて、点数と合格率の関係を確認しました。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-moushikomi-henkou">
-      <span class="pt">宅建の申込後にできる変更・できない変更｜取消・会場・50問→45問・返金</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建は申込み後に取消も会場変更もできず、受験手数料は原則返還されません。住所・改姓の変更方法と、受験票が届かないときの対応を整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-mon27-fukusuukai">
-      <span class="pt">宅建 令和8年度 問27は2と3が両方正解｜複数解になった理由と自己採点</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和8年度の宅建 問27は、選択肢2と3の両方が正解です。複数解になった理由、宅建業法78条2項、自己採点の直し方を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-kekkaku-youken">
       <span class="pt">宅建士に登録できない人｜欠格要件12号と「5年」の数え方</span>
@@ -450,15 +434,14 @@
       <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業の免許は有効期間5年、更新は90〜30日前。営業保証金は本店1,000万円、保証協会なら分担金60万円。大臣免許の費用と免許後の流れを整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
+  </ul>
+  <details class="more">
+    <summary><span class="mt">残り121件を見る</span></summary>
+  <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-shi-shobun">
       <span class="pt">宅建士の処分｜指示・事務禁止（最長1年）・登録消除の違い</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建士の処分は指示・事務禁止（1年以内）・登録消除の3段階。業法68条の3事由、消除になる場合、5年の再登録制限、士証の提出と返納を条文で整理。</span>
-      <span class="pm">更新 2026-11-29</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-shisho-kojinjouhou">
-      <span class="pt">宅建士証の住所・旧姓｜提示のときの個人情報の守り方</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建士証の記載事項（住所を含む）と、提示が必要な場面。住所欄に剥がせるシールを貼って提示してよい、旧姓を併記できる、という国土交通省の運用を整理。</span>
       <span class="pm">更新 2026-11-29</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-menkyo-koushin">
       <span class="pt">宅建業の免許の更新｜満了日の数え方・期限切れ・免許換え・廃業届</span>
@@ -589,11 +572,6 @@
       <span class="pt">供託所等の説明（35条の2）｜営業保証金と保証協会の説明を重要事項説明と比べて整理</span>
       <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">35条の2の供託所等の説明を条文で整理。説明する相手と時期、保証協会の社員かどうかによる3パターン、重要事項説明（35条）との違い、引っかけの見分け方まで。</span>
-      <span class="pm">更新 2026-12-01</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-touroku-shoujo">
-      <span class="pt">宅建士の登録の消除｜死亡等の届出（21条）・22条の消除・68条の2の処分を条文で整理</span>
-      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建士の登録の消除を条文で整理。死亡等の届出（30日以内）と届出義務者、22条の消除事由、68条の2の処分、5年の欠格、宅建士証の返納、引っかけの見分け方まで。</span>
       <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-chiku-keikaku">
       <span class="pt">地区計画の届出と勧告｜都市計画法58条の2・12条の5を条文で整理</span>
@@ -1055,6 +1033,71 @@
       <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">公序良俗に反する契約は無効で、不法な原因で渡したものは返還を請求できません。無効の効果、他の無効原因との違い、708条の但書、未登記建物の引渡しの判決を条文と判決で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-menkyo-bangou">
+      <span class="pt">宅建業者の免許番号の見方｜かっこの数字の意味と国交省の検索方法</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">免許番号のかっこの数字は、更新の回数に1を足した数です。大臣と知事の違い、5年ごとの更新と年数の目安、免許換えで(1)に戻る場合、国交省の検索システムの使い方を、条文と国の通知で整理しました。</span>
+      <span class="pm">更新 2026-12-03</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-fukugyou">
+      <span class="pt">宅建士の副業｜資格だけでは仲介も転売もできない・名義貸しは処分</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建士の資格だけでは、売買や仲介を業にできません。免許が要る線、名義貸しの処分、専任の宅建士の注意点、勤め先の副業ルールの確認を、条文と国の資料で整理しました。確認できなかったことも書いています。</span>
+      <span class="pm">更新 2026-12-03</span></a></li>
+  </ul>
+  </details>
+
+  <h2 id="toroku">4. 資格登録・宅建士証・申込の手続き</h2>
+  <p class="catlead">合格後の登録、宅建士証、受験の申込・領収書まわりの手続きを都道府県別などでまとめています。</p>
+  <ul class="plist">
+      <li><a class="pcard has-th" href="/blog/takken-touroku-saitama">
+      <span class="pt">宅建の資格登録【埼玉県】窓口3か所と電子申請・12月〜翌5月は審査8週間</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">県のページは12月〜翌5月の審査を8週間程度と案内。窓口3か所の払い方の違い、申請日別の完了目安、宅建士証までを確認。</span>
+      <span class="pm">更新 2026-11-23</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-touroku-chiba">
+      <span class="pt">宅建の資格登録【千葉県】郵送・電子申請・窓口の3通り・審査は約35日</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">郵送は簡易書留かレターパック（赤）。電子納付も使えます。修了証は10年有効、宅建士証の窓口は県庁ではなく協会。千葉県の公式ページで確認。</span>
+      <span class="pm">更新 2026-11-23</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-touroku-iten">
+      <span class="pt">宅建の登録移転｜住所だけでは申請できない・手数料8,000円・取引士証は移転で失効する</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">引っ越し・転職で登録の移転は要るのか。移転は任意、住所だけでは不可、手数料8,000円、取引士証は移転で失効するので同時に交付申請。条文と埼玉・千葉・大阪・神奈川の案内で整理。</span>
+      <span class="pm">更新 2026-11-23</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-henkou-touroku">
+      <span class="pt">宅建の変更登録と取引士証の書換え交付｜氏名・住所・勤め先が変わったときの手続き</span>
+      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">氏名・住所・本籍・勤め先が変わったときの変更登録と取引士証の書換え交付。住所だけなら裏面記載で足りること、書換え交付4,500円、旧姓併記、県ごとの順番の違い。</span>
+      <span class="pm">更新 2026-11-23</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-shisho-saikofu">
+      <span class="pt">宅建士証を紛失・汚損したら｜再交付は神奈川・埼玉で4,500円・紛失届・変更登録が先</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">取引士証をなくした・汚した・壊したときの再交付。手数料は県が条例で定め、神奈川県と埼玉県は4,500円。紛失届、警察の届出、専任取引士の注意点まで。</span>
+      <span class="pm">更新 2026-11-23</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-goukakushousho-todoku">
+      <span class="pt">宅建の合格証書はいつ届く？合格発表日に簡易書留で発送・不合格通知なし</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建の合格証書は合格発表日に簡易書留で発送。当日必着ではなく、不合格者への通知はありません。届かないときの順番と、送り先の注意点を整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+  </ul>
+  <details class="more">
+    <summary><span class="mt">残り15件を見る</span></summary>
+  <ul class="plist">
+    <li><a class="pcard has-th" href="/blog/takken-moushikomi-henkou">
+      <span class="pt">宅建の申込後にできる変更・できない変更｜取消・会場・50問→45問・返金</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建は申込み後に取消も会場変更もできず、受験手数料は原則返還されません。住所・改姓の変更方法と、受験票が届かないときの対応を整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-shisho-kojinjouhou">
+      <span class="pt">宅建士証の住所・旧姓｜提示のときの個人情報の守り方</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建士証の記載事項（住所を含む）と、提示が必要な場面。住所欄に剥がせるシールを貼って提示してよい、旧姓を併記できる、という国土交通省の運用を整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-touroku-shoujo">
+      <span class="pt">宅建士の登録の消除｜死亡等の届出（21条）・22条の消除・68条の2の処分を条文で整理</span>
+      <img class="pth" src="/blog/img/c5-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建士の登録の消除を条文で整理。死亡等の届出（30日以内）と届出義務者、22条の消除事由、68条の2の処分、5年の欠格、宅建士証の返納、引っかけの見分け方まで。</span>
+      <span class="pm">更新 2026-12-01</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-touroku-kyoto">
       <span class="pt">宅建の資格登録【京都府】提出先は京都府宅建協会・原則郵送｜収入証紙は廃止済み・手数料37,000円</span>
       <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
@@ -1080,31 +1123,11 @@
       <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">愛知県の資格登録は、愛知県自治センター3階の不動産業グループが窓口。手数料37,000円は愛知県収入証紙です。書類、県外在住者の郵送、30〜40開庁日の処理期間、宅建士証までを協会の公式ページで整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-menkyo-bangou">
-      <span class="pt">宅建業者の免許番号の見方｜かっこの数字の意味と国交省の検索方法</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">免許番号のかっこの数字は、更新の回数に1を足した数です。大臣と知事の違い、5年ごとの更新と年数の目安、免許換えで(1)に戻る場合、国交省の検索システムの使い方を、条文と国の通知で整理しました。</span>
-      <span class="pm">更新 2026-12-03</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-fukugyou">
-      <span class="pt">宅建士の副業｜資格だけでは仲介も転売もできない・名義貸しは処分</span>
-      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建士の資格だけでは、売買や仲介を業にできません。免許が要る線、名義貸しの処分、専任の宅建士の注意点、勤め先の副業ルールの確認を、条文と国の資料で整理しました。確認できなかったことも書いています。</span>
-      <span class="pm">更新 2026-12-03</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-meishi-rirekisho">
       <span class="pt">宅建士の名刺と履歴書｜「宅地建物取引士」と書けるのはいつから？</span>
       <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">宅建業法は、宅地建物取引士を宅建士証の交付を受けた者と定義しています。合格・登録・宅建士証の3段階での名刺と履歴書の書き方、登録番号の扱い、名刺の肩書が意味を持つ場面を、条文と国の資料で整理しました。</span>
       <span class="pm">更新 2026-12-03</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-todofuken-gokakuritsu">
-      <span class="pt">宅建 合格率 都道府県別【令和8年度】東京20.5%・沖縄14.0%｜47都道府県を並べた</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和8年度の47都道府県の受験者・合格者・合格率を機構の総括表から並べ、小さい県の差が偶然のぶれかを計算。受験地は原則として居住地で決まる点も確認。</span>
-      <span class="pm">更新 2026-11-26</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-gokakusha-zokusei">
-      <span class="pt">宅建の合格者はどんな人？令和8年度は平均35.1歳・不動産業33.1%｜修了者24.2%・一般17.1%</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和8年度の合格者の平均年齢・職業別構成比・男女別の合格率と、登録講習修了者を除いた一般の合格率を機構の結果概要から計算。</span>
-      <span class="pm">更新 2026-11-26</span></a></li>
     <li><a class="pcard has-th" href="/blog/takken-goukakushousho-funshitsu">
       <span class="pt">宅建の合格証書をなくしたら｜再発行はなく「合格証明書」を申請・機構は無料で郵送のみ・460円分の切手</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
@@ -1135,70 +1158,75 @@
       <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
       <span class="pd">北海道の申請先は14の総合振興局・振興局で、石狩は原則郵送。電子申請でも北海道収入証紙を納付書に貼って郵送します。宅建士証の手数料も。</span>
       <span class="pm">更新 2026-11-23</span></a></li>
-      <li><a class="pcard has-th" href="/blog/takken-hiyou-sougaku">
-      <span class="pt">宅建の費用はいくら？独学で合格まで約1.7万円、登録まで取ると約5.8万〜8.6万円</span>
-      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">受験手数料8,200円・教材・登録37,000円・宅建士証4,500円を足し算。法令で決まる49,700円と、動かせる教材・講座・登録実務講習を分けました。</span>
-      <span class="pm">更新 2026-11-23</span></a></li>
-    </ul>
+  </ul>
   </details>
 
-  <h2 id="c2">2. 分野別・得点を伸ばす</h2>
-  <p class="catlead">過去問は回しているのに点が伸びない、という段階の人向け。条文の根拠つきで整理しています。</p>
+  <h2 id="data">5. 合格率・受験者数などのデータ</h2>
+  <p class="catlead">公表された数字を並べ、試験の傾向や自分の位置を確かめたい人向け。</p>
   <ul class="plist">
-    <li><a class="pcard has-th" href="/blog/takken-kenri-shutsudai-4nen">
-      <span class="pt">宅建 権利関係 問1〜14は何が出たか｜令和5〜8年度の56問を分類</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">権利関係の56問を数えると、借地借家法・区分所有法・登記・賃貸借・担保物権の6問は4年とも毎年同じ位置に出ました。問番号つきで分類。</span>
-      <span class="pm">公開 2026-12-12</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-seigen-zei-shutsudai-4nen">
-      <span class="pt">宅建 法令上の制限・税 問15〜25は何が出たか｜令和5〜8年度の44問を分類</span>
-      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">法令上の制限の問15〜22は4年とも同じ並び。税・価格の問23〜25は税目が動きました。令和5〜8年度の44問を分類。</span>
-      <span class="pm">公開 2026-12-12</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-gyouhou-hikkake">
-      <span class="pt">宅建業法の「引っかけ肢」総まとめ｜数字・主語・期限の入れ替え6パターンを条文で潰す</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">宅建業法のひっかけは条文の1か所を入れ替えて作られます。6パターンに分解し、e-Gov法令検索で確認した条文とセットで一覧にしました。</span>
-      <span class="pm">更新 2026-08-13</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-8shu-seigen">
-      <span class="pt">宅建の8種制限とは｜自ら売主のときだけ効く8つの規制を条文で確認</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">33条の2・37条の2〜43条を、e-Gov法令検索の条文本文つきで一覧に。適用場面（自ら売主・買主が業者でない）、クーリング・オフの8日、2割が2つ、保全の5％と1割と1000万円まで。</span>
-      <span class="pm">更新 2026-09-04</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-houreiseigen-suuji">
-      <span class="pt">宅建 法令上の制限「数字」総まとめ｜開発許可・建蔽率・農地法・国土法を条文根拠つきで一覧</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">開発許可の面積、道路4m・接道2m、建蔽率の緩和、容積率の道路幅員制限、農地法の許可権者、国土法の事後届出まで。覚える数字は有限です。</span>
-      <span class="pm">更新 2026-08-13</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-kosu-mondai">
-      <span class="pt">宅建の個数問題が解けない人へ｜「いくつあるか」で失点しない解き方と境目チェック</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">消去法が使えない個数問題であいまいな知識を潰す5ステップと、宅建業法の「◯と✕の境目」チェックリスト。</span>
-      <span class="pm">更新 2026-08-13</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-kumiawase-mondai">
-      <span class="pt">宅建の組合せ問題とは｜4肢すべてを判定しないで正解に着く手順</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">選択肢の中で各肢が何回登場するかを数えるだけで、確定させる肢が2つに減ります。個数問題との違いと本番の5ステップ。</span>
-      <span class="pm">更新 2026-09-07</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-mon46-50">
-      <span class="pt">宅建 問46〜50（5問免除科目）の攻略｜免除なしの独学者が4点取る手順</span>
-      <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">住宅金融支援機構・景表法・統計・土地・建物の5問を、条文と公式資料ベースで効率よく4点に変える手順。</span>
-      <span class="pm">更新 2026-08-13</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-kosu-mondai-nanmon">
-      <span class="pt">宅建の個数問題は年に何問？本試験150問を数えると、宅建業法に集中していた</span>
+    <li><a class="pcard has-th" href="/blog/takken-shi-ninzu">
+      <span class="pt">宅建士は全国に何人？登録124万人・就業36.5万人【令和7年度末】</span>
       <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">令和5〜7年度の本試験150問で、個数問題は23問（8問・4問・11問）。うち20問が宅建業法。年度別・分野別の問番号を機構の過去問PDFで数えました。</span>
-      <span class="pm">更新 2026-11-11</span></a></li>
-    <li><a class="pcard has-th" href="/blog/takken-gyouhou-shutsudai-3nen">
-      <span class="pt">宅建業法 問26〜45は何がどれだけ出たか｜令和5〜7年度の20問×3年を分類</span>
+      <span class="pd">宅建士の人数は数え方で3通り。資格登録者124万人・士証交付者59万人・就業者36.5万人を、機構と国土交通省の統計で10年の推移・都道府県別まで整理。</span>
+      <span class="pm">更新 2026-11-28</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-shi-nenrei">
+      <span class="pt">宅建士の平均年齢は？登録者61.2歳・就業者50.0歳【令和7年度末】</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">資格登録者の平均61.2歳、就業者の平均50.0歳。年齢階層別の構成比、前年度からの増減、県別の平均年齢を機構の統計概要から整理。</span>
+      <span class="pm">更新 2026-11-28</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-shi-josei">
+      <span class="pt">宅建士の女性比率は27.3%｜合格者は40.5%【令和7年度末】</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">就業者の女性は99,729人（27.3%）。令和8年度の合格者は40.5%。年代別・都道府県別の女性比率と32年間の変化を整理。</span>
+      <span class="pm">更新 2026-11-28</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-gyousha-suu">
+      <span class="pt">宅建業者は全国に何社？133,727業者・廃業等4,762【令和7年度末】</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建業者は133,727業者で12年連続増。新規と廃業、法人と個人、従事者の規模、専任取引士のルール、免許取消の件数を統計で整理。</span>
+      <span class="pm">更新 2026-11-28</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-juken-ritsu">
+      <span class="pt">宅建の受験率は80.2%｜令和8年度と11年度の推移</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">令和8年度の申込者307,254人のうち受験したのは246,440人（80.2%）。10年の受験率、一般と登録講習修了者、男女、47都道府県別の違いを機構の資料で整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-moushikomi-suii">
+      <span class="pt">宅建の申込者数・受験者数・合格者数の推移｜平成28年度〜令和8年度</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">平成28年度から令和8年度の申込者・受験者・合格者・合格率・基準点を一覧に。申込者は25.0%増、合格者は49.9%増。令和2・3年度は2回に分けて掲載。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-moushikomi-todofuken">
+      <span class="pt">宅建の申込者数 都道府県別｜令和8年度は14都府県で増加</span>
+      <img class="pth" src="/blog/img/hero-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">令和8年度の申込者は全国で+1,155人。14都府県で増え31道府県で減少。47都道府県の申込者数・前年度比・シェアを機構の総括表から一覧に。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-5mon-menjo">
+      <span class="pt">宅建の5問免除は有利か｜基準点は常に5点下がり、修了者の合格率は24.2%</span>
+      <img class="pth" src="/blog/img/c1-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建の5問免除（登録講習修了者）は45問で受験。基準点は一般より常に5点低く、令和8年度の合格率は24.2%（一般17.1%）。条件と注意点も整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-kijunten-goukakuritsu">
+      <span class="pt">宅建の合格点が高い年は合格率も高い？11回の基準点と合格率を並べた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">宅建の合格基準点は33〜38点と動く一方、合格率は15〜19%台。11回の10月試験を並べて、点数と合格率の関係を確認しました。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-mon27-fukusuukai">
+      <span class="pt">宅建 令和8年度 問27は2と3が両方正解｜複数解になった理由と自己採点</span>
       <img class="pth" src="/blog/img/c2-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
-      <span class="pd">業法60問の内訳は、35条8問・37条書面6問・8種制限6問・営業保証金と保証協会5問ほか。毎年同数のテーマと年で変わるテーマを、問番号つきで分類。</span>
-      <span class="pm">更新 2026-11-11</span></a></li>
+      <span class="pd">令和8年度の宅建 問27は、選択肢2と3の両方が正解です。複数解になった理由、宅建業法78条2項、自己採点の直し方を整理。</span>
+      <span class="pm">更新 2026-11-29</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-todofuken-gokakuritsu">
+      <span class="pt">宅建 合格率 都道府県別【令和8年度】東京20.5%・沖縄14.0%｜47都道府県を並べた</span>
+      <img class="pth" src="/blog/img/c3-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">令和8年度の47都道府県の受験者・合格者・合格率を機構の総括表から並べ、小さい県の差が偶然のぶれかを計算。受験地は原則として居住地で決まる点も確認。</span>
+      <span class="pm">更新 2026-11-26</span></a></li>
+    <li><a class="pcard has-th" href="/blog/takken-gokakusha-zokusei">
+      <span class="pt">宅建の合格者はどんな人？令和8年度は平均35.1歳・不動産業33.1%｜修了者24.2%・一般17.1%</span>
+      <img class="pth" src="/blog/img/c4-s.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
+      <span class="pd">令和8年度の合格者の平均年齢・職業別構成比・男女別の合格率と、登録講習修了者を除いた一般の合格率を機構の結果概要から計算。</span>
+      <span class="pm">更新 2026-11-26</span></a></li>
   </ul>
 
-  <h2 id="c3">3. 最新情報：法改正・統計</h2>
+  <h2 id="c3">6. 最新情報：法改正・統計</h2>
   <p class="catlead">その年しか使えない、直前に詰め込む種類の情報。年度が変わったら読み直してください。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-hokaisei-2026">
@@ -1213,7 +1241,7 @@
       <span class="pm">更新 2026-08-13</span></a></li>
   </ul>
 
-  <h2 id="c4">4. 試験当日・その後</h2>
+  <h2 id="c4">7. 試験当日・その後</h2>
   <p class="catlead">本試験の直前から、合格発表・不合格後の立て直し・合格後の手続きまで。</p>
   <ul class="plist">
     <li><a class="pcard has-th" href="/blog/takken-shiken-toujitsu">
@@ -1263,7 +1291,7 @@
       <span class="pm">更新 2026-11-04</span></a></li>
   </ul>
 
-  <h2 id="c5">5. 賃貸不動産経営管理士（賃管士）レーン</h2>
+  <h2 id="c5">8. 賃貸不動産経営管理士（賃管士）レーン</h2>
   <div class="chinkan-sec">ここから下は<b>別の国家資格「賃貸不動産経営管理士」</b>の記事です。宅建（10月18日）の4週間後、<b>11月15日</b>に実施されるため併願先として定番ですが、試験も出題範囲も宅建とは別物です。宅建の対策だけを探している人は、上の1〜4だけ読めば足ります。</div>
   <ul class="plist">
     <li><a class="pcard has-th" href="/chinkan/">
@@ -1303,7 +1331,7 @@
       <span class="pm">更新 2026-11-11</span></a></li>
   </ul>
 
-  <h2 id="kyozai">6. 運営者が作った教材（有料）</h2>
+  <h2 id="kyozai">9. 運営者が作った教材（有料）</h2>
   <div class="cta-box">
     どちらも<b>自分で作った教材</b>です。法令・数値はe-Gov法令検索の条文本文で確認し、確認できなかったものは載せない方針で作っています。価格は購入前に見えるとおりです。<br><br>
     <b>宅建（10月18日試験）向け：</b><br>
@@ -1317,7 +1345,7 @@
     賃貸住宅管理業法・借地借家法・民法の条文照合＋一問一答全70問。
   </div>
 
-  <h2 id="tool">7. 記事以外のページ</h2>
+  <h2 id="tool">10. 記事以外のページ</h2>
   <div class="cta-box">
     <b>問題を解く／点数を確かめる／講座を比べる。</b>
     <div style="margin-top:8px"><a href="/">▸ 宅建GYMで問題を解く（無料・4択103問＋○×84問）</a></div>
