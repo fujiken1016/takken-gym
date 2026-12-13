@@ -402,8 +402,42 @@
     if (location.hash === "#daily10") box.scrollIntoView({ block: "start" });
   }
 
+  /* J1563: 分野別ページ（gyoho・kenri・hoshu 等）の埋め込みトレーニング。回答後の判定・解説・「次の問題へ」が下端で切れ、
+     次の問題へ進むと問題文がスクロールの上に残るのを、表示されていないときだけ瞬間スクロールして直す（#tfb の表示切替を監視） */
+  function inlineQuiz() {
+    var tfb = document.getElementById("tfb"), tr = document.getElementById("tr");
+    if (!tfb || !tr || !window.MutationObserver) return;
+    var vh = function () { return window.innerHeight || document.documentElement.clientHeight; };
+    function show() {
+      var r = tfb.getBoundingClientRect(), H = vh();
+      if (r.bottom <= H && r.top >= 0) return;
+      /* 問題文から「次へ」まで1画面に収まるなら問題文を、収まらない（4択で解説が長い）なら選択肢の先頭を上端に置く。
+         それでも収まらなければ判定の先頭から（選んだ選択肢の色は見えなくなるが、解説と「次へ」は見える） */
+      var dy = r.bottom - H + 16, cand = [tr, tfb.previousElementSibling, tfb], k, a;
+      if (tr.getBoundingClientRect().top - dy >= 8) { window.scrollTo(0, Math.max(0, Math.round(window.scrollY + dy))); return; } /* 最小の移動で「次へ」まで入る */
+      for (k = 0; k < cand.length; k++) {
+        a = cand[k];
+        if (!a) continue;
+        var ar = a.getBoundingClientRect();
+        if (r.bottom - ar.top <= H - 24 || k === cand.length - 1) {
+          window.scrollTo(0, Math.max(0, Math.round(window.scrollY + ar.top - 12)));
+          return;
+        }
+      }
+    }
+    function top() {
+      var t = tr.getBoundingClientRect();
+      if (t.top >= 0 && t.top <= vh() * 0.6) return;
+      window.scrollTo(0, Math.max(0, Math.round(window.scrollY + t.top - 12)));
+    }
+    var shown = false; /* 初回ロード時の render() が hidden を再設定しても動かさない */
+    new MutationObserver(function () { if (!tfb.hidden) { shown = true; show(); } else if (shown) top(); })
+      .observe(tfb, { attributes: true, attributeFilter: ["hidden"] });
+  }
+
   function init() {
     addCss();
+    inlineQuiz();
     if (pathKey() === "/ichimon") renderHub();
     else renderEntry();
   }
