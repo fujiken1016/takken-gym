@@ -50,6 +50,8 @@
   table.t td:first-child{font-weight:700;white-space:normal}
   table.t td:not(:first-child)::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted)}
  }
+ /* J1578 試験地別の3列の短い表だけ、375pxでもカードに積まず普通の表で収める（class=fit。手本＝GOV.UK 所得税率・国税庁 所得税の税率・印紙税額一覧表） */
+ @media(max-width:639px){table.t.fit{display:table;width:100%}table.t.fit tbody{display:table-row-group}table.t.fit tr{display:table-row;border:0;margin:0;padding:0}table.t.fit tr:first-child{display:table-row}table.t.fit th,table.t.fit td{display:table-cell;border:1px solid var(--line);padding:10px 6px;font-size:.9375rem;line-height:1.7;text-align:left;vertical-align:top;word-break:auto-phrase;text-wrap:pretty}table.t.fit td:first-child{font-weight:600}table.t.fit td::before{display:none!important;content:none!important}}
  .src{font-size:14px;color:var(--muted);line-height:1.8}
  .src a{color:var(--brand2)}
  .warn{background:var(--surface);border:1px solid var(--line);border-left:4px solid #e0692f;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.9}
@@ -118,14 +120,14 @@
 <article>
 <figure class="eye"><img src="/blog/img/c5.webp" width="1200" height="675" alt="ベランダに緑のある小さな賃貸マンションのイラスト" decoding="async" fetchpriority="high"></figure>
 
-  <p>宅建のあとに受ける資格として、賃貸不動産経営管理士（賃管士）と管理業務主任者（管業）が並んで挙がります。この記事は、3つの試験の令和5〜7年度の合格率・基準点・受験手数料と、令和8年度の日程を、実施機関の公表資料で並べたものです（宅建との重なり問題数だけは当サイトの集計です）。数字から言えることと言えないことを分け、令和9年度の予定が未発表であることも確認しました（2026年11月23日）。</p>
+  <p>宅建のあとに受ける資格として、賃貸不動産経営管理士（賃管士）と管理業務主任者（管業）が並んで挙がります。この記事は、3つの試験の令和5〜7年度の合格率・基準点・受験手数料と、令和8年度の日程を、実施機関の公表資料で並べたものです（宅建との重なり問題数だけは当サイトの集計です）。数字から言えることと言えないことを分け、令和9年度の予定が未発表であることも確認しました（2026年11月23日。実施済みの試験の状況と、令和9年度が未発表であることは12月13日に再確認）。</p>
 
   <div class="keybox">
     <p>この記事のポイント</p>
     <ul>
       <li>令和7年度の合格率は<b>賃管士29.5％・管業19.6％・宅建18.7％</b>、基準点は<b>38点・36点・33点</b>（50問）。必要な得点率は賃管士の76％がいちばん高い</li>
       <li>令和8年度は<b>賃管士11月15日・管業12月6日</b>。ただし<b>どちらもWeb申込は9月30日で終了</b>（郵送は賃管士9月24日・管業8月24日）。次は令和9年度で、日程は未発表</li>
-      <li>管業は<b>12月6日に実施済み</b>。受験者は14,513人（前年度比＋0.5％）。合格発表と基準点は2027年1月15日（12月13日追記・第7節）</li>
+      <li>管業は<b>12月6日に実施済み</b>。受験者は14,513人（前年度比＋0.5％）。合格発表と基準点は2027年1月15日（第7節）</li>
       <li>受験手数料は宅建8,200円、賃管士12,000円、管業8,900円（Web申込は事務手数料297円が別）</li>
       <li>宅建と重なる問題数を数えてあるのは賃管士（過去問の30％）だけ。管業は未集計</li>
     </ul>
@@ -134,7 +136,7 @@
   <div class="toc">
     <p>目次</p>
     <ol>
-      <li><a href="#s1">令和8年度の予定：申込はどちらも終わっている</a></li><li><a href="#s2">合格率と基準点を3年分並べる</a></li><li><a href="#s3">数字から言えること、言えないこと</a></li><li><a href="#s4">範囲の重なり：賃管士は30％、管業は当サイトでは未集計</a></li><li><a href="#s5">次の申込：令和9年度の日程は、どちらも未発表</a></li><li><a href="#s6">私の整理：どちらから考えるか（判断です）</a></li><li><a href="#r9">12月13日に確かめた：管業は12月6日に実施された</a></li><li><a href="#s7">確認できなかったこと</a></li><li><a href="#s8">まとめ</a></li>
+      <li><a href="#s1">令和8年度の予定：申込はどちらも終わっている</a></li><li><a href="#s2">合格率と基準点を3年分並べる</a></li><li><a href="#s3">数字から言えること、言えないこと</a></li><li><a href="#s4">範囲の重なり：賃管士は30％、管業は当サイトでは未集計</a></li><li><a href="#s5">次の申込：令和9年度の日程は、どちらも未発表</a></li><li><a href="#s6">私の整理：どちらから考えるか（判断です）</a></li><li><a href="#r9">管業 令和8年度の実施結果：受験者14,513人</a></li><li><a href="#s7">確認できなかったこと</a></li><li><a href="#s8">まとめ</a></li>
     </ol>
   </div>
 
@@ -149,9 +151,9 @@
   <tr><td data-label="試験">管業（マンション管理業協会）</td><td data-label="試験日">2026年12月6日（日）13:00〜15:00（実施済み・受験者14,513人）</td><td data-label="受験手数料">8,900円（非課税）。Web申込は事務手数料297円が別</td><td data-label="合格発表">2027年1月15日（金）</td><td data-label="申込"><span class="nw">Web：9月30日で終了</span></td></tr>
 </table>
 </div>
-<figcaption><p>表1：令和8年度の宅建・賃管士・管業の日程（機構の試験概要、協議会の「試験概要」、協会の令和8年度実施要領。2026年11月23日確認）。</p></figcaption>
+<figcaption><p>表1：令和8年度の宅建・賃管士・管業の日程（機構の試験概要、協議会の「試験概要」、協会の「試験」のページ。日程と申込の状態は2026年12月13日確認。管業の手数料は協会の令和8年度実施要領）。</p></figcaption>
 </figure>
-  <p>2026年11月23日の時点で、<b>賃管士も管業も令和8年度の申込は終わっています</b>。賃管士は11月15日に試験が済み（協議会の速報値で受験者は過去最多の32,826名、申込37,855名・受験率86.7%。11月16日のお知らせ）、管業の試験日は12月6日ですが、Web申込は9月30日（水）16:59で締め切られています（郵送申込は8月24日の当日消印まで）。「宅建が終わったから、今から管業に申し込もう」はできません。次の機会は令和9年度です（第5節）。賃管士の申込期限のずれは、<a href="/chinkan/moushikomi">賃管士の申込チェックリスト</a>にまとめてあります。</p>
+  <p><b>賃管士も管業も、令和8年度の申込は終わり、試験も済んでいます</b>（2026年12月13日確認）。賃管士は11月15日に試験が済み（協議会の速報値で受験者は過去最多の32,826名、申込37,855名・受験率86.7%。11月16日のお知らせ）、管業は12月6日に実施されました（第7節）。管業のWeb申込は9月30日（水）16:59で締め切られました（郵送申込は8月24日の当日消印まで）。「宅建が終わったから、今から管業に申し込もう」はできません。次の機会は令和9年度です（第5節）。賃管士の申込期限のずれは、<a href="/chinkan/moushikomi">賃管士の申込チェックリスト</a>にまとめてあります。</p>
   <p class="src">出典：<a href="https://www.retio.or.jp/exam/exam_detail/" target="_blank" rel="noopener">不動産適正取引推進機構「試験の概要」</a>／<a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「試験概要」</a>／<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">マンション管理業協会「令和8年度 管理業務主任者試験 実施要領」</a>（令和8年6月5日付）／<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">同「試験」のページ</a>。2026年11月23日確認。</p>
 
   <h2 id="s2">2. 合格率と基準点を3年分並べる</h2>
@@ -196,18 +198,18 @@
   <p>管業と宅建の重なりは、当サイトでは<b>まだ数えていません</b>。「何問が宅建と重なるか」は、過去問を1問ずつ分けないと出せない数字です。管業の出題範囲は協会の受験申込案内書で確認できますが、ここでは重なりの数字を書きません。</p>
 
   <h2 id="s5">5. 次の申込：令和9年度の日程は、どちらも未発表</h2>
-  <p>賃管士：協議会の「試験概要」のページは令和8年度の内容のままで、令和9年度の記載は見当たりませんでした。ページに「令和8年度試験は終了いたしました。」とあります（2026年11月23日確認）。</p>
+  <p>賃管士：協議会の「試験概要」のページは令和8年度の内容のままで、令和9年度の記載は見当たりませんでした。ページに「令和8年度試験は終了いたしました。」とあります（2026年12月13日確認）。</p>
   <p>管業：協会の試験のページに掲載されているのは令和8年度の申込（8月3日〜9月30日）までで、令和9年度の記載は確認できませんでした。</p>
   <figure class="fig">
   <div class="cmp">
-    <div><b>賃管士（協議会）</b>「試験概要」は<span style="white-space:nowrap">令和8年度</span>の内容のまま。<span style="white-space:nowrap">令和9年度</span>の記載は見当たらない（<span style="white-space:nowrap">2026年11月23日</span>確認）</div>
-    <div><b>管業（協会）</b>試験のページにあるのは<span style="white-space:nowrap">令和8年度</span>の申込（<span style="white-space:nowrap">8月3日</span>〜<span style="white-space:nowrap">9月30日</span>）まで。<span style="white-space:nowrap">令和9年度</span>の記載は確認できない</div>
+    <div><b>賃管士（協議会）</b>「試験概要」は<span style="white-space:nowrap">令和8年度</span>の内容のまま。<span style="white-space:nowrap">令和9年度</span>の記載は見当たらない（<span style="white-space:nowrap">2026年12月13日</span>確認）</div>
+    <div><b>管業（協会）</b>試験のページにあるのは<span style="white-space:nowrap">令和8年度</span>の申込（<span style="white-space:nowrap">8月3日</span>〜<span style="white-space:nowrap">9月30日</span>）まで。<span style="white-space:nowrap">令和9年度</span>の記載は確認できない（<span style="white-space:nowrap">2026年12月13日</span>確認）</div>
     <div><b>参考：<span style="white-space:nowrap">令和8年度</span>の管業</b>実施要領は<span style="white-space:nowrap">令和8年</span><span style="white-space:nowrap">6月5日</span>付、申込は<span style="white-space:nowrap">8月3日</span>開始。<span style="white-space:nowrap">令和9年度</span>も同じ頃かは、協会の発表まで分からない</div>
   </div>
-  <figcaption><p>図：<span style="white-space:nowrap">令和9年度</span>の日程の公表状況（<span style="white-space:nowrap">2026年11月23日</span>確認）。</p></figcaption>
+  <figcaption><p>図：<span style="white-space:nowrap">令和9年度</span>の日程の公表状況（<span style="white-space:nowrap">2026年12月13日</span>確認）。</p></figcaption>
   </figure>
   <p>参考までに、令和8年度の管業の実施要領は<b>令和8年6月5日</b>付で、申込は8月3日から始まりました。令和9年度も同じ頃に出るかは、協会が発表するまで分かりません（当サイトの推測にもしません）。<a href="/blog/takken-reiwa9-nyuumon">宅建の令和9年度の記事</a>のように、「原則どおりなら」の日付が書けるのは、機構が試験日を月・曜日で定めている宅建だけです。賃管士と管業は、毎年の実施要領を待つ試験です。</p>
-  <p class="src">出典：<a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">協議会「試験概要」</a>／<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">マンション管理業協会「試験」</a>／<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">令和8年度 実施要領</a>。2026年11月23日確認。</p>
+  <p class="src">出典：<a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">協議会「試験概要」</a>／<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">マンション管理業協会「試験」</a>／<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">令和8年度 実施要領</a>。2026年12月13日確認。</p>
 
   <h2 id="s6">6. 私の整理：どちらから考えるか（判断です）</h2>
   <p>ここからは、上の数字からの当サイトの判断です。数字で決まる話ではなく、事情で変わります。</p>
@@ -225,11 +227,11 @@
   <p>2つを同じ年に受ける場合、令和8年度の日程は11月15日（賃管士）と12月6日（管業）で、<b>21日あいています</b>。ただし、どちらも申込が終わっているので、これは令和9年度の参考にならない可能性があります（日程は毎年変わります）。宅建の直後に賃管士を考える人向けの日割りは、<a href="/chinkan/takken-go-4shukan">宅建試験後の4週間で賃管士は間に合うか</a>に書きました。</p>
   <p>賃管士の合格発表（12月24日）の前に、自己採点で結果を見たい人は、<a href="/chinkan/jikosaiten/">賃管士の自己採点ページ</a>を使ってください。賃管士に落ちた場合の来年への逆算は<a href="/blog/chinkan-fugoukaku-rainen">賃管士に落ちたら来年どうする</a>にあります。</p>
 
-  <h2 id="r9">7. 12月13日に確かめた：管業は12月6日に実施された</h2>
-  <p>第1節の表では、管業（令和8年度）の試験日を12月6日としていました。マンション管理業協会の「試験」のページを2026年12月13日に開くと、<b>12月10日付で「令和8年度 管理業務主任者試験 予定どおり実施しました」</b>と載り、実施報告のPDFが出ていました。受験者は全国で<b>14,513人</b>で、前年度（14,435人）より78人（0.5％）増えました。</p>
+  <h2 id="r9">7. 管業 令和8年度の実施結果：受験者14,513人</h2>
+  <p>マンション管理業協会の「試験」のページ（2026年12月13日確認）に、<b>12月10日付で「令和8年度 管理業務主任者試験 予定どおり実施しました」</b>と載り、実施報告のPDFが出ています。受験者は全国で<b>14,513人</b>で、前年度（14,435人）より78人（0.5％）増えました。</p>
 <figure class="fig">
 <div class="scroll">
-<table class="t" style="min-width:0">
+<table class="t fit" style="min-width:0">
   <tr><th scope="col">試験地</th><th scope="col">受験者（前年度）</th><th scope="col">受験率</th></tr>
   <tr><td data-label="試験地">東京都</td><td data-label="受験者（前年度）">7,931（8,011）</td><td data-label="受験率">83.2％</td></tr>
   <tr><td data-label="試験地">大阪府</td><td data-label="受験者（前年度）">2,971（2,832）</td><td data-label="受験率">82.0％</td></tr>
@@ -240,7 +242,7 @@
   <tr><td data-label="試験地"><b>合計</b></td><td data-label="受験者（前年度）"><b>14,513（14,435）</b></td><td data-label="受験率"><b>82.6％</b></td></tr>
 </table>
 </div>
-<figcaption><p>表8：管業 令和8年度の試験地別の受験者と受験率（マンション管理業協会の実施報告・2026年12月10日付。受験率は協会の表の値で、3地域の合算分は当サイトの計算）。</p></figcaption>
+<figcaption><p>表4：管業 令和8年度の試験地別の受験者と受験率（マンション管理業協会の実施報告・2026年12月10日付。受験率は協会の表の値で、3地域の合算分は当サイトの計算）。</p></figcaption>
 </figure>
   <p>申込者は17,573人で、前年度（17,410人）より163人（0.9％）多く、令和3年度以来5年ぶりの増加でした（協会の申込報告・10月30日付）。受験率は82.6％で、前年度の82.9％より0.3ポイント下がっています。東京都と大阪府の2か所で受験者の<b>75.1％</b>（10,902人）を占めます。前年度より増えたのは、大阪府（2,971人・+4.9％）と広島県（607人・+13.2％）などで、東京都は8,011人から7,931人へ1.0％減りました。</p>
 <figure class="fig">
@@ -259,7 +261,7 @@
   <ul>
     <li>管業の<b>登録の要件と費用</b>（実務経験2年または登録実務講習など）：この記事では、受験の数字と日程だけを扱っています。協会の「登録」のページで確認してください。</li>
     <li>管業の<b>受験者の内訳</b>（免除者の人数）：協会の結果報告に載っていません。令和8年度の合格率・基準点は、2027年1月15日の発表まで分かりません。</li>
-    <li>令和9年度の<b>試験日・申込期間・受験手数料</b>：賃管士・管業とも、2026年11月23日時点で公表を確認できませんでした。</li>
+    <li>令和9年度の<b>試験日・申込期間・受験手数料</b>：賃管士・管業とも、2026年12月13日時点で公表を確認できませんでした。</li>
     <li>管業と宅建の<b>範囲の重なり問題数</b>：未集計です（第4節）。</li>
   </ul>
 
@@ -281,7 +283,7 @@
     <li><a href="https://www.chintaikanrishi.jp/exam/summary/" target="_blank" rel="noopener">賃貸不動産経営管理士協議会「試験概要」</a>・<a href="https://www.chintaikanrishi.jp/exam/statistics/" target="_blank" rel="noopener">「試験実施状況」</a></li>
     <li><a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/gaiyou.pdf" target="_blank" rel="noopener">マンション管理業協会「令和8年度 管理業務主任者試験 実施要領」</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r07/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和7年度 結果報告</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r06/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和6年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r05/pdf/goukakugaiyou.pdf" target="_blank" rel="noopener">令和5年度</a>・<a href="https://www.kanrikyo.or.jp/kanri/siken.html" target="_blank" rel="noopener">「試験」のページ</a>・<a href="https://www.kanrikyo.or.jp/kanri/shiken_r08/pdf/jyuken.pdf" target="_blank" rel="noopener">令和8年度 実施報告（2026年12月10日付）</a></li>
   </ul>
-  <p class="src">※ 日程・手数料・合格発表日は変更されることがあります。受験や申込の前に、必ず各試験の実施機関の公式ページで最新の案内を確認してください。本記事は2026年11月23日時点の公表内容に基づき、第7節は2026年12月13日に確かめた内容です。合格や資格の取得を保証するものではありません。</p>
+  <p class="src">※ 日程・手数料・合格発表日は変更されることがあります。受験や申込の前に、必ず各試験の実施機関の公式ページで最新の案内を確認してください。数字の出どころと確認日は各表・各節の下に書いています（日程と申込の状態は2026年12月13日に再確認）。合格や資格の取得を保証するものではありません。</p>
 
   <div class="cta-box">
     <b>比較して賃管士に進むなら。</b> 運営者が賃管士の公表の出題範囲と条文を突き合わせて書いた要点ノートをKindleで出しています。 → <a href="https://www.amazon.co.jp/dp/B0HFW15W4R" target="_blank" rel="noopener">賃貸不動産経営管理士 条文で確かめる要点ノート（Kindle・運営者作成）</a>
