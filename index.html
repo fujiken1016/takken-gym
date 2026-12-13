@@ -1862,7 +1862,7 @@ renderHome();
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 </script>
 <script>/* J1397 令和9年度試験までの日数（予定日＝10月第3日曜）。令和8年度の試験日（2026-10-18）を過ぎた後だけ出す */
-(function(){var el=document.getElementById("nextExam");if(!el)return;var t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),b=new Date(2027,9,17),d=Math.round((b-a)/86400000);if(a>new Date(2026,9,18)&&d>0&&d<=400){el.innerHTML="令和9年度試験まで<b> あと"+d+"日</b>";el.title="予定日：2027年10月17日（10月第3日曜）";el.hidden=false}})();
+(function(){var el=document.getElementById("nextExam");if(!el)return;var t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),b=new Date(2027,9,17),d=Math.round((b-a)/86400000);if(a>new Date(2026,9,18)&&d>0&&d<=400){el.innerHTML="令和9年度試験（予定）まで<b> あと"+d+"日</b>";el.title="予定日：2027年10月17日（10月第3日曜）";el.hidden=false}})();
 </script>
 </body>
 </html>
