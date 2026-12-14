@@ -29,3 +29,18 @@ h2+figure,h3+figure,h2+.twrap,h3+.twrap,h2+.scroll,h3+.scroll{margin-top:8px}
 .toc+h2,main *+h2:first-of-type,article *+h2:first-of-type{margin-top:28px}
 /* 8) J1474 チェックリスト（申込・当日）の補足文 13.5px → 14px（13px級の注記は14pxへ・K86） */
 ul.ck .tx span{font-size:14px}
+/* 9) J1731(K103) 2026-12-14：2〜3列の表だけカード化（構造変更なし＝既存の data-label カードCSSの流用。4列以上の比較表は ux3-stk の『1列目固定・横に流す』を維持）。対象の表に class ux3-card を付けた面だけ。戻し方＝表の class から ux3-card を消して ux3-stk に戻す */
+@media(max-width:600px){
+ .scroll:has(>table.ux3-card),.twrap:has(>table.ux3-card){background:none;overflow:visible}
+ .scroll:has(>table.ux3-card)::before{display:none}
+ p.swipe:has(+.scroll>table.ux3-card),p.swipe:has(+.twrap>table.ux3-card){display:none}
+ table.ux3-card{min-width:0!important;width:100%}
+ table.ux3-card,table.ux3-card tbody,table.ux3-card tr,table.ux3-card td,table.ux3-card th{display:block;width:auto}
+ table.ux3-card tr:has(>th[scope=col]){display:none}
+ table.ux3-card tr{border:1px solid var(--line,#ddd);border-radius:8px;margin:0 0 10px;padding:6px 0}
+ table.ux3-card td,table.ux3-card th{border:0;padding:5px 12px;white-space:normal;min-width:0;max-width:none;background:none}
+ table.ux3-card td:first-child,table.ux3-card th:first-child{font-weight:700}
+ table.ux3-card td[data-label]::before{content:attr(data-label);display:block;font-size:14px;line-height:1.7;color:var(--muted,#666);font-weight:400}
+ table.ux3-card:not(:has(th:nth-child(3))) td[data-label]::before{display:inline;margin:0 .6em 0 0;font-weight:700}
+ table.ux3-card th br{display:none}
+}

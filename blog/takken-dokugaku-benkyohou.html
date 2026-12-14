@@ -120,7 +120,7 @@ table.t td:first-child{min-width:7.5em}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"宅建GYM","item":"https://takken.mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"宅建の独学・勉強法","item":"https://takken.mainichi-lab.com/blog/takken-dokugaku-benkyohou"}]}
 </script>
-<!-- cta:v1 --><link rel="stylesheet" href="/cta.css?v=20261204"><link rel="stylesheet" href="/cta-tokens.css?v=20261204"><!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261212b"><!-- /ux3:v1 --></head>
+<!-- cta:v1 --><link rel="stylesheet" href="/cta.css?v=20261204"><link rel="stylesheet" href="/cta-tokens.css?v=20261204"><!-- ux2:v1 --><link rel="stylesheet" href="/ux2.css?v=20261212h"><!-- /ux2:v1 --><!-- ux3:v1 --><link rel="stylesheet" href="/ux3.css?v=20261214a"><!-- /ux3:v1 --></head>
 <body>
 <div class="top"><div class="in">
   <a class="home" href="/">← 宅建GYM トップへ</a>
@@ -249,11 +249,11 @@ table.t td:first-child{min-width:7.5em}
 
   <figure class="fig">
   <div class="scroll">
-  <table class="t ux3-stk">
+  <table class="t ux3-card">
     <tr><th scope="col">段階</th><th scope="col">解く範囲</th><th scope="col">見るべき数字</th></tr>
-    <tr><td>1周目</td><td>分野別に全問</td><td>正答率は見ない。最後まで到達すること</td></tr>
-    <tr><td>2周目以降</td><td>間違えた問題だけ</td><td>同じ論点を2回続けて正解できたか</td></tr>
-    <tr><td>直前期</td><td>50問の通し演習</td><td>2時間で解き終わるか・得点の推移</td></tr>
+    <tr><td>1周目</td><td data-label="解く範囲">分野別に全問</td><td data-label="見るべき数字">正答率は見ない。最後まで到達すること</td></tr>
+    <tr><td>2周目以降</td><td data-label="解く範囲">間違えた問題だけ</td><td data-label="見るべき数字">同じ論点を2回続けて正解できたか</td></tr>
+    <tr><td>直前期</td><td data-label="解く範囲">50問の通し演習</td><td data-label="見るべき数字">2時間で解き終わるか・得点の推移</td></tr>
   </table>
   </div>
   <figcaption><p>表2：過去問の周回を3段階に分けた進め方。段階ごとに見る指標が変わります。</p></figcaption>
@@ -296,15 +296,15 @@ table.t td:first-child{min-width:7.5em}
   <p>令和9年度（2027年）の試験日は、機構の公式サイトにまだ記載がありません（2026年11月26日と12月13日に確認）。原則どおり10月の第3日曜日なら2027年10月17日ですが、これは私の計算で、公式の発表ではありません。ここでは、仮置きの日付から逆算した4月開始のプランを示します。総時間は<a href="/blog/takken-benkyo-jikan">勉強時間の記事</a>と同じ360時間（計算用の値）で、週12〜13時間・毎日約2時間のペースです。</p>
   <figure class="fig">
   <div class="scroll">
-  <table class="t ux3-stk ux3-n1">
+  <table class="t ux3-card">
     <tr><th scope="col" style="white-space:nowrap">時期</th><th scope="col">やること</th><th scope="col">見る指標</th></tr>
-    <tr><td style="white-space:nowrap">4月</td><td>宅建業法のテキストを1周し、同じ範囲の一問一答を解く</td><td>業法の一問一答の正答率</td></tr>
-    <tr><td style="white-space:nowrap">5月</td><td>法令上の制限・税その他を1周（数字は表にして覚える）</td><td>表を見ずに言える数字の数</td></tr>
-    <tr><td style="white-space:nowrap">6月</td><td>権利関係を頻出テーマだけ1周。機構の公式サイトで令和9年度の試験案内を確認</td><td>テキスト1周が終わったか</td></tr>
-    <tr><td style="white-space:nowrap">7月</td><td>分野別に過去問の1周目。受験申込を済ませる（令和8年度のネット申込は7月1日〜31日）</td><td>1周目は正答率を見ず、最後まで到達</td></tr>
-    <tr><td style="white-space:nowrap">8月</td><td>間違えた問題だけを解く（2周目）</td><td>同じ論点を2回続けて正解できたか</td></tr>
-    <tr><td style="white-space:nowrap">9月</td><td>年度別の過去問を、50問・2時間で通して解く</td><td>得点の推移</td></tr>
-    <tr><td style="white-space:nowrap">10月</td><td>直前期。新しい教材は足さず、間違いノートと法改正の確認</td><td>2時間で解き終わるか（得点も記録）</td></tr>
+    <tr><td style="white-space:nowrap">4月</td><td data-label="やること">宅建業法のテキストを1周し、同じ範囲の一問一答を解く</td><td data-label="見る指標">業法の一問一答の正答率</td></tr>
+    <tr><td style="white-space:nowrap">5月</td><td data-label="やること">法令上の制限・税その他を1周（数字は表にして覚える）</td><td data-label="見る指標">表を見ずに言える数字の数</td></tr>
+    <tr><td style="white-space:nowrap">6月</td><td data-label="やること">権利関係を頻出テーマだけ1周。機構の公式サイトで令和9年度の試験案内を確認</td><td data-label="見る指標">テキスト1周が終わったか</td></tr>
+    <tr><td style="white-space:nowrap">7月</td><td data-label="やること">分野別に過去問の1周目。受験申込を済ませる（令和8年度のネット申込は7月1日〜31日）</td><td data-label="見る指標">1周目は正答率を見ず、最後まで到達</td></tr>
+    <tr><td style="white-space:nowrap">8月</td><td data-label="やること">間違えた問題だけを解く（2周目）</td><td data-label="見る指標">同じ論点を2回続けて正解できたか</td></tr>
+    <tr><td style="white-space:nowrap">9月</td><td data-label="やること">年度別の過去問を、50問・2時間で通して解く</td><td data-label="見る指標">得点の推移</td></tr>
+    <tr><td style="white-space:nowrap">10月</td><td data-label="やること">直前期。新しい教材は足さず、間違いノートと法改正の確認</td><td data-label="見る指標">2時間で解き終わるか（得点も記録）</td></tr>
   </table>
   </div>
   <figcaption><p>表3：4月開始・約6か月の月別プラン（試験日は2027年10月17日の仮置き）。月ごとの内容は本記事の過去問の周回表（表2）を暦に当てはめたものです。</p></figcaption>
