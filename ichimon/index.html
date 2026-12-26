@@ -110,6 +110,16 @@
  b,strong{font-weight:700}
  main>p:not([class]),article>p:not([class]){margin-bottom:18px}
  /* J1474(K96): 説明は全文（手本 マイベストの商品カード）。…で切らない */
+ table.t{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+ table.t th,table.t td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+ table.t th{background:var(--surface);font-weight:700;color:var(--muted)}
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+ @media(min-width:560px){.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+ @media(max-width:559px){.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}}
+ .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+ .stat b{display:block;font-size:clamp(1.25rem,6vw,1.5rem);line-height:1.3;font-weight:700;color:var(--brand2);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ .stat span{display:block;font-size:0.9375rem;line-height:1.6;color:var(--muted);margin-top:2px}
+ .nb{white-space:nowrap}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -149,6 +159,22 @@
 
   <h2>分野別の一問一答（○×84問）</h2>
   <p>まずは分野を選んで、その分野の問題をひととおり解く入口です。</p>
+  <div class="stats">
+    <div class="stat"><b>4分野</b><span>宅建業法・権利関係・法令上の制限・税その他</span></div>
+    <div class="stat"><b>84問</b><span>○×の合計（24＋26＋18＋16）</span></div>
+    <div class="stat"><b>50問</b><span>本試験の出題数（20＋14＋8＋8）</span></div>
+  </div>
+  <div class="scroll" style="overflow-x:auto">
+  <table class="t">
+    <thead><tr><th scope="col">分野</th><th scope="col">本試験の出題</th><th scope="col">このページの○×</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">宅建業法</th><td><span class="nb">20問</span>（問26〜45）</td><td><span class="nb">24問</span></td></tr>
+      <tr><th scope="row">権利関係</th><td><span class="nb">14問</span>（問1〜14）</td><td><span class="nb">26問</span></td></tr>
+      <tr><th scope="row">法令上の制限</th><td><span class="nb">8問</span>（問15〜22）</td><td><span class="nb">18問</span></td></tr>
+      <tr><th scope="row">税・その他</th><td><span class="nb">8問</span></td><td><span class="nb">16問</span></td></tr>
+    </tbody>
+  </table>
+  </div>
   <ul class="alist">
     <li><a class="acard" href="/ichimon/gyoho" style="--c:#7a2fe0"><span class="at">宅建業法の一問一答（○×24問）</span><span class="ad">本試験の出題は20問（問26〜45）。免許・宅建士・35条書面・37条書面・8種制限・報酬額の制限など、条文の数字と主語がそのまま問われるので、○×で「どこが入れ替えられているか」を高速に見抜く練習が効きます。</span></a></li>
     <li><a class="acard" href="/ichimon/kenri" style="--c:#e0692f"><span class="at">権利関係の一問一答（○×26問）</span><span class="ad">本試験の出題は14問（問1〜14）。民法を中心に、借地借家法・区分所有法・不動産登記法まで範囲が広く、深追いすると時間が溶ける分野です。</span></a></li>
