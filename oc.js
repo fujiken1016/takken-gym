@@ -277,4 +277,61 @@
   } else {
     decorateAll();
   }
+  /* ---- 演習の利用計測（2026-12-28 J1843・追加のみ） ---------------------------
+   * 既存イベント（quiz_complete・aff_click ほか）の名前・発火条件は変えない。
+   *   home_to_quiz  { to_page, quiz_name }  ホームから演習ページへのリンクをクリック
+   *   quiz_start    { quiz_name }           演習ページで最初の1問に答えた（1ページ表示につき1回）
+   *   quiz_10_done  { quiz_name }           同ページ表示内で10問目に答えた（10問未満の面は発火しない）
+   * quiz_name は quiz_complete と同じ名前。個人を特定する値は送らない。
+   * -------------------------------------------------------------------- */
+  var QUIZ_NAME = {
+    "/chikaradameshi": "chikaradameshi_quick",
+    "/chinkan/chikaradameshi": "chinkan_chikaradameshi",
+    "/chinkan/ichimon": "chinkan_ichimon",
+    "/toukei-quiz": "toukei_quiz",
+    "/ichimon/hoshu": "hoshu_ichimon",
+    "/ichimon/kenpei-yoseki": "kenpei_yoseki_ichimon"
+  };
+  function quizNameOf(path) {
+    var p = String(path || "").replace(/index\.html$/, "").replace(/\.html$/, "").replace(/\/+$/, "");
+    if (QUIZ_NAME[p]) return QUIZ_NAME[p];
+    var m = p.match(/^\/ichimon\/([a-z0-9-]+)$/);
+    return m ? "ichimon_" + m[1].replace(/-/g, "_") : "";
+  }
+  var curQuiz = quizNameOf(location.pathname);
+  var answered = 0;
+  var startSent = false;
+  var done10Sent = false;
+
+  document.addEventListener("click", function (e) {
+    try {
+      var t = e.target && e.target.closest ? e.target : null;
+      if (!t) return;
+      /* ホーム → 演習 */
+      if (location.pathname === "/" || /^\/index\.html$/.test(location.pathname)) {
+        var a = t.closest("a[href]");
+        if (a) {
+          var h = (a.getAttribute("href") || "").split(/[?#]/)[0];
+          var qn = h.charAt(0) === "/" ? (quizNameOf(h) || (/^\/ichimon\/?$/.test(h) ? "ichimon_hub" : "")) : "";
+          if (qn) send("home_to_quiz", { to_page: h, quiz_name: qn });
+        }
+      }
+      /* 演習ページの回答（回答前＝判定欄 #tfb が hidden の時だけ数える） */
+      if (curQuiz && t.closest("#bO, #bX, #tbtns button")) {
+        var fb = document.getElementById("tfb");
+        if (fb && !fb.hidden) return;
+        answered++;
+        if (!startSent) {
+          startSent = true;
+          send("quiz_start", { quiz_name: curQuiz });
+        }
+        if (answered >= 10 && !done10Sent) {
+          done10Sent = true;
+          send("quiz_10_done", { quiz_name: curQuiz });
+        }
+      }
+    } catch (err) {
+      /* 計測失敗でUIを壊さない */
+    }
+  }, true);
 })();
