@@ -334,4 +334,56 @@
       /* 計測失敗でUIを壊さない */
     }
   }, true);
+
+  /* ---- アフィリ導線の表示計測（2026-12-29・追加のみ・DOM／見た目／属性は一切変えない） -----------
+   * aff_cta_view { page_path, cta_index, position_pct }
+   *   アフィリ導線（aff_click と同じ ASP・Gumroad への外部リンク）が画面に50%以上入った時に、
+   *   1ページ表示につき1回だけ（最初に50%入った導線のみ）送る。
+   *   cta_index＝そのページの導線リンクを HTML の出現順に数えた番号（1始まり）。
+   *   position_pct＝導線の上端が全高（scrollHeight）の何%か（0〜100の整数）。
+   * 既存イベント（aff_click・cta_view ほか）の名前・発火条件は変えない。個人を特定する値は送らない。
+   * ---------------------------------------------------------------------------------------------- */
+  var AFF_VIEW_RE = /px\.a8\.net|hb\.afl\.rakuten\.co\.jp|ck\.jp\.ap\.valuecommerce\.com|af\.moshimo\.com|gumroad\.com/;
+  var affViewDone = false;
+  var affViewTries = 0;
+  function affViewSend(el, idx) {
+    if (affViewDone) return;
+    if (!window.gtag) {
+      /* gtag 未ロード（同意前・遅延）は最大3回まで後で再試行 */
+      if (affViewTries++ < 3) setTimeout(function () { affViewSend(el, idx); }, 1500);
+      return;
+    }
+    affViewDone = true;
+    var h = Math.max(document.documentElement.scrollHeight || 0, document.body ? document.body.scrollHeight : 0, 1);
+    var top = el.getBoundingClientRect().top + (window.pageYOffset || 0);
+    var pct = Math.max(0, Math.min(100, Math.round((top / h) * 100)));
+    send("aff_cta_view", { page_path: location.pathname, cta_index: idx, position_pct: pct });
+  }
+  function affViewInit() {
+    try {
+      if (!("IntersectionObserver" in window)) return;
+      var links = [].slice.call(document.querySelectorAll("a[href]")).filter(function (a) {
+        return AFF_VIEW_RE.test(a.getAttribute("href") || "");
+      });
+      if (!links.length) return;
+      var idxOf = new Map();
+      links.forEach(function (a, i) { idxOf.set(a, i + 1); });
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (en) {
+          if (en.isIntersecting && !affViewDone) {
+            affViewSend(en.target, idxOf.get(en.target));
+            if (affViewDone) io.disconnect();
+          }
+        });
+      }, { threshold: 0.5 });
+      links.forEach(function (a) { io.observe(a); });
+    } catch (err) {
+      /* 計測失敗でUIを壊さない */
+    }
+  }
+  if (document.readyState === "complete") {
+    affViewInit();
+  } else {
+    window.addEventListener("load", affViewInit);
+  }
 })();
