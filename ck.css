@@ -1,0 +1,45 @@
+/* ck.css — 宅建GYM 点数開示チェックリスト（実験1・J2291系）。/blog/takken-tensu-kaiji だけが読む。共有CSSは変更しない。
+   印刷用の規則は @media print の中でも「html.ck-printing」配下に限る＝通常の Ctrl+P は変えない。 */
+.ck-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;margin:18px 0;padding:0}
+.ck-box>summary{display:flex;align-items:flex-start;min-height:56px;padding:10px 18px;font-size:1rem;line-height:1.6;font-weight:700;color:var(--brand2);cursor:pointer;list-style:none}
+.ck-box>summary::-webkit-details-marker{display:none}
+.ck-box>summary::before{content:"▸";display:inline-block;margin-right:.5em;transition:transform .15s}
+.ck-box[open]>summary::before{transform:rotate(90deg)}
+.ck-box>summary small{display:block;font-weight:400;font-size:1rem;color:var(--muted)}
+.ck-sheet{padding:4px 18px 18px}
+.ck-title{font-size:1.1875rem;line-height:1.6;font-weight:700;margin:6px 0 4px}
+.ck-lead{font-size:1rem;line-height:1.8;margin:0 0 8px;color:var(--muted)}
+.ck-grp{font-size:1rem;line-height:1.7;font-weight:700;margin:16px 0 4px;padding:4px 0;border-bottom:2px solid var(--line)}
+.ck-sheet ol{list-style:none;margin:0;padding:0}
+.ck-row{display:flex;align-items:flex-start;gap:8px;min-height:48px;padding:10px 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.8;cursor:pointer}
+.ck-row input{flex:0 0 28px;width:28px;height:28px;margin:2px 0 0;accent-color:var(--brand)}
+.ck-row .ck-id{flex:0 0 1.9em;font-weight:700;color:var(--muted)}
+.ck-fill{display:inline-block;min-width:4em;border-bottom:1px solid currentColor;margin:0 .2em}
+.ck-fill.w{min-width:9em}
+.ck-src{font-size:1rem;line-height:1.8;color:var(--muted);margin:14px 0 0}
+.ck-actions{margin:14px 0 0}
+.ck-print-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:10px 16px;border:2px solid var(--brand);border-radius:12px;background:var(--surface);color:var(--brand2);font:inherit;font-size:1rem;font-weight:700;cursor:pointer;box-sizing:border-box}
+.ck-exit{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:1rem;line-height:1.8}
+.ck-exit a{display:flex;align-items:center;min-height:48px;font-weight:700;color:var(--brand2)}
+.ck-pr{display:inline-block;font-size:1rem;font-weight:700;border:1px solid currentColor;border-radius:4px;padding:0 .4em;margin-right:.4em;color:var(--muted)}
+.ck-printonly{display:none}
+@media print{
+ html.ck-printing{background:#fff!important}
+ html.ck-printing body{background:#fff!important;color:#000!important;margin:0!important}
+ html.ck-printing body>:not(main){display:none!important}
+ html.ck-printing main{max-width:none!important;padding:0!important;margin:0!important}
+ html.ck-printing article>:not(.ck-box){display:none!important}
+ html.ck-printing .ck-box{border:0!important;margin:0!important;background:#fff!important}
+ html.ck-printing .ck-box>summary,html.ck-printing .ck-noprint{display:none!important}
+ html.ck-printing .ck-sheet{padding:0!important;color:#000!important}
+ html.ck-printing .ck-title{font-size:15pt;margin:0 0 2mm}
+ html.ck-printing .ck-lead,html.ck-printing .ck-src,html.ck-printing .ck-printonly{color:#000!important;font-size:9.5pt;line-height:1.5;margin:2mm 0 0}
+ html.ck-printing .ck-printonly{display:block}
+ html.ck-printing .ck-grp{font-size:11.5pt;margin:4mm 0 0;border-bottom:1.5px solid #000;color:#000}
+ html.ck-printing .ck-row{min-height:10mm;padding:1.5mm 0;font-size:11pt;line-height:1.5;border-bottom:1px solid #999;break-inside:avoid;color:#000}
+ html.ck-printing .ck-row input{flex:0 0 5mm;width:5mm;height:5mm;margin:1mm 0 0;accent-color:#000}
+ html.ck-printing .ck-row .ck-id{color:#000}
+ html.ck-printing .ck-fill{min-width:14mm;border-bottom:1px solid #000}
+ html.ck-printing .ck-fill.w{min-width:50mm}
+ @page{size:A4 portrait;margin:12mm}
+}
